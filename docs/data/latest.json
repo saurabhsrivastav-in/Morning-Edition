@@ -2,16 +2,16 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-11-28",
-    "date_long": "Saturday, 28 November 2026",
+    "date": "2026-11-29",
+    "date_long": "Sunday, 29 November 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-11-28T21:16+05:30",
+    "generated_at": "2026-11-29T05:24+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 48,
     "reading_minutes": 10,
-    "source_count": 23,
+    "source_count": 25,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
@@ -35,27 +35,27 @@
         "count": 4
       },
       {
+        "term": "weeks",
+        "count": 3
+      },
+      {
+        "term": "rights",
+        "count": 3
+      },
+      {
+        "term": "bank",
+        "count": 3
+      },
+      {
+        "term": "claim",
+        "count": 3
+      },
+      {
+        "term": "take",
+        "count": 3
+      },
+      {
         "term": "guardian view",
-        "count": 3
-      },
-      {
-        "term": "stop",
-        "count": 3
-      },
-      {
-        "term": "editorial",
-        "count": 3
-      },
-      {
-        "term": "full",
-        "count": 3
-      },
-      {
-        "term": "world",
-        "count": 3
-      },
-      {
-        "term": "form keynote",
         "count": 2
       },
       {
@@ -63,11 +63,11 @@
         "count": 2
       },
       {
-        "term": "black friday",
+        "term": "form keynote",
         "count": 2
       },
       {
-        "term": "teams",
+        "term": "black friday",
         "count": 2
       }
     ],
@@ -103,22 +103,22 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "59,278.00",
-        "change_pct": -1.32,
+        "display": "59,333.00",
+        "change_pct": -0.86,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,645.15",
-        "change_pct": -1.72,
+        "display": "1,645.86",
+        "change_pct": -0.87,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Hedging",
-    "definition": "An investment position intended to offset potential losses or gains that may be incurred by a companion investment.",
+    "term": "Venture Capital",
+    "definition": "A form of private equity and a type of financing that investors provide to startup companies and small businesses that are believed to have long-term growth potential.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
@@ -136,60 +136,60 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "4562cfdd3f4f",
-          "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
-          "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
+          "id": "84cf79f5611f",
+          "title": "Neo-Nazi organisation marches through Sweden’s capital",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-11-28T15:37:38+00:00",
-          "summary": "Al Jazeera takes a closer look at the early season title showdown as EPL holders and leaders Arsenal host Man City.",
+          "published": "2026-11-28T23:37:11+00:00",
+          "summary": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
+          "words": 15
         },
         {
-          "id": "b6ec5dd91363",
-          "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+          "id": "3cb150afaa06",
+          "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Jasmine Garsd",
+          "published": "2026-11-28T22:30:32+00:00",
+          "summary": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "4e43ece25dd2",
+          "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+          "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Amy Hawkins Senior China correspondent",
-          "published": "2026-11-28T15:29:52+00:00",
-          "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections, nearly doubling the number of constituencies it controls, in an outcome expected to anger Beijing.",
+          "author": "Associated Press in Lima",
+          "published": "2026-11-28T21:47:53+00:00",
+          "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "e789aa2de034",
+          "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+          "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "William Christou",
+          "published": "2026-11-28T18:44:41+00:00",
+          "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 43
-        },
-        {
-          "id": "fb398fd43b21",
-          "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Rachel Waldholz",
-          "published": "2026-11-28T14:28:45+00:00",
-          "summary": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
-        },
-        {
-          "id": "a7161e835424",
-          "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-11-28T14:10:01+00:00",
-          "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
         },
         {
           "id": "7f3a66d555c5",
@@ -198,7 +198,7 @@
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-11-28T13:36:36+00:00",
+          "published": "2026-11-28T18:01:05+00:00",
           "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
           "full_html": null,
           "license": "",
@@ -206,32 +206,32 @@
           "words": 28
         },
         {
-          "id": "86af04211248",
-          "title": "Argentina fails to block oil drilling off Falkland Islands",
-          "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-          "source": "The Guardian – World",
+          "id": "2156ceea8d77",
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
           "section": "national-international",
-          "author": "Daniel Boffey Chief reporter",
-          "published": "2026-11-28T13:22:10+00:00",
-          "summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project…",
+          "author": "",
+          "published": "2026-11-28T16:53:20+00:00",
+          "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 20
         },
         {
-          "id": "fdae20eea3cb",
-          "title": "Perspective: A hero's name lives on",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
-          "source": "NPR News",
+          "id": "2144bff88b5a",
+          "title": "Assam deputy speaker will take DNA test over woman’s paternity claim, tribal body says",
+          "url": "https://indianexpress.com/article/india/assam-deputy-speaker-habbey-teron-agrees-dna-test-paternity-claim-karbi-customary-body-10982779/",
+          "source": "The Indian Express – India",
           "section": "national-international",
-          "author": "Scott Simon",
-          "published": "2026-11-28T13:00:00+00:00",
-          "summary": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller, begins.",
+          "author": "Shinjini Ghosh",
+          "published": "2026-11-28T16:50:03+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 32
+          "words": 0
         },
         {
           "id": "56cb209bbf43",
@@ -283,6 +283,34 @@
       "kicker": "Opinion",
       "articles": [
         {
+          "id": "841adf43ee11",
+          "title": "As I mourn two close friends, the lesson is simple: be kind and generous before it’s too late | Paul Daley",
+          "url": "https://www.theguardian.com/lifeandstyle/commentisfree/2026/nov/29/as-i-mourn-two-close-friends-the-lesson-is-simple-be-kind-and-generous-before-its-too-late",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Paul Daley",
+          "published": "2026-11-28T19:00:48+00:00",
+          "summary": "Life gets in the way of friendship. And then death does. Now there is no time at all When two of my good friends died a couple of weeks ago, my second thought was: I hope this thing doesn’t go in threes.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "32ab71710022",
+          "title": "If the Labor party ever wanted a case study in how best to lose an election, this was it | Stephen Donnelly",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/29/if-the-labor-party-ever-wanted-a-case-study-in-how-best-to-lose-an-election-this-was-it",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Stephen Donnelly",
+          "published": "2026-11-28T19:00:47+00:00",
+          "summary": "Ben Carroll spent the campaign telling Victorians who he wasn’t.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 10
+        },
+        {
           "id": "715223b9fb46",
           "title": "Naughty lesbians ruined Donald Trump Jr’s Thanksgiving | Arwa Mahdawi",
           "url": "https://www.theguardian.com/global/commentisfree/2026/nov/28/naughty-lesbians-ruined-donald-trump-jrs-thanksgiving",
@@ -297,32 +325,32 @@
           "words": 34
         },
         {
-          "id": "8c39e74d3342",
-          "title": "The hill I will die on: Cheques are still the best way to pay for things | Claire Jackson",
-          "url": "https://www.theguardian.com/commentisfree/2026/nov/28/the-hill-i-will-die-on-cheques-best-debit-card-chequebook",
-          "source": "The Guardian – Opinion",
+          "id": "b9dd81a95111",
+          "title": "We can put AI everywhere. Or we can make it useful to communities and people",
+          "url": "https://indianexpress.com/article/opinion/columns/ai-everywhere-or-make-it-useful-communities-people-cosmolocalism-10981779/",
+          "source": "The Indian Express – Opinion",
           "section": "editorials-opinion",
-          "author": "Claire Jackson",
-          "published": "2026-11-28T10:00:36+00:00",
-          "summary": "A debit card might be quicker and easier, but there are thrills big and small to be had from whipping out your chequebook It often takes other people to identify your quirks.",
+          "author": "",
+          "published": "2026-11-28T09:00:04+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 32
+          "words": 0
         },
         {
-          "id": "5d06359808a1",
-          "title": "The radical clarity of NAZA makes You Can See Everything seem irrelevant | Charlotte Higgins",
-          "url": "https://www.theguardian.com/commentisfree/2026/nov/28/naza-you-can-see-everything-cannes-politics-war-cinema",
-          "source": "The Guardian – Opinion",
+          "id": "9d47b940bb01",
+          "title": "Don’t be fooled. Delimitation is a Trojan Horse for BJP to manufacture majorities",
+          "url": "https://indianexpress.com/article/opinion/columns/delimitation-trojan-horse-for-bjp-to-manufacture-majorities-10982299/",
+          "source": "The Indian Express – Opinion",
           "section": "editorials-opinion",
-          "author": "Charlotte Higgins",
-          "published": "2026-11-28T08:00:34+00:00",
-          "summary": "When I was reporting on the arts in the 2000s, the view was ‘politics be damned’.",
+          "author": "John Brittas",
+          "published": "2026-11-28T07:55:03+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 16
+          "words": 0
         },
         {
           "id": "3a568a3d5e92",
@@ -365,34 +393,6 @@
           "license": "",
           "license_url": "",
           "words": 18
-        },
-        {
-          "id": "c459f414ef1a",
-          "title": "Elon Musk has approval to launch 1 million satellites. An astronomer explains how this would impact the sky",
-          "url": "https://theconversation.com/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky-297646",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Michael J. I. Brown, Associate Professor in Astronomy, Monash University",
-          "published": "2026-11-26T23:39:50+00:00",
-          "summary": "If Starmind proceeds in full, the number of operational satellites will be multiplied by a factor of 50.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "21cc3a5b7fa2",
-          "title": "The Guardian view on Russia’s war dead: the toll won’t stop Putin. Resolve in backing Ukraine remains essential | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/nov/26/the-guardian-view-on-russias-war-dead-the-toll-wont-stop-putin-resolve-in-backing-ukraine-remains-essential",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-11-26T18:53:47+00:00",
-          "summary": "New data offers shocking details of military fatalities.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 8
         }
       ]
     },
@@ -731,18 +731,32 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "765ab0a36bed",
-          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "id": "7bceaa832e2d",
+          "title": "Iran reportedly used Starlink in military operations against U.S.",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
           "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Kate Park",
-          "published": "2026-11-28T14:00:00+00:00",
-          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+          "author": "Anthony Ha",
+          "published": "2026-11-28T22:28:01+00:00",
+          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 12
+          "words": 13
+        },
+        {
+          "id": "82207b12919d",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-11-28T20:45:00+00:00",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
         },
         {
           "id": "b16da4a63b9a",
@@ -827,20 +841,6 @@
           "license": "",
           "license_url": "",
           "words": 15
-        },
-        {
-          "id": "94305b427e5a",
-          "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Connie Loizos",
-          "published": "2026-11-26T20:03:54+00:00",
-          "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
         }
       ]
     }
@@ -1006,17 +1006,29 @@
       "license": "",
       "license_url": "",
       "full_text": false
+    },
+    {
+      "name": "The Indian Express – India",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – Opinion",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
     }
   ],
   "errors": [
-    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
-    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
     "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
-    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
-    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7d69cdfcba40>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x708856354e30>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
   ]
 }

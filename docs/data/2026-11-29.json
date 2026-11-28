@@ -1,0 +1,1034 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-11-29",
+    "date_long": "Sunday, 29 November 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-11-29T05:24+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 48,
+    "reading_minutes": 10,
+    "source_count": 25,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 8,
+      "tax-policy": 8,
+      "product-analysis": 6,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "product",
+        "count": 5
+      },
+      {
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "customers",
+        "count": 4
+      },
+      {
+        "term": "weeks",
+        "count": 3
+      },
+      {
+        "term": "rights",
+        "count": 3
+      },
+      {
+        "term": "bank",
+        "count": 3
+      },
+      {
+        "term": "claim",
+        "count": 3
+      },
+      {
+        "term": "take",
+        "count": 3
+      },
+      {
+        "term": "guardian view",
+        "count": 2
+      },
+      {
+        "term": "narrative form",
+        "count": 2
+      },
+      {
+        "term": "form keynote",
+        "count": 2
+      },
+      {
+        "term": "black friday",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9127",
+        "change_pct": 0.16,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7621",
+        "change_pct": -0.13,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "93.00",
+        "change_pct": 0.59,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "159.54",
+        "change_pct": 0.18,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "59,333.00",
+        "change_pct": -0.86,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,645.86",
+        "change_pct": -0.87,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Venture Capital",
+    "definition": "A form of private equity and a type of financing that investors provide to startup companies and small businesses that are believed to have long-term growth potential.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for November 28",
+    "definition": "edit · refresh · view Word of the day for November 28 birl v (Scotland) (transitive) To cause (something) to rotate quickly; to spin.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261128000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "84cf79f5611f",
+          "title": "Neo-Nazi organisation marches through Sweden’s capital",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-28T23:37:11+00:00",
+          "summary": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "3cb150afaa06",
+          "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Jasmine Garsd",
+          "published": "2026-11-28T22:30:32+00:00",
+          "summary": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "4e43ece25dd2",
+          "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+          "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Associated Press in Lima",
+          "published": "2026-11-28T21:47:53+00:00",
+          "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "e789aa2de034",
+          "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+          "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "William Christou",
+          "published": "2026-11-28T18:44:41+00:00",
+          "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "7f3a66d555c5",
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-28T18:01:05+00:00",
+          "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "2156ceea8d77",
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-28T16:53:20+00:00",
+          "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "2144bff88b5a",
+          "title": "Assam deputy speaker will take DNA test over woman’s paternity claim, tribal body says",
+          "url": "https://indianexpress.com/article/india/assam-deputy-speaker-habbey-teron-agrees-dna-test-paternity-claim-karbi-customary-body-10982779/",
+          "source": "The Indian Express – India",
+          "section": "national-international",
+          "author": "Shinjini Ghosh",
+          "published": "2026-11-28T16:50:03+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "56cb209bbf43",
+          "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
+          "url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Dialogue Earth",
+          "published": "2026-11-28T08:32:56+00:00",
+          "summary": "Two decades after Mollo women resisted marble mining in Indonesia, the climate crisis brings new urgency to their struggle for nature, Indigenous rights and collective action.",
+          "full_html": "<p><em>‘If you hurt the Earth, you hurt our bodies’</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature/\">Global Voices</a></p>\n\n\n\n\n<p>Mama Aleta. Illustration by <a href=\"https://www.instagram.com/sketchplore\">Vipin Sketchplore</a>/<a href=\"https://dialogue.earth/en/\">Dialogue Earth</a>; source photo: Albertus Vembrianto, used with permission.</p>\n<h2><strong>By Aleta Baun</strong></h2>\n\n\n\n\n\n\n\n\n<em>This essay by Aleta Baun was <a href=\"https://dialogue.earth/en/climate/mama-aleta-dont-wait-for-permission-to-protect-mother-nature/\">originally published</a> by <a href=\"https://dialogue.earth/en/\">Dialogue Earth</a> on November 11, 2026. The following edited version is republished on Global Voices</em> <em>under a content partnership agreement. </em>\n\n<p><em>Why <a href=\"https://en.wikipedia.org/wiki/Aleta_Baun\">Aleta Baun</a>: In Indonesia, she is called many things. They call her “Mama Aleta,” and she is one of the country’s most prominent Indigenous leaders and grassroots activists. She is called the “Indonesian Avatar” because in 2006 she led Mollo Indigenous women to the peaceful “weaving protests” against marble mining operations in the sacred forests of <a href=\"https://en.wikipedia.org/wiki/Mount_Mutis\">Mutis Mountain on Timor Island</a>. She is the recipient of the <a href=\"https://www.goldmanprize.org/recipient/aleta-baun/\">Goldman Environmental Prize</a>, also known as the Green Nobel, and she still defends her village from destructive mining and protects the environment through the Mama Aleta Fund. Two decades on, her message remains urgent. Defending nature means defending our lives, and leadership means standing up for it.</em></p>\n\n\n\n\n\n\n\n\n<p>We Mollo women stood up against mining companies to protect Mother Nature in Timor Island, eastern Indonesia. We did this because we believe that Mother Earth is not just a dead rock and soil, but a living body. The land is our flesh (<em>Afu fani on nesa</em>), the water is our blood (<em>Oel fani on na</em>), the rock is our bones (<em>Fatu fani on nuif</em>), and the forest is our hair and lungs (<em>Nasi fani on nafua</em>).</p>\n<p>If you hurt the Earth, you hurt our bodies.</p>\n<p>Being on the frontlines, I feel an urgency, more than ever before, to stand up against those hurting our Earth. For generations, Mollo people have read the skies and the winds to determine the harvest. But climate change has made predictions more difficult. In Timor, sudden excessive rains and prolonged dry seasons have confused people about when to plant their crops over the past three years. They are worried this will lead to a food crisis.</p>\n<p>Nowadays, they all talk about solving issues such as stunting in children. But only in terms of food policy or programmes. True health comes from fertile soil. If you destroy our natural resources, rob Indigenous lands and turn them into large-pit mines or agricultural plantations, how are you supposed to grow these nutrients? I think stunting is not just about a lack of nutrition, but about how damaged the environment is. You cannot heal the people while continuing to poison the land that sustains them.</p>\n<p>We do not reject development. We still need it. But not development that destroys nature and strips away the rights of Indigenous peoples. They build hotels, allow mining extraction, while Indigenous peoples guard water resources and protect the ecology. We, the people and the state, must re-evaluate how we consider this kind of development.</p>\n\n\n\n\n\n<p>People often look back at our movement in Mollo, where Indigenous women sat at the marble quarries for months, peacefully weaving cloth until the mining operations were forced to shut. Our struggle succeeded because women and men together united, sharing the view that ecological destruction means the death of our culture, health and future. I recall someone saying firmly: “We are not thieves; we are fighting for our rights.”</p>\n<p>When I look at today — climate crisis, food crisis, drought — I feel upset. I feel exhausted, tired and fed up. It’s like this country is deaf. It is frustrating that the state does not consider human lives, but focuses instead on money, or one-sided interests. Not development for us, but often simply personal business transactions that sacrifice the needs of people.</p>\n<p>But I never think about giving up. If we let things be, we are the ones who will suffer. They will destroy things and leave, because they have a secure life. Us? This is where we live. So we need to fight back and find new strategies to hold our ground and fight to save our Earth.</p>\n<p>When you talk about nature, you are talking about mothers. Women have many strategies. They are capable, smart and resilient. Importantly, they refuse to back down and always find a way. When a woman says she is fighting for something deeply important, God and our ancestors shield and support her in breaking free from all oppression. But for these strengths to emerge, women have to step up.</p>\n<p>Being a female leader is about how to find new strategies to bring people together so they can collectively take action. I always think that is what real leadership is. Often, as women, we fall for the assumption that becoming a leader must mean waiting for people to choose us. This is wrong. We don’t have to join a political party or be voted in to call ourselves leaders. If you can bring together two or three or 10 people to do work that is in the public interest — that protects Mother Earth — that is leadership, right there.</p>\n<p>To the younger generation, don’t waste your time doing unimportant things which don’t protect Earth or save future generations. Learn about nature, which provides our economy, food, health and education. The future lies within the natural wealth that is available to us. For governments, my hope is that they reflect on their actions regarding the destruction of natural resources. There must be real, thorough assessments, and they must listen to the voices of the people. Without the people, the state wouldn’t even exist.</p>\n<p>As Dialogue Earth celebrates 20 years of giving voice to environmental issues, my message to grassroots activists across Southeast Asia and the world remains simple: never wait for permission to defend your home. Stand united, listen to the land, and remember that when you protect nature, you are protecting your own body and the generations that are yet to come.</p>\n\n\n\n<strong>Written by <a href=\"https://globalvoices.org/author/dialogueearth/\">Dialogue Earth</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 979
+        },
+        {
+          "id": "3941eb83ee81",
+          "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
+          "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-28T00:50:11+00:00",
+          "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "f47e272917ca",
+          "title": "India busts cyberfraud and trafficking network rescuing 164 foreigners",
+          "url": "https://www.bbc.co.uk/news/articles/crkgvjy7q83wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-27T10:01:07+00:00",
+          "summary": "Lured by IT job promises, the victims were allegedly forced into cybercrime, police say.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "841adf43ee11",
+          "title": "As I mourn two close friends, the lesson is simple: be kind and generous before it’s too late | Paul Daley",
+          "url": "https://www.theguardian.com/lifeandstyle/commentisfree/2026/nov/29/as-i-mourn-two-close-friends-the-lesson-is-simple-be-kind-and-generous-before-its-too-late",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Paul Daley",
+          "published": "2026-11-28T19:00:48+00:00",
+          "summary": "Life gets in the way of friendship. And then death does. Now there is no time at all When two of my good friends died a couple of weeks ago, my second thought was: I hope this thing doesn’t go in threes.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "32ab71710022",
+          "title": "If the Labor party ever wanted a case study in how best to lose an election, this was it | Stephen Donnelly",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/29/if-the-labor-party-ever-wanted-a-case-study-in-how-best-to-lose-an-election-this-was-it",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Stephen Donnelly",
+          "published": "2026-11-28T19:00:47+00:00",
+          "summary": "Ben Carroll spent the campaign telling Victorians who he wasn’t.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 10
+        },
+        {
+          "id": "715223b9fb46",
+          "title": "Naughty lesbians ruined Donald Trump Jr’s Thanksgiving | Arwa Mahdawi",
+          "url": "https://www.theguardian.com/global/commentisfree/2026/nov/28/naughty-lesbians-ruined-donald-trump-jrs-thanksgiving",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Arwa Mahdawi",
+          "published": "2026-11-28T11:00:39+00:00",
+          "summary": "It seems Trump Jr was innocently scrolling social media when he saw that Netflix had posted a video of two women kissing, spoiling his holiday Picture the scene: Thanksgiving in Donald Trump Jr’s household.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "b9dd81a95111",
+          "title": "We can put AI everywhere. Or we can make it useful to communities and people",
+          "url": "https://indianexpress.com/article/opinion/columns/ai-everywhere-or-make-it-useful-communities-people-cosmolocalism-10981779/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "",
+          "published": "2026-11-28T09:00:04+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "9d47b940bb01",
+          "title": "Don’t be fooled. Delimitation is a Trojan Horse for BJP to manufacture majorities",
+          "url": "https://indianexpress.com/article/opinion/columns/delimitation-trojan-horse-for-bjp-to-manufacture-majorities-10982299/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "John Brittas",
+          "published": "2026-11-28T07:55:03+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "3a568a3d5e92",
+          "title": "The Guardian view on AI and the Riemann hypothesis: a triumph of intelligence, a test of democracy | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-ai-and-the-riemann-hypothesis-a-triumph-of-intelligence-a-test-of-democracy",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-11-27T18:07:43+00:00",
+          "summary": "Machines are solving problems that have been beyond the reach of human ingenuity.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "591773404bdd",
+          "title": "The Guardian view on the Children’s Booker prize: everyone is a winner | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-the-childrens-booker-prize-everyone-is-a-winner",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-11-27T18:06:01+00:00",
+          "summary": "In a landscape dominated by the same names and celebrity authors, this new award shines a spotlight on great titles that might have been overlooked “Why shouldn’t a great children’s book have the same status as a great adult book?” asked Frank Cottrell-Boyce, the former…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "5f988667e680",
+          "title": "Russia wants to build a new security framework to end the war. This is why it won’t work",
+          "url": "https://theconversation.com/russia-wants-to-build-a-new-security-framework-to-end-the-war-this-is-why-it-wont-work-296813",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Dilnoza Ubaydullaeva, Lecturer - National Security College, Australian National University",
+          "published": "2026-11-27T01:19:26+00:00",
+          "summary": "Vladimir Putin wants to counter NATO with his own security pact, but there are reasons to be sceptical.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "3ec69199519a",
+          "title": "eCash Mainnet Goes Live with Five Bitcoin Sidechains via Drivechain",
+          "url": "https://thefintechtimes.com/ecash-mainnet-goes-live-with-five-bitcoin-sidechains-via-drivechain/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "The Fintech Times",
+          "published": "2026-11-28T14:00:09+00:00",
+          "summary": "LayerTwo Labs has launched the eCash mainnet, activating BIP 300/301 Drivechain architecture to bring sidechains and an app layer to Bitcoin.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "fbd9fb6dbe87",
+          "title": "Froda’s Olle Lundin: The SME Funding Gap is About Distribution",
+          "url": "https://thefintechtimes.com/frodas-olle-lundin-the-sme-funding-gap-is-about-distribution/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "Rowen Brooks",
+          "published": "2026-11-28T10:00:49+00:00",
+          "summary": "Froda CEO Olle Lundin says the capital for Europe's small businesses exists but is not reaching them, and argues embedded lending can change the economics.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "9220a5894ed6",
+          "title": "HSBC UK Adds Shares and ETFs to Mobile App and Online Banking",
+          "url": "https://thefintechtimes.com/hsbc-uk-adds-shares-and-etfs-to-mobile-app-and-online-banking/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "The Fintech Times",
+          "published": "2026-11-28T08:00:23+00:00",
+          "summary": "HSBC UK has expanded its digital investment offering to include UK-listed shares and ETFs, alongside a £50 incentive for new investment customers.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "6c1f721dbc00",
+          "title": "Intermex sues Western Union over merger agreement termination",
+          "url": "https://www.finextra.com/newsarticle/48831/intermex-sues-western-union-over-merger-agreement-termination?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-11-27T18:10:00+00:00",
+          "summary": "Intermex is suing Western Union to enforce the terms of a $500 million merger agreement that the latter abandoned in the face of regulatory conditions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "9df6a3a74938",
+          "title": "Sweden to join Eurosystem's T2 RTGS system",
+          "url": "https://www.finextra.com/newsarticle/48829/sweden-to-join-eurosystems-t2-rtgs-system?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-11-27T14:29:00+00:00",
+          "summary": "The European Central Bank has struck a deal with Sveriges Riksbank for Sweden to join the Eurosystem's T2 real-time gross settlement system.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "7840c409ab31",
+          "title": "Lloyds app goes down",
+          "url": "https://www.finextra.com/newsarticle/48828/lloyds-app-goes-down?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-11-27T13:43:00+00:00",
+          "summary": "Lloyds Bank customers have been hit with another app outage leaving thousands unable to access their accounts on pay day.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "0d63fb1e6c01",
+          "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+          "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Sarah Perez",
+          "published": "2026-11-23T22:02:05+00:00",
+          "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "d9a047affb02",
+          "title": "Model ML raises $250M to automate investment banking grunt work",
+          "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Marina Temkin",
+          "published": "2026-11-17T19:32:11+00:00",
+          "summary": "The startup says its agents understand the full context of deals that bankers and consultants are working on and can automatically update financial models and presentations when new developments affect their analysis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "ac96f507a710",
+          "title": "GST Under Reverse Charge on Freight: GSTAT Sets Aside Presumptive Tax Demand, Orders Fresh Adjudication to Determine GTA Status [Read Order]",
+          "url": "https://www.taxscan.in/gst/gst-under-reverse-charge-on-freight-gstat-sets-aside-presumptive-tax-demand-orders-fresh-adjudication-to-determine-gta-status-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kavi Priya",
+          "published": "2026-11-28T15:09:04+00:00",
+          "summary": "Liability under the Reverse Charge Mechanism on freight requires examination of actual transportation expenditure and verification of whether a Goods Transport Agency provided the services.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "30778d6022d0",
+          "title": "Uncorroborated Whatsapp Chats and Images cannot sustain Section 69C Addition: ITAT deletes Additions [Read order]",
+          "url": "https://www.taxscan.in/income-tax/uncorroborated-whatsapp-chats-and-images-cannot-sustain-section-69c-addition-itat-deletes-additions-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Ashja Ashraf",
+          "published": "2026-11-28T14:35:34+00:00",
+          "summary": "Dividend declared under Section 2(22)(e) is exempt from tax for the shareholder of the holding company where the loan was made by the holding company to its wholly owned subsidiary for conducting the business.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "4d7db65d088f",
+          "title": "Regulations Regarding Payment of Tax by Commercially Acceptable Means; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24135/regulations-regarding-payment-of-tax-by-commercially-acceptable-means-correction",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "This document includes corrections to Treasury Decision 10060 published in the Federal Register on Monday, October 19, 2026. Treasury Decision 10060 contains final regulations regarding the payment of tax by commercially acceptable means.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "feebfe47ccd3",
+          "title": "Agency Information Collection Activities; Comment Request on Form To Submit Civil Rights Complaint",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24133/agency-information-collection-activities-comment-request-on-form-to-submit-civil-rights-complaint",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "ba06500c684f",
+          "title": "COP31 failed in Antalya. Nairobi is where we can start fixing it",
+          "url": "https://taxjustice.net/2026/11/24/cop31-failed-in-antalya-nairobi-is-where-we-can-start-fixing-it/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Sergio Chaparro-Hernandez",
+          "published": "2026-11-24T07:19:52+00:00",
+          "summary": "The world woke up this week to headlines declaring COP31 in Antalya a failure. What exactly failed, and who is to blame, is already in dispute.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "04dd25bd4d89",
+          "title": "Indicator deep dive: Reporting of tax avoidance schemes",
+          "url": "https://taxjustice.net/2026/11/05/indicator-deep-dive-reporting-of-tax-avoidance-schemes/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bob Michel",
+          "published": "2026-11-05T00:03:00+00:00",
+          "summary": "Today, the Tax Justice Network updated its Corporate Tax Haven Index with new data for two indicators.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "fcf968c46d87",
+          "title": "Why Poland Should Abandon Its Proposed Digital Services Tax",
+          "url": "https://taxfoundation.org/testimony/poland-digital-services-tax-proposal/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Anna Leszczyłowska",
+          "published": null,
+          "summary": "Experiences across European countries indicate that digital services taxes typically generate relatively modest amounts of revenue.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "fa01a42c57fb",
+          "title": "Movers and Shakers in the 2027 State Tax Competitiveness Index",
+          "url": "https://taxfoundation.org/blog/best-state-tax-rankings-2027/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Janelle Fritts",
+          "published": null,
+          "summary": "In the spirit of change and improvement, it’s worth looking back to see which states have truly embraced tax competitiveness since 2020, and which ones have lagged behind.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "0d52bb79660d",
+          "title": "Bugs - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/bugs-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-11-24T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts In a world of AI products, what even counts as a “bug” — and can you still promise to fix it?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "26bc06dd76b7",
+          "title": "Grab My Personal Annual Review Claude Code Plugin",
+          "url": "https://www.producttalk.org/personal-annual-review-claude-code-plugin/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-11-18T14:05:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "30b7e2079ec1",
+          "title": "Product Ethics in the Age of AI",
+          "url": "https://www.romanpichler.com/blog/product-ethics-in-the-age-of-ai/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-10-05T09:39:41+00:00",
+          "summary": "AI is changing not only what product teams can build, but also what they need to take responsibility for.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "7bceaa832e2d",
+          "title": "Iran reportedly used Starlink in military operations against U.S.",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-11-28T22:28:01+00:00",
+          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "82207b12919d",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-11-28T20:45:00+00:00",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "b16da4a63b9a",
+          "title": "Foundations, pillars, support beams: Why great leadership is like building a house",
+          "url": "https://www.fastcompany.com/91640195/foundations-pillars-support-beams-why-great-leadership-is-like-building-a-house-leadership",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Brian Gottlieb",
+          "published": "2026-11-28T12:23:40+00:00",
+          "summary": "Great leadership is like building a house. Every house has a foundation—that’s culture. Instead of bricks and beams, there are key pillars of leadership that transform a business.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "46e3ba5a6d43",
+          "title": "Beware these 3 holiday shopping scams",
+          "url": "https://www.fastcompany.com/91638331/beware-these-3-holiday-shopping-scams-gift-card-drain-social-media-fake-website-fedex-ups-dhl-shipping",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Michael Grothaus",
+          "published": "2026-11-28T10:00:00+00:00",
+          "summary": "Turkey dinners are over, Black Friday has passed, and we’re less than four weeks away from Christmas. That means holiday shopping season is in full swing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "a5ee494f9f7e",
+          "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+          "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Angelique Chrisafis in Paris",
+          "published": "2026-11-28T05:00:30+00:00",
+          "summary": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "31c1fbf370d3",
+          "title": "Amazon’s sale deals deceive customers, thinktank alleges",
+          "url": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Gaya Gupta",
+          "published": "2026-11-27T14:00:12+00:00",
+          "summary": "Two-thirds of Black Friday and Cyber Monday sale products were priced the same or lower in previous months Groundwork Collaborative finds, a claim Amazon disputes An Apple Watch on sale for $680.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "224ca0e3af2b",
+          "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-11-27T10:10:36+00:00",
+          "summary": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "2ef3104a86ba",
+          "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
+          "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-11-27T00:58:49+00:00",
+          "summary": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Taxscan (India)",
+      "site": "https://www.taxscan.in",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – India",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – Opinion",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
+    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x708856354e30>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+  ]
+}
