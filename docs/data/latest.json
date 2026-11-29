@@ -5,18 +5,18 @@
     "date": "2026-11-29",
     "date_long": "Sunday, 29 November 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-11-29T05:24+05:30",
+    "generated_at": "2026-11-29T21:18+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 48,
-    "reading_minutes": 10,
-    "source_count": 25,
+    "total_articles": 45,
+    "reading_minutes": 11,
+    "source_count": 24,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
-      "fintech-taxtech": 8,
+      "fintech-taxtech": 5,
       "tax-policy": 8,
       "product-analysis": 6,
       "business-trends": 8
@@ -27,47 +27,47 @@
         "count": 5
       },
       {
-        "term": "people",
+        "term": "book",
         "count": 4
       },
       {
-        "term": "customers",
+        "term": "think",
         "count": 4
       },
       {
-        "term": "weeks",
+        "term": "world",
+        "count": 4
+      },
+      {
+        "term": "data",
         "count": 3
       },
       {
-        "term": "rights",
+        "term": "leader",
         "count": 3
       },
       {
-        "term": "bank",
+        "term": "indian",
         "count": 3
       },
       {
-        "term": "claim",
+        "term": "even",
         "count": 3
       },
       {
-        "term": "take",
-        "count": 3
+        "term": "thousands people",
+        "count": 2
+      },
+      {
+        "term": "holiday season",
+        "count": 2
       },
       {
         "term": "guardian view",
         "count": 2
       },
       {
-        "term": "narrative form",
-        "count": 2
-      },
-      {
-        "term": "form keynote",
-        "count": 2
-      },
-      {
-        "term": "black friday",
+        "term": "elon musk",
         "count": 2
       }
     ],
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "59,333.00",
-        "change_pct": -0.86,
+        "display": "59,945.00",
+        "change_pct": 0.84,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,645.86",
-        "change_pct": -0.87,
+        "display": "1,659.95",
+        "change_pct": 0.66,
         "source": "CoinGecko"
       }
     ]
@@ -122,9 +122,9 @@
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for November 28",
-    "definition": "edit · refresh · view Word of the day for November 28 birl v (Scotland) (transitive) To cause (something) to rotate quickly; to spin.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261128000000/en",
+    "word": "Word of the day for November 29",
+    "definition": "edit · refresh · view Word of the day for November 29 exodist n (archaic, rare, also attributive) A member of an exodus (“a sudden departure of a large number of people”); specifically (biblical), a Hebrew slave who departed from…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261129000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,97 +136,55 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "84cf79f5611f",
-          "title": "Neo-Nazi organisation marches through Sweden’s capital",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+          "id": "2a0e81f36f8d",
+          "title": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
+          "url": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-11-28T23:37:11+00:00",
-          "summary": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
+          "published": "2026-11-29T15:33:50+00:00",
+          "summary": "Trackhouse's Raul Fernandez won the season-ending Valencia GP on an all-Spanish podium ahead of Ducati's champ Marquez.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 15
+          "words": 17
         },
         {
-          "id": "3cb150afaa06",
-          "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Jasmine Garsd",
-          "published": "2026-11-28T22:30:32+00:00",
-          "summary": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
-          "id": "4e43ece25dd2",
-          "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-          "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+          "id": "fb01c1126ee1",
+          "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+          "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Associated Press in Lima",
-          "published": "2026-11-28T21:47:53+00:00",
-          "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.",
+          "author": "Leyland Cecco in Toronto",
+          "published": "2026-11-29T15:00:12+00:00",
+          "summary": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "e789aa2de034",
-          "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-          "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "William Christou",
-          "published": "2026-11-28T18:44:41+00:00",
-          "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 43
-        },
-        {
-          "id": "7f3a66d555c5",
-          "title": "Argentina's bid to stop Falklands oil drilling rejected",
-          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "id": "ed7d5a599c7f",
+          "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-11-28T18:01:05+00:00",
-          "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+          "published": "2026-11-29T14:47:03+00:00",
+          "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 28
+          "words": 18
         },
         {
-          "id": "2156ceea8d77",
-          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-11-28T16:53:20+00:00",
-          "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "2144bff88b5a",
-          "title": "Assam deputy speaker will take DNA test over woman’s paternity claim, tribal body says",
-          "url": "https://indianexpress.com/article/india/assam-deputy-speaker-habbey-teron-agrees-dna-test-paternity-claim-karbi-customary-body-10982779/",
+          "id": "18596b57b0c7",
+          "title": "How Indian Railways is preparing to tackle fog-related train disruptions this winter",
+          "url": "https://indianexpress.com/article/india/indian-railways-fog-preparations-winter-train-disruptions-10983709/",
           "source": "The Indian Express – India",
           "section": "national-international",
-          "author": "Shinjini Ghosh",
-          "published": "2026-11-28T16:50:03+00:00",
+          "author": "Anish Mondal",
+          "published": "2026-11-29T14:44:43+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -234,18 +192,74 @@
           "words": 0
         },
         {
-          "id": "56cb209bbf43",
-          "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
-          "url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature/",
+          "id": "6dead00c43de",
+          "title": "Switzerland votes to ease strict arms export rules",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-29T14:09:46+00:00",
+          "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "b5d7648fd58d",
+          "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Emily Feng",
+          "published": "2026-11-29T13:31:15+00:00",
+          "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "c9684ed29379",
+          "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Angela Hart",
+          "published": "2026-11-29T12:00:00+00:00",
+          "summary": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "ab6e17a521f4",
+          "title": "Justice reforms advance in courts, but stall at the top in Senegal",
+          "url": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/",
           "source": "Global Voices",
           "section": "national-international",
-          "author": "Dialogue Earth",
-          "published": "2026-11-28T08:32:56+00:00",
-          "summary": "Two decades after Mollo women resisted marble mining in Indonesia, the climate crisis brings new urgency to their struggle for nature, Indigenous rights and collective action.",
-          "full_html": "<p><em>‘If you hurt the Earth, you hurt our bodies’</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature/\">Global Voices</a></p>\n\n\n\n\n<p>Mama Aleta. Illustration by <a href=\"https://www.instagram.com/sketchplore\">Vipin Sketchplore</a>/<a href=\"https://dialogue.earth/en/\">Dialogue Earth</a>; source photo: Albertus Vembrianto, used with permission.</p>\n<h2><strong>By Aleta Baun</strong></h2>\n\n\n\n\n\n\n\n\n<em>This essay by Aleta Baun was <a href=\"https://dialogue.earth/en/climate/mama-aleta-dont-wait-for-permission-to-protect-mother-nature/\">originally published</a> by <a href=\"https://dialogue.earth/en/\">Dialogue Earth</a> on November 11, 2026. The following edited version is republished on Global Voices</em> <em>under a content partnership agreement. </em>\n\n<p><em>Why <a href=\"https://en.wikipedia.org/wiki/Aleta_Baun\">Aleta Baun</a>: In Indonesia, she is called many things. They call her “Mama Aleta,” and she is one of the country’s most prominent Indigenous leaders and grassroots activists. She is called the “Indonesian Avatar” because in 2006 she led Mollo Indigenous women to the peaceful “weaving protests” against marble mining operations in the sacred forests of <a href=\"https://en.wikipedia.org/wiki/Mount_Mutis\">Mutis Mountain on Timor Island</a>. She is the recipient of the <a href=\"https://www.goldmanprize.org/recipient/aleta-baun/\">Goldman Environmental Prize</a>, also known as the Green Nobel, and she still defends her village from destructive mining and protects the environment through the Mama Aleta Fund. Two decades on, her message remains urgent. Defending nature means defending our lives, and leadership means standing up for it.</em></p>\n\n\n\n\n\n\n\n\n<p>We Mollo women stood up against mining companies to protect Mother Nature in Timor Island, eastern Indonesia. We did this because we believe that Mother Earth is not just a dead rock and soil, but a living body. The land is our flesh (<em>Afu fani on nesa</em>), the water is our blood (<em>Oel fani on na</em>), the rock is our bones (<em>Fatu fani on nuif</em>), and the forest is our hair and lungs (<em>Nasi fani on nafua</em>).</p>\n<p>If you hurt the Earth, you hurt our bodies.</p>\n<p>Being on the frontlines, I feel an urgency, more than ever before, to stand up against those hurting our Earth. For generations, Mollo people have read the skies and the winds to determine the harvest. But climate change has made predictions more difficult. In Timor, sudden excessive rains and prolonged dry seasons have confused people about when to plant their crops over the past three years. They are worried this will lead to a food crisis.</p>\n<p>Nowadays, they all talk about solving issues such as stunting in children. But only in terms of food policy or programmes. True health comes from fertile soil. If you destroy our natural resources, rob Indigenous lands and turn them into large-pit mines or agricultural plantations, how are you supposed to grow these nutrients? I think stunting is not just about a lack of nutrition, but about how damaged the environment is. You cannot heal the people while continuing to poison the land that sustains them.</p>\n<p>We do not reject development. We still need it. But not development that destroys nature and strips away the rights of Indigenous peoples. They build hotels, allow mining extraction, while Indigenous peoples guard water resources and protect the ecology. We, the people and the state, must re-evaluate how we consider this kind of development.</p>\n\n\n\n\n\n<p>People often look back at our movement in Mollo, where Indigenous women sat at the marble quarries for months, peacefully weaving cloth until the mining operations were forced to shut. Our struggle succeeded because women and men together united, sharing the view that ecological destruction means the death of our culture, health and future. I recall someone saying firmly: “We are not thieves; we are fighting for our rights.”</p>\n<p>When I look at today — climate crisis, food crisis, drought — I feel upset. I feel exhausted, tired and fed up. It’s like this country is deaf. It is frustrating that the state does not consider human lives, but focuses instead on money, or one-sided interests. Not development for us, but often simply personal business transactions that sacrifice the needs of people.</p>\n<p>But I never think about giving up. If we let things be, we are the ones who will suffer. They will destroy things and leave, because they have a secure life. Us? This is where we live. So we need to fight back and find new strategies to hold our ground and fight to save our Earth.</p>\n<p>When you talk about nature, you are talking about mothers. Women have many strategies. They are capable, smart and resilient. Importantly, they refuse to back down and always find a way. When a woman says she is fighting for something deeply important, God and our ancestors shield and support her in breaking free from all oppression. But for these strengths to emerge, women have to step up.</p>\n<p>Being a female leader is about how to find new strategies to bring people together so they can collectively take action. I always think that is what real leadership is. Often, as women, we fall for the assumption that becoming a leader must mean waiting for people to choose us. This is wrong. We don’t have to join a political party or be voted in to call ourselves leaders. If you can bring together two or three or 10 people to do work that is in the public interest — that protects Mother Earth — that is leadership, right there.</p>\n<p>To the younger generation, don’t waste your time doing unimportant things which don’t protect Earth or save future generations. Learn about nature, which provides our economy, food, health and education. The future lies within the natural wealth that is available to us. For governments, my hope is that they reflect on their actions regarding the destruction of natural resources. There must be real, thorough assessments, and they must listen to the voices of the people. Without the people, the state wouldn’t even exist.</p>\n<p>As Dialogue Earth celebrates 20 years of giving voice to environmental issues, my message to grassroots activists across Southeast Asia and the world remains simple: never wait for permission to defend your home. Stand united, listen to the land, and remember that when you protect nature, you are protecting your own body and the generations that are yet to come.</p>\n\n\n\n<strong>Written by <a href=\"https://globalvoices.org/author/dialogueearth/\">Dialogue Earth</a></strong>",
+          "author": "Laura",
+          "published": "2026-11-29T08:44:02+00:00",
+          "summary": "Two and a half years after Bassirou Diomaye Faye took power in Senegal, judicial reforms have come to a standstill at the highest levels of government.",
+          "full_html": "<p><em>As of April 6, 2026, Senegal’s prisons have a capacity of 10,912, but actually hold 15,912 detainees</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/\">Global Voices</a></p><p>Palais de Justice in Dakar. Screenshot from the video “Senegal Embarks on the Digital Modernization of its Judicial System” on the <a href=\"https://www.youtube.com/watch?v=8r6QJWkr5X8\">Medi1 TV Afrique</a> YouTube channel.</p>\n<p><em>This post is part of Global Voices’ November 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/justice-as-infrastructure/\">Justice as infrastructure</a>.” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law (<a href=\"https://hiil.org/\">HiiL</a>) to highlight the ways justice functions as critical infrastructure for any society. You can support this coverage by donating <a href=\"https://globalvoices.org/2026/10/28/support-global-voices-spotlight-justice-as-infrastructure/\">here</a>.</em></p>\n<p>From May 28 to June 4, 2024, <a href=\"https://fr.wikipedia.org/wiki/Bassirou_Diomaye_Faye\">Bassirou Diomaye Faye</a>, who has been president of Senegal since April 2, 2024, convened the <a href=\"https://lobservateur.info/article/110822/afrique/senegal-tenue-mardi-du-dialogue-national-sur-la-reforme-et-la-modernisation-de-la-justice\">Assizes de la Justice</a> (National Dialogue on Justice Reform and Modernization) in Diamniadio, Senegal, to plan much-needed judicial reforms for the country.</p>\n<p>Two and a half years later, Senegal now faces a paradox. While reforms are slowly advancing in the country’s Maisons de Justice (local justice centers) and courtrooms, they have come to a standstill at the highest levels of government.</p>\n<p>On November 13, 2026, the National Assembly’s Finance and Budget Oversight Committee was the first to <a href=\"https://senego.com/justice-le-budget-2027-non-adopte-en-commission-credits-penitentiaires-critiques_2023846.html\">reject </a>the Ministry of Justice’s proposed 2027 budget of FCFA 85.76 billion (USD 143.63 million). In a plenary session on November 18, lawmakers followed suit, ultimately blocking this bill.</p>\n<h3>One step forward, one step back</h3>\n<p>Proposals from the <a href=\"https://lobservateur.info/article/110822/afrique/senegal-tenue-mardi-du-dialogue-national-sur-la-reforme-et-la-modernisation-de-la-justice\">Assises de la Justice</a> were subsequently grouped into 30 major recommendation categories, covering the introduction of a constitutional court, a liberty and custody judge, major legal code updates, and a digital transition.</p>\n<p>However, contention was already brewing over whether the head of state and the minister of justice should sit on the Superior Council of the Judiciary.</p>\n<p>On April 27, 2026, the president’s office published four draft bills on <a href=\"https://jubbanti.sec.gouv.sn/assets/docs/revision-constitutionnelle.pdf\">Jubbanti</a>, a digital platform enabling Senegalese citizens to submit reform proposals. One bill proposed a constitutional revision.</p>\n<p>Before enacting any major reforms, the government had <a href=\"https://aps.sn/revision-constitutionnelle-les-deputes-en-pleniere-lundi-le-gouvernement-invite-a-une-large-concertation/\">called for a broad review. </a>However, in June 2026, six lawmakers from Senegal’s ruling party, PASTEF (The African Patriots of Senegal for Work, Ethics, and Fraternity), reintroduced the draft bill as <a href=\"https://www.vie-publique.sn/documents/13853/rapport-commission-proposition-loi-17-2026-revision-constitution-senegal\">Parliamentary Bill No. 17/2026</a> for immediate consideration, bypassing the outlined review. On June 29, 2026, the National Assembly ultimately passed the legislation with 129 votes.</p>\n<p>After President Faye announced a referendum, former prime minister and now Speaker of the National Assembly Ousmane Sonko called for the bill’s immediate promulgation.</p>\n<p>On July 9, following the president’s urgent referral for a constitutional review, the Constitutional Council declared the bill, adopted as Law No. 18/2026, <a href=\"https://fr.apanews.net/news/senegal-le-conseil-retoque-la-reforme-constitutionnelle-adoptee-par-le-parlement/\">unconstitutional</a>, citing major procedural violations. The law had introduced new public expenditure, such as establishing the Constitutional Court, without identifying resources to fund it. The Superior Council of the Judiciary’s reforms also fell with it, leaving the country without a new court as planned.</p>\n<p>In his <a href=\"https://fr.allafrica.com/stories/202601010031.html\">2025 year-end</a> address to the nation, the president announced plans to introduce a liberty and custody judge to oversee pretrial detention, promising draft legislation by the first quarter of 2026. However, as of November 2026, the reform that citizens most eagerly anticipate remains exclusively on paper.</p>\n<p>Results from the <em>Maisons de Justice</em> are far more tangible. According to Senegal’s Minister of Justice, Moussa Sarr, these centers<a href=\"https://fr.apanews.net/community/senegal-la-modernisation-de-la-justice-au-coeur-du-budget-2027/\"> processed 15,533 mediation and conciliation cases and supported 30,110 people in their proceedings</a>. They also recovered FCFA 728.8 million (USD 1.22 million) of the FCFA 989.9 million (USD 1.65 million) claimed. Meanwhile, the state granted permanent civil service status to 28 coordinators who previously worked on temporary contracts. </p>\n<p>From a digital standpoint, the <a href=\"https://justice.sec.gouv.sn/justice-numerique-le-senegal-et-le-pnud-accelerent-la-digitalisation-des-archives-judiciaires/\">e-Justice platform</a>, developed in collaboration with the United Nations Development Program (UNDP) and trialed at the Pikine-Guédiawaye Court, introduced digitization in pilot jurisdictions. Between <a href=\"https://www.enqueteplus.com/content/budget-minist%C3%A8re-de-la-justice-une-hausse-de-503-milliards-de-fcfa-jug%C3%A9e-insuffisante\">2025 and 2029</a>, the <a href=\"https://www.enqueteplus.com/content/budget-minist%C3%A8re-de-la-justice-une-hausse-de-503-milliards-de-fcfa-jug%C3%A9e-insuffisante\">project will cost FCFA 10.7 billion </a>(USD 17.9 million). However, this platform does not solve everything. While Senegal has an estimated 1,324 judicial positions nationwide, only 436 judges are in office, confirming that judicial staffing remains an unresolved issue.</p>\n<h3>Pretrial detention: The real crux of the matter</h3>\n<p>Much of Minister of Justice Moussa Sarr’s concerns stemmed from questions around pretrial detention. In a <a href=\"https://senego.com/le-garde-des-sceaux-serre-la-vis-sur-la-detention-provisoire-et-met-fin-a-la-prison-pour-dettes_1984485.html\">circular dated July 10, 2026</a>, addressed to Senegal’s prosecution service, he denounced the excessive use of detention orders, including in civil and commercial disputes. He also instructed prosecutors to use alternative dispute resolution methods, especially in cases of fraud and breaches of trust, and to grant conditional release to suspects who offer sufficient guarantees of appearing in court.</p>\n<p>This circular makes some stark observations. For example, not all prosecutors <a href=\"https://www.sentv.info/mandats-de-depot-me-moussa-sarr-exige-un-changement-de-pratiques-dans-les-parquets/\">complied with the previous directives</a>, prompting the minister to recommend electronic monitoring as an alternative to prison. What impact might this circular have? Because prosecutors and judges ultimately decide who goes into detention on a case-by-case basis, this question remains in the air.</p>\n<p>The minister’s sense of urgency stems from some alarming figures. According to an <a href=\"https://live.rts.sn/actualite/detail/a-la-une/surpopulation-carcerale-15-912-detenus-pour-10-912-places-letat-engage-pour-des-reponses-structurelles\">article </a>published on April 6, 2026, by Senegal’s national public broadcaster, <a href=\"https://live.rts.sn/actualite/detail/a-la-une/surpopulation-carcerale-15-912-detenus-pour-10-912-places-letat-engage-pour-des-reponses-structurelles\">Radio Télévision Sénégalaise (RTS), </a>the country’s prisons have a capacity of 10,912, but actually hold 15,912 detainees. What’s more, 7,064, or 44.4 percent, of them were in pretrial detention. Of those, 458 had been there for over three years.</p>\n<p>While the 3,595 presidential pardons granted in 2026 lighten the load on prisons, they do not address the root cause: the overuse of pretrial detention. On August 4, 2026, the government <a href=\"https://senego.com/reforme-carcerale-25-milliards-de-fcfa-annonces-pour-de-nouvelles-prisons-au-senegal_1990540.html\">announced FCFA 25 billion (USD 41.8 million) for new prisons</a>, including two in Louga and Malicounda, with construction set to begin in 2027.</p>\n<h3>Lawmakers reject budget increase</h3>\n<p>The relevant authorities knew this reform would require substantial resources. For instance, the budget, split between judicial services and prison administration, was set to rise from FCFA 80.73 billion (USD 135 million) in 2026 to FCFA 85.76 billion (USD 143.63 million) in 2027, a 6.2 percent increase.</p>\n<p>Under this split, the judicial services’ share was expected to rise from FCFA 26.18 billion (USD 43.85 million) to FCFA 32.54 billion (USD 54.51 million), driven primarily by a 61 percent increase for the <a href=\"https://justice.sec.gouv.sn/projet-dappui-a-la-justice-civile-et-commerciale-jucicom/\">Civil and Commercial Justice Support Project</a> (JUCICOM). Meanwhile, the prison administration’s share was projected to drop 5.4 percent, from FCFA 30.91 billion (USD 51.8 million) to FCFA 29.23 billion (USD 49 million).</p>\n<p>What’s more, increased spending on goods and services is partly due to budget item reclassification. This is an important consideration when comparing this budget with previous years.</p>\n<p>However, Senegalese lawmakers were not persuaded. On November 13, in a joint session with the Committee on Laws, Decentralization, Labor, and Human Rights, the Finance and Budget Oversight Committee ultimately <a href=\"https://senego.com/justice-le-budget-2027-non-adopte-en-commission-credits-penitentiaires-critiques_2023846.html\">rejected the budget</a>. Lawmakers criticized the cuts to prison funding, the ongoing use of detention orders, the credibility of the budget’s framework, and the late submission of documents. Built on a supplementary budget already rejected in 2026, the framework itself was called into question.</p>\n<p>Rejection was not limited to the Ministry of Justice. During the sessions held on November 12 and 13, <a href=\"https://senego.com/assemblee-nationale-19-budgets-ministeriels-rejetes-en-commission-avant-la-pleniere_2023891.html\">the committee rejected budgets from 19 ministries</a>. And while Moussa Sarr <a href=\"https://senegal7.com/budget-2027-de-la-justice-me-moussa-sarr-alerte-sur-les-consequences-du-rejet-en-commission/\">acknowledged the lawmakers’ oversight authority</a>, he emphasized that the committee’s rejection does not automatically cut off funding. If the stalemate persists, the dissolution of the National Assembly, starting December 2, is now a distinct possibility.</p>\n<p>Since the <em>Assises de la Justice, </em>Senegal has reached a general consensus. It now has a roadmap, draft laws, and funding figures. What is missing are stable institutional channels to implement them. While sweeping reforms remain at a standstill, the justice system is slowly advancing through ministerial circulars, digital platforms, and mediation, making real but fragile progress.</p>\n<p>A reliable, fast, and accessible justice system works much like a road or electrical grid, underpinning economic activity, public trust, and stability. In Senegal, the issue is not so much who will reform the constitution, but who will fund everyday justice and whether the budget will live up to expectations.</p>\n<p>With an ongoing rift between Senegal’s President <a href=\"https://fr.wikipedia.org/wiki/Bassirou_Diomaye_Faye\">Bassirou Diomaye Faye </a>and Prime Minister <a href=\"https://fr.wikipedia.org/wiki/Ousmane_Sonko\">Ousmane Sonko</a>, once PASTEF allies, the current political climate only adds to this already challenging situation.</p>\n<strong>Written (Français) by <a href=\"https://fr.globalvoices.org/author/jean-sovon/\">Jean Sovon</a>Translated (English) by <a href=\"https://globalvoices.org/author/laura-dunne/\">Laura</a><a href=\"https://fr.globalvoices.org/2026/11/25/304386/\">View original post (Français)</a></strong>",
           "license": "CC BY 3.0",
           "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 979
+          "words": 1346
+        },
+        {
+          "id": "7c231f34f55d",
+          "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+          "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Oliver Holmes",
+          "published": "2026-11-29T04:00:04+00:00",
+          "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         },
         {
           "id": "3941eb83ee81",
@@ -260,20 +274,6 @@
           "license": "",
           "license_url": "",
           "words": 14
-        },
-        {
-          "id": "f47e272917ca",
-          "title": "India busts cyberfraud and trafficking network rescuing 164 foreigners",
-          "url": "https://www.bbc.co.uk/news/articles/crkgvjy7q83wo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-11-27T10:01:07+00:00",
-          "summary": "Lured by IT job promises, the victims were allegedly forced into cybercrime, police say.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
         }
       ]
     },
@@ -283,55 +283,27 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "841adf43ee11",
-          "title": "As I mourn two close friends, the lesson is simple: be kind and generous before it’s too late | Paul Daley",
-          "url": "https://www.theguardian.com/lifeandstyle/commentisfree/2026/nov/29/as-i-mourn-two-close-friends-the-lesson-is-simple-be-kind-and-generous-before-its-too-late",
+          "id": "ba35059d4e56",
+          "title": "Aaron Rodgers’ grubby fall is no tragedy. But it does expose the NFL’s underbelly | Howard Bryant",
+          "url": "https://www.theguardian.com/sport/2026/nov/29/aaron-rodgers-pittsburgh-steelers-nfl",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Paul Daley",
-          "published": "2026-11-28T19:00:48+00:00",
-          "summary": "Life gets in the way of friendship. And then death does. Now there is no time at all When two of my good friends died a couple of weeks ago, my second thought was: I hope this thing doesn’t go in threes.",
+          "author": "Howard Bryant",
+          "published": "2026-11-29T14:49:26+00:00",
+          "summary": "The rift between the quarterback and the Pittsburgh Steelers was greeted with sadness by the pundit class.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 42
+          "words": 17
         },
         {
-          "id": "32ab71710022",
-          "title": "If the Labor party ever wanted a case study in how best to lose an election, this was it | Stephen Donnelly",
-          "url": "https://www.theguardian.com/commentisfree/2026/nov/29/if-the-labor-party-ever-wanted-a-case-study-in-how-best-to-lose-an-election-this-was-it",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Stephen Donnelly",
-          "published": "2026-11-28T19:00:47+00:00",
-          "summary": "Ben Carroll spent the campaign telling Victorians who he wasn’t.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 10
-        },
-        {
-          "id": "715223b9fb46",
-          "title": "Naughty lesbians ruined Donald Trump Jr’s Thanksgiving | Arwa Mahdawi",
-          "url": "https://www.theguardian.com/global/commentisfree/2026/nov/28/naughty-lesbians-ruined-donald-trump-jrs-thanksgiving",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Arwa Mahdawi",
-          "published": "2026-11-28T11:00:39+00:00",
-          "summary": "It seems Trump Jr was innocently scrolling social media when he saw that Netflix had posted a video of two women kissing, spoiling his holiday Picture the scene: Thanksgiving in Donald Trump Jr’s household.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 34
-        },
-        {
-          "id": "b9dd81a95111",
-          "title": "We can put AI everywhere. Or we can make it useful to communities and people",
-          "url": "https://indianexpress.com/article/opinion/columns/ai-everywhere-or-make-it-useful-communities-people-cosmolocalism-10981779/",
+          "id": "25c4c7d6266f",
+          "title": "From the Opinions Editor: Jensen Huang’s return burnishes the troubling myth of the indispensable man",
+          "url": "https://indianexpress.com/article/opinion/jensen-huang-nvidia-ceo-return-corporate-accountability-trump-ai-10983763/",
           "source": "The Indian Express – Opinion",
           "section": "editorials-opinion",
-          "author": "",
-          "published": "2026-11-28T09:00:04+00:00",
+          "author": "Paromita Chakrabarti",
+          "published": "2026-11-29T14:31:54+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -339,13 +311,27 @@
           "words": 0
         },
         {
-          "id": "9d47b940bb01",
-          "title": "Don’t be fooled. Delimitation is a Trojan Horse for BJP to manufacture majorities",
-          "url": "https://indianexpress.com/article/opinion/columns/delimitation-trojan-horse-for-bjp-to-manufacture-majorities-10982299/",
+          "id": "e7d3c02c76e0",
+          "title": "I couldn’t reconcile the idea of an all-powerful God with one who allows suffering. The mystics showed me a different path | Jackie Bailey",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/religion-god-faith-the-mystics-offered-me-a-different-path",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Jackie Bailey",
+          "published": "2026-11-29T14:00:13+00:00",
+          "summary": "I left institutional religion for a number of reasons but, after reading a 13th-century book, I am inspired to revise the notion of the divine I had as a child For anyone who has taken an introductory philosophy class, this question will be familiar: If…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "ab75d64503b0",
+          "title": "In delimitation conversation, a diminished idea of India’s democracy",
+          "url": "https://indianexpress.com/article/opinion/columns/delimitation-india-democracy-parliament-politics-10983451/",
           "source": "The Indian Express – Opinion",
           "section": "editorials-opinion",
-          "author": "John Brittas",
-          "published": "2026-11-28T07:55:03+00:00",
+          "author": "Ruchi Gupta",
+          "published": "2026-11-29T09:48:18+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -393,6 +379,20 @@
           "license": "",
           "license_url": "",
           "words": 18
+        },
+        {
+          "id": "c459f414ef1a",
+          "title": "Elon Musk has approval to launch 1 million satellites. An astronomer explains how this would impact the sky",
+          "url": "https://theconversation.com/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky-297646",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Michael J. I. Brown, Associate Professor in Astronomy, Monash University",
+          "published": "2026-11-26T23:39:50+00:00",
+          "summary": "If Starmind proceeds in full, the number of operational satellites will be multiplied by a factor of 50.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
         }
       ]
     },
@@ -402,88 +402,46 @@
       "kicker": "Technology & Money",
       "articles": [
         {
-          "id": "3ec69199519a",
-          "title": "eCash Mainnet Goes Live with Five Bitcoin Sidechains via Drivechain",
-          "url": "https://thefintechtimes.com/ecash-mainnet-goes-live-with-five-bitcoin-sidechains-via-drivechain/",
+          "id": "cc50333c8b08",
+          "title": "UK Banking Customers Want FCA Oversight of AI, Research Finds",
+          "url": "https://thefintechtimes.com/uk-banking-customers-want-fca-oversight-of-ai-research-finds/",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "The Fintech Times",
-          "published": "2026-11-28T14:00:09+00:00",
-          "summary": "LayerTwo Labs has launched the eCash mainnet, activating BIP 300/301 Drivechain architecture to bring sidechains and an app layer to Bitcoin.",
+          "published": "2026-11-29T14:00:35+00:00",
+          "summary": "A survey of 1,027 UK banking customers finds 83% want FCA oversight of AI, while 40% think banks are adopting it too quickly.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
+          "words": 23
         },
         {
-          "id": "fbd9fb6dbe87",
-          "title": "Froda’s Olle Lundin: The SME Funding Gap is About Distribution",
-          "url": "https://thefintechtimes.com/frodas-olle-lundin-the-sme-funding-gap-is-about-distribution/",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "Rowen Brooks",
-          "published": "2026-11-28T10:00:49+00:00",
-          "summary": "Froda CEO Olle Lundin says the capital for Europe's small businesses exists but is not reaching them, and argues embedded lending can change the economics.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
-          "id": "9220a5894ed6",
-          "title": "HSBC UK Adds Shares and ETFs to Mobile App and Online Banking",
-          "url": "https://thefintechtimes.com/hsbc-uk-adds-shares-and-etfs-to-mobile-app-and-online-banking/",
+          "id": "6250cad6eca0",
+          "title": "Short Positions on UK-Listed Companies Double in Autumn 2026",
+          "url": "https://thefintechtimes.com/short-positions-on-uk-listed-companies-double-in-autumn-2026/",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "The Fintech Times",
-          "published": "2026-11-28T08:00:23+00:00",
-          "summary": "HSBC UK has expanded its digital investment offering to include UK-listed shares and ETFs, alongside a £50 incentive for new investment customers.",
+          "published": "2026-11-29T10:00:28+00:00",
+          "summary": "White & Case analysis of FCA data shows 60 listed companies now carry disclosed short positions at or above 5%, up 122% since July.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
+          "words": 24
         },
         {
-          "id": "6c1f721dbc00",
-          "title": "Intermex sues Western Union over merger agreement termination",
-          "url": "https://www.finextra.com/newsarticle/48831/intermex-sues-western-union-over-merger-agreement-termination?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
+          "id": "bce11d05c753",
+          "title": "Revolut Becomes New Zealand’s First Digital Bank with Seventh Licence",
+          "url": "https://thefintechtimes.com/revolut-becomes-new-zealands-first-digital-bank-with-seventh-licence/",
+          "source": "The Fintech Times",
           "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-11-27T18:10:00+00:00",
-          "summary": "Intermex is suing Western Union to enforce the terms of a $500 million merger agreement that the latter abandoned in the face of regulatory conditions.",
+          "author": "The Fintech Times",
+          "published": "2026-11-29T08:01:27+00:00",
+          "summary": "The Reserve Bank of New Zealand has registered Revolut as a bank, its fifth new licence in 2026, backed by a NZ$120m local investment",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 25
-        },
-        {
-          "id": "9df6a3a74938",
-          "title": "Sweden to join Eurosystem's T2 RTGS system",
-          "url": "https://www.finextra.com/newsarticle/48829/sweden-to-join-eurosystems-t2-rtgs-system?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-11-27T14:29:00+00:00",
-          "summary": "The European Central Bank has struck a deal with Sveriges Riksbank for Sweden to join the Eurosystem's T2 real-time gross settlement system.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
-        },
-        {
-          "id": "7840c409ab31",
-          "title": "Lloyds app goes down",
-          "url": "https://www.finextra.com/newsarticle/48828/lloyds-app-goes-down?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-11-27T13:43:00+00:00",
-          "summary": "Lloyds Bank customers have been hit with another app outage leaving thousands unable to access their accounts on pay day.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
+          "words": 24
         },
         {
           "id": "0d63fb1e6c01",
@@ -731,6 +689,90 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
+          "id": "ab5e1d380a43",
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Jagmeet Singh",
+          "published": "2026-11-29T15:36:00+00:00",
+          "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "461d1f866462",
+          "title": "The best gadgets to gift the readers in your life this holiday season",
+          "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Aisha Malik",
+          "published": "2026-11-29T15:04:15+00:00",
+          "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "224ca0e3af2b",
+          "title": "Why solo dining is a rising self-care trend",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-11-29T14:37:52+00:00",
+          "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "49113515735e",
+          "title": "AI’s next great opportunity is in the physical world",
+          "url": "https://www.fastcompany.com/91645929/ais-next-great-opportunity-is-in-the-physical-world",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Ritu Narayan",
+          "published": "2026-11-29T14:00:00+00:00",
+          "summary": "Anthropic made its Nasdaq debut earlier this month in the largest IPO on record, and the most important number in its 318-page filing had nothing to do with chatbots or coding.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "15238725c7cc",
+          "title": "This ‘linear’ clock cleverly reimagines how to tell time",
+          "url": "https://www.fastcompany.com/91644896/linear-clock-johannes-van-ginkel",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Hunter Schwarz",
+          "published": "2026-11-29T12:00:00+00:00",
+          "summary": "On a standard, round wall clock, time is a circle. With the Linear Clock, it’s a horizontal line. A Danish engineer, Johannes van Ginkel, designed his clock to show 24 hours of the day laid out like a computer progress bar.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "7e74daf136ae",
+          "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-11-29T08:54:20+00:00",
+          "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
           "id": "7bceaa832e2d",
           "title": "Iran reportedly used Starlink in military operations against U.S.",
           "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
@@ -745,48 +787,6 @@
           "words": 13
         },
         {
-          "id": "82207b12919d",
-          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Anthony Ha",
-          "published": "2026-11-28T20:45:00+00:00",
-          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "b16da4a63b9a",
-          "title": "Foundations, pillars, support beams: Why great leadership is like building a house",
-          "url": "https://www.fastcompany.com/91640195/foundations-pillars-support-beams-why-great-leadership-is-like-building-a-house-leadership",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Brian Gottlieb",
-          "published": "2026-11-28T12:23:40+00:00",
-          "summary": "Great leadership is like building a house. Every house has a foundation—that’s culture. Instead of bricks and beams, there are key pillars of leadership that transform a business.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
-        },
-        {
-          "id": "46e3ba5a6d43",
-          "title": "Beware these 3 holiday shopping scams",
-          "url": "https://www.fastcompany.com/91638331/beware-these-3-holiday-shopping-scams-gift-card-drain-social-media-fake-website-fedex-ups-dhl-shipping",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Michael Grothaus",
-          "published": "2026-11-28T10:00:00+00:00",
-          "summary": "Turkey dinners are over, Black Friday has passed, and we’re less than four weeks away from Christmas. That means holiday shopping season is in full swing.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
-        },
-        {
           "id": "a5ee494f9f7e",
           "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
           "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
@@ -799,48 +799,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "31c1fbf370d3",
-          "title": "Amazon’s sale deals deceive customers, thinktank alleges",
-          "url": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Gaya Gupta",
-          "published": "2026-11-27T14:00:12+00:00",
-          "summary": "Two-thirds of Black Friday and Cyber Monday sale products were priced the same or lower in previous months Groundwork Collaborative finds, a claim Amazon disputes An Apple Watch on sale for $680.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
-        },
-        {
-          "id": "224ca0e3af2b",
-          "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-          "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-11-27T10:10:36+00:00",
-          "summary": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "2ef3104a86ba",
-          "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-          "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-11-27T00:58:49+00:00",
-          "summary": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
         }
       ]
     }
@@ -885,13 +843,6 @@
       "name": "Federal Register – IRS",
       "site": "https://www.federalregister.gov",
       "license": "US Government work (public domain)",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "Finextra",
-      "site": "https://www.finextra.com",
-      "license": "",
       "license_url": "",
       "full_text": false
     },
@@ -1024,11 +975,12 @@
   ],
   "errors": [
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
-    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Finextra: 403 Client Error: Forbidden for url: https://www.finextra.com/rss/headlines.aspx",
+    "FinTech Futures: 404 Client Error: Not Found for url: https://www.fintechfutures.com/feed",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
     "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
-    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
-    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x708856354e30>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
