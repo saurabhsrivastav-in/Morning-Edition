@@ -1,0 +1,1042 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-01",
+    "date_long": "Tuesday, 1 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-01T01:09+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 49,
+    "reading_minutes": 11,
+    "source_count": 24,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 8,
+      "tax-policy": 8,
+      "product-analysis": 7,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "government",
+        "count": 5
+      },
+      {
+        "term": "work",
+        "count": 4
+      },
+      {
+        "term": "money",
+        "count": 4
+      },
+      {
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "product",
+        "count": 4
+      },
+      {
+        "term": "guardian view",
+        "count": 3
+      },
+      {
+        "term": "right",
+        "count": 3
+      },
+      {
+        "term": "lead",
+        "count": 3
+      },
+      {
+        "term": "europe",
+        "count": 3
+      },
+      {
+        "term": "spain election",
+        "count": 2
+      },
+      {
+        "term": "pedro nchez",
+        "count": 2
+      },
+      {
+        "term": "form keynote",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9179",
+        "change_pct": 0.58,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7664",
+        "change_pct": 0.56,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.31",
+        "change_pct": -0.74,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "159.64",
+        "change_pct": 0.06,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "58,039.00",
+        "change_pct": -3.85,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,624.22",
+        "change_pct": -2.54,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "EBITDA",
+    "definition": "Earnings Before Interest, Taxes, Depreciation, and Amortization—a measure of a company's overall financial performance.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for November 30",
+    "definition": "edit · refresh · view Word of the day for November 30 clachan n (Ireland, Isle of Man, Scotland (especially Highlands and western)) A small hamlet or village.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261130000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "dd096f080d40",
+          "title": "What Spain's election means for Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-30T19:23:04+00:00",
+          "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "e11b94479507",
+          "title": "Venezuela’s transition journey: A narrative on the crucial role of the judiciary",
+          "url": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Civic Media Observatory",
+          "published": "2026-11-30T18:57:15+00:00",
+          "summary": "In this month's Undertones, we explore the nuances of a narrative that demands an independent and impartial judiciary as fundamental to Venezuela’s successful democratic transition.",
+          "full_html": "<p><em>Venezuelans unite around the call for an independent judiciary in the transition to democracy</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/\">Global Voices</a></p><p>Image created by Global Voices using <a href=\"https://www.canva.com/pro/\">Canva Pro</a>.</p>\n<p><em>This story is part of Undertones, Global Voices’ <a href=\"https://globalvoices.org/special/observatory/\">Civic Media Observatory’s</a> newsletter and column. <a href=\"https://globalvoices.us2.list-manage.com/subscribe?u=9307106bf78cc186e924ad999&amp;id=5633e3eb9a\">Subscribe to Undertones here</a>. It is also part of Global Voices’ November 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/justice-as-infrastructure/\">Justice as infrastructure</a>.” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law (<a href=\"https://hiil.org/\">HiiL</a>) to highlight the ways justice functions as critical infrastructure for any society. You can support this coverage by donating <a href=\"https://globalvoices.org/2026/10/28/support-global-voices-spotlight-justice-as-infrastructure/\">here</a>.</em></p>\n<p>Since the U.S. <a href=\"https://www.bbc.com/news/articles/cdred61epg4o\">seized</a> then-president Nicolás Maduro and Cilia Flores in early January 2026, Venezuela has entered a new chapter of uncertainty under the leadership of Maduro’s former vice-president <a href=\"https://www.reuters.com/world/americas/delcy-rodriguez-formally-sworn-venezuelas-interim-president-2026-01-05/\">Delcy Rodríguez</a> and <a href=\"https://www.france24.com/es/am%C3%A9rica-latina/20261118-se-cierra-el-c%C3%ADrculo-del-tutelaje-hegseth-firma-un-acuerdo-de-cooperaci%C3%B3n-militar-con-venezuela\">U.S. tutelage</a>.</p>\n<p>U.S. Secretary of State Marco Rubio has since referred to a <a href=\"https://www.reuters.com/world/us/rubio-says-us-plan-venezuela-is-stability-recovery-then-transition-2026-01-07/\">three-stage plan for Venezuela</a>: stabilization, economic recovery, and political reconciliation, followed by a political transition, but thus far, the U.S. has failed to provide any comprehensive details on this plan. During one of his latest public meetings with Venezuelan officials in early November 2026, Rubio <a href=\"https://www.state.gov/releases/office-of-the-spokesman/2026/11/secretary-rubios-meeting-with-venezuelan-foreign-minister-blanco\">addressed</a> advances in Venezuela-led reconciliation efforts and institutional reforms aimed at paving the way for free, fair, and credible elections.</p>\n<p>The Venezuelan-led reconciliation dialogue began in <a href=\"https://www.state.gov/releases/office-of-the-spokesman/2026/08/welcoming-talks-in-caracas-to-advance-venezuelas-political-transition\">early August 2026</a>, following the <a href=\"https://www.unicef.org/emergencies/venezuela-earthquakes\">major twin earthquakes</a> in June 2026. The talks bring together representatives of the opposition-led 2015 National Assembly — the last Venezuelan parliament to <a href=\"https://www.mundiario.com/internacional/que-es-asamblea-2015-que-ee-uu-rescata-transicion-venezuela/20260621080854391322.html\">enjoy broad recognition</a> from both domestic political parties and the international community — chaired by Dinorah Figuera, and delegates from the interim government, led by Jorge Rodríguez, the current president of the National Assembly.</p>\n<p>On August 12, 2026, Jorge Rodríguez <a href=\"https://x.com/jorgerpsuv/status/2087690971597140025/photo/1\">published</a> the agreed topics of the first cycle of talks: (1) emergency response to the double earthquake and (2) strengthening of democracy, the judiciary, and the electoral authority, giving priority to the reform of the judiciary. </p>\n<h3><strong>Narrative: An independent and impartial judiciary is fundamental to Venezuela’s successful democratic transition </strong></h3>\n<p>On October 22, 2026, Venezuela’s National Assembly <a href=\"https://www.elnacional.com/2026/10/an-designo-a-los-12-representantes-de-la-sociedad-civil-para-integrar-el-comite-de-postulaciones-judiciales/\">appointed</a> 12 civil society representatives, along with 11 deputies, to the Judicial Nominations Committee — the body tasked with evaluating candidates to renew the Supreme Tribunal of Justice (TSJ). In a post that same day, Jorge Rodríguez <a href=\"https://x.com/jorgerpsuv/status/2113410707450372292\">said</a> the 12 members were sworn in to the Committee with the mission to form a “TSJ that serves Venezuela, rather than political factions or economic groups,” framing the interim government as one committed to promoting an independent and impartial judiciary in the current transition the country is facing.</p>\n<p>Juan Miguel Matheus, a deputy of the opposition-led 2015 National Assembly, has also <a href=\"https://x.com/JuanMMatheus/status/2116614588984652128\">referred</a> to the designation of an independent TSJ as a critical step towards democratic transition, adding that there are reasons to be “hopeful,” as, from his point of view, the talks he and other members of the 2015 National Assembly have been maintaining with the interim government of Delcy Rodríguez are delivering results in the right direction.</p>\n<p>Local civil society organizations, including Centro de Justicia y Paz (CEPAZ), Ideas por la Democracia, Acceso a la Justicia, and Programa de Educación Acción en Derechos Humanos (PROVEA), also<a href=\"https://www.justiciayverdad.org/guia-ciudadana-para-observar-participar-y-valorar-el-proceso-de-renovacion-del-tsj/\"> support this narrative</a>, while adding an important caveat: citizens must remain vigilant throughout the current process, as they warn that the TSJ’s renewal may prove to be merely cosmetic. Several of these organizations have been making <a href=\"https://provea.org/actualidad/derechos-civiles-y-politicos/renovacion-del-tsj-en-venezuela-organizaciones-exigimos-que-la-evaluacion-de-candidaturas-sea-con-transparencia-base-en-merito-idoneidad-independencia-y-paridad-de-genero/\">recommendations and sharing demands</a> to ensure the TSJ is selected with transparency and independence, using a merit-based approach and guaranteeing gender parity.</p>\n<p>Screenshot of an <a href=\"https://x.com/ggangix/status/2123813639417368917\">X post</a> by <a href=\"https://x.com/ggangix\">Giuseppe Gangi</a> where he states, “13 sanctioned individuals are applying for the TSJ. I reviewed the 1,128 applicants: 5 lawmakers from the very Assembly that will select them, 43 who are or were justices, and the president of the TSJ, sanctioned by five governments. Full video on my YouTube channel.” Fair use.</p>\n<p>Activists and ordinary citizens have taken to social media to exchange insights on the TSJ candidates, explicitly and sometimes implicitly reaffirming the belief that an independent and impartial judiciary is fundamental to Venezuela’s successful democratic transition. </p>\n<p>One of the most significant voices is Giuseppe Gangi, a software engineer and creator of <a href=\"http://macedoniadelnorte.com\">macedoniadelnorte.com</a> — an open-source intelligence (OSINT) site sharing the data that the Venezuelan state does not publish — who released and continues updating the <a href=\"https://tsj.macedoniadelnorte.com/\">list of nominees</a> with insights on their backgrounds and political affiliations, so citizens have the information to challenge the candidacies during the 15-day period given to share proof that specific candidates are unfit to join the TSJ. </p>\n<p>The Comité por la Libertad de los Presos Políticos (Committee for the Freedom of Political Prisoners), one of the organizations advocating for the release of political prisoners, has likewise asserted this narrative, <a href=\"https://x.com/clippve/status/2126666891544383634\">calling</a> for people to join them in challenging some candidates involved in the imprisonment of political prisoners and using the slogan “<em>Por un TSJ sin verdugos</em>,” which translates to “For a TSJ without executioners.”</p>\n<h3><strong>The context surrounding the narrative</strong></h3>\n<p>On May 22, 2026, the National Assembly approved a <a href=\"http://www.gacetaoficial.gob.ve/gacetas/7025\">partial reform</a> of the Organic Law of the Supreme Tribunal of Justice (TSJ) and launched an initial nomination process for the TSJ, which was later <a href=\"https://x.com/Gbastidas/status/2115413091718508615?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E2115413091718508615%7Ctwgr%5Ea12aea7df0ab9efe41d0c0497f17ee5968e0ad73%7Ctwcon%5Es1_&amp;ref_url=https%3A%2F%2Fefectococuyo.com%2Fpolitica%2Fabogada-raquel-sanchez-rechaza-que-candidatos-de-proceso-anulado-se-postulen-al-tsj-sin-nueva-revision%2F\">voided</a> and replaced by the one agreed under the reconciliation talks between the opposition-led 2015 National Assembly and the current National Assembly. </p>\n<p>The nomination period agreed in the reconciliation talks was later <a href=\"https://www.infobae.com/venezuela/2026/11/12/el-parlamento-de-venezuela-extendio-el-plazo-para-las-postulaciones-a-jueces-de-la-corte-suprema/\">extended by seven days</a> and closed on November 18, 2026. There were <a href=\"https://x.com/Asamblea_Ven/status/2123449447900131741\">over 1,300</a> applications to join the Supreme Tribunal of Justice (TSJ), including those seeking to become magistrates, court inspectors, and directors of the School of the Judiciary. The list of candidates comprises <a href=\"https://eldiario.com/2026/11/20/aspirantes-tsj-2026/\">current magistrates and members of the ruling party</a>, and 26 people <a href=\"https://www.infobae.com/venezuela/2026/11/26/venezuela-identifican-a-26-candidatos-al-tsj-vinculados-con-la-impunidad-de-un-caso-de-agresion-sexual/\">linked to impunity</a> in a sexual assault case that deeply affected the country and <a href=\"https://web.archive.org/web/20180213035405/http://globovision.com/article/en-claves-caso-de-linda-lopez-llega-a-la-corte-idh\">reached the Inter-American Court of Human Rights</a>, which <a href=\"https://www.corteidh.or.cr/docs/casos/articulos/seriec_362_esp.pdf\">in 2018</a> ordered the State to provide compensation to the survivor and her family for having denied them the right to justice. </p>\n<p>Amid the interim government’s quest for a fair judiciary are Jorge Rodríguez’s previous declarations <a href=\"https://cnnespanol.cnn.com/2026/05/02/venezuela/jorge-rodriguez-diaspora-llamado-orix\">calling</a> for Venezuelans living abroad to overcome their resentment and come back to the country; a seeming attempt to erase the <a href=\"https://www.amnesty.org/en/location/americas/south-america/venezuela/report-venezuela/\">human rights violations</a> perpetuated by the regime he has been officially part of <a href=\"https://www.eldiario.es/internacional/jorge-rodriguez-influyente-arquitecto-chavismo-venezuela_1_12892580.html\">since the early 2000s</a>.</p>\n<p>While the TSJ is undergoing renewal, at least 300 people remain detained for political reasons, <a href=\"https://www.instagram.com/p/DfnvjQMm7H7/?cnvx=YXFuYXQ4aHF5cjBt\">according to Foro Penal</a>, one of the organizations monitoring and documenting the number of political prisoners. </p>\n<p>U.S. relations with the interim government have been evolving since Maduro was ousted. In late August 2026, Venezuela and the U.S. <a href=\"https://www.bbc.com/mundo/articles/cn8eywqlqllo\">announced an opaque oil deal</a>, which is <a href=\"https://thehill.com/homenews/senate/6241094-hassan-investigates-vance-vitol/\">currently under investigation</a> in the U.S. Senate for possible favoritism toward donors to U.S. Vice President J.D. Vance. On November 18, 2026, US Defense Secretary Pete Hegseth <a href=\"https://www.bbc.com/news/articles/cmwy8pyqlq5vo\">announced</a> a new military cooperation agreement with Venezuela during his first visit to the country following Maduro’s capture. </p>\n<p>At the time of this publication, the period to challenge candidates to the TSJ is still open.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/civic-media-observatory/\">Civic Media Observatory</a>, <a href=\"https://globalvoices.org/author/samanta-azpurua/\">Samanta Azpurua</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1164
+        },
+        {
+          "id": "fb6e2a7c6c23",
+          "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-30T18:41:40+00:00",
+          "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "cd20606d721d",
+          "title": "Bolivia deploys army nationwide amid strike over diesel price hike",
+          "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-30T18:30:37+00:00",
+          "summary": "Bolivia's ⁠transport unions announce that the strike will be indefinite and ⁠nationwide.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "d82cf6af9f92",
+          "title": "Man who stole Meta glasses accidentally recorded himself with them, Canadian police say",
+          "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Leyland Cecco in Toronto",
+          "published": "2026-11-30T18:21:19+00:00",
+          "summary": "Police say they got a ‘clear view’ of a man who allegedly stole smart glasses after he recorded a video of his face Police in Canada say they got a “clear view” of a man whose ploy to swipe a pair of Meta smart glasses…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "f3a431a9001b",
+          "title": "What does a Senate majority leader actually do anyway?",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Barbara Sprunt",
+          "published": "2026-11-30T17:00:38+00:00",
+          "summary": "As Senate Democrats continue to debate who's best to lead them when they take control of the chamber in January, here's a look at what that job actually entails.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "b55aab973ae8",
+          "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-11-30T15:52:50+00:00",
+          "summary": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "2beb843ef705",
+          "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+          "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Raphael Rashid in Seoul, Rebecca Bailey and agencies",
+          "published": "2026-11-30T15:10:33+00:00",
+          "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed speculation…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "09db298455c9",
+          "title": "Modi revives bill to dramatically redraw India's political map",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-30T10:07:27+00:00",
+          "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "ccabe31084ea",
+          "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+          "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-30T00:20:52+00:00",
+          "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "ef7426948faa",
+          "title": "The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/iowa-lead-bomb-politics-opinion",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Francine Prose",
+          "published": "2026-11-30T19:00:01+00:00",
+          "summary": "We’ve seen once again how little those currently in power consider the wellbeing and safety of Americans Any Republican who still wonders why they lost the midterm elections might consider what happened at 9am on 25 November, when the US army detonated 10,000lbs of degraded…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "e64f17339aac",
+          "title": "The Guardian view on Spain’s election: a dark moment for progressive forces in Europe | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/the-guardian-view-on-spains-election-a-dark-moment-for-progressive-forces-in-europe",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-11-30T18:42:35+00:00",
+          "summary": "Pedro Sánchez’s defeat and the probable entry of a far-right party into government sends an ominous signal across the continent There was a time when the conservative Partido Popular party (PP) took a robustly principled stance towards the rise of Spain’s modern far right.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "6554043a5c27",
+          "title": "The Guardian view on school reforms: Lucy Powell’s plans deserve praise and challenge | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/the-guardian-view-on-school-reforms-lucy-powells-plans-deserve-praise-and-challenge",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-11-30T18:40:38+00:00",
+          "summary": "Ministers have thrown caution to the wind and are aiming at a radical broadening of the curriculum The schools curriculum in England is overly prescriptive and narrow.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "56b6009f7a57",
+          "title": "This is how tyranny works | Robert Reich",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/trump-silence-media",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Robert Reich",
+          "published": "2026-11-30T17:00:03+00:00",
+          "summary": "Trump’s crackdown on America’s free press has been surprisingly effective. We may never know how much was silenced Donald Trump is using the federal government to silence the media. We may never know how much was silenced because, well, it’s all in silence.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "3fe0f27de0dc",
+          "title": "Rosebank will only earn pocket money for the UK. Burnham must ask himself: is it really worth the backlash? | Polly Toynbee",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/rosebank-andy-burnham-backlash",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Polly Toynbee",
+          "published": "2026-11-30T16:26:38+00:00",
+          "summary": "The PM and his energy secretary are more damned if they do than if they don’t.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "963a21ada03a",
+          "title": "The Spanish left had a successful, viral online campaign. They still lost the election",
+          "url": "https://theconversation.com/the-spanish-left-had-a-successful-viral-online-campaign-they-still-lost-the-election-296902",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Sara García Santamaría, Assistant Professor in Journalism Studies, Universitat de València",
+          "published": "2026-11-30T16:15:55+00:00",
+          "summary": "Spain’s election shows the limits of virality – millions of views weren’t enough to keep Pedro Sánchez in power.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "ae0a07493832",
+          "title": "What Spain’s political shift means for Vox and Europe’s far right axis",
+          "url": "https://theconversation.com/what-spains-political-shift-means-for-vox-and-europes-far-right-axis-297901",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Jaime Bordel Gil, Spanish political scientist and a visiting doctoral researcher at Sciences Po's CEVIPOF (the Center for Political Research), Sciences Po; Universitat Autònoma de Barcelona",
+          "published": "2026-11-30T15:37:25+00:00",
+          "summary": "A political scientist looks at what Spain’s conservative victory signals both at home and within the scheme of Europe’s broader nationalist movement.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "e23336ee4e43",
+          "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-11-29T17:30:14+00:00",
+          "summary": "The closure of local chemists in England is a loss for patients and an indictment of short-sighted budget cuts Pharmacists reduce pressure on GP surgeries, improve people’s health and identify the warning signs of serious conditions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "1a83e9579a50",
+          "title": "Ebury and Form3 Extend Partnership to Canada’s Real Time Rail",
+          "url": "https://thefintechtimes.com/ebury-and-form3-extend-partnership-to-canadas-real-time-rail/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "The Fintech Times",
+          "published": "2026-11-30T19:01:26+00:00",
+          "summary": "Form3 will connect Ebury to Canada's new instant payments rail, with the first phase launching in Q4 2026 and further participants joining through 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "f6265fc1d948",
+          "title": "UAE-based fintech Ziina raises $52m",
+          "url": "https://www.finextra.com/newsarticle/48835/uae-based-fintech-ziina-raises-52m?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-11-30T16:03:00+00:00",
+          "summary": "UAE-based fintech Ziina has raised $52 million in Series B funding co-led by Altos Ventures and Spice Expeditions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "db5c7d8936f4",
+          "title": "Ghana limits bank withdrawals after 'agent swarm' cyber-attacks on banks",
+          "url": "https://www.finextra.com/newsarticle/48834/ghana-limits-bank-withdrawals-after-agent-swarm-cyber-attacks-on-banks?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-11-30T15:29:00+00:00",
+          "summary": "The Bank of Ghana has put a temporary limit on how much money customers can withdraw from bank accounts and mobile wallets in response to cyber-attacks on local financial institutions over the weekend.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "b0d4be9062c9",
+          "title": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls",
+          "url": "https://www.finextra.com/newsarticle/48833/deutsche-bank-wires-elliptic-blockchain-risk-monitoring-into-crypto-custody-controls?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-11-30T14:38:00+00:00",
+          "summary": "Deutsche Bank has chosen cryptocurrency and blockchain surveillance and analytics specialist Elliptic to support on-chain risk management for its digital asset custody service.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "40e3e21ccca5",
+          "title": "Aaron Wallis Launches Free Company Car vs Allowance Calculator",
+          "url": "https://thefintechtimes.com/aaron-wallis-launches-free-company-car-vs-allowance-calculator/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "The Fintech Times",
+          "published": "2026-11-30T14:00:15+00:00",
+          "summary": "The sales recruitment firm's free tool models after-tax costs under 2026/27 HMRC rates, including the new 55p mileage rate confirmed in the",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "5fbbb22c43dd",
+          "title": "News & Views Podcast: MultiBank Group’s Vision For AI Powered Finance",
+          "url": "https://thefintechtimes.com/news-views-podcast-multibank-groups-vision-for-ai-powered-finance/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "The Fintech Times",
+          "published": "2026-11-30T12:34:42+00:00",
+          "summary": "Naser Tahir of MultiBank Group discusses AI, digital assets and interbank trading—and his vision for a unified financial app.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "0d63fb1e6c01",
+          "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+          "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Sarah Perez",
+          "published": "2026-11-23T22:02:05+00:00",
+          "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "d9a047affb02",
+          "title": "Model ML raises $250M to automate investment banking grunt work",
+          "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Marina Temkin",
+          "published": "2026-11-17T19:32:11+00:00",
+          "summary": "The startup says its agents understand the full context of deals that bankers and consultants are working on and can automatically update financial models and presentations when new developments affect their analysis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "09514aef92c9",
+          "title": "RBI Clarifies FEMA Trade Regulations: Resident Individuals Not to File Separate EDF for Service Exports [Read FAQ]",
+          "url": "https://www.taxscan.in/other-taxations/rbi-clarifies-fema-trade-regulations-resident-individuals-not-to-file-separate-edf-for-service-exports-read-faq",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kalyani B. Nair",
+          "published": "2026-11-30T16:19:08+00:00",
+          "summary": "RBI has clarified key compliance requirements under FEMA (Export and Import of Goods and Services) Regulations, 2026",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "b37c8e476863",
+          "title": "Customs Broker Licence cannot be Revoked without Communicating Reasons for Disagreement with Favourable Inquiry Report: Delhi HC [Read Order]",
+          "url": "https://www.taxscan.in/excise-customs/customs-broker-licence-cannot-be-revoked-without-communicating-reasons-for-disagreement-with-favourable-inquiry-report-delhi-hc-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kavi Priya",
+          "published": "2026-11-30T14:33:13+00:00",
+          "summary": "Merely granting a personal hearing without disclosing adverse material or reasons for disagreement with an inquiry report does not satisfy the principles of natural justice.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "4d7db65d088f",
+          "title": "Regulations Regarding Payment of Tax by Commercially Acceptable Means; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24135/regulations-regarding-payment-of-tax-by-commercially-acceptable-means-correction",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "This document includes corrections to Treasury Decision 10060 published in the Federal Register on Monday, October 19, 2026. Treasury Decision 10060 contains final regulations regarding the payment of tax by commercially acceptable means.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "feebfe47ccd3",
+          "title": "Agency Information Collection Activities; Comment Request on Form To Submit Civil Rights Complaint",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24133/agency-information-collection-activities-comment-request-on-form-to-submit-civil-rights-complaint",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "ba06500c684f",
+          "title": "COP31 failed in Antalya. Nairobi is where we can start fixing it",
+          "url": "https://taxjustice.net/2026/11/24/cop31-failed-in-antalya-nairobi-is-where-we-can-start-fixing-it/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Sergio Chaparro-Hernandez",
+          "published": "2026-11-24T07:19:52+00:00",
+          "summary": "The world woke up this week to headlines declaring COP31 in Antalya a failure. What exactly failed, and who is to blame, is already in dispute.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "04dd25bd4d89",
+          "title": "Indicator deep dive: Reporting of tax avoidance schemes",
+          "url": "https://taxjustice.net/2026/11/05/indicator-deep-dive-reporting-of-tax-avoidance-schemes/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bob Michel",
+          "published": "2026-11-05T00:03:00+00:00",
+          "summary": "Today, the Tax Justice Network updated its Corporate Tax Haven Index with new data for two indicators.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "fcf968c46d87",
+          "title": "Why Poland Should Abandon Its Proposed Digital Services Tax",
+          "url": "https://taxfoundation.org/testimony/poland-digital-services-tax-proposal/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Anna Leszczyłowska",
+          "published": null,
+          "summary": "Experiences across European countries indicate that digital services taxes typically generate relatively modest amounts of revenue.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "fa01a42c57fb",
+          "title": "Movers and Shakers in the 2027 State Tax Competitiveness Index",
+          "url": "https://taxfoundation.org/blog/best-state-tax-rankings-2027/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Janelle Fritts",
+          "published": null,
+          "summary": "In the spirit of change and improvement, it’s worth looking back to see which states have truly embraced tax competitiveness since 2020, and which ones have lagged behind.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "cf9351102f41",
+          "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+          "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-11-30T14:00:00+00:00",
+          "summary": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "30b7e2079ec1",
+          "title": "Product Ethics in the Age of AI",
+          "url": "https://www.romanpichler.com/blog/product-ethics-in-the-age-of-ai/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-10-05T09:39:41+00:00",
+          "summary": "AI is changing not only what product teams can build, but also what they need to take responsibility for.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "56852ab63251",
+          "title": "Automattic’s troubles continue with more layoffs, sources say",
+          "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Sarah Perez",
+          "published": "2026-11-30T19:14:57+00:00",
+          "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "fbc341df7058",
+          "title": "Apple Music Replay 2026 just outdid Spotify Wrapped with this new feature",
+          "url": "https://www.fastcompany.com/91649893/apple-music-replay-2026-just-outdid-spotify-wrapped-with-this-new-feature",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Jude Cramer",
+          "published": "2026-11-30T19:00:00+00:00",
+          "summary": "With 2026 swiftly coming to a close, year-end recap season is officially upon us. Prepare for summaries of your year in movies (courtesy of Letterboxd), in video games (according to Steam), and, of course, in music, delivered by your streaming platform of choice.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "660657e705db",
+          "title": "AI agents want to cut out the middleman, but they still need one",
+          "url": "https://www.fastcompany.com/91647480/ai-agents-cut-out-the-middleman-but-they-still-need-one",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Pete Pachal",
+          "published": "2026-11-30T18:40:50+00:00",
+          "summary": "As more people use personal AI agents, many are experiencing the joy of saving money that was previously thrown away.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "ed8344588d88",
+          "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-11-30T18:40:42+00:00",
+          "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "4cc3c0287482",
+          "title": "East Midlands Railway to enter public ownership in May",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-11-30T18:28:22+00:00",
+          "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "2bd4e64f226d",
+          "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+          "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Zack Whittaker",
+          "published": "2026-11-30T17:28:24+00:00",
+          "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "da66bb9683df",
+          "title": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Heather Timmons in Washington",
+          "published": "2026-11-30T16:00:01+00:00",
+          "summary": "Investigation will look into if private equity investments into $40bn US market have increased costs to families California’s new consumer agency has opened an investigation into whether private equity’s multibillion-dollar investment in youth sports is gouging families and driving out poorer kids, the state government…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "0fb5ac0696c7",
+          "title": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
+          "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "George Joseph",
+          "published": "2026-11-30T12:00:53+00:00",
+          "summary": "‘Earth’s most customer-centric company’ faces allegations of price fixing and consumer rip-offs Paul Saunders believed in Amazon.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Taxscan (India)",
+      "site": "https://www.taxscan.in",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
