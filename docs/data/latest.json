@@ -2,32 +2,44 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-11-29",
-    "date_long": "Sunday, 29 November 2026",
+    "date": "2026-11-30",
+    "date_long": "Monday, 30 November 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-11-29T21:18+05:30",
+    "generated_at": "2026-11-30T06:10+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 45,
     "reading_minutes": 11,
-    "source_count": 24,
+    "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
-      "editorials-opinion": 8,
-      "fintech-taxtech": 5,
+      "editorials-opinion": 7,
+      "fintech-taxtech": 6,
       "tax-policy": 8,
       "product-analysis": 6,
       "business-trends": 8
     },
     "keywords": [
       {
+        "term": "people",
+        "count": 7
+      },
+      {
         "term": "product",
         "count": 5
       },
       {
-        "term": "book",
+        "term": "turn",
+        "count": 4
+      },
+      {
+        "term": "raises",
+        "count": 4
+      },
+      {
+        "term": "startup",
         "count": 4
       },
       {
@@ -39,35 +51,23 @@
         "count": 4
       },
       {
-        "term": "data",
+        "term": "goods",
         "count": 3
       },
       {
-        "term": "leader",
+        "term": "show",
         "count": 3
-      },
-      {
-        "term": "indian",
-        "count": 3
-      },
-      {
-        "term": "even",
-        "count": 3
-      },
-      {
-        "term": "thousands people",
-        "count": 2
-      },
-      {
-        "term": "holiday season",
-        "count": 2
       },
       {
         "term": "guardian view",
         "count": 2
       },
       {
-        "term": "elon musk",
+        "term": "narrative form",
+        "count": 2
+      },
+      {
+        "term": "form keynote",
         "count": 2
       }
     ],
@@ -103,28 +103,28 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "59,945.00",
-        "change_pct": 0.84,
+        "display": "60,042.00",
+        "change_pct": 1.45,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,659.95",
-        "change_pct": 0.66,
+        "display": "1,657.82",
+        "change_pct": 1.04,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Venture Capital",
-    "definition": "A form of private equity and a type of financing that investors provide to startup companies and small businesses that are believed to have long-term growth potential.",
+    "term": "Amortization",
+    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for November 29",
-    "definition": "edit · refresh · view Word of the day for November 29 exodist n (archaic, rare, also attributive) A member of an exodus (“a sudden departure of a large number of people”); specifically (biblical), a Hebrew slave who departed from…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261129000000/en",
+    "word": "Word of the day for November 30",
+    "definition": "edit · refresh · view Word of the day for November 30 clachan n (Ireland, Isle of Man, Scotland (especially Highlands and western)) A small hamlet or village.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261130000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,18 +136,102 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "2a0e81f36f8d",
-          "title": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
-          "url": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss",
+          "id": "a0583df35399",
+          "title": "How Gambian women turn plastic waste into livelihoods",
+          "url": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-11-29T15:33:50+00:00",
-          "summary": "Trackhouse's Raul Fernandez won the season-ending Valencia GP on an all-Spanish podium ahead of Ducati's champ Marquez.",
+          "published": "2026-11-30T00:11:05+00:00",
+          "summary": "From discarded bags to handmade goods, women are finding value in what others throw away.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 15
+        },
+        {
+          "id": "95dbc29f0011",
+          "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-30T00:02:34+00:00",
+          "summary": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "7de1e13a8b79",
+          "title": "Voters in Spain cast ballots in hotly contested elections",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Miguel Macias",
+          "published": "2026-11-29T22:23:49+00:00",
+          "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "b9b99290b5a0",
+          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-29T21:25:49+00:00",
+          "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "7978368930d6",
+          "title": "Harry Styles fan injured after falling from balcony at concert",
+          "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-29T21:00:57+00:00",
+          "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "c66761512433",
+          "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Chandelis Duster",
+          "published": "2026-11-29T18:18:29+00:00",
+          "summary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "926735ca4b4b",
+          "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Maya Yang",
+          "published": "2026-11-29T17:48:30+00:00",
+          "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         },
         {
           "id": "fb01c1126ee1",
@@ -164,76 +248,6 @@
           "words": 45
         },
         {
-          "id": "ed7d5a599c7f",
-          "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-11-29T14:47:03+00:00",
-          "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "18596b57b0c7",
-          "title": "How Indian Railways is preparing to tackle fog-related train disruptions this winter",
-          "url": "https://indianexpress.com/article/india/indian-railways-fog-preparations-winter-train-disruptions-10983709/",
-          "source": "The Indian Express – India",
-          "section": "national-international",
-          "author": "Anish Mondal",
-          "published": "2026-11-29T14:44:43+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "6dead00c43de",
-          "title": "Switzerland votes to ease strict arms export rules",
-          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-11-29T14:09:46+00:00",
-          "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
-        },
-        {
-          "id": "b5d7648fd58d",
-          "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Emily Feng",
-          "published": "2026-11-29T13:31:15+00:00",
-          "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
-          "id": "c9684ed29379",
-          "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Angela Hart",
-          "published": "2026-11-29T12:00:00+00:00",
-          "summary": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
           "id": "ab6e17a521f4",
           "title": "Justice reforms advance in courts, but stall at the top in Senegal",
           "url": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/",
@@ -246,20 +260,6 @@
           "license": "CC BY 3.0",
           "license_url": "https://creativecommons.org/licenses/by/3.0/",
           "words": 1346
-        },
-        {
-          "id": "7c231f34f55d",
-          "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-          "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Oliver Holmes",
-          "published": "2026-11-29T04:00:04+00:00",
-          "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         },
         {
           "id": "3941eb83ee81",
@@ -283,6 +283,48 @@
       "kicker": "Opinion",
       "articles": [
         {
+          "id": "ac7a03bb1ad4",
+          "title": "Social media algorithms turn insecurities into profit. Young people deserve agency over what’s on their screens | Chanel Contos",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/social-media-algorithms-turn-insecurities-into-profit-young-people-deserve-agency-over-whats-on-their-screens",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Chanel Contos",
+          "published": "2026-11-29T22:00:20+00:00",
+          "summary": "Misogyny is at the heart of the business model that exploits men and boys – but adding an off switch would have far-reaching benefits Australia just legislated an “on and off switch” for social media algorithms, partly in response to our #FixOurFeeds campaign.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "e23336ee4e43",
+          "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-11-29T17:30:14+00:00",
+          "summary": "The closure of local chemists in England is a loss for patients and an indictment of short-sighted budget cuts Pharmacists reduce pressure on GP surgeries, improve people’s health and identify the warning signs of serious conditions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "d0ddaf9a0331",
+          "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-11-29T17:25:14+00:00",
+          "summary": "New research shows dolphins benefit from friendship just as humans do.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 11
+        },
+        {
           "id": "ba35059d4e56",
           "title": "Aaron Rodgers’ grubby fall is no tragedy. But it does expose the NFL’s underbelly | Howard Bryant",
           "url": "https://www.theguardian.com/sport/2026/nov/29/aaron-rodgers-pittsburgh-steelers-nfl",
@@ -297,20 +339,6 @@
           "words": 17
         },
         {
-          "id": "25c4c7d6266f",
-          "title": "From the Opinions Editor: Jensen Huang’s return burnishes the troubling myth of the indispensable man",
-          "url": "https://indianexpress.com/article/opinion/jensen-huang-nvidia-ceo-return-corporate-accountability-trump-ai-10983763/",
-          "source": "The Indian Express – Opinion",
-          "section": "editorials-opinion",
-          "author": "Paromita Chakrabarti",
-          "published": "2026-11-29T14:31:54+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
           "id": "e7d3c02c76e0",
           "title": "I couldn’t reconcile the idea of an all-powerful God with one who allows suffering. The mystics showed me a different path | Jackie Bailey",
           "url": "https://www.theguardian.com/commentisfree/2026/nov/30/religion-god-faith-the-mystics-offered-me-a-different-path",
@@ -319,48 +347,6 @@
           "author": "Jackie Bailey",
           "published": "2026-11-29T14:00:13+00:00",
           "summary": "I left institutional religion for a number of reasons but, after reading a 13th-century book, I am inspired to revise the notion of the divine I had as a child For anyone who has taken an introductory philosophy class, this question will be familiar: If…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "ab75d64503b0",
-          "title": "In delimitation conversation, a diminished idea of India’s democracy",
-          "url": "https://indianexpress.com/article/opinion/columns/delimitation-india-democracy-parliament-politics-10983451/",
-          "source": "The Indian Express – Opinion",
-          "section": "editorials-opinion",
-          "author": "Ruchi Gupta",
-          "published": "2026-11-29T09:48:18+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "3a568a3d5e92",
-          "title": "The Guardian view on AI and the Riemann hypothesis: a triumph of intelligence, a test of democracy | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-ai-and-the-riemann-hypothesis-a-triumph-of-intelligence-a-test-of-democracy",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-11-27T18:07:43+00:00",
-          "summary": "Machines are solving problems that have been beyond the reach of human ingenuity.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 13
-        },
-        {
-          "id": "591773404bdd",
-          "title": "The Guardian view on the Children’s Booker prize: everyone is a winner | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-the-childrens-booker-prize-everyone-is-a-winner",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-11-27T18:06:01+00:00",
-          "summary": "In a landscape dominated by the same names and celebrity authors, this new award shines a spotlight on great titles that might have been overlooked “Why shouldn’t a great children’s book have the same status as a great adult book?” asked Frank Cottrell-Boyce, the former…",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -401,6 +387,20 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "37108ab882ad",
+          "title": "Briqs raises €1.5m to let payment companies offer financing under their own brand",
+          "url": "https://www.finextra.com/newsarticle/48830/briqs-raises-15m-to-let-payment-companies-offer-financing-under-their-own-brand?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-11-30T00:01:00+00:00",
+          "summary": "Briqs, a startup founded by former Adyen staffers to help payment companies offer financing under their own brands, has raised €1.5 million in pre-seed funding.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
         {
           "id": "cc50333c8b08",
           "title": "UK Banking Customers Want FCA Oversight of AI, Research Finds",
@@ -689,46 +689,60 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "ab5e1d380a43",
-          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Jagmeet Singh",
-          "published": "2026-11-29T15:36:00+00:00",
-          "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
-        },
-        {
-          "id": "461d1f866462",
-          "title": "The best gadgets to gift the readers in your life this holiday season",
-          "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Aisha Malik",
-          "published": "2026-11-29T15:04:15+00:00",
-          "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 41
-        },
-        {
-          "id": "224ca0e3af2b",
-          "title": "Why solo dining is a rising self-care trend",
-          "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+          "id": "85d050654355",
+          "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+          "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-11-29T14:37:52+00:00",
-          "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+          "published": "2026-11-30T00:02:13+00:00",
+          "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 18
+        },
+        {
+          "id": "7c217d3a7896",
+          "title": "What's a tax code? And why you should check yours",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-11-30T00:01:31+00:00",
+          "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "d7763e4cdad0",
+          "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Jagmeet Singh",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "cc89761acfdc",
+          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Kate Park",
+          "published": "2026-11-29T21:54:57+00:00",
+          "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
         },
         {
           "id": "49113515735e",
@@ -759,32 +773,18 @@
           "words": 41
         },
         {
-          "id": "7e74daf136ae",
-          "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-          "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
+          "id": "2acd547e038b",
+          "title": "Who will reap the riches of the AI Gilded Age?",
+          "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+          "source": "The Guardian – Business",
           "section": "business-trends",
-          "author": "",
-          "published": "2026-11-29T08:54:20+00:00",
-          "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+          "author": "Eduardo Porter",
+          "published": "2026-11-29T11:00:07+00:00",
+          "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 23
-        },
-        {
-          "id": "7bceaa832e2d",
-          "title": "Iran reportedly used Starlink in military operations against U.S.",
-          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Anthony Ha",
-          "published": "2026-11-28T22:28:01+00:00",
-          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 13
+          "words": 41
         },
         {
           "id": "a5ee494f9f7e",
@@ -843,6 +843,13 @@
       "name": "Federal Register – IRS",
       "site": "https://www.federalregister.gov",
       "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
       "license_url": "",
       "full_text": false
     },
@@ -957,26 +964,13 @@
       "license": "",
       "license_url": "",
       "full_text": false
-    },
-    {
-      "name": "The Indian Express – India",
-      "site": "https://indianexpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "The Indian Express – Opinion",
-      "site": "https://indianexpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
     }
   ],
   "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
-    "Finextra: 403 Client Error: Forbidden for url: https://www.finextra.com/rss/headlines.aspx",
-    "FinTech Futures: 404 Client Error: Not Found for url: https://www.fintechfutures.com/feed",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
     "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",

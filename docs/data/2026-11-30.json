@@ -1,0 +1,980 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-11-30",
+    "date_long": "Monday, 30 November 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-11-30T06:10+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 45,
+    "reading_minutes": 11,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 7,
+      "fintech-taxtech": 6,
+      "tax-policy": 8,
+      "product-analysis": 6,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "people",
+        "count": 7
+      },
+      {
+        "term": "product",
+        "count": 5
+      },
+      {
+        "term": "turn",
+        "count": 4
+      },
+      {
+        "term": "raises",
+        "count": 4
+      },
+      {
+        "term": "startup",
+        "count": 4
+      },
+      {
+        "term": "think",
+        "count": 4
+      },
+      {
+        "term": "world",
+        "count": 4
+      },
+      {
+        "term": "goods",
+        "count": 3
+      },
+      {
+        "term": "show",
+        "count": 3
+      },
+      {
+        "term": "guardian view",
+        "count": 2
+      },
+      {
+        "term": "narrative form",
+        "count": 2
+      },
+      {
+        "term": "form keynote",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9127",
+        "change_pct": 0.16,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7621",
+        "change_pct": -0.13,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "93.00",
+        "change_pct": 0.59,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "159.54",
+        "change_pct": 0.18,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "60,042.00",
+        "change_pct": 1.45,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,657.82",
+        "change_pct": 1.04,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Amortization",
+    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for November 30",
+    "definition": "edit · refresh · view Word of the day for November 30 clachan n (Ireland, Isle of Man, Scotland (especially Highlands and western)) A small hamlet or village.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261130000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "a0583df35399",
+          "title": "How Gambian women turn plastic waste into livelihoods",
+          "url": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-30T00:11:05+00:00",
+          "summary": "From discarded bags to handmade goods, women are finding value in what others throw away.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "95dbc29f0011",
+          "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-30T00:02:34+00:00",
+          "summary": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "7de1e13a8b79",
+          "title": "Voters in Spain cast ballots in hotly contested elections",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Miguel Macias",
+          "published": "2026-11-29T22:23:49+00:00",
+          "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "b9b99290b5a0",
+          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-29T21:25:49+00:00",
+          "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "7978368930d6",
+          "title": "Harry Styles fan injured after falling from balcony at concert",
+          "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-29T21:00:57+00:00",
+          "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "c66761512433",
+          "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Chandelis Duster",
+          "published": "2026-11-29T18:18:29+00:00",
+          "summary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "926735ca4b4b",
+          "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Maya Yang",
+          "published": "2026-11-29T17:48:30+00:00",
+          "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "fb01c1126ee1",
+          "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+          "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Leyland Cecco in Toronto",
+          "published": "2026-11-29T15:00:12+00:00",
+          "summary": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "ab6e17a521f4",
+          "title": "Justice reforms advance in courts, but stall at the top in Senegal",
+          "url": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Laura",
+          "published": "2026-11-29T08:44:02+00:00",
+          "summary": "Two and a half years after Bassirou Diomaye Faye took power in Senegal, judicial reforms have come to a standstill at the highest levels of government.",
+          "full_html": "<p><em>As of April 6, 2026, Senegal’s prisons have a capacity of 10,912, but actually hold 15,912 detainees</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/\">Global Voices</a></p><p>Palais de Justice in Dakar. Screenshot from the video “Senegal Embarks on the Digital Modernization of its Judicial System” on the <a href=\"https://www.youtube.com/watch?v=8r6QJWkr5X8\">Medi1 TV Afrique</a> YouTube channel.</p>\n<p><em>This post is part of Global Voices’ November 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/justice-as-infrastructure/\">Justice as infrastructure</a>.” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law (<a href=\"https://hiil.org/\">HiiL</a>) to highlight the ways justice functions as critical infrastructure for any society. You can support this coverage by donating <a href=\"https://globalvoices.org/2026/10/28/support-global-voices-spotlight-justice-as-infrastructure/\">here</a>.</em></p>\n<p>From May 28 to June 4, 2024, <a href=\"https://fr.wikipedia.org/wiki/Bassirou_Diomaye_Faye\">Bassirou Diomaye Faye</a>, who has been president of Senegal since April 2, 2024, convened the <a href=\"https://lobservateur.info/article/110822/afrique/senegal-tenue-mardi-du-dialogue-national-sur-la-reforme-et-la-modernisation-de-la-justice\">Assizes de la Justice</a> (National Dialogue on Justice Reform and Modernization) in Diamniadio, Senegal, to plan much-needed judicial reforms for the country.</p>\n<p>Two and a half years later, Senegal now faces a paradox. While reforms are slowly advancing in the country’s Maisons de Justice (local justice centers) and courtrooms, they have come to a standstill at the highest levels of government.</p>\n<p>On November 13, 2026, the National Assembly’s Finance and Budget Oversight Committee was the first to <a href=\"https://senego.com/justice-le-budget-2027-non-adopte-en-commission-credits-penitentiaires-critiques_2023846.html\">reject </a>the Ministry of Justice’s proposed 2027 budget of FCFA 85.76 billion (USD 143.63 million). In a plenary session on November 18, lawmakers followed suit, ultimately blocking this bill.</p>\n<h3>One step forward, one step back</h3>\n<p>Proposals from the <a href=\"https://lobservateur.info/article/110822/afrique/senegal-tenue-mardi-du-dialogue-national-sur-la-reforme-et-la-modernisation-de-la-justice\">Assises de la Justice</a> were subsequently grouped into 30 major recommendation categories, covering the introduction of a constitutional court, a liberty and custody judge, major legal code updates, and a digital transition.</p>\n<p>However, contention was already brewing over whether the head of state and the minister of justice should sit on the Superior Council of the Judiciary.</p>\n<p>On April 27, 2026, the president’s office published four draft bills on <a href=\"https://jubbanti.sec.gouv.sn/assets/docs/revision-constitutionnelle.pdf\">Jubbanti</a>, a digital platform enabling Senegalese citizens to submit reform proposals. One bill proposed a constitutional revision.</p>\n<p>Before enacting any major reforms, the government had <a href=\"https://aps.sn/revision-constitutionnelle-les-deputes-en-pleniere-lundi-le-gouvernement-invite-a-une-large-concertation/\">called for a broad review. </a>However, in June 2026, six lawmakers from Senegal’s ruling party, PASTEF (The African Patriots of Senegal for Work, Ethics, and Fraternity), reintroduced the draft bill as <a href=\"https://www.vie-publique.sn/documents/13853/rapport-commission-proposition-loi-17-2026-revision-constitution-senegal\">Parliamentary Bill No. 17/2026</a> for immediate consideration, bypassing the outlined review. On June 29, 2026, the National Assembly ultimately passed the legislation with 129 votes.</p>\n<p>After President Faye announced a referendum, former prime minister and now Speaker of the National Assembly Ousmane Sonko called for the bill’s immediate promulgation.</p>\n<p>On July 9, following the president’s urgent referral for a constitutional review, the Constitutional Council declared the bill, adopted as Law No. 18/2026, <a href=\"https://fr.apanews.net/news/senegal-le-conseil-retoque-la-reforme-constitutionnelle-adoptee-par-le-parlement/\">unconstitutional</a>, citing major procedural violations. The law had introduced new public expenditure, such as establishing the Constitutional Court, without identifying resources to fund it. The Superior Council of the Judiciary’s reforms also fell with it, leaving the country without a new court as planned.</p>\n<p>In his <a href=\"https://fr.allafrica.com/stories/202601010031.html\">2025 year-end</a> address to the nation, the president announced plans to introduce a liberty and custody judge to oversee pretrial detention, promising draft legislation by the first quarter of 2026. However, as of November 2026, the reform that citizens most eagerly anticipate remains exclusively on paper.</p>\n<p>Results from the <em>Maisons de Justice</em> are far more tangible. According to Senegal’s Minister of Justice, Moussa Sarr, these centers<a href=\"https://fr.apanews.net/community/senegal-la-modernisation-de-la-justice-au-coeur-du-budget-2027/\"> processed 15,533 mediation and conciliation cases and supported 30,110 people in their proceedings</a>. They also recovered FCFA 728.8 million (USD 1.22 million) of the FCFA 989.9 million (USD 1.65 million) claimed. Meanwhile, the state granted permanent civil service status to 28 coordinators who previously worked on temporary contracts. </p>\n<p>From a digital standpoint, the <a href=\"https://justice.sec.gouv.sn/justice-numerique-le-senegal-et-le-pnud-accelerent-la-digitalisation-des-archives-judiciaires/\">e-Justice platform</a>, developed in collaboration with the United Nations Development Program (UNDP) and trialed at the Pikine-Guédiawaye Court, introduced digitization in pilot jurisdictions. Between <a href=\"https://www.enqueteplus.com/content/budget-minist%C3%A8re-de-la-justice-une-hausse-de-503-milliards-de-fcfa-jug%C3%A9e-insuffisante\">2025 and 2029</a>, the <a href=\"https://www.enqueteplus.com/content/budget-minist%C3%A8re-de-la-justice-une-hausse-de-503-milliards-de-fcfa-jug%C3%A9e-insuffisante\">project will cost FCFA 10.7 billion </a>(USD 17.9 million). However, this platform does not solve everything. While Senegal has an estimated 1,324 judicial positions nationwide, only 436 judges are in office, confirming that judicial staffing remains an unresolved issue.</p>\n<h3>Pretrial detention: The real crux of the matter</h3>\n<p>Much of Minister of Justice Moussa Sarr’s concerns stemmed from questions around pretrial detention. In a <a href=\"https://senego.com/le-garde-des-sceaux-serre-la-vis-sur-la-detention-provisoire-et-met-fin-a-la-prison-pour-dettes_1984485.html\">circular dated July 10, 2026</a>, addressed to Senegal’s prosecution service, he denounced the excessive use of detention orders, including in civil and commercial disputes. He also instructed prosecutors to use alternative dispute resolution methods, especially in cases of fraud and breaches of trust, and to grant conditional release to suspects who offer sufficient guarantees of appearing in court.</p>\n<p>This circular makes some stark observations. For example, not all prosecutors <a href=\"https://www.sentv.info/mandats-de-depot-me-moussa-sarr-exige-un-changement-de-pratiques-dans-les-parquets/\">complied with the previous directives</a>, prompting the minister to recommend electronic monitoring as an alternative to prison. What impact might this circular have? Because prosecutors and judges ultimately decide who goes into detention on a case-by-case basis, this question remains in the air.</p>\n<p>The minister’s sense of urgency stems from some alarming figures. According to an <a href=\"https://live.rts.sn/actualite/detail/a-la-une/surpopulation-carcerale-15-912-detenus-pour-10-912-places-letat-engage-pour-des-reponses-structurelles\">article </a>published on April 6, 2026, by Senegal’s national public broadcaster, <a href=\"https://live.rts.sn/actualite/detail/a-la-une/surpopulation-carcerale-15-912-detenus-pour-10-912-places-letat-engage-pour-des-reponses-structurelles\">Radio Télévision Sénégalaise (RTS), </a>the country’s prisons have a capacity of 10,912, but actually hold 15,912 detainees. What’s more, 7,064, or 44.4 percent, of them were in pretrial detention. Of those, 458 had been there for over three years.</p>\n<p>While the 3,595 presidential pardons granted in 2026 lighten the load on prisons, they do not address the root cause: the overuse of pretrial detention. On August 4, 2026, the government <a href=\"https://senego.com/reforme-carcerale-25-milliards-de-fcfa-annonces-pour-de-nouvelles-prisons-au-senegal_1990540.html\">announced FCFA 25 billion (USD 41.8 million) for new prisons</a>, including two in Louga and Malicounda, with construction set to begin in 2027.</p>\n<h3>Lawmakers reject budget increase</h3>\n<p>The relevant authorities knew this reform would require substantial resources. For instance, the budget, split between judicial services and prison administration, was set to rise from FCFA 80.73 billion (USD 135 million) in 2026 to FCFA 85.76 billion (USD 143.63 million) in 2027, a 6.2 percent increase.</p>\n<p>Under this split, the judicial services’ share was expected to rise from FCFA 26.18 billion (USD 43.85 million) to FCFA 32.54 billion (USD 54.51 million), driven primarily by a 61 percent increase for the <a href=\"https://justice.sec.gouv.sn/projet-dappui-a-la-justice-civile-et-commerciale-jucicom/\">Civil and Commercial Justice Support Project</a> (JUCICOM). Meanwhile, the prison administration’s share was projected to drop 5.4 percent, from FCFA 30.91 billion (USD 51.8 million) to FCFA 29.23 billion (USD 49 million).</p>\n<p>What’s more, increased spending on goods and services is partly due to budget item reclassification. This is an important consideration when comparing this budget with previous years.</p>\n<p>However, Senegalese lawmakers were not persuaded. On November 13, in a joint session with the Committee on Laws, Decentralization, Labor, and Human Rights, the Finance and Budget Oversight Committee ultimately <a href=\"https://senego.com/justice-le-budget-2027-non-adopte-en-commission-credits-penitentiaires-critiques_2023846.html\">rejected the budget</a>. Lawmakers criticized the cuts to prison funding, the ongoing use of detention orders, the credibility of the budget’s framework, and the late submission of documents. Built on a supplementary budget already rejected in 2026, the framework itself was called into question.</p>\n<p>Rejection was not limited to the Ministry of Justice. During the sessions held on November 12 and 13, <a href=\"https://senego.com/assemblee-nationale-19-budgets-ministeriels-rejetes-en-commission-avant-la-pleniere_2023891.html\">the committee rejected budgets from 19 ministries</a>. And while Moussa Sarr <a href=\"https://senegal7.com/budget-2027-de-la-justice-me-moussa-sarr-alerte-sur-les-consequences-du-rejet-en-commission/\">acknowledged the lawmakers’ oversight authority</a>, he emphasized that the committee’s rejection does not automatically cut off funding. If the stalemate persists, the dissolution of the National Assembly, starting December 2, is now a distinct possibility.</p>\n<p>Since the <em>Assises de la Justice, </em>Senegal has reached a general consensus. It now has a roadmap, draft laws, and funding figures. What is missing are stable institutional channels to implement them. While sweeping reforms remain at a standstill, the justice system is slowly advancing through ministerial circulars, digital platforms, and mediation, making real but fragile progress.</p>\n<p>A reliable, fast, and accessible justice system works much like a road or electrical grid, underpinning economic activity, public trust, and stability. In Senegal, the issue is not so much who will reform the constitution, but who will fund everyday justice and whether the budget will live up to expectations.</p>\n<p>With an ongoing rift between Senegal’s President <a href=\"https://fr.wikipedia.org/wiki/Bassirou_Diomaye_Faye\">Bassirou Diomaye Faye </a>and Prime Minister <a href=\"https://fr.wikipedia.org/wiki/Ousmane_Sonko\">Ousmane Sonko</a>, once PASTEF allies, the current political climate only adds to this already challenging situation.</p>\n<strong>Written (Français) by <a href=\"https://fr.globalvoices.org/author/jean-sovon/\">Jean Sovon</a>Translated (English) by <a href=\"https://globalvoices.org/author/laura-dunne/\">Laura</a><a href=\"https://fr.globalvoices.org/2026/11/25/304386/\">View original post (Français)</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1346
+        },
+        {
+          "id": "3941eb83ee81",
+          "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
+          "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-11-28T00:50:11+00:00",
+          "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "ac7a03bb1ad4",
+          "title": "Social media algorithms turn insecurities into profit. Young people deserve agency over what’s on their screens | Chanel Contos",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/social-media-algorithms-turn-insecurities-into-profit-young-people-deserve-agency-over-whats-on-their-screens",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Chanel Contos",
+          "published": "2026-11-29T22:00:20+00:00",
+          "summary": "Misogyny is at the heart of the business model that exploits men and boys – but adding an off switch would have far-reaching benefits Australia just legislated an “on and off switch” for social media algorithms, partly in response to our #FixOurFeeds campaign.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "e23336ee4e43",
+          "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-11-29T17:30:14+00:00",
+          "summary": "The closure of local chemists in England is a loss for patients and an indictment of short-sighted budget cuts Pharmacists reduce pressure on GP surgeries, improve people’s health and identify the warning signs of serious conditions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "d0ddaf9a0331",
+          "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-11-29T17:25:14+00:00",
+          "summary": "New research shows dolphins benefit from friendship just as humans do.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 11
+        },
+        {
+          "id": "ba35059d4e56",
+          "title": "Aaron Rodgers’ grubby fall is no tragedy. But it does expose the NFL’s underbelly | Howard Bryant",
+          "url": "https://www.theguardian.com/sport/2026/nov/29/aaron-rodgers-pittsburgh-steelers-nfl",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Howard Bryant",
+          "published": "2026-11-29T14:49:26+00:00",
+          "summary": "The rift between the quarterback and the Pittsburgh Steelers was greeted with sadness by the pundit class.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "e7d3c02c76e0",
+          "title": "I couldn’t reconcile the idea of an all-powerful God with one who allows suffering. The mystics showed me a different path | Jackie Bailey",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/religion-god-faith-the-mystics-offered-me-a-different-path",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Jackie Bailey",
+          "published": "2026-11-29T14:00:13+00:00",
+          "summary": "I left institutional religion for a number of reasons but, after reading a 13th-century book, I am inspired to revise the notion of the divine I had as a child For anyone who has taken an introductory philosophy class, this question will be familiar: If…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "5f988667e680",
+          "title": "Russia wants to build a new security framework to end the war. This is why it won’t work",
+          "url": "https://theconversation.com/russia-wants-to-build-a-new-security-framework-to-end-the-war-this-is-why-it-wont-work-296813",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Dilnoza Ubaydullaeva, Lecturer - National Security College, Australian National University",
+          "published": "2026-11-27T01:19:26+00:00",
+          "summary": "Vladimir Putin wants to counter NATO with his own security pact, but there are reasons to be sceptical.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "c459f414ef1a",
+          "title": "Elon Musk has approval to launch 1 million satellites. An astronomer explains how this would impact the sky",
+          "url": "https://theconversation.com/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky-297646",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Michael J. I. Brown, Associate Professor in Astronomy, Monash University",
+          "published": "2026-11-26T23:39:50+00:00",
+          "summary": "If Starmind proceeds in full, the number of operational satellites will be multiplied by a factor of 50.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "37108ab882ad",
+          "title": "Briqs raises €1.5m to let payment companies offer financing under their own brand",
+          "url": "https://www.finextra.com/newsarticle/48830/briqs-raises-15m-to-let-payment-companies-offer-financing-under-their-own-brand?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-11-30T00:01:00+00:00",
+          "summary": "Briqs, a startup founded by former Adyen staffers to help payment companies offer financing under their own brands, has raised €1.5 million in pre-seed funding.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "cc50333c8b08",
+          "title": "UK Banking Customers Want FCA Oversight of AI, Research Finds",
+          "url": "https://thefintechtimes.com/uk-banking-customers-want-fca-oversight-of-ai-research-finds/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "The Fintech Times",
+          "published": "2026-11-29T14:00:35+00:00",
+          "summary": "A survey of 1,027 UK banking customers finds 83% want FCA oversight of AI, while 40% think banks are adopting it too quickly.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "6250cad6eca0",
+          "title": "Short Positions on UK-Listed Companies Double in Autumn 2026",
+          "url": "https://thefintechtimes.com/short-positions-on-uk-listed-companies-double-in-autumn-2026/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "The Fintech Times",
+          "published": "2026-11-29T10:00:28+00:00",
+          "summary": "White & Case analysis of FCA data shows 60 listed companies now carry disclosed short positions at or above 5%, up 122% since July.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "bce11d05c753",
+          "title": "Revolut Becomes New Zealand’s First Digital Bank with Seventh Licence",
+          "url": "https://thefintechtimes.com/revolut-becomes-new-zealands-first-digital-bank-with-seventh-licence/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "The Fintech Times",
+          "published": "2026-11-29T08:01:27+00:00",
+          "summary": "The Reserve Bank of New Zealand has registered Revolut as a bank, its fifth new licence in 2026, backed by a NZ$120m local investment",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "0d63fb1e6c01",
+          "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+          "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Sarah Perez",
+          "published": "2026-11-23T22:02:05+00:00",
+          "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "d9a047affb02",
+          "title": "Model ML raises $250M to automate investment banking grunt work",
+          "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Marina Temkin",
+          "published": "2026-11-17T19:32:11+00:00",
+          "summary": "The startup says its agents understand the full context of deals that bankers and consultants are working on and can automatically update financial models and presentations when new developments affect their analysis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "ac96f507a710",
+          "title": "GST Under Reverse Charge on Freight: GSTAT Sets Aside Presumptive Tax Demand, Orders Fresh Adjudication to Determine GTA Status [Read Order]",
+          "url": "https://www.taxscan.in/gst/gst-under-reverse-charge-on-freight-gstat-sets-aside-presumptive-tax-demand-orders-fresh-adjudication-to-determine-gta-status-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kavi Priya",
+          "published": "2026-11-28T15:09:04+00:00",
+          "summary": "Liability under the Reverse Charge Mechanism on freight requires examination of actual transportation expenditure and verification of whether a Goods Transport Agency provided the services.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "30778d6022d0",
+          "title": "Uncorroborated Whatsapp Chats and Images cannot sustain Section 69C Addition: ITAT deletes Additions [Read order]",
+          "url": "https://www.taxscan.in/income-tax/uncorroborated-whatsapp-chats-and-images-cannot-sustain-section-69c-addition-itat-deletes-additions-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Ashja Ashraf",
+          "published": "2026-11-28T14:35:34+00:00",
+          "summary": "Dividend declared under Section 2(22)(e) is exempt from tax for the shareholder of the holding company where the loan was made by the holding company to its wholly owned subsidiary for conducting the business.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "4d7db65d088f",
+          "title": "Regulations Regarding Payment of Tax by Commercially Acceptable Means; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24135/regulations-regarding-payment-of-tax-by-commercially-acceptable-means-correction",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "This document includes corrections to Treasury Decision 10060 published in the Federal Register on Monday, October 19, 2026. Treasury Decision 10060 contains final regulations regarding the payment of tax by commercially acceptable means.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "feebfe47ccd3",
+          "title": "Agency Information Collection Activities; Comment Request on Form To Submit Civil Rights Complaint",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24133/agency-information-collection-activities-comment-request-on-form-to-submit-civil-rights-complaint",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "ba06500c684f",
+          "title": "COP31 failed in Antalya. Nairobi is where we can start fixing it",
+          "url": "https://taxjustice.net/2026/11/24/cop31-failed-in-antalya-nairobi-is-where-we-can-start-fixing-it/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Sergio Chaparro-Hernandez",
+          "published": "2026-11-24T07:19:52+00:00",
+          "summary": "The world woke up this week to headlines declaring COP31 in Antalya a failure. What exactly failed, and who is to blame, is already in dispute.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "04dd25bd4d89",
+          "title": "Indicator deep dive: Reporting of tax avoidance schemes",
+          "url": "https://taxjustice.net/2026/11/05/indicator-deep-dive-reporting-of-tax-avoidance-schemes/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bob Michel",
+          "published": "2026-11-05T00:03:00+00:00",
+          "summary": "Today, the Tax Justice Network updated its Corporate Tax Haven Index with new data for two indicators.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "fcf968c46d87",
+          "title": "Why Poland Should Abandon Its Proposed Digital Services Tax",
+          "url": "https://taxfoundation.org/testimony/poland-digital-services-tax-proposal/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Anna Leszczyłowska",
+          "published": null,
+          "summary": "Experiences across European countries indicate that digital services taxes typically generate relatively modest amounts of revenue.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "fa01a42c57fb",
+          "title": "Movers and Shakers in the 2027 State Tax Competitiveness Index",
+          "url": "https://taxfoundation.org/blog/best-state-tax-rankings-2027/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Janelle Fritts",
+          "published": null,
+          "summary": "In the spirit of change and improvement, it’s worth looking back to see which states have truly embraced tax competitiveness since 2020, and which ones have lagged behind.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "0d52bb79660d",
+          "title": "Bugs - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/bugs-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-11-24T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts In a world of AI products, what even counts as a “bug” — and can you still promise to fix it?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "26bc06dd76b7",
+          "title": "Grab My Personal Annual Review Claude Code Plugin",
+          "url": "https://www.producttalk.org/personal-annual-review-claude-code-plugin/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-11-18T14:05:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "30b7e2079ec1",
+          "title": "Product Ethics in the Age of AI",
+          "url": "https://www.romanpichler.com/blog/product-ethics-in-the-age-of-ai/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-10-05T09:39:41+00:00",
+          "summary": "AI is changing not only what product teams can build, but also what they need to take responsibility for.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "85d050654355",
+          "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+          "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-11-30T00:02:13+00:00",
+          "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "7c217d3a7896",
+          "title": "What's a tax code? And why you should check yours",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-11-30T00:01:31+00:00",
+          "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "d7763e4cdad0",
+          "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Jagmeet Singh",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "cc89761acfdc",
+          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Kate Park",
+          "published": "2026-11-29T21:54:57+00:00",
+          "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "49113515735e",
+          "title": "AI’s next great opportunity is in the physical world",
+          "url": "https://www.fastcompany.com/91645929/ais-next-great-opportunity-is-in-the-physical-world",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Ritu Narayan",
+          "published": "2026-11-29T14:00:00+00:00",
+          "summary": "Anthropic made its Nasdaq debut earlier this month in the largest IPO on record, and the most important number in its 318-page filing had nothing to do with chatbots or coding.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "15238725c7cc",
+          "title": "This ‘linear’ clock cleverly reimagines how to tell time",
+          "url": "https://www.fastcompany.com/91644896/linear-clock-johannes-van-ginkel",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Hunter Schwarz",
+          "published": "2026-11-29T12:00:00+00:00",
+          "summary": "On a standard, round wall clock, time is a circle. With the Linear Clock, it’s a horizontal line. A Danish engineer, Johannes van Ginkel, designed his clock to show 24 hours of the day laid out like a computer progress bar.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "2acd547e038b",
+          "title": "Who will reap the riches of the AI Gilded Age?",
+          "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Eduardo Porter",
+          "published": "2026-11-29T11:00:07+00:00",
+          "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "a5ee494f9f7e",
+          "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+          "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Angelique Chrisafis in Paris",
+          "published": "2026-11-28T05:00:30+00:00",
+          "summary": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Taxscan (India)",
+      "site": "https://www.taxscan.in",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
