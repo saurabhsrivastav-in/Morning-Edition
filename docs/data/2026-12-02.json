@@ -1,0 +1,1056 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-02",
+    "date_long": "Wednesday, 2 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-02T08:53+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 50,
+    "reading_minutes": 12,
+    "source_count": 24,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 8,
+      "tax-policy": 8,
+      "product-analysis": 8,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "investment",
+        "count": 5
+      },
+      {
+        "term": "world",
+        "count": 5
+      },
+      {
+        "term": "product",
+        "count": 5
+      },
+      {
+        "term": "warren buffett",
+        "count": 4
+      },
+      {
+        "term": "tuesday",
+        "count": 4
+      },
+      {
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "jensen huang",
+        "count": 3
+      },
+      {
+        "term": "guardian view",
+        "count": 3
+      },
+      {
+        "term": "parliament",
+        "count": 3
+      },
+      {
+        "term": "behind",
+        "count": 3
+      },
+      {
+        "term": "state",
+        "count": 3
+      },
+      {
+        "term": "huang tells",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9168",
+        "change_pct": -0.12,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7660",
+        "change_pct": -0.06,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.50",
+        "change_pct": 0.21,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "159.87",
+        "change_pct": 0.14,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "59,691.00",
+        "change_pct": -0.95,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,661.49",
+        "change_pct": -2.13,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Liquidity",
+    "definition": "The ease with which an asset, security, or commodity can be converted into ready cash without affecting its market price.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 2",
+    "definition": "edit · refresh · view Word of the day for December 2 degomble v (chiefly Antarctica) (transitive) To remove gomble (“accreted or accumulated snow”) from (someone or something), for example, before entering a building. (intransitive) To remove gomble.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261202000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "cafb15b85d75",
+          "title": "Trump praises Azerbaijani rug featuring his face",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-02T03:09:44+00:00",
+          "summary": "Donald Trump praised a portrait rug gifted by Azerbaijan, calling it a ‘magnificent masterpiece’.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "a9ad70f7f183",
+          "title": "India wants a bigger parliament – but who wins, who loses?",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-02T01:15:13+00:00",
+          "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "7c495679c995",
+          "title": "FAA head details causes behind November national ground stop",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Bill Chappell",
+          "published": "2026-12-02T00:05:37+00:00",
+          "summary": "The head of the FAA briefed House lawmakers on the state of needed upgrades to the nation's air traffic control system. The transportation secretary will do the same today before a Senate committee.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "a4d655499dad",
+          "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Nina Totenberg",
+          "published": "2026-12-01T23:33:52+00:00",
+          "summary": "The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "2b2b015f4d60",
+          "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+          "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-01T22:32:29+00:00",
+          "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "5a6d3676b4c6",
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-01T21:10:26+00:00",
+          "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "75d6b4a4987b",
+          "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
+          "url": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Tom Phillips in Rio de Janeiro",
+          "published": "2026-12-01T17:18:09+00:00",
+          "summary": "Mayor forced to remove displays as prosecutors investigate ‘incompatibility’ between cost and appearance of ornaments Public prosecutors in São Paulo have launched an investigation after residents woke up to find Latin America’s largest city had been decked out in Christmas decorations so unsightly the mayor…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "bc4c316fa31c",
+          "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Amy Hawkins in Beijing",
+          "published": "2026-12-01T14:50:35+00:00",
+          "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with two leaders discussing ‘issues of common concern’ Xi Jinping and Kim Jong-un have held talks in Beijing, hours after the North Korean leader arrived in China’s capital on a surprise state visit that reflects his deepening relationship with…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "7ba188b87a48",
+          "title": "Modi government's bills to expand parliament clear first hurdle",
+          "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-01T13:35:54+00:00",
+          "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "688cea189bcf",
+          "title": "COP 31 was a flop — so where do Small Island Developing States go from here?",
+          "url": "https://globalvoices.org/2026/12/01/cop-31-was-a-flop-so-where-do-small-island-developing-states-go-from-here/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Emma Lewis",
+          "published": "2026-12-01T13:25:43+00:00",
+          "summary": "“For CARICOM [Caribbean Community] countries, given their vulnerabilities, this can’t be the end of the process. But it was important to draw red lines.”",
+          "full_html": "<p><em>‘[T]hose who have contributed most to this crisis must pay their fair share’</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/01/cop-31-was-a-flop-so-where-do-small-island-developing-states-go-from-here/\">Global Voices</a></p><a href=\"https://www.flickr.com/photos/lulaoficial/55657038593/in/photolist-2sN88L6-2sNdqAq-2sNd9Gt-2sNfkCg-2sNdStB-2sNfkFC-2sNdSvF-2sNfkEq-2sNd9Hk-2sNeba9-2sNfkF7-2sNdGjZ-2sNdSwY-2sNcYDT-2sNeb8k-2sNdGrx-2sNcYDH-2sNdqyM-2sNdGmH-2sNdqyX-2sNdqzZ-2sNdLhd-2sN7XB3-2sNd3rT-2sNe4Wc/\"></a><p>Representatives of Indigenous Peoples attend the COP31 Forest Leaders Summit at the Antalya Exhibition Centre in Antalya, Turkey. <a href=\"https://www.flickr.com/photos/lulaoficial/55657038593/in/photolist-2sN88L6-2sNdqAq-2sNd9Gt-2sNfkCg-2sNdStB-2sNfkFC-2sNdSvF-2sNfkEq-2sNd9Hk-2sNeba9-2sNfkF7-2sNdGjZ-2sNdSwY-2sNcYDT-2sNeb8k-2sNdGrx-2sNcYDH-2sNdqyM-2sNdGmH-2sNdqyX-2sNdqzZ-2sNdLhd-2sN7XB3-2sNd3rT-2sNe4Wc/\">Photo</a> by Ricardo Stuckert/PR on <a href=\"https://www.flickr.com/\">Flickr</a> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">CC BY-SA 4.0</a>).</p>\n<p>“I leave the deadlock of the negotiations to the judgement of the entire world and humanity.” With these words, uttered at 7:33 p.m. on November 22, 2026, in Antalya, <a href=\"https://en.wikipedia.org/wiki/Murat_Kurum\">Murat Kurum</a> — Turkey’s minister of environment, urbanisation and climate change, and president of the 2026 United Nations Climate Change Conference — <a href=\"https://enb.iisd.org/antalya-un-climate-change-conference-cop31-22Nov2026\">closed the final session</a> of the longest-running Conference of Parties <a href=\"https://unfccc.int/\">(COP 31)</a>.</p>\n<p>The meeting, which ran into 50 hours’ overtime, ended in an atmosphere of disappointment and bitter recrimination. In the words of many participants, <a href=\"https://climatenetwork.org/2026/11/22/cop31-a-shameful-failure/\">it was a failure</a>. Parties could not reach agreement on the final draft of COP 31’s presidency-led cover decision, for which Kurum presented two proposals, collectively constituting the “Antalya Pact”: <a href=\"https://docs.unfccc.int/documents/10000419\">one under the Conference of the Parties</a> (COP) and <a href=\"https://docs.unfccc.int/documents/10000420/files/en/dt_cma8_cover_decision1.pdf\">the other</a> under the COP serving as <a href=\"https://docs.unfccc.int/documents/10000420\">the meeting of the Parties to the Paris Agreement</a> (CMA).</p>\n<p>Nearly 40 countries <a href=\"https://theconversation.com/cop31-collapse-countries-reject-deal-without-mention-of-transition-away-from-fossil-fuels-297269\">objected</a> to this, notably Panama, the Marshall Islands, Vanuatu, Belize, Norway, Canada, the United Kingdom (UK) and the European Union (EU). In <a href=\"https://www.instagram.com/reels/DgF0835BVEW/\">heartfelt remarks </a>which drew loud applause, Panama’s Environment Minister Juan Carlos Navarro described COP parties as being happily held hostage by fossil fuel companies, in a <a href=\"https://en.wikipedia.org/wiki/Stockholm_syndrome\">Stockholm Syndrome</a> scenario.</p>\n<p>Despite UN officials having <a href=\"https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but\">reported progress</a> in some aspects of the negotiations, UN Climate Change Executive Secretary Simon Stiell (a Grenadian by birth) <a href=\"https://unfccc.int/news/un-climate-change-executive-secretary-simon-stiell-remarks-at-the-closing-plenary-of-cop31\">shared</a> the parties’ “deep disappointment” at the outcome, saying, “There are lessons that must be learnt. Our process must follow the science and meet the challenge.”</p>\n<p>The fundamental reasons for the talks’ collapse included the omission of any mention of fossil fuels in the cover decision’s language; the lack of consideration for science and the related <a href=\"https://www.theguardian.com/environment/2026/nov/25/world-six-consecutive-days-2c-above-preindustrial-levels-first-time?utm_source=cbnewsletter&amp;utm_medium=email&amp;utm_term=2026-11-26&amp;utm_campaign=Daily+Briefing+Six+days+at+2C+Pope+Leo+on+COP31+Australia+to+miss+targets\">overshoot</a> of the 1.5 degrees Celsius benchmark that was the cornerstone of the Paris Agreement; and the inadequate adaptation financing for developing countries.</p>\n<p>Among these developing states, the small islands of the Pacific — which were well prepared for COP 31 at the <a href=\"https://www.cop31-pacific.com/pre-cop\">Pre-COP</a> in Fiji in October — were quite vocal, alongside countries in the Latin America and Caribbean region. With the United States absent, the finger was pointed at the European Union and other developed countries for blocking the availability of climate finance; it was widely reported that before negotiations had even begun, EU Climate Commissioner Wopke Hoekstra said <a href=\"https://globalwitness.org/en/campaigns/fossil-fuels/cop31-verdict-things-fall-apart/\">any discussions</a> on new climate finance were “dead in the water.”</p>\n<p>Now, even as Irish Green Party leader Roderic O’Gorman <a href=\"https://www.irishtimes.com/environment/climate-crisis/2026/11/23/no-cop-deal-better-than-a-bad-deal-ogorman-says/\">commented</a> that for developing countries, the lack of a deal is a bitter pill to swallow, some are asking whether no deal is better than a bad deal. The question remains: How will COP 31 impact Small Island Developing States (SIDS) — including those in the Caribbean — and what will be their response?</p>\n<p>One significant development has been the steady growth of a bloc of 30 countries from the Global South, who have been <a href=\"https://www.fossilfueltreaty.org/thirty-countries-cop31\">working on a proposed Fossil Fuel Treaty</a> to phase out oil and gas. At COP 31, St. Vincent and the Grenadines as well as Guatemala, Panama, Kenya and Ghana <a href=\"https://www.fossilfueltreaty.org/thirty-countries-cop31\">joined the group</a>, with St. Vincent’s Ambassador Kevin Hope observing that “the nations that have contributed least to the climate crisis are those demonstrating the greatest leadership in resolving it.”</p>\n<p>“The international community has agreed on the need to transition away from fossil fuels,” Hope continued. “What remains absent is a framework to determine how: who must act first, at what pace, and with what financial support. It is for this reason that an international instrument such as a treaty is of vital importance to our nations of the Global South. For the Caribbean, the phase-out of fossil fuels is a matter of survival.”</p>\n<p>Co-convened by Colombia and the Netherlands, the <a href=\"https://www.fossilfueltreaty.org\">Fossil Fuel Treaty Initiative</a> held its first conference in Santa Marta, Colombia, where Jamaica, the Maldives, Panama, the Dominican Republic, and Saint Lucia were also represented. The next conference will be held in Tuvalu.</p>\n<p>Do Caribbean nations need to be more assertive in climate change negotiations? Even as she highlighted the urgent need for the <a href=\"https://unfccc.int/fund-for-responding-to-loss-and-damage\">Loss and Damage Fund</a> to be topped up, former UN Global Ambassador for Climate Change and Caribbean Climate-Smart Accelerator Chief Executive Officer Raquel Moses <a href=\"https://www.cnc3.co.tt/moses-caribbean-must-act-on-climate-despite-cop31-setback/\">believes the region should be more proactive</a> and work harder at collaborating.</p>\n<p>Jamaica’s Minister of Environment, Water and Climate Change Matthew Samuda, for example, was apparently not present at COP 31, prompting one young climate activist to tweet:</p>\n<blockquote>\n<p>I had assumed that the country hit by one of the strongest hurricanes in Atlantic history would have been one of the loudest voices at this year’s climate negotiations. I will assume they are raising hell in the sessions we can’t see.</p>\n<p>— LNR (@JamaicanLabrat) <a href=\"https://x.com/JamaicanLabrat/status/2124171427775459713?ref_src=twsrc%5Etfw\">November 21, 2026</a></p></blockquote>\n\n<p>However, <a href=\"https://unfccc.int/sites/default/files/resource/JAMAICA_cop31cmp21cma8_HLS_ENG.pdf\">Jamaica’s National Statement</a> was presented in Antalya, urging: “Resilience has a cost. And those who have contributed most to this crisis must pay their fair share.”</p>\n<p>And what of the UN system, which may need to be reformed? Caribbean diplomat Ronald Sanders commented that multilateralism had its pros and cons, and contended that in the absence of consensus at the COP, Caribbean nations should rely more on international law, and on forming “coalitions of the willing” with other countries while speaking out at different fora.</p>\n<p>A Jamaica Gleaner <a href=\"https://jamaica-gleaner.com/article/commentary/20261124/editorial-caricom-right-cop\">editorial</a> on the issue concluded that “for CARICOM countries, given their vulnerabilities, this can’t be the end of the process. But it was important to draw red lines.” The editorial agreed with the position of Bahamas Prime Minister Philip Davis, who <a href=\"https://jamaica-gleaner.com/article/world-news/20261125/cop31-failed-future-generations-says-pm-davis\">said</a>, “We will return to the table, because it remains the one place where a small nation can stand as an equal.”</p>\n<p>Despite the overarching disappointment, some promising initiatives did take place at COP 31, which Caribbean SIDS might be expected to build on: the <a href=\"https://cop31.tr/news-detail/antalya-ocean-and-seas-compact\">Antalya Ocean and Seas Compact</a> focuses on the <a href=\"https://en.wikipedia.org/wiki/Blue_economy\">blue economy</a> and the “climate-resilient and sustainable use of marine resources” by partners in the so-called <a href=\"https://ocean-climate.org/wp-content/uploads/2024/10/Programme-COP16-Blue-Thread-1.pdf\">Blue Thread</a>, while recognising the need for innovative ways to overcome the challenge of inadequate financing. This focus on the ocean <a href=\"https://cop31.tr/news-detail/cop31-puts-the-ocean-and-nature-at-the-heart-of-climate-action\">would involve</a> small island states seeking “blue” solutions.</p>\n<p><a href=\"https://cop31.tr/news-detail/how-to-join-the-35-by-35-global-electrification-pledge\">Another COP 31 initiative</a>, the <a href=\"https://cop31.tr/assets/docs/news/35-by-35-electrification-pledge-2026-en.pdf\">35 by 35 Electrification Pledge</a>, <a href=\"https://www.facebook.com/investingforwellness/posts/minister-joseph-calls-for-accountability-and-action-at-cop31-endorses-global-35-/1939728603971434/\">was endorsed by</a> Antigua and Barbuda’s Minister of Health, Wellness, and Environment Michael Joseph, who concluded, in a Facebook post, that “climate action must move beyond commitments to implementation, with the protection of vulnerable communities and future generations at its centre.”</p>\n<p>Meanwhile, St. Kitts and Nevis were <a href=\"https://www.sknis.gov.kn/2026/11/12/st-kitts-and-nevis-makes-caribbean-history-with-launch-of-national-loss-and-damage-strategy-at-cop31/\">proud to unveil</a> their <a href=\"https://sknnews.com/featured/st-kitts-and-nevis-advances-first-national-loss-and-damage-strategy-114728577\">National Loss and Damage Strategy</a> in Antalya, noting that it was a first for the Caribbean.</p>\n<p>Addressing the final plenary at COP 31, UN Executive Secretary Stiell declared, “Our process must follow the science and meet the challenge […] Over many COPs, climate cooperation has delivered vast progress — taking humanity off an unsurvivable path of global heating. But clearly much, much more is needed. The fight continues.”</p>\n<p>For the Caribbean and other SIDS — quite apart from an increased determination to work together for solutions — much, much more funding is needed, for which Jamaican environmental activist Diana McCaulay’s prognosis was gloomy:</p>\n<blockquote>\n<p>#COP31 has failed. No agreement at all. Buckle up, island people everywhere. And could we at least stop flying thousands of people around the world to participate in this dead process? #ClimateCrisis</p>\n<p>— Diana McCaulay (@dmccaulay) <a href=\"https://x.com/dmccaulay/status/2124506315372269903?ref_src=twsrc%5Etfw\">November 22, 2026</a></p></blockquote>\n\n<strong>Written by <a href=\"https://globalvoices.org/author/emma-lewis/\">Emma Lewis</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1256
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "e6c67c5dc5f7",
+          "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+          "url": "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Angel Zhong, Professor of Finance, RMIT University",
+          "published": "2026-12-01T23:22:32+00:00",
+          "summary": "Buffett showed that success rests on discipline and trust. His death marks the end of an era in capitalism.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "b386dd00306a",
+          "title": "Scrapping Victoria’s First Peoples' treaty ‘in first 100 days’ is not a policy – it’s an act of vindictiveness | Tony Birch",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/02/jess-wilson-victoria-first-peoples-treaty-repeal-tony-birch-ntwnfb",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Tony Birch",
+          "published": "2026-12-01T21:51:31+00:00",
+          "summary": "Jess Wilson’s mantra of urgent repeal crushes the hearts of Aboriginal people who have been on a decades-long journey in good faith In November 2023 a referendum to create an Indigenous voice to parliament failed to pass, with just under 40% of Australians supporting the…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "6adb2852acd3",
+          "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-01T18:32:33+00:00",
+          "summary": "Tech firms have a responsibility to protect humanity, yet their financial commitments push them to accelerate the very process that they warn could endanger it When the bosses of the two frontier AI firms, OpenAI and Anthropic, simultaneously warn that humans risk losing control of…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "f0f9df60d9af",
+          "title": "The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-the-politics-of-atmosphere-in-sport-let-the-fans-bring-the-noise",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-01T18:31:34+00:00",
+          "summary": "Frustration at US-style razzmatazz is leading to a backlash among some fans. Supporters need space to create their own matchday experience The prosperous Italian city of Modena is well known for its sports car industry, but it rarely makes the sporting headlines.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "ba3002fee1ba",
+          "title": "Fascism won’t be defeated by economic centrism – look at the far right’s victory in Spain | Naomi Klein and Astra Taylor",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/fascism-spain-election-vox",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Naomi Klein and Astra Taylor",
+          "published": "2026-12-01T18:22:41+00:00",
+          "summary": "After the Vox party’s success, we’re witnessing the emergence of a dangerous new playbook that exploits ecological fears On Sunday, the far right scored a big, chilling victory in Spain.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "78890f3c495a",
+          "title": "Michael Caine ‘blew the bloody doors off’: charming, complex and very colourful",
+          "url": "https://theconversation.com/michael-caine-blew-the-bloody-doors-off-charming-complex-and-very-colourful-237466",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Ben McCann, Associate Professor of French Studies, Adelaide University",
+          "published": "2026-12-01T17:43:46+00:00",
+          "summary": "One of the most beloved – and widely imitated – actors in British and international cinema has died.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "d86cc2192f8b",
+          "title": "An opposition that prefers Elon Musk to the BBC has lost touch with the real Britain | Rafael Behr",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/bbc-elon-musk-x-reform-conservatives-labour-andy-burnham-tv-licence",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Rafael Behr",
+          "published": "2026-12-01T17:21:55+00:00",
+          "summary": "It is refreshing to hear Andy Burnham make the case for the licence fee, and grim that the Tories outsource their judgment to X Even an attentive consumer of UK politics could be forgiven for failing to identify the shadow secretary of state for culture…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "e64f17339aac",
+          "title": "The Guardian view on Spain’s election: a dark moment for progressive forces in Europe | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/the-guardian-view-on-spains-election-a-dark-moment-for-progressive-forces-in-europe",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-11-30T18:42:35+00:00",
+          "summary": "Pedro Sánchez’s defeat and the probable entry of a far-right party into government sends an ominous signal across the continent There was a time when the conservative Partido Popular party (PP) took a robustly principled stance towards the rise of Spain’s modern far right.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "8a507a1b2ac5",
+          "title": "Mastercard and Krungthai team on agentic commerce bank account payments",
+          "url": "https://www.finextra.com/newsarticle/48841/mastercard-and-krungthai-team-on-agentic-commerce-bank-account-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-02T00:01:00+00:00",
+          "summary": "Mastercard is working with Thai lender Krungthai to bring bank account payments into agentic commerce.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "d634a66ffa4e",
+          "title": "Veridox raises $6.5m to help insurers take on AI fraud",
+          "url": "https://www.finextra.com/newsarticle/48842/veridox-raises-65m-to-help-insurers-take-on-ai-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-01T20:46:00+00:00",
+          "summary": "UK startup Veridox has raised $6.5 million in seed funding for its AI platform that helps organisations such as banks and insurers detect fraud and investigate suspicious evidence.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "a9de91b75f22",
+          "title": "UK regulator tells Visa and Mastercard to provide detailed financial reports",
+          "url": "https://www.finextra.com/newsarticle/48840/uk-regulator-tells-visa-and-mastercard-to-provide-detailed-financial-reports?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-01T18:40:00+00:00",
+          "summary": "Following a review into processing fees, the Payment Systems Regulator has told Visa and Mastercard that they will be required to provide detailed financial reporting on their UK card operations.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "a693da4453b9",
+          "title": "World Gold Council: Central Bank Buying Hits 321t in Q3 2026",
+          "url": "https://thefintechtimes.com/world-gold-council-central-bank-buying-hits-321t-in-q3-2026/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "The Fintech Times",
+          "published": "2026-12-01T14:23:19+00:00",
+          "summary": "Official sector purchases surged in Q3 as ETF inflows hit a record $31bn, pushing year-to-date gold demand level with 2025's record.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "a45e69d57ce1",
+          "title": "The Unsubstantiated Balance Sheet",
+          "url": "https://thefintechtimes.com/the-unsubstantiated-balance-sheet/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "François Vallana,",
+          "published": "2026-12-01T10:00:09+00:00",
+          "summary": "UK CFOs identify balance sheet reviews and account justification as the top areas needing stronger controls, with survey findings highlighting gaps in substantiation, traceability and supporting evidence that can leave businesses exposed to audit issues and year-end surprises.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "fbadc46c7b8f",
+          "title": "UK Cyber Guidance: Specialists Point to Identity and Cryptography",
+          "url": "https://thefintechtimes.com/uk-cyber-guidance-specialists-point-to-identity-and-cryptography/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "Rowen Brooks",
+          "published": "2026-12-01T07:00:28+00:00",
+          "summary": "The Bank of England, PRA and FCA have proposed new cyber resilience guidance. Specialists who responded say prevention, identity and cryptography matter most.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "0d63fb1e6c01",
+          "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+          "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Sarah Perez",
+          "published": "2026-11-23T22:02:05+00:00",
+          "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "d9a047affb02",
+          "title": "Model ML raises $250M to automate investment banking grunt work",
+          "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Marina Temkin",
+          "published": "2026-11-17T19:32:11+00:00",
+          "summary": "The startup says its agents understand the full context of deals that bankers and consultants are working on and can automatically update financial models and presentations when new developments affect their analysis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "6166ee17019f",
+          "title": "Can AO Invoke Presumptive Taxation u/s 44ADA on YouTubers? ITAT Says Calling Receipts Professional Fees or Deducting TDS u/s 194J Not Sufficient",
+          "url": "https://www.taxscan.in/income-tax/can-ao-invoke-presumptive-taxation-us-44ada-on-youtubers-itat-says-calling-receipts-professional-fees-or-deducting-tds-us-194j-not-sufficient",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kavi Priya",
+          "published": "2026-12-01T14:20:19+00:00",
+          "summary": "Presumptive taxation under Section 44ADA requires the activities to fall within a specified or notified profession under Section 44AA(1) irrespective of how the receipts are described.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "301c21ef2885",
+          "title": "ICAI CPE Compliance Deadline Dec 31, 2026: Know the Consequences if Missed",
+          "url": "https://www.taxscan.in/news-updates/icai-cpe-compliance-deadline-dec-31-2026-know-the-consequences-if-missed",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kavi Priya",
+          "published": "2026-12-01T14:20:13+00:00",
+          "summary": "Members failing to complete mandatory CPE hours will have to make up twice the shortfall and may face restrictions on professional certificates and disciplinary action for continued non-compliance.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "4d7db65d088f",
+          "title": "Regulations Regarding Payment of Tax by Commercially Acceptable Means; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24135/regulations-regarding-payment-of-tax-by-commercially-acceptable-means-correction",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "This document includes corrections to Treasury Decision 10060 published in the Federal Register on Monday, October 19, 2026. Treasury Decision 10060 contains final regulations regarding the payment of tax by commercially acceptable means.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "feebfe47ccd3",
+          "title": "Agency Information Collection Activities; Comment Request on Form To Submit Civil Rights Complaint",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24133/agency-information-collection-activities-comment-request-on-form-to-submit-civil-rights-complaint",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "ba06500c684f",
+          "title": "COP31 failed in Antalya. Nairobi is where we can start fixing it",
+          "url": "https://taxjustice.net/2026/11/24/cop31-failed-in-antalya-nairobi-is-where-we-can-start-fixing-it/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Sergio Chaparro-Hernandez",
+          "published": "2026-11-24T07:19:52+00:00",
+          "summary": "The world woke up this week to headlines declaring COP31 in Antalya a failure. What exactly failed, and who is to blame, is already in dispute.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "04dd25bd4d89",
+          "title": "Indicator deep dive: Reporting of tax avoidance schemes",
+          "url": "https://taxjustice.net/2026/11/05/indicator-deep-dive-reporting-of-tax-avoidance-schemes/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bob Michel",
+          "published": "2026-11-05T00:03:00+00:00",
+          "summary": "Today, the Tax Justice Network updated its Corporate Tax Haven Index with new data for two indicators.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "68ec02fe59b0",
+          "title": "Trump’s Newly Proposed Section 301 Tariffs Would Cost Households $130 in 2027",
+          "url": "https://taxfoundation.org/blog/trump-301-tariffs-cost-us-households-130-2027/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Alex Durante, Erica York",
+          "published": null,
+          "summary": "The new tariffs are estimated to cost US households an additional $130 in 2027, bringing the combined cost of US tariff policy to an average of nearly $1,100 per household.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "0a7a4bfff452",
+          "title": "Higher Deficits, Lower Tariff Revenue: Revisiting the CBO FY 2026 Baseline",
+          "url": "https://taxfoundation.org/blog/cbo-baseline-deficits-tariff-revenue/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "William McBride",
+          "published": null,
+          "summary": "Relative to CBO’s most recent projections published in February 2026, actual FY 2026 results through the end of September show inflation and interest rates were substantially higher than projected while tariff revenues were substantially lower.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "41eb1f1b7c08",
+          "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-01T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts When everything is changing at once, what’s the one thing a leader actually owes their team? Clarity.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "cf9351102f41",
+          "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+          "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-11-30T14:00:00+00:00",
+          "summary": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "30b7e2079ec1",
+          "title": "Product Ethics in the Age of AI",
+          "url": "https://www.romanpichler.com/blog/product-ethics-in-the-age-of-ai/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-10-05T09:39:41+00:00",
+          "summary": "AI is changing not only what product teams can build, but also what they need to take responsibility for.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "507d53730fec",
+          "title": "Jensen Huang tells lawmakers he doesn’t believe he shared secrets with alleged Chinese spy",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Dara Kerr",
+          "published": "2026-12-02T01:35:43+00:00",
+          "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips Jensen Huang, the CEO of Nvidia, appeared before two congressional committees in closed-door sessions on Tuesday in a marathon questioning that lasted nearly 12 hours.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "fa5ac07bc3cd",
+          "title": "Could hackers take control of your car?",
+          "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-02T00:49:42+00:00",
+          "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "df1151d39d07",
+          "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+          "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-02T00:09:36+00:00",
+          "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "26aef3d0e12e",
+          "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+          "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Dominic Rushe",
+          "published": "2026-12-02T00:06:02+00:00",
+          "summary": "‘Oracle of Omaha’, who led Berkshire Hathaway investment firm for over 50 years, died ‘peacefully’, son Howard says Warren Buffett, the famed investor and philanthropist, died Tuesday aged 96, Berkshire Hathaway announced in a statement. He died “peacefully”, the statement said. Continue reading...",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "99c489185c2a",
+          "title": "Warren Buffett, billionaire philanthropist and Berkshire Hathaway’s ‘Oracle of Omaha,’ dies at 96",
+          "url": "https://www.fastcompany.com/91651320/warren-buffett-dies-at-96-berkshire-hathaway-oracle-of-omaha-remembered",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Associated Press",
+          "published": "2026-12-01T23:50:26+00:00",
+          "summary": "Warren Buffett, the low-key billionaire behind Berkshire Hathaway who followed a steadfast, no-nonsense investment strategy to become one of the world’s wealthiest people and encouraged the super-rich to give more to society through charity and taxes, died Tuesday, according to Berkshire Hathaway. He was 96.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "1d4e63292176",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Amanda Silberling",
+          "published": "2026-12-01T23:45:58+00:00",
+          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "1fa5b763b2c9",
+          "title": "Why Congress’s permitting bill has divided the climate movement",
+          "url": "https://www.fastcompany.com/91651119/congress-permitting-bill-divided-climate-movement",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Adele Peters",
+          "published": "2026-12-01T23:33:51+00:00",
+          "summary": "Congress’s newly passed permitting bill will make it easier to build clean energy projects.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "58ae115bcd69",
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Lucas Ropek",
+          "published": "2026-12-01T23:25:16+00:00",
+          "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Taxscan (India)",
+      "site": "https://www.taxscan.in",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
