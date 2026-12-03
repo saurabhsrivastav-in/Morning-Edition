@@ -1,0 +1,994 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-03",
+    "date_long": "Thursday, 3 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-03T13:35+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 46,
+    "reading_minutes": 12,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 7,
+      "tax-policy": 6,
+      "product-analysis": 7,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "product",
+        "count": 5
+      },
+      {
+        "term": "time",
+        "count": 4
+      },
+      {
+        "term": "already",
+        "count": 4
+      },
+      {
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "leader",
+        "count": 4
+      },
+      {
+        "term": "tech",
+        "count": 4
+      },
+      {
+        "term": "guardian view",
+        "count": 3
+      },
+      {
+        "term": "november",
+        "count": 3
+      },
+      {
+        "term": "record",
+        "count": 3
+      },
+      {
+        "term": "industry",
+        "count": 3
+      },
+      {
+        "term": "form keynote",
+        "count": 2
+      },
+      {
+        "term": "narrative form",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9212",
+        "change_pct": 0.47,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7681",
+        "change_pct": 0.28,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.99",
+        "change_pct": 0.53,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "161.36",
+        "change_pct": 0.93,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "56,138.00",
+        "change_pct": -7.13,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,576.92",
+        "change_pct": -6.67,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Arbitrage",
+    "definition": "The simultaneous purchase and sale of an asset in different markets to profit from a difference in the price.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 3",
+    "definition": "edit · refresh · view Word of the day for December 3 grax n (often Antarctica, hunting (whaling), historical) The waste left after boiling whales for oil. On 1 December 1959, the Antarctic Treaty was signed.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261203000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "19af242b35b6",
+          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-03T07:16:28+00:00",
+          "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "e9c7ed4b310f",
+          "title": "Trump pardons boxing legend Joe Louis over tax issues",
+          "url": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-03T07:15:29+00:00",
+          "summary": "Louis, who defended his heavyweight title 25 times, was 'one of the Greatest Boxing Champions of All Time', Trump said.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "e50affc23507",
+          "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+          "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-03T07:15:29+00:00",
+          "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "c5359d5fe501",
+          "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-03T06:55:46+00:00",
+          "summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "d5aaf1c11fd9",
+          "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-03T06:42:51+00:00",
+          "summary": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "56152db95f9d",
+          "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+          "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Eromo Egbejule in Abidjan",
+          "published": "2026-12-03T05:00:42+00:00",
+          "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "6e50bde38188",
+          "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+          "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Rebecca Bailey",
+          "published": "2026-12-03T03:00:38+00:00",
+          "summary": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "28ea9afdc53a",
+          "title": "Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings",
+          "url": "https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Guest Contributor",
+          "published": "2026-12-02T23:18:24+00:00",
+          "summary": "The LEAF II project had failed to protect the very people it was supposed to benefit. Three years on, affected communities are still waiting for justice.",
+          "full_html": "<p><em>The project, funded by the African Development Bank, led to the loss of livelihoods, gender-based violence and even killings</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings/\">Global Voices</a></p><p>Fisherfolk at the Kanara landing site, Lake Albert. Photo by Twerwaneho Listeners Club (TLC). Used with permission.</p>\n<p><em>This post by Lorena Cotza is part of Global Voices’ November 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/justice-as-infrastructure/\">Justice as infrastructure</a>.” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law (<a href=\"https://hiil.org/\">HiiL</a>) to highlight the ways justice functions as critical infrastructure for any society. You can support this coverage by donating <a href=\"https://globalvoices.org/2026/10/28/support-global-voices-spotlight-justice-as-infrastructure/\">here</a>.</em></p>\n<p>In June 2023, fishing communities living along <a href=\"https://en.wikipedia.org/wiki/Lake_Albert_(Africa)\">Lakes Albert</a> and <a href=\"https://en.wikipedia.org/wiki/Lake_Edward\">Edward</a>, in Western Uganda, hoped they would finally see justice. Following a year-long investigation into their <a href=\"https://irm.afdb.org/sites/default/files/project-file/Complaint%20Letter_1.pdf\">complaint</a>, the accountability mechanism of the <a href=\"https://en.wikipedia.org/wiki/African_Development_Bank\">African Development Bank </a>(AfDB) published a <a href=\"https://irm.afdb.org/sites/default/files/project-file/EN_LEAF%20II%20Project%20-%20Compliance%20Review%20Report%20Final%20no%20annexes.pdf\">damning report</a>, acknowledging that the fishery and water management project known as <a href=\"https://mapafrica.afdb.org/en/projects/46002-P-Z1-AAF-011\">LEAF II</a> had failed to protect the very people it was supposed to benefit. Instead, it led to loss of livelihoods, gender-based violence and even killings. Three years on, affected communities are still waiting for justice.</p>\n<p>The remedial actions proposed by the AfDB remain nothing more than promises on paper: the mediation process has stalled, the Ugandan government is yet to provide compensation, while <a href=\"https://www.tlc-uganda.org/\">Twerwaneho Listeners Club (TLC)</a> — the civil society organization that filed the complaint on behalf of the local community — is facing false accusations. Meanwhile, the AfDB is considering funding the third phase of the project. But moving forward without first addressing the harm caused previously can lead to further violations and jeopardize the project itself</p>\n<p>Rivers and lakes of Uganda. Image via <a href=\"https://commons.wikimedia.org/wiki/File:Rivers_and_lakes_of_Uganda.png\">Wikimedia Commons</a>. License <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>.</p>\n<h3>Promises versus reality</h3>\n<p>Lakes Albert and Edward are two interconnected freshwater lakes straddling the border between Uganda and the Democratic Republic of Congo (DRC). They are extremely rich in biodiversity, but are threatened by <a href=\"https://news.mongabay.com/2025/10/has-uganda-done-enough-to-prevent-pollution-of-lake-albert-by-oil-drilling-commentary/\">oil exploration</a>, <a href=\"https://pulitzercenter.org/stories/fishing-frontier-fishermen-can-no-longer-make-living-fishing-lake-edward-drc\">overfishing</a>, and other human activities.</p>\n<p>For local communities, fish is a key staple food and a primary cash generator: It is <a href=\"https://irm.afdb.org/sites/default/files/project-file/EN_LEAF%20II%20Project%20-%20Compliance%20Review%20Report%20Final%20no%20annexes.pdf\">estimated</a> that 73 percent of the 12 million people in this area depend on fisheries. But over the past decade, fish production has <a href=\"https://pulitzercenter.org/stories/fishing-frontier-fishermen-can-no-longer-make-living-fishing-lake-edward-drc\">plummeted</a>, leaving local communities struggling to make a living. This is due to various factors, including the use of inadequate nets, the <a href=\"https://nilebasin.org/projects/lakes-edward-and-albert-integrated-fisheries\">degradation</a> of fish breeding areas, and adverse effects from the climate crisis.</p>\n<p>In 2015, the AfDB approved a USD 22 million five-year project known as <a href=\"https://mapafrica.afdb.org/en/projects/46002-P-Z1-AAF-006\">LEAF II</a>. Its stated goal was to “reduce poverty, improve access to sustainable livelihoods for local fishing communities, and ensure sustainable management of natural resources” by banning destructive fishing gear, conducting patrolling missions to tackle illegal fishing, creating resource management committees, and promoting alternative livelihoods for women, among other activities.</p>\n<p>LEAF II had an ambitious set of objectives, but it clearly illustrates how even the most well-intended project can lead to disastrous consequences if communities are not consulted and their concerns are disregarded.</p>\n<p>Fisherfolk from the Kanara landing site (Lake Albert) during a meeting to discuss updates around the complaint against the AfDB LEAF II project. Photo by Twerwaneho Listeners Club (TLC). Used with permission.</p>\n<p>In early 2021, some community members contacted Ugandan civil society group <a href=\"https://www.tlc-uganda.org/\">TLC</a> to share concerns about the lack of community consultations and loss of livelihoods, and to denounce widespread violations linked to the presence of military forces. TLC helped the community document these harms, and in November 2021 it filed a <a href=\"https://accountabilityconsole.com/projects/multinational-lakes-edward-and-albert-integrated-fisheries-and-water-resources-management-leaf-ii-project/\">complaint</a> on their behalf. Eighteen months later, the AfDB’s <a href=\"https://irm.afdb.org/\">Independent Recourse Mechanism (IRM</a>) <a href=\"https://irm.afdb.org/sites/default/files/project-file/EN_LEAF%20II%20Project%20-%20Compliance%20Review%20Report%20Final%20no%20annexes.pdf\">investigation</a> confirmed the project had indeed violated several of the AfDB’s own safeguards — although the Bank’s management had tried to shirk responsibility and denied its wrongdoings.</p>\n<h3>Harm that could have been prevented</h3>\n<p>During the patrolling missions, officers confiscated, burned and destroyed boats and equipment that were deemed “illegal” because they were not complying with new fishery regulations. Most fisherfolk who lost their gear could not afford to buy new equipment and did not receive any support to purchase it or access alternative livelihood options.</p>\n<p>A project of this type requires extensive community consultations as it’s likely to trigger tensions. However, according to the <a href=\"https://irm.afdb.org/sites/default/files/project-file/EN_LEAF%20II%20Project%20-%20Compliance%20Review%20Report%20Final%20no%20annexes.pdf\">IRM report</a>, the African Development Bank only consulted 16 local fishermen, none of whom were women. It is also worth noting that in Uganda, several laws regulate fisheries and they can sometimes be contradictory. For instance, most boats are technically illegal, but nevertheless they <a href=\"https://irm.afdb.org/sites/default/files/project-file/EN_LEAF%20II%20Project%20-%20Compliance%20Review%20Report%20Final%20no%20annexes.pdf\">receive </a>an official license. In this ambiguous situation, an officer’s choice to enforce such laws is often arbitrary.</p>\n<p>This is particularly concerning because in 2017, a year after the beginning of LEAF II, the Ugandan president <a href=\"https://statehouse.go.ug/president-museveni-to-remove-the-army-from-fishing-communities/\">set up</a> the Fisheries Protection Unit (FPU) under the command of the army (<a href=\"https://en.wikipedia.org/wiki/Uganda_People%27s_Defence_Force\">UPDF</a>). This new unit started using the patrol boats <a href=\"https://www.accountabilityconsole.com/pathfinder/afdb-irm/realstory/40/\">purchased</a> under the LEAF II project. And even though the UPDF had previously been <a href=\"https://irm.afdb.org/sites/default/files/project-file/EN_LEAF%20II%20Project%20-%20Compliance%20Review%20Report%20Final%20no%20annexes.pdf\">accused</a> of excessive use of force, the Bank did not consider <a href=\"https://irm.afdb.org/sites/default/files/project-file/EN_LEAF%20II%20Project%20-%20Compliance%20Review%20Report%20Final%20no%20annexes.pdf\">additional safeguards to prevent abuses</a> during surveillance activities.</p>\n<p>In 2019, at the time of AfDB’s mid-term project review, the Ugandan parliament <a href=\"https://www.facebook.com/ParliamentofUganda/posts/2019highlights-motionspassed2019endsparliament-passed-a-motion-to-inquire-into-a/10158152604378783/\">ordered</a> the suspension of FPU operations, following allegations of torture, arrests, extortion, rape, and killings across different lakes. This suspension was never really enforced and the UPDF-FPU remained in charge of surveillance for the LEAF project and continued perpetrating violations using project-funded boats.</p>\n<p>According to the <a href=\"https://irm.afdb.org/sites/default/files/project-file/EN_LEAF%20II%20Project%20-%20Compliance%20Review%20Report%20Final%20no%20annexes.pdf\">IRM report</a>, the militarization of the area also contributed to gender-based violence. The extent of violence against women is largely underreported, but several people <a href=\"https://irm.afdb.org/sites/default/files/project-file/EN_LEAF%20II%20Project%20-%20Compliance%20Review%20Report%20Final%20no%20annexes.pdf\">shared</a> that women fishmongers were “constantly sexually exploited and harassed by the surveillance and enforcement teams.” Additionally, as the project favored semi-industrial fishing companies, women were largely <a href=\"https://irm.afdb.org/sites/default/files/project-file/EN_LEAF%20II%20Project%20-%20Compliance%20Review%20Report%20Final%20no%20annexes.pdf\">pushed out of business </a>or forced into trading fish illegally caught by the remaining fishermen.</p>\n<h3>The truth emerged, but justice is yet to be served</h3>\n<p>In its <a href=\"https://irm.afdb.org/sites/default/files/project-file/EN_LEAF%20II%20Project%20-%20Compliance%20Review%20Report%20Final%20no%20annexes.pdf\">report</a>, the IRM recommended a series of remedial actions, setting a strong precedent for what development banks’ accountability mechanisms can and should demand when non-compliance leads to serious harm. These included a Resettlement Action Plan (RAP) audit to establish the extent of harm to livelihoods and lost property, and an independent investigation into the military’s conduct.</p>\n<p>In May 2024, the Bank released its <a href=\"https://irm.afdb.org/sites/default/files/project-file/Final%20approved%20-%20Management%20Response%20-%20IRM%20Compliance%20Review%20Report%20-%20LEAF%20II%20Project%20002.pdf\">Management Action Plan (MAP)</a>, acknowledging the project had failed to comply with some of its safeguards. While maintaining that compensation was the government’s responsibility, it included provision for the AfDB to contribute to remedy through existing agricultural projects.</p>\n<p>The MAP also suggested that the <a href=\"https://en.wikipedia.org/wiki/Uganda_Human_Rights_Commission\">Ugandan Human Rights Commission</a> could investigate the FPU’s abuses. This raised concerns, as several Ugandan CSOs and <a href=\"https://www.ohchr.org/sites/default/files/documents/countries/nhri/ganhri/en-sca-45-session-2025-report.pdf\">UN bodies</a> had questions around the <a href=\"https://www.pulse.ug/story/parliament-disbands-uhrc-leadership-uganda-2026102108083469972#google_vignette\">independence and effectiveness</a> of this body.</p>\n<h3>Under attack for supporting local communities</h3>\n<p>In early 2025, the Ugandan government contracted a consultant to draft the resettlement plan audit. Ignoring IRM’s recommendations, the consultant proposed inadequate compensation and livelihood restoration actions. His audit also included serious allegations against TLC, accusing it of operating in the region without a valid permit, despite being regularly registered.</p>\n<p>To justify the limited scope of the audit, the consultant also claimed TLC had refused to provide information about the victims. However, TLC had requested that the Bank share this information under its existing confidentiality safeguards, a request which the AfDB refused. Furthermore, during a field visit in December 2025, some government officials offered cash to some complainants in an attempt to persuade them to dispute TLC’s legitimacy as their representatives.</p>\n<p>In early 2026, the Bank’s management engaged with TLC and accepted the idea of hiring an independent mediator who could help prepare a framework for a new resettlement plan and a truly independent investigation. However, once again the process was stalled, and communities have been left in the dark.</p>\n<p>The Ugandan government is now <a href=\"https://nilebasin.org/sites/default/files/2026-02/COUNTRY%20BENEFITS%20BOOKLET%20fINAL.pdf\">trying to mobilize</a> USD 166.87 million to fund the new phase of the LEAF project. With the fish population rapidly declining and local communities losing their livelihoods, protecting this endangered ecosystem is now more urgent than ever. But first, the AfDB and the Ugandan government should learn from past mistakes, remedy harm, and work closely with local communities and CSOs to imagine a clear pathway to justice together.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/guest-contributor/\">Guest Contributor</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1348
+        },
+        {
+          "id": "a9ad70f7f183",
+          "title": "India wants a bigger parliament – but who wins, who loses?",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-02T01:15:13+00:00",
+          "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "7ba188b87a48",
+          "title": "Modi government's bills to expand parliament clear first hurdle",
+          "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-01T13:35:54+00:00",
+          "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "aa409d8c2616",
+          "title": "A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Aditya Chakrabortty",
+          "published": "2026-12-03T07:00:44+00:00",
+          "summary": "Do you hear the rumbling? The central pillar of our political and economic model is beginning to crumble, and Labour has no answer Drums thunder up the valley, yet the couple in WH Auden’s poem pay no mind.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "6e7f8aaa24a6",
+          "title": "Here’s my problem with the AI apocalypse: how can the end of the world seem so boring? | Emma Brockes",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/03/ai-apocalypse-boring-serious-cyber-hacking",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Emma Brockes",
+          "published": "2026-12-03T06:00:44+00:00",
+          "summary": "I get it: the threat posed by AI could not be more serious.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "02efddfdd60c",
+          "title": "Young people across Europe have been let down – I am offering to put their demands to those in power | Alain Berset",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/03/young-people-across-europe-have-been-let-down-i-am-offering-to-put-their-demands-to-those-in-power",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Alain Berset",
+          "published": "2026-12-03T05:00:43+00:00",
+          "summary": "From Paris to Berlin to Madrid, the political extremes are feeding on the discontent of under-25s.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "1db1cda977e3",
+          "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
+          "url": "https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Martijn Boersma, Associate Professor, University of Sydney Business School, University of Sydney",
+          "published": "2026-12-03T02:47:59+00:00",
+          "summary": "New research shows how climate change is making already poor conditions worse for the factory workers who make our clothes.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "caf984ba6782",
+          "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
+          "url": "https://theconversation.com/is-myanmars-military-regime-gaining-legitimacy-from-the-international-community-296055",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Nicholas Coppel, Honorary Fellow, School of Social and Political Sciences, The University of Melbourne",
+          "published": "2026-12-03T00:47:32+00:00",
+          "summary": "Since Myanmar’s 2021 coup, foreign governments have given the country’s military regime the cold shoulder – but that may be changing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "d2764ee9dd3f",
+          "title": "The Guardian view on Kemi Badenoch’s ‘covenant’: a death certificate for moderate Conservatism | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/02/the-guardian-view-on-kemi-badenochs-covenant-a-death-certificate-for-moderate-conservatism",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-02T18:30:28+00:00",
+          "summary": "The Tory leader is mistaken if she thinks voters don’t already know that her party is dogmatically pro-Brexit and uninterested in tackling the climate crisis Opposition leaders always claim to be agents of change in their parties.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "4fbd56fff75b",
+          "title": "The Guardian view on Rodrigo Duterte’s trial: a test for the international criminal court as victims seek justice | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/02/the-guardian-view-on-rodrigo-dutertes-trial-a-test-for-the-international-criminal-court-as-victims-seek-justice",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-02T18:25:28+00:00",
+          "summary": "The former president of the Philippines denies crimes against humanity after thousands were killed in his ‘war on drugs’ No one disputes that Rodrigo Duterte’s threats were graphic and repeated.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "6adb2852acd3",
+          "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-01T18:32:33+00:00",
+          "summary": "Tech firms have a responsibility to protect humanity, yet their financial commitments push them to accelerate the very process that they warn could endanger it When the bosses of the two frontier AI firms, OpenAI and Anthropic, simultaneously warn that humans risk losing control of…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "09b8284af384",
+          "title": "Mamun Raises $3m Seed to Bridge Gulf-Asia Trade Finance Gap",
+          "url": "https://thefintechtimes.com/mamun-raises-3m-seed-to-bridge-gulf-asia-trade-finance-gap/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "The Fintech Times",
+          "published": "2026-12-03T06:22:15+00:00",
+          "summary": "The Sharia-compliant platform, anchored in Muscat, Abu Dhabi and Hong Kong, will use the funds to scale AI-native underwriting along the Gulf-Asia",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "ab963c18cf2d",
+          "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+          "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-03T05:00:00+00:00",
+          "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "7f4f1a53ed4e",
+          "title": "Scotland launches project to accelerate quantum innovation in financial services",
+          "url": "https://www.finextra.com/newsarticle/48848/scotland-launches-project-to-accelerate-quantum-innovation-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-03T00:01:00+00:00",
+          "summary": "FinTech Scotland is backing a new project to accelerate readiness for, and innovation in, quantum technologies in the financial services sector.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "d09326d3a65f",
+          "title": "Narrative raises $30 Million for AI-powered compliance judgement",
+          "url": "https://www.finextra.com/newsarticle/48849/narrative-raises-30-million-for-ai-powered-compliance-judgement?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-03T00:01:00+00:00",
+          "summary": "Narrative, a New York-based AI platform that provides a \"judgment layer\" for compliance and risk across regulated businesses such as banks and fintechs, has emerged from stealth with $30 million in funding led by Threshold Ventures and Slow Ventures.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "05c482786c81",
+          "title": "UK government backs Ofcom plan to hold Big Tech accountable for scam adverts",
+          "url": "https://www.finextra.com/newsarticle/48847/uk-government-backs-ofcom-plan-to-hold-big-tech-accountable-for-scam-adverts?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-02T16:15:00+00:00",
+          "summary": "The UK government has given its backing to new rules requiring tech companies to improve their detection and prevention of financial scams on their social media platforms.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "00e990c55b98",
+          "title": "PSE’s Chris Jones: Keep AI Agents on the Card Rails",
+          "url": "https://thefintechtimes.com/pses-chris-jones-keep-ai-agents-on-the-card-rails/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "Rowen Brooks",
+          "published": "2026-12-02T14:09:47+00:00",
+          "summary": "PSE Consulting's Chris Jones argues tokenisation, not single-use virtual cards, is the clearer route for AI agents that buy on a consumer's behalf.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "c50cb0ca97d4",
+          "title": "‘From Technology Adoption to Technology Creation’: Unicorn India Ventures’ Anil Joshi on Deep Tech, Fintech and the India to Gulf Corridor",
+          "url": "https://thefintechtimes.com/from-technology-adoption-to-technology-creation-unicorn-india-ventures-anil-joshi-on-deep-tech-fintech-and-the-india-to-gulf-corridor/",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "Rowen Brooks",
+          "published": "2026-12-02T11:03:02+00:00",
+          "summary": "Ahead of Expand North Star in Dubai, the founder and managing partner of Unicorn India Ventures tells The Fintech Times where he still sees room to build in Indian fintech, why the firm is leaning into deep tech, and what earns a founder a second…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "4d7db65d088f",
+          "title": "Regulations Regarding Payment of Tax by Commercially Acceptable Means; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24135/regulations-regarding-payment-of-tax-by-commercially-acceptable-means-correction",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "This document includes corrections to Treasury Decision 10060 published in the Federal Register on Monday, October 19, 2026. Treasury Decision 10060 contains final regulations regarding the payment of tax by commercially acceptable means.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "feebfe47ccd3",
+          "title": "Agency Information Collection Activities; Comment Request on Form To Submit Civil Rights Complaint",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24133/agency-information-collection-activities-comment-request-on-form-to-submit-civil-rights-complaint",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "ba06500c684f",
+          "title": "COP31 failed in Antalya. Nairobi is where we can start fixing it",
+          "url": "https://taxjustice.net/2026/11/24/cop31-failed-in-antalya-nairobi-is-where-we-can-start-fixing-it/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Sergio Chaparro-Hernandez",
+          "published": "2026-11-24T07:19:52+00:00",
+          "summary": "The world woke up this week to headlines declaring COP31 in Antalya a failure. What exactly failed, and who is to blame, is already in dispute.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "04dd25bd4d89",
+          "title": "Indicator deep dive: Reporting of tax avoidance schemes",
+          "url": "https://taxjustice.net/2026/11/05/indicator-deep-dive-reporting-of-tax-avoidance-schemes/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bob Michel",
+          "published": "2026-11-05T00:03:00+00:00",
+          "summary": "Today, the Tax Justice Network updated its Corporate Tax Haven Index with new data for two indicators.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "68ec02fe59b0",
+          "title": "Trump’s Newly Proposed Section 301 Tariffs Would Cost Households $130 in 2027",
+          "url": "https://taxfoundation.org/blog/trump-301-tariffs-cost-us-households-130-2027/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Alex Durante, Erica York",
+          "published": null,
+          "summary": "The new tariffs are estimated to cost US households an additional $130 in 2027, bringing the combined cost of US tariff policy to an average of nearly $1,100 per household.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "0a7a4bfff452",
+          "title": "Higher Deficits, Lower Tariff Revenue: Revisiting the CBO FY 2026 Baseline",
+          "url": "https://taxfoundation.org/blog/cbo-baseline-deficits-tariff-revenue/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "William McBride",
+          "published": null,
+          "summary": "Relative to CBO’s most recent projections published in February 2026, actual FY 2026 results through the end of September show inflation and interest rates were substantially higher than projected while tariff revenues were substantially lower.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "41eb1f1b7c08",
+          "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-01T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts When everything is changing at once, what’s the one thing a leader actually owes their team? Clarity.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "30b7e2079ec1",
+          "title": "Product Ethics in the Age of AI",
+          "url": "https://www.romanpichler.com/blog/product-ethics-in-the-age-of-ai/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-10-05T09:39:41+00:00",
+          "summary": "AI is changing not only what product teams can build, but also what they need to take responsibility for.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "9300133d4ff0",
+          "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-03T07:12:58+00:00",
+          "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "287644577501",
+          "title": "Candle-making, running a B&B: How ‘Hallmark jobs’ warp our sense of work",
+          "url": "https://www.fastcompany.com/91651577/candle-making-running-a-bb-how-hallmark-jobs-warp-our-sense-of-work",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Eve Upton-Clark",
+          "published": "2026-12-03T07:00:00+00:00",
+          "summary": "It isn’t the holidays without switching on a comfortingly predictable Hallmark Channel movie about a shiny-haired city girl heading back to her small hometown over the festive period.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "42c30be1b2bf",
+          "title": "3 neuroscience-backed tips for regulating your emotions as a leader",
+          "url": "https://www.fastcompany.com/91648397/3-neuroscience-backed-tips-for-regulating-your-emotions-as-a-leader",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Stefano Pardi",
+          "published": "2026-12-03T06:00:00+00:00",
+          "summary": "Leaders deal with difficult emotions every day. There’s pressure, doubt, frustration, fear. But almost no leadership training prepares you for one specific moment: when those emotions become so intense that they overwhelm you and hijack your ability to think.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "ad1c1e1c2f99",
+          "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-03T05:14:35+00:00",
+          "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "c3f4a4d6dd26",
+          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Julie Bort",
+          "published": "2026-12-03T02:10:36+00:00",
+          "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "59ee9bc59a1e",
+          "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+          "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Julie Bort",
+          "published": "2026-12-03T01:44:59+00:00",
+          "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "48c88cc091c5",
+          "title": "Flock lays off hundreds after nationwide backlash to AI-powered surveillance cameras",
+          "url": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Johana Bhuiyan",
+          "published": "2026-12-02T22:24:38+00:00",
+          "summary": "Company said public pushback hadn’t hurt it, despite outrage over privacy infringement from advocacy groups A year’s worth of intense public backlash against Flock Safety, a major US maker of surveillance cameras and automated license plate readers, has taken a significant toll on its business.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "e64caa3d20e1",
+          "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+          "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Maya Yang",
+          "published": "2026-12-02T20:01:10+00:00",
+          "summary": "Marking its third round of job cuts this year, an internal memo sent to staff said the company is ‘making significant changes’ Business Insider has announced plans to cut approximately 25% of its workforce, marking its third round of job cuts this year amid decreased…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
