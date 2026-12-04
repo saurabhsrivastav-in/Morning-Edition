@@ -1,0 +1,1006 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-04",
+    "date_long": "Friday, 4 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-04T15:17+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 46,
+    "reading_minutes": 11,
+    "source_count": 25,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 7,
+      "tax-policy": 5,
+      "product-analysis": 8,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "product",
+        "count": 5
+      },
+      {
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "security",
+        "count": 4
+      },
+      {
+        "term": "national",
+        "count": 3
+      },
+      {
+        "term": "alleged",
+        "count": 3
+      },
+      {
+        "term": "around",
+        "count": 3
+      },
+      {
+        "term": "leader",
+        "count": 3
+      },
+      {
+        "term": "admin",
+        "count": 3
+      },
+      {
+        "term": "andy burnham",
+        "count": 2
+      },
+      {
+        "term": "guardian view",
+        "count": 2
+      },
+      {
+        "term": "narrative form",
+        "count": 2
+      },
+      {
+        "term": "form keynote",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9236",
+        "change_pct": 0.27,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7703",
+        "change_pct": 0.29,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.97",
+        "change_pct": -0.02,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "160.35",
+        "change_pct": -0.63,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "50,609.00",
+        "change_pct": -6.53,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,545.72",
+        "change_pct": 0.05,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Hedging",
+    "definition": "An investment position intended to offset potential losses or gains that may be incurred by a companion investment.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 4",
+    "definition": "edit · refresh · view Word of the day for December 4 hang, draw and quarter v (transitive) (criminal law, historical) To execute (someone) by hanging until nearly dead, followed by drawing (“disembowelling”) (and often castration as well), and quartering…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261204000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "e573c36e631b",
+          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-04T09:35:40+00:00",
+          "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "21a6cb4d8951",
+          "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-04T09:21:24+00:00",
+          "summary": "A key research facility in the closed town of Sarov has reported an accident, but local officials say there is no cause for concern.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "6740b9a586b4",
+          "title": "Man rescued from railway tracks seconds before train passes in Vietnam",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-vietnam-train?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-04T09:09:47+00:00",
+          "summary": "A man in Vietnam risked his life to pull an unconscious motorcyclist from railway tracks seconds before a train passed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "6543c8da46b2",
+          "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
+          "url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Masudul Zarif",
+          "published": "2026-12-04T08:06:13+00:00",
+          "summary": "AI-generated deepfakes are being used to impersonate doctors and public figures in fake medicine advertisements. Despite arrests, weak platform enforcement and limited digital literacy leave consumers vulnerable.",
+          "full_html": "<p><em>Creating deepfakes has become increasingly easy and inexpensive, requiring little technical expertise or financial investment</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/\">Global Voices</a></p><a href=\"https://www.pexels.com/photo/asian-male-bending-aside-near-laptop-against-yellow-wall-7531998/\"></a><p><a href=\"https://www.pexels.com/photo/asian-male-bending-aside-near-laptop-against-yellow-wall-7531998/\">Photo</a> by Nothing Ahead from Pexels. Used under a <a href=\"https://www.pexels.com/license/\">Pexels License</a>.</p>\n<p>Dr. <a href=\"https://www.facebook.com/DrJahangirkabircmc\">Jahangir Kabir</a>, who drew<a href=\"https://vidiq.com/youtube-stats/channel/UC7vmqR9wv-upqITiV0S65DA\"> nearly three million YouTube subscribers</a> with his videos on health, diabetes, and lifestyle changes, felt compelled in April 2025 to set the record straight. “Dr. Jahangir Kabir does not sell any medicines,” he <a href=\"https://tbsnews.net/bangladesh/jk-lifestyle-owner-jahangir-warns-against-fake-posts-social-media-1130801\">said</a> in a press conference after hundreds of Facebook pages carrying his name began promoting dubious supplements and medicines, including sexual-enhancement products, according to<a href=\"https://www.jagonews24.com/en/amp/82345\"> Jagonews24</a> and<a href=\"https://digibanglatech.news/153307\"> Digi Bangla Tech</a>.</p>\n<p>Others have been targeted too. An<a href=\"https://www.bssnews.net/others/381263\"> Islamic preacher</a>, a<a href=\"https://www.tbsnews.net/bangladesh/politics/dismislab-debunks-sexualised-posts-drug-ads-targeted-tasnim-jara-1249731\"> physician</a>, and a<a href=\"https://www.dhakatimes24.com/2026/08/20/410975\"> kidney surgeon</a> also saw their names, faces, and voices used in advertisements for medicines they had never endorsed. Many of the medicines and supplements being sold are unapproved, meaning their efficacy is questionable at best and possibly <a href=\"https://www.fda.gov/drugs/drug-supply-chain-integrity/internet-pharmacy-warning-letters\">dangerous</a>.</p>\n<p>Police have since arrested at least 14 people, aged 19 to 28, in two fraud cases related to the deepfakes. In the first, they arrested<a href=\"https://www.bssnews.net/others/381263\"> ten suspects in April</a> and<a href=\"https://www.prothomalo.com/bangladesh/crime/zqzpowc54a\"> two more in May</a>; in the second,<a href=\"https://www.dhakatimes24.com/2026/08/20/410975\"> two in August</a>. Behind the arrests lies a harder question: Who is being impacted by these ads, and what can those who fall for them do afterward? The police statements and news reports reviewed for this article quote no buyers. These accounts show how easily a trusted face can be imitated, how difficult it can be for viewers to question, and how slowly the resulting content is removed.</p>\n<h3>How the AI deepfakes were built</h3>\n<p>The ads layered photos, generative video, and synthetic voice audio. In Facebook videos, a deepfake figure that looks and sounds like the extremely popular Islamic speaker <a href=\"https://www.mizanurrahmanazhari.net/profile\">Mizanur Rahman Azhari</a> urges viewers to buy herbal supplements and sexual-enhancement products, according to<a href=\"https://www.fact-watch.org/azhari_deepfake/\"> Fact-Watch</a>, a Bangladeshi fact-checking group. It found lip movements out of step with the audio, and three people who know his voice confirmed that the cloned voice track was not his real speech. Police say the group used generative AI tools to clone his face, voice, and mannerisms,<a href=\"https://www.bssnews.net/others/381263\"> the state-owned news agency BSS reported</a>.</p>\n<p>The other cases follow the same pattern. Two men cloned the photo, name, and voice of surgeon <a href=\"https://en.wikipedia.org/wiki/Kamrul_Islam_(physician)\">Dr. Kamrul Islam</a> with generative AI models, creating realistic deepfake video clips and fake audio ads encouraging users to buy “<a href=\"https://www.truemeds.in/medicine/prosnil-f-tablet-10-tm-tacr1-106297\">Prostulin F</a>,” marketed for prostate problems and erectile dysfunction, police told<a href=\"https://www.dhakatimes24.com/2026/08/20/410975\"> Dhaka Times</a>. In a wider study of abuse,<a href=\"https://www.tbsnews.net/bangladesh/politics/dismislab-debunks-sexualised-posts-drug-ads-targeted-tasnim-jara-1249731\"> Dismislab</a> found at least 17 pages impersonating <a href=\"https://en.wikipedia.org/wiki/Tasnim_Jara\">Dr. Tasnim Jara</a>, using her likeness and deepfake videos to promote products from male sexual-health drugs to weight-loss pills between April and August 2025. Their posts drew more than 543,000 views, and some ads appeared in Meta’s Ad Library, which indicates paid promotion.</p>\n<p>Dr. Kamrul Islam spoke out four months before police arrested two men over the fake ads. In a video message shared by<a href=\"https://youtube.com/shorts/xYxeiR4twMk\"> Boishakhi TV News</a> on April 13, he addressed the misuse of his image; the channel’s headline says AI-made photos and videos were being used to spread false claims about him. “Many people have made videos of me using AI. Those are not real. I request that no video that is not mine should be published,” he said.</p>\n<h3>What the arrests show</h3>\n<p>Azhari first noticed the fake videos in February 2025 and warned his followers on Facebook that they weren’t real, according to <a href=\"https://www.bssnews.net/others/381263\">Bangladesh Sangbad Sangstha (BSS)</a>. More than a year later, the videos persisted, and his office assistant filed a case under the Cyber Security Act, according to the daily<a href=\"https://www.prothomalo.com/bangladesh/crime/zqzpowc54a\"> Prothom Alo</a>.</p>\n<p>Within days, Dhaka Metropolitan Police announced ten arrests, nine of them in <a href=\"https://en.wikipedia.org/wiki/Chittagong\">Chattogram</a>. They said officers had seized 11 laptops, 47 phones, 21 SIM cards and a large quantity of sexual enhancement drugs. The suspects admitted using the identities of Azhari, Jara, and Kabir,<a href=\"https://www.prothomalo.com/bangladesh/crime/r3i80y9irl\"> Prothom Alo wrote</a>.</p>\n<p>A Dhaka court later denied bail to eight of the ten and sent two others into police custody for questioning,<a href=\"https://observerbd.com/news/575285\"> The Daily Observer reported</a>.</p>\n<h3>Who is most exposed?</h3>\n<p>Many people who see these ads have few ways to check them. The Asian Development Bank puts functional digital literacy in Bangladesh at 49 percent and says rural users are 29 percent less likely than urban users to use mobile internet, according to a<a href=\"https://globalvoices.org/2026/10/28/bangladesh-weighs-tougher-cyber-law-as-ai-generated-abuse-targets-women/\"> Global Voices report</a>. Advocates argue that people with fewer digital skills may struggle to spot manipulated media or to seek redress.</p>\n<p>Research backs up this claim. In a<a href=\"https://www.arxiv.org/pdf/2601.12933\"> study</a> on how Bangladeshi women see deepfakes, participants reported little understanding of how fakes are made and leaned on instinct and informal rules to judge authenticity. An<a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10679876/\"> experiment</a> outside Bangladesh found that people cannot reliably tell real video from fake unaided. A 2026<a href=\"https://www.mdpi.com/2075-4418/16/21/3572\"> review in Diagnostics</a> by <a href=\"https://scholar.google.com/citations?user=-_QAJL0AAAAJ&amp;hl=en&amp;oi=ao\">İsmail Baydili</a> and colleagues says source authority and professional-identity cues shape trust and verification, though it notes that real-world evidence remains limited.</p>\n<p>Falling for these deepfakes can have real consequences.</p>\n<p><a href=\"https://www.dhakatimes24.com/2026/08/20/410975\">Police said</a> many buyers of “Prostulin F” bought it because they trusted the doctor, and that unapproved products endanger their health. In a report on unregistered sellers, <a href=\"https://www.facebook.com/DrShusamaReza/\">Dr. Shusama Reza</a> of LifeSpring Limited told<a href=\"https://www.tbsnews.net/features/panorama/how-cash-sexual-insecurities-men-505142\"> The Business Standard</a> in 2022 that sexual-health drugs can affect blood vessels and the nervous system and cause dose-dependent damage to the liver, kidneys, and bones. Additionally, non-prescription supplements often have <a href=\"https://www.fda.gov/drugs/medication-health-fraud-notifications/sexual-enhancement-and-energy-product-notifications\">hidden ingredients</a>, which can be risky and should not be used without consulting a medical doctor.</p>\n<p>She adds that sellers often pass off allopathic drugs as herbal ones, and buyers who are seriously harmed rarely speak out, for fear of public shame. That may help explain why no buyers appear in the accounts reviewed.</p>\n<h3>Cheap to make, slow to remove</h3>\n<p>Published police accounts do not say how much either network earned from these fraud schemes. In Britain, retired doctor John Cormack, who worked with The British Medical Journal (BMJ) in 2024 to gauge how many doctors were being deepfaked on social media,<a href=\"https://bmjgroup.com/trusted-tv-doctors-deepfaked-to-promote-health-scams-on-social-media/\"> said</a> making videos is far cheaper than researching new products and taking them to market the conventional way. Deepfake expert Henry Ajder told<a href=\"https://bmjgroup.com/trusted-tv-doctors-deepfaked-to-promote-health-scams-on-social-media/\"> The BMJ</a> that the “rapid democratization” of accessible AI tools for voice cloning and avatar generation has transformed fraud and impersonation.</p>\n<p>Taking the ads down has proved harder than putting them up. <a href=\"https://www.tbsnews.net/bangladesh/politics/dismislab-debunks-sexualised-posts-drug-ads-targeted-tasnim-jara-1249731\">Jara told Dismislab</a> she had reported numerous fake posts, deepfakes, and ads but received little to no support from platforms, and many of the posts Dismislab identified stayed online for weeks, some still active at publication.<a href=\"https://www.fact-watch.org/azhari_deepfake/\"> Fact-Watch</a> said the Azhari ads breached several Meta policies, including its<a href=\"https://transparency.meta.com/policies/community-standards/inauthentic-behavior/\"> rules on inauthentic behavior</a>, yet ads from the pages were still running when it published on May 18, more than three weeks after the first arrests.</p>\n<p>In Jahangir’s case, it was his own verified professional Facebook page that went dark. He said this left him unable to warn the public properly, so he turned to his personal Facebook ID and YouTube channel, according to<a href=\"https://digibanglatech.news/153307\"> Digi Bangla Tech</a>.</p>\n<p>Elsewhere, doctors’ groups are pressing for remedies. A <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC13309100/\">policy framework from the American Medical Association</a> (AMA) released on June 26, 2026, called for opt-in consent before a doctor’s likeness or voice is used in AI content, clear labels on AI-generated material, and shared responsibility for preventing impersonation among platforms, hospitals, health systems, and AI vendors. The AMA says it wants these principles turned into enforceable law, including duties for platforms that host such content.</p>\n<p>Dr. Jahangir’s <a href=\"https://www.jagonews24.com/en/amp/82345\">press conference</a> ended with a plea for the public to stay vigilant. More than a year later, police are giving the same advice: verify a product’s official approval before buying medicine online, and report fraud at the nearest police station, Detective Branch officer Mohammad Aminul Haque Bappy said, according to<a href=\"https://www.dhakatimes24.com/2026/08/20/410975\"> Dhaka Times</a>. Until deepfakes and cloned voices can be removed as quickly as they are made, the burden of checking falls on the viewer.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/masudulzarif/\">Masudul Zarif</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1307
+        },
+        {
+          "id": "8416058223fe",
+          "title": "Prashant Kishor won’t apologise for calling NDA MLAs ‘thieves’; Assembly sends matter to Ethics Committee",
+          "url": "https://indianexpress.com/article/india/prashant-kishor-mlas-corrupt-bihar-assembly-ethics-committee-10991314/",
+          "source": "The Indian Express – India",
+          "section": "national-international",
+          "author": "Santosh Singh, Himanshu Harsh",
+          "published": "2026-12-04T08:04:33+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "57c237589115",
+          "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-04T07:38:20+00:00",
+          "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "62210359ba78",
+          "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-04T07:12:34+00:00",
+          "summary": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        },
+        {
+          "id": "8e60e901a1e6",
+          "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+          "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Peter Muiruri in Nairobi",
+          "published": "2026-12-04T07:00:39+00:00",
+          "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "dc40216c02e1",
+          "title": "Starlink says it has cleared security requirements for India launch",
+          "url": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-04T06:38:31+00:00",
+          "summary": "Starlink says pricing and a launch date will follow final approvals and spectrum allocation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "e8c25a15f73e",
+          "title": "One-quarter of players say Tests most important format",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-03T12:03:04+00:00",
+          "summary": "Only 26% professional cricketers around the world picked Test cricket as the most important format in a new survey by the global players union.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "ec52b2b54bbd",
+          "title": "Can Burnham pull off his pledge to end rough sleeping in England by Christmas? Whisper it, but I think he might | Polly Toynbee",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/04/andy-burnham-homelessness-england-christmas-labour",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Polly Toynbee",
+          "published": "2026-12-04T08:00:40+00:00",
+          "summary": "For a PM who took a big gamble, this would be a huge symbolic victory – and provide a lifeline to thousands of vulnerable people Andy Burnham is lavish with promises, free and easy with pledges.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "9414c83f94f1",
+          "title": "The stuff of nightmares! What wakes Guardian readers in a cold sweat at 4am? | First Dog on the Moon",
+          "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/04/climate-doom-needing-to-pee-what-wakes-guardian-readers-in-a-cold-sweat-at-4am",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "First Dog on the Moon",
+          "published": "2026-12-04T06:06:05+00:00",
+          "summary": "The stuff of nightmares! Sign up here to get an email whenever First Dog cartoons are published Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints Continue reading...",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "7ac85b42b323",
+          "title": "Counting women’s care burden is not enough — ask what will free them from it",
+          "url": "https://indianexpress.com/article/opinion/columns/counting-women-care-burden-not-enough-plfs-wages-work-10990997/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "",
+          "published": "2026-12-04T04:54:11+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "c9c6cce8b623",
+          "title": "Why are women missing from my own family’s grief?",
+          "url": "https://indianexpress.com/article/opinion/columns/daughters-inheritance-rights-hindu-succession-act-women-10990631/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "Akriti Kanodia",
+          "published": "2026-12-04T00:50:27+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "1f41f64b649c",
+          "title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
+          "url": "https://theconversation.com/the-secret-history-behind-the-strategic-islands-donald-trump-refuses-to-relinquish-294247",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Samuel Bashfield, Research Fellow, Global Security, La Trobe University",
+          "published": "2026-12-03T23:24:34+00:00",
+          "summary": "The US military base on Diego Garcia has been key to Trump’s war on Iran. Now, the British islands in the Indian Ocean face an uncertain future.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "3e4a23c2e54b",
+          "title": "‘A sharp flash of light’: the lost memoir of a Hiroshima survivor vividly recalls the blast",
+          "url": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Jindan Ni, Senior Lecturer, Global and Language Studies, RMIT University",
+          "published": "2026-12-03T22:19:34+00:00",
+          "summary": "Hiroshima 8:15, the lost memoir of bomb survivor Kiyoshi Tanimoto, argues our shared humanity should overcome the artificial divisions of race, religion and nation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "ef3b4590d03b",
+          "title": "The Guardian view on prisons: ministers must push back against Tory expansion plans | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-prisons-ministers-must-push-back-against-tory-expansion-plans",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-03T18:54:45+00:00",
+          "summary": "New jails are not the solution to overcrowding, but a strengthened probation service could be Andy Burnham’s decision to restrict early prison releases after a campaign by victims during the first weeks of his premiership was understandable.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "10cac3990173",
+          "title": "The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-china-and-north-korea-a-crowded-relationship-benefits-kim-jong-un",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-03T18:54:11+00:00",
+          "summary": "The leader’s state visit to Beijing highlights the remarkable transformation in his country’s international relations Kim Jong-un is a lucky man.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "39bd3101b601",
+          "title": "Fed finalises rule for FedNow cross-border payments",
+          "url": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-04T00:01:00+00:00",
+          "summary": "The US Federal Reserve has finalised a rule that will enable participants in its FedNow real-time payments system to make cross-border transfers.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "4b036e23ca79",
+          "title": "Rain expands to Europe via Dipocket acquisition",
+          "url": "https://www.finextra.com/newsarticle/48854/rain-expands-to-europe-via-dipocket-acquisition?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-03T18:32:00+00:00",
+          "summary": "US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "15066b37486c",
+          "title": "Visa Africa Fintech Accelerator startups raise over $150m",
+          "url": "https://www.finextra.com/newsarticle/48852/visa-africa-fintech-accelerator-startups-raise-over-150m?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-03T18:05:00+00:00",
+          "summary": "Visa has brought together startups from the sixth cohort of its African fintech accelerator programme, revealing that the 125 firms that have taken part over the last three years have raised more than $150 between them since participating.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "ed836ff1ea55",
+          "title": "UK Businesses Back ESG Banking but Put Affordability First, CRIF Finds",
+          "url": "https://thefintechtimes.com/uk-businesses-back-esg-banking-but-put-affordability-first-crif-finds",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "admin",
+          "published": "2026-12-03T11:45:08+00:00",
+          "summary": "UK Businesses Back ESG Banking but Put Affordability First, CRIF Finds admin Thu, 3 Dec 2026 - 11:45",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "2a47b9ddeca2",
+          "title": "Behind the Idea: Quality Clouds",
+          "url": "https://thefintechtimes.com/behind-the-idea-quality-clouds",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "admin",
+          "published": "2026-12-03T10:00:10+00:00",
+          "summary": "Behind the Idea: Quality Clouds admin Thu, 3 Dec 2026 - 10:00",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "9c675b1e8ed6",
+          "title": "Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit",
+          "url": "https://thefintechtimes.com/most-uk-life-insurance-sites-fail-subcontext-ai-readiness-audit",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "admin",
+          "published": "2026-12-03T08:11:03+00:00",
+          "summary": "Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit admin Thu, 3 Dec 2026 - 08:11",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "ab963c18cf2d",
+          "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+          "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-03T05:00:00+00:00",
+          "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "e63f9ec90eb1",
+          "title": "Preparing for Nairobi: briefings and webinar recordings",
+          "url": "https://taxjustice.net/2026/12/03/preparing-for-nairobi-briefings-and-webinar-recordings/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bob Michel",
+          "published": "2026-12-03T10:33:02+00:00",
+          "summary": "Between 30 November and 10 December 2026, countries will gather in Nairobi for the sixth session of negotiations of the United Nations Framework Convention on International Tax Cooperation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "4d7db65d088f",
+          "title": "Regulations Regarding Payment of Tax by Commercially Acceptable Means; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24135/regulations-regarding-payment-of-tax-by-commercially-acceptable-means-correction",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "This document includes corrections to Treasury Decision 10060 published in the Federal Register on Monday, October 19, 2026. Treasury Decision 10060 contains final regulations regarding the payment of tax by commercially acceptable means.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "feebfe47ccd3",
+          "title": "Agency Information Collection Activities; Comment Request on Form To Submit Civil Rights Complaint",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24133/agency-information-collection-activities-comment-request-on-form-to-submit-civil-rights-complaint",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "3c6fcfab4ad6",
+          "title": "Restoring the IRA’s Clean Energy Tax Credits Would Be Expensive and Clutter Up the Tax Code",
+          "url": "https://taxfoundation.org/blog/restoring-the-iras-clean-energy-tax-credits-would-be-expensive-and-clutter-up-the-tax-code/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Andrew Lautz",
+          "published": null,
+          "summary": "Several lawmakers are considering restoring hundreds of billions of dollars’ worth of clean energy tax credits, first enacted in 2022 but then rolled back in 2025.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "6b53e31e3195",
+          "title": "Abolishing Stamp Duty Land Tax Would Boost Local Housing Supply and Transactions Across England",
+          "url": "https://taxfoundation.org/research/all/eu/stamp-duty-land-tax-england-housing-supply/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Alex Mengden",
+          "published": null,
+          "summary": "Abolishing Stamp Duty Land Tax (SDLT) is likely to raise housing supply in England by around 1.02 percent, adding 261,000 dwellings with an average market value of nearly £500,000 over a 25-year period.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "41eb1f1b7c08",
+          "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-01T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts When everything is changing at once, what’s the one thing a leader actually owes their team? Clarity.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "cf9351102f41",
+          "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+          "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-11-30T14:00:00+00:00",
+          "summary": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "30b7e2079ec1",
+          "title": "Product Ethics in the Age of AI",
+          "url": "https://www.romanpichler.com/blog/product-ethics-in-the-age-of-ai/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-10-05T09:39:41+00:00",
+          "summary": "AI is changing not only what product teams can build, but also what they need to take responsibility for.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "436042d15670",
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-04T09:37:17+00:00",
+          "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "f5bf1f9e9ce0",
+          "title": "Plan for seasonality as a solopreneur",
+          "url": "https://www.fastcompany.com/91649275/plan-for-seasonality-solopreneur",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Anna Burgess Yang",
+          "published": "2026-12-04T09:00:00+00:00",
+          "summary": "My first January as a full-time solopreneur, I panicked. My client work, which had been mostly steady for months, suddenly dried up. Now I’ve learned: January is my lowest-earning month every year. My clients take time off for the holidays.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "1d3da1132d78",
+          "title": "Social Security 2027: When can you start claiming benefits? New law makes change to ‘full retirement age’",
+          "url": "https://www.fastcompany.com/91650004/social-security-2027-when-can-you-start-claiming-benefits-new-law-makes-change-to-full-retirement-age",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Jennifer Mattson",
+          "published": "2026-12-04T09:00:00+00:00",
+          "summary": "A new law is making changes to some terminology on the Social Security Administration’s (SSA) website.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "4b0e4bb5bd06",
+          "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+          "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anna Heim",
+          "published": "2026-12-04T08:50:43+00:00",
+          "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "91357d3317b1",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-04T07:16:32+00:00",
+          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "b7f74c27be38",
+          "title": "T. Rowe Price raises $880M for late-stage startups",
+          "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Connie Loizos",
+          "published": "2026-12-04T00:38:56+00:00",
+          "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "2e319678e3f8",
+          "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Nick Robins-Early and Dara Kerr",
+          "published": "2026-12-03T21:54:11+00:00",
+          "summary": "Lawmakers argue that Nvidia CEO lied and endangered US national security in affair with alleged Chinese spy The Nvidia CEO Jensen Huang was accused of having “sold out” his country as he testified before the Senate after becoming embroiled in what US intelligence believes to…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "1900facf6c60",
+          "title": "‘You could die on your first day’: the miners on Bolivia’s ‘mountain that eats men’",
+          "url": "https://www.theguardian.com/global-development/2026/dec/03/you-could-die-on-your-first-day-the-miners-on-bolivias-mountain-that-eats-men",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Anastasia Austin in Cerro Rico, Bolivia",
+          "published": "2026-12-03T12:00:49+00:00",
+          "summary": "As the climate crisis forces more farmers to toil for silver in Cerro Rico’s toxic tunnels, exploitation is thriving in a ‘parallel state’ run by apparently progressive cooperatives At an altitude of 4,500 metres in the Bolivian Andes and deep inside a tunnel, a light…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – India",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – Opinion",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7700cd951910>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+  ]
+}
