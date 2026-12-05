@@ -1,0 +1,994 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-05",
+    "date_long": "Saturday, 5 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-05T06:45+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 46,
+    "reading_minutes": 12,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 7,
+      "tax-policy": 5,
+      "product-analysis": 8,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "trump",
+        "count": 5
+      },
+      {
+        "term": "people",
+        "count": 5
+      },
+      {
+        "term": "product",
+        "count": 5
+      },
+      {
+        "term": "world",
+        "count": 4
+      },
+      {
+        "term": "company",
+        "count": 4
+      },
+      {
+        "term": "guardian view",
+        "count": 3
+      },
+      {
+        "term": "state",
+        "count": 3
+      },
+      {
+        "term": "decision",
+        "count": 3
+      },
+      {
+        "term": "must",
+        "count": 3
+      },
+      {
+        "term": "nidal hasan",
+        "count": 2
+      },
+      {
+        "term": "hood shooter",
+        "count": 2
+      },
+      {
+        "term": "fort hood",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9258",
+        "change_pct": 0.24,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7723",
+        "change_pct": 0.26,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.98",
+        "change_pct": 0.01,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "161.05",
+        "change_pct": 0.44,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "44,486.00",
+        "change_pct": -16.36,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,387.91",
+        "change_pct": -14.01,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Venture Capital",
+    "definition": "A form of private equity and a type of financing that investors provide to startup companies and small businesses that are believed to have long-term growth potential.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 5",
+    "definition": "edit · refresh · view Word of the day for December 5 hanukkiah n (Judaism) A nine-branched menorah holding eight candles and a shamash (“candle for lighting the other candles”), used during Hanukkah.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261205000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "bc0b811618fa",
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-05T00:00:00+00:00",
+          "summary": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "b321d7bd1124",
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-04T22:26:29+00:00",
+          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "3db4acb0cff7",
+          "title": "Trump posthumously pardons jazz legend Billie Holiday",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-04T21:55:57+00:00",
+          "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "3a06f8d6e9df",
+          "title": "Federal court allows Kennedy Center's main building to close for renovations",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Anastasia Tsioulcas",
+          "published": "2026-12-04T20:55:52+00:00",
+          "summary": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "475c9d7edbd3",
+          "title": "Online and offline violence are two sides of the same coin for LGBTQ+ people in Egypt",
+          "url": "https://globalvoices.org/2026/12/04/online-and-offline-violence-are-two-sides-of-the-same-coin-for-lgbtq-people-in-egypt/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "UntoldMag",
+          "published": "2026-12-04T20:06:47+00:00",
+          "summary": "In Egypt, LGBTQ+ people face escalating abuse where online harassment, state complicity, and social hostility intersect, turning digital attacks into real-world threats with little protection or accountability",
+          "full_html": "<p><em>The boundaries between digital and physical harm are increasingly blurred</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/04/online-and-offline-violence-are-two-sides-of-the-same-coin-for-lgbtq-people-in-egypt/\">Global Voices</a></p><p>Illustration courtesy of <i><a href=\"https://untoldmag.org/\">UntoldMag</a>. </i></p>\n<p><i>This <a href=\"https://untoldmag.org/egypt-lgbtq-violence-online/\">story</a> by Enas Kamel was originally published on <a href=\"https://untoldmag.org/\">UntoldMag</a>, and an edited version is republished on Global Voices<em> as part of a content-sharing agreement. It is also part of Global Voices’ December 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/digital-communities/\">Digital communities</a>.” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights, will explore the multiverse of digital communities — starting with our own. You can support this coverage by donating <a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\">here</a>.</em></i></p>\n<p>LGBTQ+ individuals in Egypt face daily incidents of <a href=\"https://untoldmag.org/egypt-lgbtq-online-safety/\">online violence</a>, including threats, harassment, defamation, and blackmail. Much of this abuse comes from conservative and religious segments of society and often spills over into offline risks — or begins offline and later escalates online.</p>\n<p>The boundaries between digital and physical harm are increasingly blurred.</p>\n<p>A few years ago, Noha Abeer, a pansexual Egyptian in her late twenties, became a target of online violence because of her identity and sexuality. The digital attacks soon translated into offline threats that put her life at risk.</p>\n<p>“Yes, I was subjected to harassment, defamation, and online threats,” Abeer recalls. “Between December 2021 and January 2022, people used photos and personal information from my account after I filed a harassment case against a driver,” she adds.</p>\n<h3>Targeting nonconformist people in Egypt</h3>\n<p>When Abeer filed the complaint, she refused to disclose her personal address and information to the prosecutor in front of the accused. The prosecutor insisted. Shortly afterwards, anti-LGBTQ+ groups launched a defamation campaign against her, denying her right to exist in both digital and public spaces.</p>\n<p>Those who are nonconformist or who simply do not obey traditional gender divisions and social attitudes always face restrictions on their freedom, as they threaten conservative social ethics; this applies especially to members of the LGBTQ+ community. For many, like Abeer, <a href=\"https://cairo52.com/2023/06/07/sexually-guilty-custom-morality-and-the-persecution-of-the-lgbtq-community-in-egypt/\">harassment</a> flows seamlessly between online and offline spheres.</p>\n<p>“I went to the cybercrime unit,” Abeer recalls, “and the treatment was terrible. After a lot of persistence, a report was filed, but nothing happened. I couldn’t follow up because I couldn’t leave the house due to the defamation campaign in my neighborhood.”</p>\n<p>She adds, “I was subjected to hundreds of instances of online harassment in the form of text messages and hateful, threatening comments. Sometimes I shared these messages, and other times I just ignored them.”</p>\n<p>Abeer had rejected advice about staying safe online, such as restricting messaging and commenting to friends only, not posting personal photos, and blocking abusers. She explains that she considers that all these steps are equivalent to asking, “What was the girl doing to be harassed?” or “Why did she go to that place?” — comments that blame the victim and do not solve or address the real problem.</p>\n<p>Days before I wrote this article, Abeer was subjected to a new smear campaign because of her opinion on a recent harassment incident that sparked public outrage in Egypt. A young woman was harassed on a public bus, and according to <a href=\"https://www.madamasr.com/en/2026/02/19/news/u/the-bus-incident-proving-harassment-in-public-view/\">MadaMasr</a>, “She said in a video she published on her social media accounts she faced three incidents of verbal harassment and assault on the road she takes to work, all by the same stranger.”</p>\n<p>Abeer’s views were met with a hate campaign, with attackers sharing what they considered inappropriate photos of her taken from her personal account, including photos of her supporting LGBTQ+ people.</p>\n<p>She is currently living outside Egypt, and it’s difficult for her to pursue or file reports against the ongoing abusive comments and threats she receives.</p>\n<p>“The process of reporting harassment and online blackmail against women could be made easier, and the state could allow for electronic reporting,” she explains.</p>\n<h3>LGBTQ+ rights rejected</h3>\n<p>In a <a href=\"https://eipr.org/en/publications/crisis-womens-and-girls-rights-egypt-2019-2024\">report</a> published in January 2025, a group of women’s rights organizations and initiatives submitted a joint submission on the status of women’s and girls’ rights in Egypt for the period 2019–2024.</p>\n<p>The report <a href=\"https://eipr.org/sites/default/files/reports/pdf/crises_of_women_and_girls_rights_in_egypt_-_eng.pdf\">revealed</a> the situation of the LGBTQ+ community, from trapping and harassment to digital targeting and targeting in the public sphere, to the poor quality of medical services provided to them. According to the report, “transgender women are 50% more likely to receive harsher sentences than gay men.” Judges in “debauchery” cases usually issue defendants with a single sentence for all charges.</p>\n<p>In <a href=\"https://www.ohchr.org/sites/default/files/documents/hrbodies/upr/sessions/session48/egy/a-hrc-59-16-add.1-av-egypt-a.pdf\">January</a> 2025, 137 countries submitted more than 370 recommendations to Egypt to improve its human rights situation. According to its response, the government decided to support 264 of the recommendations in full (77%), partially supported 16 (5%), and “noted” 62 (18%).</p>\n<p>Several states raised LGBTQ+ rights in their recommendations to Egypt. Chile, Spain, Canada, and Iceland called on Egypt to stop prosecuting people over their sexual orientation or actual or perceived gender identity. The recommendations also urged Egypt to end forced anal examinations and to amend the “debauchery” article used to criminalize consensual sex between adults.</p>\n<p>The Egyptian Initiative for Personal Rights (EIPR<b>)</b> released a <a href=\"https://eipr.org/en/press/2025/07/egypt-un-rights-review-concluded-government-persists-policy-denial\">report</a> in July 2025 a day before the final report of the Universal Periodic Review (UPR) of Egypt’s human rights record, criticizing the Egyptian government’s response and commenting on the recommendations received during the review held last January.</p>\n<p>According to <a href=\"https://eipr.org/en/press/2025/07/egypt-un-rights-review-concluded-government-persists-policy-denial\">EIPR</a>:</p>\n<blockquote><p>“This time, the Egyptian government decided not to respond to any recommendations with an overt rejection, as it had done in the three previous reviews, instead using the term ‘noted’ to refer to all the recommendations it did not accept and is therefore not committed to implementing. The government rejected any allegations of restrictions on civil society activities, any form of arbitrary detention, or requirements that limit the right to peaceful assembly or demonstration or freedom of traditional or digital media or that Egyptian laws are used to punish individuals for their sexual orientation.”</p></blockquote>\n<h3>Why all these waves of hatred?</h3>\n<p>Mohamed Zarea, a researcher at the Cairo Institute for Human Rights Studies (<a href=\"http://cihrs.org/\">CIHRS</a>), believes that the recent wave of anger is not new to the LGBTQ+ community, that “they suffer from hatred and discrimination from society and through media outlets indirectly controlled by security agencies.”</p>\n<p>“I would say that this wave of hatred has been escalating since 2014, when the community faced unprecedented arrest campaigns.” Zarea adds, “My explanation for this is related to the closure of freedom spaces that opened up after the <a href=\"https://en.wikipedia.org/wiki/2011_Egyptian_revolution\">2011 revolution</a>, including spaces specifically for the LGBTQI+ community and within the framework of the state’s control over the concept of morality<b>.</b>”</p>\n<p>Zarea doesn’t believe that Islamist movements are solely responsible for this: “I don’t deny their hatred of the LGBTQI+ community, but they are not the only ones responsible; the state also has a very conservative regime.”</p>\n<p>Zarea explains that Egypt has signed numerous human rights agreements, but it has not adhered to any of them. It consistently places a reservation, namely, “the stipulation of non-conflict with Islamic law”, in all the agreements it has signed (such as <a href=\"https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights\">the International Covenant on Civil and Political Rights</a>, <a href=\"https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-elimination-all-forms-discrimination-against-women\">CEDAW</a>, and others).</p>\n<p>However, according to him, when it comes to LGBTQ+ rights, Egypt does not merely place reservations; it actively undermines any recognition of their rights. This is evident in its role within the Human Rights Council when opposing any resolution related to LGBTQ+ rights. “For example, in 2016, Egypt expressed its concern regarding the adoption of the deeply flawed draft law L.2. Rev.1, which aims to establish new rights for lesbian, gay, bisexual, and transgender (LGBT) people”, Zarea explains.</p>\n<p>“Egypt emphasised that the Council does not have the legislative authority to create new rights. Egypt will not recognise or cooperate with the <a href=\"https://arc-international.net/wp-content/uploads/2016/08/HRC32-final-report-EN.pdf\">independent expert</a> established pursuant to L.2. Rev.1,” he adds.</p>\n<p>Zarea explains that Egypt consistently forms alliances to support opposing resolutions aimed at protecting the family as the fundamental unit of society. This is clearly demonstrated in its recommendations to countries that grant freedom to LGBTQ+ individuals through the UPR mechanism.</p>\n<p>Zarea confirms that Egypt consistently submits recommendations with almost identical wording: “Strengthen policies to support the family as the natural and fundamental unit of society.” This recommendation was submitted by Egypt during the fourth (current) cycle of the UPR to countries such as Switzerland, the Netherlands, Finland, and France.</p>\n<p>This broader official pattern reflects a deeper and structural cause for the hostility faced by LGBTQ+ people like Noha Abeer in Egypt. These are not only shaped by social attitudes but also by a wider political and legal environment that leaves little room for protection. In such a context, harassment does not remain confined to one space. Hate speech, smear campaigns, and threats often move easily between social media and everyday life and the judicial system.</p>\n<p>For many LGBTQ<b>+</b> people in Egypt, the result is a continuous cycle in which online and offline violence reinforce each other rather than exist separately.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/untoldmag/\">UntoldMag</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1461
+        },
+        {
+          "id": "950d8b681df9",
+          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Eleanor Fitzgerald",
+          "published": "2026-12-04T19:43:17+00:00",
+          "summary": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "9cde0fad567d",
+          "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+          "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Reuters",
+          "published": "2026-12-04T18:38:47+00:00",
+          "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "57c237589115",
+          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Agence France-Presse in Jakarta",
+          "published": "2026-12-04T14:46:45+00:00",
+          "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across multiple cities, police have said.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "dc40216c02e1",
+          "title": "Starlink says it has cleared security requirements for India launch",
+          "url": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-04T06:38:31+00:00",
+          "summary": "Starlink says pricing and a launch date will follow final approvals and spectrum allocation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "e8c25a15f73e",
+          "title": "One-quarter of players say Tests most important format",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-03T12:03:04+00:00",
+          "summary": "Only 26% professional cricketers around the world picked Test cricket as the most important format in a new survey by the global players union.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "37b3a2d1d21b",
+          "title": "The Guardian view on Huw Edwards: the wrong way to tackle an important subject",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/04/the-guardian-view-on-huw-edwards-the-wrong-way-to-tackle-an-important-subject",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-04T18:30:04+00:00",
+          "summary": "Channel 4 was right to pull its documentary about the presenter. The views of victims and experts must be heard Channel 4’s chief executive, Priya Dogra, took the right decision to pull the broadcaster’s Huw Edwards documentary on Tuesday.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "dcd2b9f93be7",
+          "title": "The Guardian view on 25 years of museum entry without charges: some of the best things in life are free | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/04/the-guardian-view-on-25-years-of-museum-entry-without-charges-some-of-the-best-things-in-life-are-free",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-04T18:25:04+00:00",
+          "summary": "Despite calls to introduce fees, universal access to the UK’s national collections has survived.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "a9a088d2b9f3",
+          "title": "Ho ho ho, it's the Anthony Albanese coalmine express! | Jess Harwood",
+          "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/05/ho-ho-ho-its-the-anthony-albanese-coalmine-express",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Jess Harwood",
+          "published": "2026-12-04T14:00:56+00:00",
+          "summary": "What more could Australians ask for this Christmas? See more of Jess Harwood’s cartoons here Continue reading...",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "e1e6ddae22c5",
+          "title": "Why do we still yearn for Pride and Prejudice’s Mr Darcy? Because he can’t swipe left | Nadia Khomami",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/04/pride-and-prejudice-mr-darcy-dolly-alderton-jane-austen",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Nadia Khomami",
+          "published": "2026-12-04T12:54:47+00:00",
+          "summary": "Shy and sexless, Dolly Alderton’s millennial update of Austen’s hero will divide viewers: but he remains a balm in our time of dating apps and ghosting Like many women who read Pride and Prejudice in school, I fell for Mr Darcy as a teenager.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "07b331cc8180",
+          "title": "The planned firing-squad execution of the Fort Hood shooter is senseless, needless cruelty | Austin Sarat",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/04/fort-hood-shooter-firing-squad",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Austin Sarat",
+          "published": "2026-12-04T11:00:43+00:00",
+          "summary": "It is beneath our military’s dignity to ask those who serve and sacrifice in defense of this country to shoot someone paralyzed from the chest down Lining up soldiers in a firing squad to put Nidal Hasan to death, as the Trump administration plans to…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "1f41f64b649c",
+          "title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
+          "url": "https://theconversation.com/the-secret-history-behind-the-strategic-islands-donald-trump-refuses-to-relinquish-294247",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Samuel Bashfield, Research Fellow, Global Security, La Trobe University",
+          "published": "2026-12-03T23:24:34+00:00",
+          "summary": "The US military base on Diego Garcia has been key to Trump’s war on Iran. Now, the British islands in the Indian Ocean face an uncertain future.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "3e4a23c2e54b",
+          "title": "‘A sharp flash of light’: the lost memoir of a Hiroshima survivor vividly recalls the blast",
+          "url": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Jindan Ni, Senior Lecturer, Global and Language Studies, RMIT University",
+          "published": "2026-12-03T22:19:34+00:00",
+          "summary": "Hiroshima 8:15, the lost memoir of bomb survivor Kiyoshi Tanimoto, argues our shared humanity should overcome the artificial divisions of race, religion and nation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "ef3b4590d03b",
+          "title": "The Guardian view on prisons: ministers must push back against Tory expansion plans | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-prisons-ministers-must-push-back-against-tory-expansion-plans",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-03T18:54:45+00:00",
+          "summary": "New jails are not the solution to overcrowding, but a strengthened probation service could be Andy Burnham’s decision to restrict early prison releases after a campaign by victims during the first weeks of his premiership was understandable.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "7c45a38c3a3d",
+          "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
+          "url": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-04T19:35:00+00:00",
+          "summary": "HSBC has paused all non-mandatory technology work until the end of the year, ordering its entire tech workforce to focus on cyber-resilience amid growing concerns about the rise of AI-powered attacks and cryptographic weaknesses.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "6fb355db2d78",
+          "title": "New York regulator seeks details of AI use in financial services",
+          "url": "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-04T15:43:00+00:00",
+          "summary": "The New York State Department of Financial Services is asking banks, fintechs and artificial intelligence developers for details on the use and oversight of customer-facing AI deployments.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "e3d94bc2dbc3",
+          "title": "Thunes to buy Januar for cross-border stablecoin and fiat interoperability",
+          "url": "https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-04T14:45:00+00:00",
+          "summary": "Cross-border money movement company Thunes has agreed to buy European digital asset and payment infrastructure provider Januar. Financial terms were not disclosed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "4b3c60862e9e",
+          "title": "What Happens When Fraudulent IDs Pass Verification Checks?",
+          "url": "https://thefintechtimes.com/cybersecurity/what-happens-when-fraudulent-ids-pass-verification-checks",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "claire",
+          "published": "2026-12-04T08:31:22+00:00",
+          "summary": "What Happens When Fraudulent IDs Pass Verification Checks? claire Fri, 4 Dec 2026 - 08:31",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "ed836ff1ea55",
+          "title": "UK Businesses Back ESG Banking but Put Affordability First, CRIF Finds",
+          "url": "https://thefintechtimes.com/uk-businesses-back-esg-banking-but-put-affordability-first-crif-finds",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "admin",
+          "published": "2026-12-03T11:45:08+00:00",
+          "summary": "UK Businesses Back ESG Banking but Put Affordability First, CRIF Finds admin Thu, 3 Dec 2026 - 11:45",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "2a47b9ddeca2",
+          "title": "Behind the Idea: Quality Clouds",
+          "url": "https://thefintechtimes.com/behind-the-idea-quality-clouds",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "admin",
+          "published": "2026-12-03T10:00:10+00:00",
+          "summary": "Behind the Idea: Quality Clouds admin Thu, 3 Dec 2026 - 10:00",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "ab963c18cf2d",
+          "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+          "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-03T05:00:00+00:00",
+          "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "e63f9ec90eb1",
+          "title": "Preparing for Nairobi: briefings and webinar recordings",
+          "url": "https://taxjustice.net/2026/12/03/preparing-for-nairobi-briefings-and-webinar-recordings/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bob Michel",
+          "published": "2026-12-03T10:33:02+00:00",
+          "summary": "Between 30 November and 10 December 2026, countries will gather in Nairobi for the sixth session of negotiations of the United Nations Framework Convention on International Tax Cooperation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "4d7db65d088f",
+          "title": "Regulations Regarding Payment of Tax by Commercially Acceptable Means; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24135/regulations-regarding-payment-of-tax-by-commercially-acceptable-means-correction",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "This document includes corrections to Treasury Decision 10060 published in the Federal Register on Monday, October 19, 2026. Treasury Decision 10060 contains final regulations regarding the payment of tax by commercially acceptable means.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "feebfe47ccd3",
+          "title": "Agency Information Collection Activities; Comment Request on Form To Submit Civil Rights Complaint",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24133/agency-information-collection-activities-comment-request-on-form-to-submit-civil-rights-complaint",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "d1be2dd7bac7",
+          "title": "The EU’s Multiannual Financial Frameworks Negotiations: Five Own Resource Questions Answered",
+          "url": "https://taxfoundation.org/blog/eu-budget-digital-services-tax-questions/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Martha Caziero",
+          "published": null,
+          "summary": "Ahead of the European Council’s December summit on the EU’s Multiannual Financial Framework 2028-2034, we answer some essential questions to navigate the potential outcomes of the negotiation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "f0c1c08d9bb2",
+          "title": "IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump’s Other Tariffs, Study Finds",
+          "url": "https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Alex Durante",
+          "published": null,
+          "summary": "New research finds that imports covered by the IEEPA tariffs declined less, and producer prices rose less, than what would have been expected given historical data.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "41eb1f1b7c08",
+          "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-01T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts When everything is changing at once, what’s the one thing a leader actually owes their team? Clarity.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "cf9351102f41",
+          "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+          "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-11-30T14:00:00+00:00",
+          "summary": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "30b7e2079ec1",
+          "title": "Product Ethics in the Age of AI",
+          "url": "https://www.romanpichler.com/blog/product-ethics-in-the-age-of-ai/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-10-05T09:39:41+00:00",
+          "summary": "AI is changing not only what product teams can build, but also what they need to take responsibility for.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "dde2fffd59d4",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Julie Bort",
+          "published": "2026-12-05T00:14:47+00:00",
+          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "6d7ea69ff398",
+          "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Reuters",
+          "published": "2026-12-04T22:58:14+00:00",
+          "summary": "AI chipmaker’s shares fall 2% in extended trading following 8% decline during market hours Nvidia said on Friday that it would delay filing its quarterly report with the US securities regulator by the prescribed deadline, citing the ongoing board investigation into its CEO, Jensen Huang…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "82746d557295",
+          "title": "Yo is back to remind us of a time when the internet was fun",
+          "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Sarah Perez",
+          "published": "2026-12-04T22:22:13+00:00",
+          "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "dfe69008c70f",
+          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-04T21:14:42+00:00",
+          "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "cbe6a091e3bb",
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-04T21:13:36+00:00",
+          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "b444c9c2dc77",
+          "title": "Silicon Valley’s biggest trend of the year is merch",
+          "url": "https://www.fastcompany.com/91653379/silicon-valley-loves-corporate-merch-palantir-openai-perplexity",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "María José Gutiérrez Chávez",
+          "published": "2026-12-04T20:51:00+00:00",
+          "summary": "Gone are the days of office-branded pens and stickers that end up in the trash, at least in Silicon Valley. A new wave of corporate merchandise has arrived.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "b136476571b1",
+          "title": "Bill Gates warns AI could enable a ‘large-scale bioterrorism attack’",
+          "url": "https://www.fastcompany.com/91653443/bill-gates-warns-ai-could-enable-a-large-scale-bioterrorism-attack",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Taylor Hatmaker",
+          "published": "2026-12-04T20:35:24+00:00",
+          "summary": "Bill Gates issued a dire new warning about the risks posed by AI – and he hopes Congress will listen.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "b85263062d18",
+          "title": "World chess president hit with US fraud suit during $2.5m title match his company sponsors",
+          "url": "https://www.theguardian.com/sport/2026/dec/04/timur-turlov-world-chess-president-sec-fraud-lawsuit-freedom-holding",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Bryan Armen Graham",
+          "published": "2026-12-04T18:34:33+00:00",
+          "summary": "SEC sues Timur Turlov and Freedom Holding for fraud Freedom is major sponsor of World Chess Championship Conglomerate denies claims over nearly $4bn in shares Timur Turlov, the 39-year-old president of chess’s world governing body (Fide), was sued for securities fraud by US regulators on…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
