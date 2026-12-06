@@ -2,20 +2,20 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-05",
-    "date_long": "Saturday, 5 December 2026",
+    "date": "2026-12-06",
+    "date_long": "Sunday, 6 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-05T21:23+05:30",
+    "generated_at": "2026-12-06T05:58+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 46,
+    "total_articles": 45,
     "reading_minutes": 10,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
-      "editorials-opinion": 8,
+      "editorials-opinion": 7,
       "fintech-taxtech": 6,
       "tax-policy": 6,
       "product-analysis": 8,
@@ -23,51 +23,51 @@
     },
     "keywords": [
       {
-        "term": "must",
-        "count": 6
-      },
-      {
         "term": "world",
-        "count": 6
+        "count": 5
       },
       {
         "term": "product",
         "count": 5
       },
       {
-        "term": "company",
-        "count": 4
-      },
-      {
-        "term": "nvidia",
-        "count": 4
-      },
-      {
-        "term": "guardian view",
-        "count": 3
-      },
-      {
         "term": "five",
-        "count": 3
+        "count": 4
       },
       {
-        "term": "killed",
-        "count": 3
+        "term": "know",
+        "count": 4
       },
       {
         "term": "people",
-        "count": 3
+        "count": 4
       },
       {
-        "term": "narrative form",
+        "term": "trump",
+        "count": 4
+      },
+      {
+        "term": "market",
+        "count": 4
+      },
+      {
+        "term": "must",
+        "count": 4
+      },
+      {
+        "term": "attack pakistan",
         "count": 2
       },
       {
-        "term": "form keynote",
+        "term": "pakistan mine",
         "count": 2
       },
       {
-        "term": "jensen huang",
+        "term": "militant attack",
+        "count": 2
+      },
+      {
+        "term": "project balochistan",
         "count": 2
       }
     ],
@@ -103,28 +103,28 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "42,380.00",
-        "change_pct": -17.25,
+        "display": "43,243.00",
+        "change_pct": -4.31,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,291.42",
-        "change_pct": -17.11,
+        "display": "1,338.00",
+        "change_pct": -5.59,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Venture Capital",
-    "definition": "A form of private equity and a type of financing that investors provide to startup companies and small businesses that are believed to have long-term growth potential.",
+    "term": "Amortization",
+    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 5",
-    "definition": "edit · refresh · view Word of the day for December 5 hanukkiah n (Judaism) A nine-branched menorah holding eight candles and a shamash (“candle for lighting the other candles”), used during Hanukkah.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261205000000/en",
+    "word": "Word of the day for December 6",
+    "definition": "edit · refresh · view Word of the day for December 6 shamash n (Judaism) A sexton or warden of a synagogue. (by extension) An attendant; specifically, an official of a beth din (“rabbinical court which regulates certain parts of…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261206000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,60 +136,74 @@
       "kicker": "The World Today",
       "articles": [
         {
+          "id": "faaa7cd45dd6",
+          "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-06T00:00:00+00:00",
+          "summary": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
           "id": "2e85b3299bc6",
-          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-05T15:39:33+00:00",
-          "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+          "published": "2026-12-05T23:09:51+00:00",
+          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 16
         },
         {
-          "id": "fdb2ddcc094f",
-          "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-          "source": "Al Jazeera",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-05T15:33:49+00:00",
-          "summary": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "65b4340dd35e",
-          "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "id": "9d97d5f04c7a",
+          "title": "Watch: What we know about attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-05T15:11:37+00:00",
-          "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+          "published": "2026-12-05T22:59:01+00:00",
+          "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
+          "words": 24
         },
         {
-          "id": "19df413e2449",
-          "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+          "id": "59cd9f504633",
+          "title": "Young Nigerians going off campus and getting online as social media industry booms",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Emily Jones",
-          "published": "2026-12-05T14:22:41+00:00",
-          "summary": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
+          "author": "Jewel Bright",
+          "published": "2026-12-05T22:48:43+00:00",
+          "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 26
+        },
+        {
+          "id": "00123aaa7e41",
+          "title": "What you need to know about new White House press secretary Mike Waltz",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Brian Mann",
+          "published": "2026-12-05T22:01:00+00:00",
+          "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
         },
         {
           "id": "42572ecb77af",
@@ -204,20 +218,6 @@
           "license": "",
           "license_url": "",
           "words": 43
-        },
-        {
-          "id": "e5301f35c1ad",
-          "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Eyder Peralta",
-          "published": "2026-12-05T12:39:58+00:00",
-          "summary": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
         },
         {
           "id": "13f18c9c5201",
@@ -284,17 +284,31 @@
       "articles": [
         {
           "id": "fe6237f59e36",
-          "title": "Careful what you say about ICE – they’re monitoring mean tweets | Arwa Mahdawi",
+          "title": "Careful what you say about ICE – they want to monitor your mean tweets | Arwa Mahdawi",
           "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ice-monitoring-social-media",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
           "author": "Arwa Mahdawi",
-          "published": "2026-12-05T13:00:27+00:00",
+          "published": "2026-12-06T00:08:46+00:00",
           "summary": "A new report reveals the agency’s surveillance plans, threatening the free speech Republicans love to defend Have you ever wondered why Immigration and Customs Enforcement (ICE) officers are always dressed like they’re about to go into battle in one of the world’s most dangerous combat…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
+        },
+        {
+          "id": "e227324c63ce",
+          "title": "Australians were swindled into letting the housing market become a proxy for the economy. How can Albanese fix the mess? | Julianne Schultz",
+          "url": "https://www.theguardian.com/australia-news/commentisfree/2026/dec/06/how-can-albanese-fix-australias-broken-housing-market-property-economy",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Julianne Schultz",
+          "published": "2026-12-05T19:00:35+00:00",
+          "summary": "Nations that experimented with a housing-dominated economy hit the wall during the GFC. But Australia cruised on with a version of local exceptionalism When property prices fall, we all feel poorer. But we can’t say we weren’t warned.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
         },
         {
           "id": "2413c226ebb8",
@@ -323,20 +337,6 @@
           "license": "",
           "license_url": "",
           "words": 34
-        },
-        {
-          "id": "b225117fe4bb",
-          "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Gaby Hinsliff",
-          "published": "2026-12-05T07:00:19+00:00",
-          "summary": "Extending the licence fee to streamers would only stoke public resentment – but the broadcaster is crucial to our national wellbeing, and we must say so “Slopaganda” is, according to the publishers of the Oxford English Dictionary, officially its word of 2026.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 42
         },
         {
           "id": "37b3a2d1d21b",
@@ -379,20 +379,6 @@
           "license": "",
           "license_url": "",
           "words": 24
-        },
-        {
-          "id": "ef3b4590d03b",
-          "title": "The Guardian view on prisons: ministers must push back against Tory expansion plans | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-prisons-ministers-must-push-back-against-tory-expansion-plans",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-03T18:54:45+00:00",
-          "summary": "New jails are not the solution to overcrowding, but a strengthened probation service could be Andy Burnham’s decision to restrict early prison releases after a campaign by victims during the first weeks of his premiership was understandable.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
         }
       ]
     },
@@ -703,18 +689,32 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "6837082ad86e",
-          "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-          "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+          "id": "03ab832ce195",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
           "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Sarah Perez",
-          "published": "2026-12-05T15:18:36+00:00",
-          "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+          "author": "Anthony Ha",
+          "published": "2026-12-05T20:22:40+00:00",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
+          "words": 19
+        },
+        {
+          "id": "ad0bab3d154f",
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-05T18:51:03+00:00",
+          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 10
         },
         {
           "id": "ee63a1d8206f",
@@ -785,20 +785,6 @@
           "license": "",
           "license_url": "",
           "words": 15
-        },
-        {
-          "id": "b60826091ad0",
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Julie Bort",
-          "published": "2026-12-05T01:29:08+00:00",
-          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
         },
         {
           "id": "6d7ea69ff398",
