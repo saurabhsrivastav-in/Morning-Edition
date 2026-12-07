@@ -2,40 +2,40 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-06",
-    "date_long": "Sunday, 6 December 2026",
+    "date": "2026-12-07",
+    "date_long": "Monday, 7 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-06T21:24+05:30",
+    "generated_at": "2026-12-07T06:03+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 43,
-    "reading_minutes": 11,
+    "total_articles": 45,
+    "reading_minutes": 10,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
-      "editorials-opinion": 6,
-      "fintech-taxtech": 5,
+      "editorials-opinion": 7,
+      "fintech-taxtech": 6,
       "tax-policy": 6,
       "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
       {
-        "term": "people",
-        "count": 5
-      },
-      {
         "term": "product",
         "count": 5
       },
       {
-        "term": "city",
+        "term": "people",
         "count": 4
       },
       {
-        "term": "trump",
+        "term": "israeli",
+        "count": 3
+      },
+      {
+        "term": "leader",
         "count": 3
       },
       {
@@ -43,27 +43,27 @@
         "count": 3
       },
       {
-        "term": "state",
+        "term": "israel",
         "count": 3
       },
       {
-        "term": "without",
+        "term": "attacks",
         "count": 3
       },
       {
-        "term": "despite",
+        "term": "turn",
         "count": 3
       },
       {
-        "term": "military chief",
-        "count": 2
-      },
-      {
-        "term": "hamas military",
+        "term": "prime minister",
         "count": 2
       },
       {
         "term": "guardian view",
+        "count": 2
+      },
+      {
+        "term": "narrative form",
         "count": 2
       },
       {
@@ -103,28 +103,28 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "46,469.00",
-        "change_pct": 10.14,
+        "display": "46,464.00",
+        "change_pct": 7.37,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,436.34",
-        "change_pct": 11.61,
+        "display": "1,430.94",
+        "change_pct": 6.86,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Amortization",
-    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
+    "term": "EBITDA",
+    "definition": "Earnings Before Interest, Taxes, Depreciation, and Amortization—a measure of a company's overall financial performance.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 6",
-    "definition": "edit · refresh · view Word of the day for December 6 shamash n (Judaism) A sexton or warden of a synagogue. (by extension) An attendant; specifically, an official of a beth din (“rabbinical court which regulates certain parts of…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261206000000/en",
+    "word": "Word of the day for December 7",
+    "definition": "edit · refresh · view Word of the day for December 7 archisynagogue n (Judaism, obsolete except historical) The head of a synagogue, generally a layperson, who was responsible for various administrative matters such as selecting people to fulfil roles…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261207000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,32 +136,102 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "f122aa407374",
-          "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+          "id": "6e911fe85585",
+          "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-06T15:39:18+00:00",
-          "summary": "Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.",
+          "published": "2026-12-07T00:00:00+00:00",
+          "summary": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 11
+          "words": 17
         },
         {
-          "id": "bb6928ba60b8",
-          "title": "Israeli strike kills Hamas military chief in Gaza",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-          "source": "NPR News",
+          "id": "cf9570615486",
+          "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+          "url": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
+          "source": "Al Jazeera",
           "section": "national-international",
-          "author": "Anas Baba",
-          "published": "2026-12-06T14:55:35+00:00",
-          "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+          "author": "",
+          "published": "2026-12-06T23:48:53+00:00",
+          "summary": "New South Wales health authorities say the person has 'non-specific symptoms of an infection' similar to those of Ebola.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 27
+          "words": 19
+        },
+        {
+          "id": "14a8d807763d",
+          "title": "Eisenkot says he's ready to form Israeli government",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-06T22:43:46+00:00",
+          "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "0d6cb3eadc1b",
+          "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Itay Stern",
+          "published": "2026-12-06T20:46:57+00:00",
+          "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "c6a72370ccc6",
+          "title": "Gambian president wins third term in tight election",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-06T18:53:33+00:00",
+          "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "1bdf2ca89d24",
+          "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
+          "url": "https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Franca Umasoye Igwe",
+          "published": "2026-12-06T18:16:36+00:00",
+          "summary": "Jemima Antwi, a Ghanaian Asante woman and advocate for African languages and cultural heritage, shares her journey promoting Twi through digital platforms.",
+          "full_html": "<p><em>Making Twi visible in the digital world: Jemima Antwi on preserving African knowledge for future generations.</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist/\">Global Voices</a></p><p>Photo of Jemima Antwi, used with permission.</p>\n<p>This interview is part of the African Languages Digital Activism series by Rising Voices, highlighting the personal journeys of activists working to preserve, promote, and revitalise African languages. Through their stories, the series explores the role of digital platforms, community initiatives, and local knowledge in strengthening the presence of African languages both online and offline.</p>\n<p>In this edition, Umasoye speaks with Jemima Antwi, a language activist from Ghana working to promote the <a href=\"https://en.wikipedia.org/wiki/Twi-Fante_language\">Twi language</a>. She shares his journey into language activism, the challenges and opportunities facing Twi, and the initiatives helping to ensure its continued use and transmission to future generations.</p>\n<h3>About the Activist</h3>\n<p>Jemima Antwi is a Ghanaian, an <a href=\"https://en.wikipedia.org/wiki/Asante_people\">Asante</a> woman born and raised in the Ashanti Region of Ghana. She is passionate about African languages, culture, and heritage, and believes in the importance of preserving African stories and making them accessible to the world.</p>\n<p>Jemima is a member of <a href=\"https://globalopeninitiative.org/\">Global Open Initiative Foundation</a> and <a href=\"https://en.wikipedia.org/wiki/Wikipedia:Wikimedians_of_Twi_Language_User_Group/Hub_Research_in_West_Africa\">Wikimedians of Twi Language</a>, where she contributes to efforts to promote the Twi language and make Ghanaian culture and knowledge more visible on digital platforms.</p>\n<p>She is also the Project Lead of<a href=\"https://meta.wikimedia.org/wiki/AfroCuration_Ghana_2026\"> AfroCuration Ghana</a>, an initiative built around the theme “Who We Are.” The project celebrates African identity, languages, arts, traditions, and cultural heritage by encouraging people to document and share their knowledge online. Since its first edition in 2023, AfroCuration Ghana has continued through the 2025 and 2026 editions, bringing people together to preserve African heritage and promote indigenous languages in the digital space.</p>\n<b>Rising Voices (RV): Tell us about yourself, your language and your connection to it.</b>\n\n<blockquote>\n<strong>Jemima Antwi (JA): </strong>My name is Jemima Antwi, and I am a graduate of KNUST, where I studied Sociology and Akan. I currently serve as a leader in the Twi Wikipedia community and a project lead for AfroCuration. Twi is more than a language to me; it is part of who we are as a people. It carries our stories, culture, values, and identity. Through my work, I have come to appreciate how important it is to preserve our language and make it accessible to future generations, especially in a world that is becoming increasingly digital.\n</blockquote>\n<b>RV: How is your language seen and talked about within and outside your community, and what would you like to strengthen or change?</b>\n<blockquote>\n\n<strong>JA:</strong> Twi is widely spoken and loved in Ghana, and it plays a big role in our everyday lives. However, I feel it is still underrepresented in education, research, and digital technology. Outside our community, people may recognize Twi through music and culture without fully appreciating its depth.\n\nI want to help change the idea that African languages are only meant for everyday conversations. Twi can also be a language of knowledge, innovation, and technology. I want to see it represented online in ways that reflect its true value.\n\n</blockquote>\n<b>RV: Was there a particular moment when you decided you wanted to do something for your language?</b>\n<blockquote>\n\n<strong>JA:</strong> It wasn&#x27;t one particular moment; it was a gradual realization. Studying Akan and becoming involved in the Twi Wikipedia community made me think about how much knowledge exists in our language but is still missing from the digital world.\n\nI began to see that speaking a language is not enough; we also need to document it, create resources in it, and make it accessible to others. That realization inspired me to become more intentional about contributing to the growth and digital presence of Twi.\n\n</blockquote>\n<b>RV: What are you currently creating, documenting, teaching or building for your language?</b>\n<blockquote>\n\n<strong>JA:</strong> I currently contribute to the Twi Wikipedia community, helping to make knowledge available in Twi and encouraging greater participation in documenting information in our language. I also work as a project lead for AfroCuration, contributing to efforts to preserve African languages and cultural heritage digitally.\n\nThrough these roles, I want to help ensure that our language and cultural knowledge are not lost or overlooked, but remain accessible to both present and future generations.\n\n</blockquote>\n<b>RV: What has surprised you most about sharing your language in digital spaces?</b>\n<blockquote>\n\n<strong>JA: </strong>What surprises me most is that a language spoken by so many people can still have so many gaps in its digital representation. It has made me realize that speaking a language and making it visible online are two very different things.\n\nI&#x27;ve also learned that preserving a language takes more than technology. It takes people who understand the language, care about its future, and are willing to contribute their time and knowledge.\n\n</blockquote>\n<b>RV: What gives you hope about the future of your language?</b>\n\n<blockquote>\n<strong>JA: </strong>What gives me hope is knowing that Twi is still very much alive. People use it every day to communicate, tell stories, create music, and pass knowledge from one generation to another. I am also encouraged by the work being done to bring African languages into digital spaces. I believe that with more community involvement and consistent effort, we can create a future where Twi is not just spoken but also widely used in education, technology, and access to knowledge.\n</blockquote>\n<b>RV: Describe some of the challenges that prevent your language from being fully utilized online.</b>\n\n<blockquote>\n<strong>JA: </strong>One major challenge is the limited availability of high-quality Twi content and language data online, especially compared with English. This affects how well digital tools and AI systems understand and communicate in Twi. There are also challenges with spelling variations, dialect differences, and documenting cultural knowledge that is often passed down orally. I believe we need more collaboration between native speakers, researchers, and technology developers to address these gaps. Most importantly, Twi speakers must be part of the process so that our language is represented accurately and authentically.\n</blockquote>\n\n\n<p>Follow Jemima Antwi on <a href=\"https://tiktok.com/@jemmy.antwi\">Tiktok</a> to  learn more about her work in promoting the Twi language.</p>\n<p>Discover more stories and learn about the African Languages Digital Activism series through <a href=\"https://rising.globalvoices.org/\">Rising Voices</a>.</p>\n\n\n\n<strong>Written by <a href=\"https://globalvoices.org/author/francaigwe/\">Franca Umasoye Igwe</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1009
+        },
+        {
+          "id": "8fddb83a77c5",
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-06T17:13:38+00:00",
+          "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
         },
         {
           "id": "a6fa6caef21e",
@@ -176,62 +246,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "89b3e05c7c74",
-          "title": "Surfer dies in shark attack in eastern Australia",
-          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-06T13:24:41+00:00",
-          "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 11
-        },
-        {
-          "id": "204f6254a083",
-          "title": "California could be the first state to require standards for powerful AI models",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Rachael Myrow",
-          "published": "2026-12-06T12:38:44+00:00",
-          "summary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
-        },
-        {
-          "id": "859a57d09925",
-          "title": "Hamas military chief killed in overnight Gaza strike",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-06T12:17:02+00:00",
-          "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "b11108176721",
-          "title": "How Bangladesh’s women fishers are left unprotected by the state",
-          "url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "Maksuda Akter",
-          "published": "2026-12-06T08:42:41+00:00",
-          "summary": "Despite women's vital roles in fishing, only 2.5 percent of Bangladesh's 1.7 million registered fishers are women. Without these crucial ID cards they miss out on government benefits and support.",
-          "full_html": "<p><em>Despite women’s contributions to fishing, their official registration remains limited, depriving them of government benefits and support</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state/\">Global Voices</a></p><a href=\"https://commons.wikimedia.org/wiki/File:Traditional_fishing_festival_46.jpg\"></a><p>Dozens of villagers and fishermen join Bangladesh&#x27;s traditional fishing festival in knee-deep water, using bamboo tools. <a href=\"https://commons.wikimedia.org/wiki/File:Traditional_fishing_festival_46.jpg\">Image</a> via Wikipedia by <a href=\"https://commons.wikimedia.org/wiki/User:Azimronnie\">Azim Ronnie</a>. CC <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">BY-SA 4.0</a>.</p>\n<p>For many families along the Bay of Bengal, fishing is the main source of income. When <a href=\"https://icsf.net/samudra/bangladesh-closed-season-the-sea-of-disquiet/\">four different seasonal fishing bans</a> stop them from going to rivers or the sea, government assistance can become an important source of support. But accessing that support is not always straightforward, particularly for women whose work in the fishing sector often goes unrecognized.</p>\n<p>In September 2025, Department of Fisheries Director General Abdur Rouf <a href=\"https://www.thedailystar.net/business/news/govt-cancels-illegally-obtained-vgf-cards-adviser-3988421\">said</a> that only around 44,000 of Bangladesh’s 1.7 million registered fishers were women — only 2.5 percent. Although women participate in catching fish, repairing nets, collecting shrimp fry, and processing catches, their representation in official registration remains limited.</p>\n<h3>Fisherwomen without valid ID cards</h3>\n<p>A 2025 <a href=\"https://badabonsangho.org/wp-content/uploads/2025/09/Study-on-Women-Fisher-Folk-Communities-in-Coastal-Region-of-Bangladesh-1-1.pdf\">study</a> by Badabon Sangho, a Bangladesh-based women’s rights organization,  provides a closer look at the problem. The research found that 83 percent of the 525 women fisherfolk surveyed in Chila Union of Bagerhat’s Mongla upazila in the South of Bangladesh did not have valid fisherfolk identification cards, although 67 percent reported completing the registration process.</p>\n<p>The problem has also been reported in <a href=\"https://en.wikipedia.org/wiki/Bhola_District\">Bhola district</a>, where an estimated 3,000 women involved in fishing were not included in the government&#x27;s registration list, according to Mohammad Ershad Ullah, organizing secretary of the Bhola District Small Fishermen’s Association, as <a href=\"https://www.bssnews.net/district/367229\">reported by Bangladesh Sangbad Sangstha (BSS)</a> in March 2026.</p>\n<p>Among them was Kulsum Begum, 60, who has spent decades fishing alongside her husband while living on a boat at Tulatuli fishing ghat. Despite years of work, she had not received a fisherfolk identification card or government assistance.</p>\n<p>“At what age will I get a fisherman card, and will I ever receive government assistance?” she told BSS. “I want to build a small house above the river to avoid the constant soaking in rain and sun.”</p>\n<p>Rashida Begum, 55, from the Rajapur Jorakhal area, described a similar struggle.</p>\n<p>“I was born in a boat. Since childhood, I’ve been fishing to feed my family. But the government doesn’t even recognize us. We get no fishing cards or government aid. We live in the river with our children. It would be better if the government cared for us now.”</p>\n<p>Bhola District Fisheries Officer Iqbal Hossain <a href=\"https://www.bssnews.net/district/367229\">told BSS</a> that women would be prioritized in future registration efforts. Bhola Sadar Upazila Nirbahi Officer Arifuzzaman also said women from the Manta fishing community and other female fishers would be included in the new registration process.</p>\n<h3>How missing ID cards affect access to government support</h3>\n<p>A fisherfolk identification card is not just proof of occupation; it is also a requirement for accessing certain government benefits. The Ministry of Fisheries and Livestock&#x27;s 2021–2026<a href=\"https://socialprotection.gov.bd/wp-content/uploads/2025/04/Action-Plan-For-Implementation-of-NSSS-of-Bangladesh-2021-26-Short-Version.pdf\"> action plan</a> states that food assistance under the Vulnerable Group Feeding (VGF) program for fishers is distributed only to ID cardholders. In January 2026,<a href=\"https://www.thedailystar.net/news/bangladesh/news/8000-fishers-registration-cards-be-cancelled-4073171\"> The Daily Star reported</a> that thousands of fishers in Kalapara, a subdistrict of Patuakhali in southern coastal Bangladesh, had been deprived of VGF assistance during fishing bans because they lacked registration cards.</p>\n<p>Bangladesh’s <a href=\"https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-fisheries-chittagong/2024/12/3a9dcf979de04aefa91e68001ec05141.pdf\">2019 guidelines</a> for fisherfolk registration define a fisher as someone who earns a living by catching fish using nets, boats, or other equipment. However, the definition does not specifically mention activities such as fish drying, processing, marketing, or net repair, which are common among women working in the sector.</p>\n<p>To obtain an identification card, applicants must submit their documents to the local fisheries office. Their applications are then verified by a committee chaired by the <a href=\"https://en.wikipedia.org/wiki/Upazila_Nirbahi_Officer\">Upazila Nirbahi Officer</a> (UNO). But even women directly involved in fishing have reported difficulties getting registered.</p>\n<p>Badabon Sangho’s <a href=\"https://badabonsangho.org/wp-content/uploads/2025/09/Study-on-Women-Fisher-Folk-Communities-in-Coastal-Region-of-Bangladesh-1-1.pdf#page=14\">research</a> documented cases of women submitting documents and money for identification cards but waiting three to four years without receiving them.</p>\n<p>A 42-year-old fisherwoman, whose husband was also involved in fishing, described being questioned by a local representative after applying twice.</p>\n<p>“When I submitted money and papers twice in 2017 and in 2018 for the card, one of the local representatives asked me, being a woman, why do I need a card? Do I go to the sea? Do I catch Hilsha? No! Then how can I ask for the card?” she said.</p>\n<p>The study <a href=\"https://badabonsangho.org/wp-content/uploads/2025/09/Study-on-Women-Fisher-Folk-Communities-in-Coastal-Region-of-Bangladesh-1-1.pdf\">found</a> that women involved in catching small fish, collecting shrimp and repairing nets were often treated differently from men who went to sea to catch hilsa, a local fish similar to herring. This also affected their access to assistance, as government rice ration cards distributed to fishing households were frequently registered in their husbands’ names.</p>\n<p>In Chila Union, the researchers <a href=\"https://badabonsangho.org/wp-content/uploads/2025/09/Study-on-Women-Fisher-Folk-Communities-in-Coastal-Region-of-Bangladesh-1-1.pdf\">recorded</a> 6,695 registered fishers, including 1,234 women. The study reported that there was no established mechanism to ensure equal distribution of rice assistance between registered male and female fishers during fishing bans.</p>\n<p>“If my husband has a card, do I not exist in the eyes of the government?” One woman said in the study.</p>\n<p>A local field administration representative interviewed for the <a href=\"https://badabonsangho.org/wp-content/uploads/2025/09/Study-on-Women-Fisher-Folk-Communities-in-Coastal-Region-of-Bangladesh-1-1.pdf#page=14\">2025 Badabon Sangho study</a> said, “There is no such system as of now to guarantee the equal distribution of rations among the 6 unions and 1 <a href=\"https://en.wikipedia.org/wiki/List_of_municipal_corporations_in_Bangladesh\">Pourasava</a> (municipal corporation) of Mongla and among male and female fisherfolk in rationing. Yes, there is this persistent inequality.”</p>\n<p>The <a href=\"https://badabonsangho.org/wp-content/uploads/2025/09/Study-on-Women-Fisher-Folk-Communities-in-Coastal-Region-of-Bangladesh-1-1.pdf#page=32\">study</a> also found that 53 percent of the 525 surveyed women had never received government or administrative assistance, while only 13 percent were enrolled in <a href=\"https://guk.org.bd/programs/development-projects/vulnerable-group-development/\">Vulnerable Group Development</a> (VGD) or <a href=\"https://documents1.worldbank.org/curated/en/461531552967731486/pdf/135379-BRI-PUBLIC-18-3-2019-10-13-54-ProgrambriefonVGFF.pdf\">Vulnerable Group Feeding (VGF)</a> programs.</p>\n<p>The consequences extended beyond food assistance. In Mongla, membership in the fisherfolk cooperative and federation required an identification card. Women without cards therefore faced barriers to accessing cooperative loans.</p>\n<p>The Badabon Sangho study reported that cooperative loans carried an interest rate of around 10 percent, compared with 20–30 percent charged by private lenders, locally known as dadon providers.</p>\n<p>One woman explained how this affected her borrowing options.</p>\n<p>“My friend who is a member of the cooperative with her fisherman card gets the flexibility to repay the loan slowly and with minimum interest, whereas if I take a loan from dadon, I have to keep my jewelry mortgaged and if I ever fail to repay, the lenders will take my fishing equipment away, making my situation worse.”</p>\n<p>However, receiving an identification card does not automatically guarantee assistance under every program.</p>\n<p>At an <a href=\"https://www.thedailystar.net/roundtables/news/breaking-barriers-recognize-and-empower-women-fisherfolks-3998056\">August 2025 policy dialogue reported by The Daily Star</a>, Department of Fisheries Assistant Director Mostafa-Al-Razib explained that VGF assistance for hilsa fishers was limited to those involved in hilsa harvesting, while women often worked in processing, marketing, and repairing nets. “An ID card alone is not the solution,” he said.</p>\n<h3>Efforts to improve recognition</h3>\n<p>At a <a href=\"https://www.thedailystar.net/business/news/govt-cancels-illegally-obtained-vgf-cards-adviser-3988421\">September 2025 event</a>, then-Fisheries and Livestock Adviser Farida Akhter <a href=\"https://www.thedailystar.net/business/news/govt-cancels-illegally-obtained-vgf-cards-adviser-3988421\">said</a> the government had revised VGF cardholder lists and canceled cards obtained improperly by people not involved in fishing.</p>\n<p>She also called for women in fishing households to receive their own cards and acknowledged that the government could not provide VGF assistance to everyone who needed it during fishing bans. Discussions were underway with the Ministry of Finance to expand support, she said.</p>\n<p>The issue is not limited to Bangladesh. According to the <a href=\"https://www.fao.org/gender/learning-center/thematic-areas/gender-in-fisheries-and-aquaculture/3/\">Food and Agriculture Organization</a> (FAO), women account for around 40 percent of people involved in the global small-scale fisheries value chain. Yet many continue to face difficulties accessing resources, financial services, and opportunities to participate in decision-making.</p>\n<p>In Indonesia, women fishers have faced similar challenges obtaining official recognition. A 2020 <a href=\"https://wri-indonesia.org/en/insights/3-reasons-why-women-fisheries-matter-inclusive-economic-recovery\">report</a> by the World Resources Institute documented how 31 women fishers in Tambakpolo, Central Java, spent two years seeking fisher identification and insurance cards. The process included a nine-month wait to change their occupation from housewife to fisher on official identity documents.</p>\n<p>In Bangladesh, some changes have taken place at the local level. On September 16, 2026, 160 women <a href=\"https://badabonsangho.org/organized-public-meeting-to-provide-fisherfolk-id-card-on-16-september-2026/\">received</a> fisherfolk identification cards at a public meeting in Baidyamari, Chila Union, Bagerhat. The cards were distributed by the upazila fisheries officer.</p>\n<p>Badabon Sangho, which had supported the women’s applications through the regular registration process, <a href=\"https://badabonsangho.org/organized-public-meeting-to-provide-fisherfolk-id-card-on-16-september-2026/\">said</a> it would continue helping women fishers obtain formal recognition and improve their access to rights and government entitlements.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/maksudamaya/\">Maksuda Akter</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1375
         },
         {
           "id": "37ae24c3e2d4",
@@ -260,20 +274,6 @@
           "license": "",
           "license_url": "",
           "words": 43
-        },
-        {
-          "id": "780ea6f88aba",
-          "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-          "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-05T00:11:33+00:00",
-          "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
         }
       ]
     },
@@ -282,6 +282,48 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "e7bdb65aa23d",
+          "title": "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs",
+          "url": "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Arie Perliger, Director of Security Studies and Professor of Criminology and Justice Studies, UMass Lowell",
+          "published": "2026-12-06T23:03:16+00:00",
+          "summary": "Despite historic gains for Arab-led parties, almost all Jewish parties have refused to see them as potential partners.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "d4875186f12e",
+          "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-06T17:30:00+00:00",
+          "summary": "The UN peacekeeping mission to the country is coming to an end. Renewal is desperately needed The shocking scale and scope of Israel’s spring pummelling of Lebanon rocked a nation already bitterly familiar with war.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        },
+        {
+          "id": "5388b32d8f4e",
+          "title": "The Guardian view on England’s housebuilding crisis: an opportunity to rethink how homes are provided | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-englands-housebuilding-crisis-an-opportunity-to-rethink-how-homes-are-provided",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-06T17:25:00+00:00",
+          "summary": "England’s speculative development model guarantees an undersupply of unaffordable homes. More imaginative solutions are available Vistry, one of Britain’s largest housebuilders, counted on a housing recovery and land sales to help pay down its debts.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        },
         {
           "id": "45f509826b5a",
           "title": "After being stalked, Gemma lived in constant fear. Treatment began with strategies to manage her panic attacks | The Modern Mind",
@@ -295,6 +337,20 @@
           "license": "",
           "license_url": "",
           "words": 12
+        },
+        {
+          "id": "0d70c61f3f55",
+          "title": "Colombia’s peace deal is 10 years old. Its war economy never left",
+          "url": "https://theconversation.com/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Philippe Le Billon, Professor, Geography Department and School of Public Policy & Global Affairs, University of British Columbia",
+          "published": "2026-12-06T12:43:11+00:00",
+          "summary": "Ten years after a historic peace agreement, Colombia’s new administration vows ‘total war’ as armed groups turn to child recruitment. True peace-building requires tacking criminal governance.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
         },
         {
           "id": "886e61c14f37",
@@ -311,20 +367,6 @@
           "words": 11
         },
         {
-          "id": "c22ab5e8ca2d",
-          "title": "America’s execution by firing squad reveals a nation high on bloodlust | Francine Prose",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/americas-execution-by-firing-squad-reveals-a-nation-high-on-bloodlust",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Francine Prose",
-          "published": "2026-12-06T11:00:54+00:00",
-          "summary": "The midterms were encouraging, but for now we are still being governed by the vengeful, the bigoted and mean-spirited On 31 January 1945, Pte Edward “Eddie” Donald Slovik was executed for desertion by the US Army.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
           "id": "2413c226ebb8",
           "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
           "url": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
@@ -337,34 +379,6 @@
           "license": "",
           "license_url": "",
           "words": 18
-        },
-        {
-          "id": "37b3a2d1d21b",
-          "title": "The Guardian view on Huw Edwards: the wrong way to tackle an important subject",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/04/the-guardian-view-on-huw-edwards-the-wrong-way-to-tackle-an-important-subject",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-04T18:30:04+00:00",
-          "summary": "Channel 4 was right to pull its documentary about the presenter. The views of victims and experts must be heard Channel 4’s chief executive, Priya Dogra, took the right decision to pull the broadcaster’s Huw Edwards documentary on Tuesday.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
-          "id": "dcd2b9f93be7",
-          "title": "The Guardian view on 25 years of museum entry without charges: some of the best things in life are free | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/04/the-guardian-view-on-25-years-of-museum-entry-without-charges-some-of-the-best-things-in-life-are-free",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-04T18:25:04+00:00",
-          "summary": "Despite calls to introduce fees, universal access to the UK’s national collections has survived.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
         }
       ]
     },
@@ -386,6 +400,20 @@
           "license": "",
           "license_url": "",
           "words": 34
+        },
+        {
+          "id": "6fb355db2d78",
+          "title": "New York regulator seeks details of AI use in financial services",
+          "url": "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-04T15:43:00+00:00",
+          "summary": "The New York State Department of Financial Services is asking banks, fintechs and artificial intelligence developers for details on the use and oversight of customer-facing AI deployments.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
         },
         {
           "id": "4b3c60862e9e",
@@ -661,18 +689,60 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "816a20d7a810",
-          "title": "Business secretary warns against laws to slow AI development",
-          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+          "id": "01c581274e2e",
+          "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-06T14:43:37+00:00",
-          "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+          "published": "2026-12-07T00:05:38+00:00",
+          "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 18
+        },
+        {
+          "id": "6355fa0752f5",
+          "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-07T00:05:33+00:00",
+          "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "f336363ab7e2",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-06T21:42:49+00:00",
+          "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 11
+        },
+        {
+          "id": "1280a6591c24",
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-06T21:03:40+00:00",
+          "summary": "This was probably inevitable.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 4
         },
         {
           "id": "346ad1bacab2",
@@ -687,20 +757,6 @@
           "license": "",
           "license_url": "",
           "words": 43
-        },
-        {
-          "id": "1caf7437bdfc",
-          "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-          "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-06T12:58:27+00:00",
-          "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
         },
         {
           "id": "970cdca15158",
@@ -729,34 +785,6 @@
           "license": "",
           "license_url": "",
           "words": 32
-        },
-        {
-          "id": "03ab832ce195",
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Anthony Ha",
-          "published": "2026-12-05T20:22:40+00:00",
-          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "ad0bab3d154f",
-          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Anthony Ha",
-          "published": "2026-12-05T18:51:03+00:00",
-          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 10
         },
         {
           "id": "93c4d0221bef",

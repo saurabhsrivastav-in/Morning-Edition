@@ -1,0 +1,980 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-07",
+    "date_long": "Monday, 7 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-07T06:03+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 45,
+    "reading_minutes": 10,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 7,
+      "fintech-taxtech": 6,
+      "tax-policy": 6,
+      "product-analysis": 8,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "product",
+        "count": 5
+      },
+      {
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "israeli",
+        "count": 3
+      },
+      {
+        "term": "leader",
+        "count": 3
+      },
+      {
+        "term": "finds",
+        "count": 3
+      },
+      {
+        "term": "israel",
+        "count": 3
+      },
+      {
+        "term": "attacks",
+        "count": 3
+      },
+      {
+        "term": "turn",
+        "count": 3
+      },
+      {
+        "term": "prime minister",
+        "count": 2
+      },
+      {
+        "term": "guardian view",
+        "count": 2
+      },
+      {
+        "term": "narrative form",
+        "count": 2
+      },
+      {
+        "term": "form keynote",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9258",
+        "change_pct": 0.24,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7723",
+        "change_pct": 0.26,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.98",
+        "change_pct": 0.01,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "161.05",
+        "change_pct": 0.44,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "46,464.00",
+        "change_pct": 7.37,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,430.94",
+        "change_pct": 6.86,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "EBITDA",
+    "definition": "Earnings Before Interest, Taxes, Depreciation, and Amortization—a measure of a company's overall financial performance.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 7",
+    "definition": "edit · refresh · view Word of the day for December 7 archisynagogue n (Judaism, obsolete except historical) The head of a synagogue, generally a layperson, who was responsible for various administrative matters such as selecting people to fulfil roles…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261207000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "6e911fe85585",
+          "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-07T00:00:00+00:00",
+          "summary": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "cf9570615486",
+          "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+          "url": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-06T23:48:53+00:00",
+          "summary": "New South Wales health authorities say the person has 'non-specific symptoms of an infection' similar to those of Ebola.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "14a8d807763d",
+          "title": "Eisenkot says he's ready to form Israeli government",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-06T22:43:46+00:00",
+          "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "0d6cb3eadc1b",
+          "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Itay Stern",
+          "published": "2026-12-06T20:46:57+00:00",
+          "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "c6a72370ccc6",
+          "title": "Gambian president wins third term in tight election",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-06T18:53:33+00:00",
+          "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "1bdf2ca89d24",
+          "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
+          "url": "https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Franca Umasoye Igwe",
+          "published": "2026-12-06T18:16:36+00:00",
+          "summary": "Jemima Antwi, a Ghanaian Asante woman and advocate for African languages and cultural heritage, shares her journey promoting Twi through digital platforms.",
+          "full_html": "<p><em>Making Twi visible in the digital world: Jemima Antwi on preserving African knowledge for future generations.</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist/\">Global Voices</a></p><p>Photo of Jemima Antwi, used with permission.</p>\n<p>This interview is part of the African Languages Digital Activism series by Rising Voices, highlighting the personal journeys of activists working to preserve, promote, and revitalise African languages. Through their stories, the series explores the role of digital platforms, community initiatives, and local knowledge in strengthening the presence of African languages both online and offline.</p>\n<p>In this edition, Umasoye speaks with Jemima Antwi, a language activist from Ghana working to promote the <a href=\"https://en.wikipedia.org/wiki/Twi-Fante_language\">Twi language</a>. She shares his journey into language activism, the challenges and opportunities facing Twi, and the initiatives helping to ensure its continued use and transmission to future generations.</p>\n<h3>About the Activist</h3>\n<p>Jemima Antwi is a Ghanaian, an <a href=\"https://en.wikipedia.org/wiki/Asante_people\">Asante</a> woman born and raised in the Ashanti Region of Ghana. She is passionate about African languages, culture, and heritage, and believes in the importance of preserving African stories and making them accessible to the world.</p>\n<p>Jemima is a member of <a href=\"https://globalopeninitiative.org/\">Global Open Initiative Foundation</a> and <a href=\"https://en.wikipedia.org/wiki/Wikipedia:Wikimedians_of_Twi_Language_User_Group/Hub_Research_in_West_Africa\">Wikimedians of Twi Language</a>, where she contributes to efforts to promote the Twi language and make Ghanaian culture and knowledge more visible on digital platforms.</p>\n<p>She is also the Project Lead of<a href=\"https://meta.wikimedia.org/wiki/AfroCuration_Ghana_2026\"> AfroCuration Ghana</a>, an initiative built around the theme “Who We Are.” The project celebrates African identity, languages, arts, traditions, and cultural heritage by encouraging people to document and share their knowledge online. Since its first edition in 2023, AfroCuration Ghana has continued through the 2025 and 2026 editions, bringing people together to preserve African heritage and promote indigenous languages in the digital space.</p>\n<b>Rising Voices (RV): Tell us about yourself, your language and your connection to it.</b>\n\n<blockquote>\n<strong>Jemima Antwi (JA): </strong>My name is Jemima Antwi, and I am a graduate of KNUST, where I studied Sociology and Akan. I currently serve as a leader in the Twi Wikipedia community and a project lead for AfroCuration. Twi is more than a language to me; it is part of who we are as a people. It carries our stories, culture, values, and identity. Through my work, I have come to appreciate how important it is to preserve our language and make it accessible to future generations, especially in a world that is becoming increasingly digital.\n</blockquote>\n<b>RV: How is your language seen and talked about within and outside your community, and what would you like to strengthen or change?</b>\n<blockquote>\n\n<strong>JA:</strong> Twi is widely spoken and loved in Ghana, and it plays a big role in our everyday lives. However, I feel it is still underrepresented in education, research, and digital technology. Outside our community, people may recognize Twi through music and culture without fully appreciating its depth.\n\nI want to help change the idea that African languages are only meant for everyday conversations. Twi can also be a language of knowledge, innovation, and technology. I want to see it represented online in ways that reflect its true value.\n\n</blockquote>\n<b>RV: Was there a particular moment when you decided you wanted to do something for your language?</b>\n<blockquote>\n\n<strong>JA:</strong> It wasn&#x27;t one particular moment; it was a gradual realization. Studying Akan and becoming involved in the Twi Wikipedia community made me think about how much knowledge exists in our language but is still missing from the digital world.\n\nI began to see that speaking a language is not enough; we also need to document it, create resources in it, and make it accessible to others. That realization inspired me to become more intentional about contributing to the growth and digital presence of Twi.\n\n</blockquote>\n<b>RV: What are you currently creating, documenting, teaching or building for your language?</b>\n<blockquote>\n\n<strong>JA:</strong> I currently contribute to the Twi Wikipedia community, helping to make knowledge available in Twi and encouraging greater participation in documenting information in our language. I also work as a project lead for AfroCuration, contributing to efforts to preserve African languages and cultural heritage digitally.\n\nThrough these roles, I want to help ensure that our language and cultural knowledge are not lost or overlooked, but remain accessible to both present and future generations.\n\n</blockquote>\n<b>RV: What has surprised you most about sharing your language in digital spaces?</b>\n<blockquote>\n\n<strong>JA: </strong>What surprises me most is that a language spoken by so many people can still have so many gaps in its digital representation. It has made me realize that speaking a language and making it visible online are two very different things.\n\nI&#x27;ve also learned that preserving a language takes more than technology. It takes people who understand the language, care about its future, and are willing to contribute their time and knowledge.\n\n</blockquote>\n<b>RV: What gives you hope about the future of your language?</b>\n\n<blockquote>\n<strong>JA: </strong>What gives me hope is knowing that Twi is still very much alive. People use it every day to communicate, tell stories, create music, and pass knowledge from one generation to another. I am also encouraged by the work being done to bring African languages into digital spaces. I believe that with more community involvement and consistent effort, we can create a future where Twi is not just spoken but also widely used in education, technology, and access to knowledge.\n</blockquote>\n<b>RV: Describe some of the challenges that prevent your language from being fully utilized online.</b>\n\n<blockquote>\n<strong>JA: </strong>One major challenge is the limited availability of high-quality Twi content and language data online, especially compared with English. This affects how well digital tools and AI systems understand and communicate in Twi. There are also challenges with spelling variations, dialect differences, and documenting cultural knowledge that is often passed down orally. I believe we need more collaboration between native speakers, researchers, and technology developers to address these gaps. Most importantly, Twi speakers must be part of the process so that our language is represented accurately and authentically.\n</blockquote>\n\n\n<p>Follow Jemima Antwi on <a href=\"https://tiktok.com/@jemmy.antwi\">Tiktok</a> to  learn more about her work in promoting the Twi language.</p>\n<p>Discover more stories and learn about the African Languages Digital Activism series through <a href=\"https://rising.globalvoices.org/\">Rising Voices</a>.</p>\n\n\n\n<strong>Written by <a href=\"https://globalvoices.org/author/francaigwe/\">Franca Umasoye Igwe</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1009
+        },
+        {
+          "id": "8fddb83a77c5",
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-06T17:13:38+00:00",
+          "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "a6fa6caef21e",
+          "title": "Australia lags behind Asian trading partners in electrification, report finds",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Petra Stock",
+          "published": "2026-12-06T14:01:00+00:00",
+          "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fossil fuel imports are electrifying at a faster…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "37ae24c3e2d4",
+          "title": "The Pakistani dramas winning fans in India – despite the divide",
+          "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-05T23:02:49+00:00",
+          "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "42572ecb77af",
+          "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Donna Ferguson and agencies",
+          "published": "2026-12-05T13:01:34+00:00",
+          "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "e7bdb65aa23d",
+          "title": "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs",
+          "url": "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Arie Perliger, Director of Security Studies and Professor of Criminology and Justice Studies, UMass Lowell",
+          "published": "2026-12-06T23:03:16+00:00",
+          "summary": "Despite historic gains for Arab-led parties, almost all Jewish parties have refused to see them as potential partners.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "d4875186f12e",
+          "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-06T17:30:00+00:00",
+          "summary": "The UN peacekeeping mission to the country is coming to an end. Renewal is desperately needed The shocking scale and scope of Israel’s spring pummelling of Lebanon rocked a nation already bitterly familiar with war.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        },
+        {
+          "id": "5388b32d8f4e",
+          "title": "The Guardian view on England’s housebuilding crisis: an opportunity to rethink how homes are provided | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-englands-housebuilding-crisis-an-opportunity-to-rethink-how-homes-are-provided",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-06T17:25:00+00:00",
+          "summary": "England’s speculative development model guarantees an undersupply of unaffordable homes. More imaginative solutions are available Vistry, one of Britain’s largest housebuilders, counted on a housing recovery and land sales to help pay down its debts.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        },
+        {
+          "id": "45f509826b5a",
+          "title": "After being stalked, Gemma lived in constant fear. Treatment began with strategies to manage her panic attacks | The Modern Mind",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/trauma-survivor-ptsd-anxiety-mental-health-emdr-therapy",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Ahona Guha",
+          "published": "2026-12-06T14:00:56+00:00",
+          "summary": "Most people with trauma histories try to avoid situations that cause anxiety.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "0d70c61f3f55",
+          "title": "Colombia’s peace deal is 10 years old. Its war economy never left",
+          "url": "https://theconversation.com/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Philippe Le Billon, Professor, Geography Department and School of Public Policy & Global Affairs, University of British Columbia",
+          "published": "2026-12-06T12:43:11+00:00",
+          "summary": "Ten years after a historic peace agreement, Colombia’s new administration vows ‘total war’ as armed groups turn to child recruitment. True peace-building requires tacking criminal governance.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "886e61c14f37",
+          "title": "Floods, earthquakes, unrest: will we ever get a breather in Los Angeles? | Dave Schilling",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/los-angeles-floods-earthquakes-fires",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Dave Schilling",
+          "published": "2026-12-06T12:00:54+00:00",
+          "summary": "My city has spent years lurching from one disaster to another.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 11
+        },
+        {
+          "id": "2413c226ebb8",
+          "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
+          "url": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Mireille Rebeiz, Director of Dickinson Program in New Zealand, Dickinson College; University of Otago",
+          "published": "2026-12-05T12:32:36+00:00",
+          "summary": "An investigation into violence by Hezbollah and Israel found reasonable grounds to believe war crimes had taken place.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "7c45a38c3a3d",
+          "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
+          "url": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-04T19:35:00+00:00",
+          "summary": "HSBC has paused all non-mandatory technology work until the end of the year, ordering its entire tech workforce to focus on cyber-resilience amid growing concerns about the rise of AI-powered attacks and cryptographic weaknesses.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "6fb355db2d78",
+          "title": "New York regulator seeks details of AI use in financial services",
+          "url": "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-04T15:43:00+00:00",
+          "summary": "The New York State Department of Financial Services is asking banks, fintechs and artificial intelligence developers for details on the use and oversight of customer-facing AI deployments.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "4b3c60862e9e",
+          "title": "What Happens When Fraudulent IDs Pass Verification Checks?",
+          "url": "https://thefintechtimes.com/cybersecurity/what-happens-when-fraudulent-ids-pass-verification-checks",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "claire",
+          "published": "2026-12-04T08:31:22+00:00",
+          "summary": "What Happens When Fraudulent IDs Pass Verification Checks? claire Fri, 4 Dec 2026 - 08:31",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "ed836ff1ea55",
+          "title": "UK Businesses Back ESG Banking but Put Affordability First, CRIF Finds",
+          "url": "https://thefintechtimes.com/uk-businesses-back-esg-banking-but-put-affordability-first-crif-finds",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "admin",
+          "published": "2026-12-03T11:45:08+00:00",
+          "summary": "UK Businesses Back ESG Banking but Put Affordability First, CRIF Finds admin Thu, 3 Dec 2026 - 11:45",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "ab963c18cf2d",
+          "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+          "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-03T05:00:00+00:00",
+          "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "0d63fb1e6c01",
+          "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+          "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Sarah Perez",
+          "published": "2026-11-23T22:02:05+00:00",
+          "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "e63f9ec90eb1",
+          "title": "Preparing for Nairobi: briefings and webinar recordings",
+          "url": "https://taxjustice.net/2026/12/03/preparing-for-nairobi-briefings-and-webinar-recordings/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bob Michel",
+          "published": "2026-12-03T10:33:02+00:00",
+          "summary": "Between 30 November and 10 December 2026, countries will gather in Nairobi for the sixth session of negotiations of the United Nations Framework Convention on International Tax Cooperation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "4d7db65d088f",
+          "title": "Regulations Regarding Payment of Tax by Commercially Acceptable Means; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24135/regulations-regarding-payment-of-tax-by-commercially-acceptable-means-correction",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "This document includes corrections to Treasury Decision 10060 published in the Federal Register on Monday, October 19, 2026. Treasury Decision 10060 contains final regulations regarding the payment of tax by commercially acceptable means.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "feebfe47ccd3",
+          "title": "Agency Information Collection Activities; Comment Request on Form To Submit Civil Rights Complaint",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24133/agency-information-collection-activities-comment-request-on-form-to-submit-civil-rights-complaint",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "ba06500c684f",
+          "title": "COP31 failed in Antalya. Nairobi is where we can start fixing it",
+          "url": "https://taxjustice.net/2026/11/24/cop31-failed-in-antalya-nairobi-is-where-we-can-start-fixing-it/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Sergio Chaparro-Hernandez",
+          "published": "2026-11-24T07:19:52+00:00",
+          "summary": "The world woke up this week to headlines declaring COP31 in Antalya a failure. What exactly failed, and who is to blame, is already in dispute.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "d1be2dd7bac7",
+          "title": "The EU’s Multiannual Financial Frameworks Negotiations: Five Own Resource Questions Answered",
+          "url": "https://taxfoundation.org/blog/eu-budget-digital-services-tax-questions/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Martha Caziero",
+          "published": null,
+          "summary": "Ahead of the European Council’s December summit on the EU’s Multiannual Financial Framework 2028-2034, we answer some essential questions to navigate the potential outcomes of the negotiation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "f0c1c08d9bb2",
+          "title": "IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump’s Other Tariffs, Study Finds",
+          "url": "https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Alex Durante",
+          "published": null,
+          "summary": "New research finds that imports covered by the IEEPA tariffs declined less, and producer prices rose less, than what would have been expected given historical data.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "41eb1f1b7c08",
+          "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-01T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts When everything is changing at once, what’s the one thing a leader actually owes their team? Clarity.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "cf9351102f41",
+          "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+          "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-11-30T14:00:00+00:00",
+          "summary": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "30b7e2079ec1",
+          "title": "Product Ethics in the Age of AI",
+          "url": "https://www.romanpichler.com/blog/product-ethics-in-the-age-of-ai/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-10-05T09:39:41+00:00",
+          "summary": "AI is changing not only what product teams can build, but also what they need to take responsibility for.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "01c581274e2e",
+          "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-07T00:05:38+00:00",
+          "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "6355fa0752f5",
+          "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-07T00:05:33+00:00",
+          "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "f336363ab7e2",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-06T21:42:49+00:00",
+          "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 11
+        },
+        {
+          "id": "1280a6591c24",
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-06T21:03:40+00:00",
+          "summary": "This was probably inevitable.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 4
+        },
+        {
+          "id": "346ad1bacab2",
+          "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+          "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Graeme Wearden",
+          "published": "2026-12-06T14:39:33+00:00",
+          "summary": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FX The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "970cdca15158",
+          "title": "A gorgeous new art museum reconnects Memphis with its river",
+          "url": "https://www.fastcompany.com/91651412/memphis-art-museum-herzog-de-meuron",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Nate Berg",
+          "published": "2026-12-06T12:00:00+00:00",
+          "summary": "A major cultural institution is opening in Memphis that could help reconnect the city with the one of its most essential but overlooked assets: the Mississippi River.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "47e5ad4d5713",
+          "title": "Ikea’s new speaker doubles as a sculpture",
+          "url": "https://www.fastcompany.com/91651603/ikeas-new-speaker-doubles-as-a-sculpture",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Hunter Schwarz",
+          "published": "2026-12-06T11:00:00+00:00",
+          "summary": "A new speaker from Ikea was designed to evoke the flow and shape of a sound wave. The Kulturell is Ikea designer Johanna Jelinek’s first speaker, and she took an unconventional approach.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "93c4d0221bef",
+          "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Michael Sainato",
+          "published": "2026-12-05T12:00:26+00:00",
+          "summary": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping sales are reeling from wide-ranging tariffs imposed by…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
