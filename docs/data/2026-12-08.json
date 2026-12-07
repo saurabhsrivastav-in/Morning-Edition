@@ -1,0 +1,966 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-08",
+    "date_long": "Tuesday, 8 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-08T01:36+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 44,
+    "reading_minutes": 11,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 5,
+      "tax-policy": 6,
+      "product-analysis": 7,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "people",
+        "count": 6
+      },
+      {
+        "term": "companies",
+        "count": 6
+      },
+      {
+        "term": "december",
+        "count": 5
+      },
+      {
+        "term": "leader",
+        "count": 4
+      },
+      {
+        "term": "world",
+        "count": 4
+      },
+      {
+        "term": "product",
+        "count": 4
+      },
+      {
+        "term": "guardian view",
+        "count": 3
+      },
+      {
+        "term": "platform",
+        "count": 3
+      },
+      {
+        "term": "tesla",
+        "count": 3
+      },
+      {
+        "term": "vary widely",
+        "count": 2
+      },
+      {
+        "term": "spacex call",
+        "count": 2
+      },
+      {
+        "term": "elon musk's",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9204",
+        "change_pct": -0.59,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7701",
+        "change_pct": -0.28,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.73",
+        "change_pct": -0.27,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "160.43",
+        "change_pct": -0.38,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "47,684.00",
+        "change_pct": 2.1,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,456.40",
+        "change_pct": 0.39,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Liquidity",
+    "definition": "The ease with which an asset, security, or commodity can be converted into ready cash without affecting its market price.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 7",
+    "definition": "edit · refresh · view Word of the day for December 7 archisynagogue n (Judaism, obsolete except historical) The head of a synagogue, generally a layperson, who was responsible for various administrative matters such as selecting people to fulfil roles…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261207000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "1be51a28c78c",
+          "title": "What we know about New York subway killing of chef Liang Jie Cai",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-07T20:04:54+00:00",
+          "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "4db5bf013c0d",
+          "title": "Dozens reported killed in second day of clashes in Somalia",
+          "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-07T19:13:29+00:00",
+          "summary": "Heavy fighting in southwestern Somalia has killed at least 20 people, although reports of casualty figures vary widely.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "9b6061cc7899",
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-07T17:49:22+00:00",
+          "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "509f694f1790",
+          "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Edward Helmore",
+          "published": "2026-12-07T17:22:04+00:00",
+          "summary": "Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the Everglades A Canadian pilot who recently dropped leaflets over Cuba’s capital while flying a small plane on Friday is said to be missing after a crash in…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "4f8228145340",
+          "title": "Tesla and SpaceX call off a merger — at least for now",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Willa Rubin",
+          "published": "2026-12-07T15:38:23+00:00",
+          "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "50ad4f59abb1",
+          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Esme Nicholson",
+          "published": "2026-12-07T15:38:13+00:00",
+          "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "4e856943017f",
+          "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+          "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-07T11:11:22+00:00",
+          "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "b50fcb2702aa",
+          "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+          "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Tiago Rogero in Rio de Janeiro",
+          "published": "2026-12-07T11:00:24+00:00",
+          "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "958d5e7da62c",
+          "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+          "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-07T09:15:47+00:00",
+          "summary": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "62d09072d475",
+          "title": "Capital flows while people are sidelined in China–Africa cooperation",
+          "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Jean Sovon",
+          "published": "2026-12-07T08:46:17+00:00",
+          "summary": "On December 1, 2026, China announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries, including 35 European countries and not a single African nation included.",
+          "full_html": "<p><em>While China loosens visa restrictions for tourism, travel, and trade, African countries are left out</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/\">Global Voices</a></p><p>Africa covered by a Chinese flag. Screenshot from the YouTube channel <a href=\"https://www.youtube.com/watch?v=NBU83AnqBlc\">L&#x27;Express</a>.</p>\n<p>On December 1, 2026, Mao Ning, spokesperson for China’s Ministry of Foreign Affairs, announced the <a href=\"https://french.news.cn/20261201/5bbcc23c1fc847929a2efcee4324b4e7/c.html\">extension of its unilateral visa exemption policy</a> through December 31, 2028, for 49 countries. Of the countries on the list, <a href=\"https://fr.euronews.com/2026/12/01/la-chine-prolonge-lexemption-de-visa-pour-35-pays-europeens-jusqua-fin-2028\">35 are European</a>; no African nations are included.</p>\n<p>The contrast is striking. <a href=\"https://www.mfa.gov.cn/eng/xw/zyxw/202409/t20240905_11485993.html\">The 2024 FOCAC summit</a> adopted a declaration that describes the China–Africa relationship as a “community for all time.” Yet citizen mobility remains largely absent from concrete cooperation mechanisms.</p>\n<h3><b>Cooperation shifting away from major infrastructure projects</b></h3>\n<p>The China–Africa partnership has long been associated with investment and Chinese infrastructure projects in Africa. Yet the <a href=\"https://www.brookings.edu/articles/2024-focac-beijing-summit-a-new-chapter\">Brookings analysis of the 2024 summit</a> notes that China has committed to carrying out only 30 connectivity projects between 2025 and 2027, marking a shift away from megaprojects. In the 2010s, Chinese financiers financed an average of 71 projects per year, according to a <a href=\"https://www.bu.edu/gdp/files/2021/03/CARI-GDPC-Policy-Brief-China-Africa-Lending.pdf\">report from the China–Africa Research Initiative</a>.</p>\n<p>As cooperation gradually shifts toward “human capital,” the issue of mobility is likely to gain importance. This is not reflected in <a href=\"https://www.fmprc.gov.cn/eng/zy/gb/202409/t20240905_11485719.html\">Beijing’s 2025–2027 action plan</a>, which provides for training programs without making visa facilitation an explicit objective.</p>\n<p>Official rhetoric does, however, acknowledge this challenge. President Xi Jinping has stated that China will <a href=\"https://www.mfa.gov.cn/eng/xw/zyxw/202409/t20240906_11486351.html\">strengthen people-to-people and cultural exchanges with Africa</a>. Concrete commitments, however, remain modest: <a href=\"https://english.shanghai.gov.cn/en-editorspick-2024focac/20240906/d186844bbd474a87987695a5cb30abcd.html\">60,000 training opportunities</a>, primarily for women and young people, and about ten <a href=\"https://www.unesco.org/sdg4education2030/en/knowledge-hub/further-develop-luban-workshop-international-famous-brand-vocational-education-construct-platform\">Luban workshops</a> — vocational training programs launched by China in 2016. These measures concern Africans traveling to China, but they do not directly address their access to the country.</p>\n<h3><b>An exemption designed for tourists and business partners</b></h3>\n<p>The exemption policy was launched in late 2023 and has been renewed several times. <a href=\"https://www.service-public.gouv.fr/particuliers/actualites/A18703?ref=laudyssee.com\">Service-public</a> notes that the exemption for French passports, initially set to expire at the end of 2025, has been extended. Its unilateral and renewable nature makes it a discretionary political tool: Beijing can grant, extend, or revoke it without formal reciprocity negotiations.</p>\n<p>The selected countries appear to be chosen based on a set of priorities: high purchasing power, tourist flows to China, and relative control over risks associated with irregular residency. Europe accounts for 35 of the 49 countries concerned. Africa, with its 54 countries, is not included.</p>\n<p>Beijing does not present this selection as such. Nevertheless, it reflects a practical hierarchy: tourist markets, economic partners, and travelers whose stays pose fewer administrative risks take priority.</p>\n<h3><b>Why does African mobility remain marginal?</b></h3>\n<p>Studies on Africans in Guangzhou show that the problem isn’t limited to obtaining a visa. A 2014 study by <a href=\"https://chinafocus.ucsd.edu/2014/08/13/chinas-african-immigrants/\">UC San Diego’s China Focus</a> describes merchants who struggle to renew their visas because local authorities apply criteria different from those set in Beijing. Another rule requires applicants to reside in the province where they obtained their visa, which limits opportunities to circumvent the system. A visa exemption would therefore not resolve these obstacles, which pertain to residency, visa renewal, and local inspections.</p>\n<p>Chinese nationals who settle in Africa do so primarily under contracts, projects, or work permits linked to specific companies. Meanwhile, Africans in China are often independent merchants, whose activities sometimes fall outside formal channels. A 2010 report in the <a href=\"https://mg.co.za/article/2010-10-12-africans-face-crackdown-in-china\">Mail &amp; Guardian</a> described merchants who felt they were being targeted by heightened inspections during major events.</p>\n<p>For instance, in April 2020, at the start of the COVID-19 pandemic, authorities in Guangzhou carried out a campaign targeting Africans in the city. The <a href=\"https://dfrlab.org/2020/05/21/from-denial-to-justification-chinas-reaction-to-the-mistreatment-of-african-nationals\">Atlantic Council’s DFRLab</a> describes an official response that initially denied discrimination and then sought to justify it. A <a href=\"https://accesson.kr/jceasia/assets/pdf/34690/journal-19-2-148.pdf\">study published in the Journal of Contemporary Eastern Asia</a> attributes this campaign to a logic of social control, in which the African population is associated with informal settlements.</p>\n<p>This incident alone does not explain the current visa policy. However, it has reinforced, among many Africans, the perception that they are mistrusted and treated unequally in China.</p>\n<p>Furthermore, Sino-African summits focus on governments, businesses, financing, and major programs; individuals play only a secondary role. Mobility — which concerns societies and not just states — does not easily fit into this framework, even though it is a prerequisite for academic, entrepreneurial, cultural, and tourist exchanges.</p>\n<p>It is important to note that the continent does not speak with one voice on the issue of visas to China. The <a href=\"https://au.int/en/node/44422\">African Union</a> and the <a href=\"https://au.int/sites/default/files/documents/44401-doc-2024_AVOI_final_R3_20nov24_2_1.pdf\">African Development Bank</a> prioritize, above all, free movement among African countries. Mobility to China is therefore not yet a clearly defined common objective, and African capitals do not treat it as a central bargaining chip in negotiations with Beijing.</p>\n<h3><b>Asymmetrical visa agreements with Africa</b></h3>\n<p>Africa’s absence from the unilateral list does not mean that Beijing has not concluded any agreements with the continent. Such agreements do exist, but they apply almost exclusively to government officials.</p>\n<p>The Chinese Ministry of Foreign Affairs publishes a list of <a href=\"https://cs.mfa.gov.cn/zlbg/bgzl/lhqz/202506/t20250619_11653322.shtml\">reciprocal visa exemption agreements</a>. It shows that several African states have signed agreements limited to diplomatic or service passports, such as Equatorial Guinea (in effect since 2006) and Egypt (since 2007). These agreements apply to government officials and representatives, not to students, entrepreneurs, tourists, or ordinary workers.</p>\n<p>The case of São Tomé and Príncipe illustrates this logic. In 2017, <a href=\"https://www.ecofinagency.com/public-management/1311-37720-sao-tome-s-national-assembly-approves-mutual-visa-exemption-between-china-and-the-archipelago\">the country approved a reciprocal exemption agreement for diplomatic and service passports</a>. The authorities also wanted to grant ordinary Chinese citizens a 15-day entry visa — a gesture of openness on the African side that had no equivalent on the Chinese side.</p>\n<p>The Namibian case is even more telling. Namibian officials clarified that the <a href=\"https://www.namibian.com.na/?p=877862\">exemption negotiated with Beijing applied only to holders of diplomatic and official passports</a>. The Ministry of the Interior presented this agreement as reciprocal, while justifying it as a means to attract Chinese tourists, whose numbers had fallen sharply following the pandemic. The project was contested by the Namibian opposition, which viewed it as a political maneuver.</p>\n<p>Paradoxically, Chinese citizens can travel visa-free to several African countries. A <a href=\"https://news.yahoo.com/factbox-countries-chinese-passport-holders-103037314.html\">summary published by Reuters</a> lists Gabon, Morocco, Mozambique, Tunisia, Zambia, Angola, and Benin among the countries offering a unilateral visa exemption to Chinese passport holders. The same document indicates that China has concluded a reciprocal visa exemption agreement with Mauritius and the Seychelles for ordinary passports.</p>\n<p>The asymmetry, therefore, is not simply that Africa is closing its doors to China. It is twofold: Africans generally must obtain a visa to enter China, while several African countries facilitate entry for Chinese nationals, without Beijing granting a comparable reciprocal arrangement on a continental scale.</p>\n<p>Three observations follow from this. First, Chinese travel to Africa is facilitated, whereas African travel to China is not. Second, existing agreements remain limited to the elites: diplomatic passports do not apply to students, entrepreneurs, or tourists. Finally, political leverage remains largely untapped. African coordination, or more ambitious bilateral negotiations, could make travel facilitation a tangible focus of Sino-African cooperation.</p>\n<h3><b>An asymmetry that is not inevitable</b></h3>\n<p>This imbalance does not necessarily stem from a systematic refusal on Beijing’s part. Rather, it reflects an approach that treats African citizens more as populations to be controlled than as partners to be welcomed.</p>\n<p>Commitments to training and people-to-people exchanges do exist, but they do not address the fundamental issue of the right to freedom of movement. As long as mobility is not integrated into the priorities of cooperation, the relationship will remain asymmetrical, and Africans will have to continue applying for visas to visit a partner that their continent considers central.</p>\n<p>Africa’s absence from the visa waiver list is likely not merely a technical oversight. It reveals a hierarchy of priorities in which capital, goods, and projects take precedence over the movement of people.</p>\n<p>Human mobility thus remains a blind spot in Sino–African cooperation, even though it is a prerequisite for academic, entrepreneurial, and cultural exchanges. It could become one of the most revealing indicators of the true depth of this partnership.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/jean-sovon/\">Jean Sovon</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1330
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "13350f15d7a5",
+          "title": "The Guardian view on health inequality: Britain cannot grow its way out of sickness",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/the-guardian-view-on-health-inequality-britain-cannot-grow-its-way-out-of-sickness",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-07T18:30:33+00:00",
+          "summary": "The country has become richer while its collective resources have dwindled. Reversing that trend could improve both public health and economic prosperity Conventional wisdom holds that economic growth comes first and better health follows.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "c3eafa11e21e",
+          "title": "The Guardian view on Le Pen’s meeting with Meloni: another wake-up call for Brussels | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/the-guardian-view-on-le-pens-meeting-with-meloni-another-wake-up-call-for-brussels",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-07T18:30:16+00:00",
+          "summary": "The National Rally leader hopes to forge a closer alliance with Italy’s prime minister.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "e126cbe8ca16",
+          "title": "Exploitation, discontent, rebellion: the Manchester United protests go beyond football and have become a tale for our times | Jonathan Liew",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/manchester-united-protests-football-tale-of-our-times",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Jonathan Liew",
+          "published": "2026-12-07T17:14:42+00:00",
+          "summary": "This is an age when people feel anger and powerlessness. It manifested this time among sports fans, but where next?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "4d8dfad32a50",
+          "title": "What will Labour’s education plan mean for England’s left-behind children? This headteacher told me | Polly Toynbee",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/labour-education-plan-england-children-teacher-schools-exam",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Polly Toynbee",
+          "published": "2026-12-07T16:33:48+00:00",
+          "summary": "The era of schools as miserable exam factories has failed many.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 11
+        },
+        {
+          "id": "1ce0ba188151",
+          "title": "What a groundbreaking – and forgotten – book teaches us about modern masculinity | Liz Canner",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/alpha-male-illusion-shere-hite",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Liz Canner",
+          "published": "2026-12-07T15:12:27+00:00",
+          "summary": "The right wing want to restore a past ideal.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 9
+        },
+        {
+          "id": "92a884f937c8",
+          "title": "Netanyahu brought Israel condemnation and isolation. Here’s what a new leader will (and won’t) mean for the region",
+          "url": "https://theconversation.com/netanyahu-brought-israel-condemnation-and-isolation-heres-what-a-new-leader-will-and-wont-mean-for-the-region-298477",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Amin Saikal, Emeritus Professor of Middle Eastern Studies, Australian National University; The University of Western Australia; Victoria University",
+          "published": "2026-12-07T04:18:10+00:00",
+          "summary": "Benjamin Netanyahu’s successor Gadi Eisenkot will inherit a polarised nation at odds with the world.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "e7bdb65aa23d",
+          "title": "Israel looks set for a new prime minister – but the big election story is still the sidelining of Arabs",
+          "url": "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Arie Perliger, Director of Security Studies and Professor of Criminology and Justice Studies, UMass Lowell",
+          "published": "2026-12-06T23:03:16+00:00",
+          "summary": "Despite historic gains for Arab-led parties, almost all Jewish parties have refused to see them as potential partners.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "d4875186f12e",
+          "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-06T17:30:00+00:00",
+          "summary": "The UN peacekeeping mission to the country is coming to an end. Renewal is desperately needed The shocking scale and scope of Israel’s spring pummelling of Lebanon rocked a nation already bitterly familiar with war.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "a7dc5fe0c460",
+          "title": "Metro Bank business customers shut out of accounts for several days",
+          "url": "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-07T18:54:00+00:00",
+          "summary": "Metro Bank says that it has finally fixed an outage that saw thousands of business customers locked out their accounts for several days.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "670452329a75",
+          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+          "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Russell Brandom",
+          "published": "2026-12-07T17:00:03+00:00",
+          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "5e6fc4708535",
+          "title": "US Bank names Shankar Arumugavelu chief information and technology officer",
+          "url": "https://www.finextra.com/newsarticle/48866/us-bank-names-shankar-arumugavelu-chief-information-and-technology-officer?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-07T15:41:00+00:00",
+          "summary": "US Bank has hired Verizon veteran Shankar Arumugavelu as SEVP and chief information and technology officer.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "07be84dee827",
+          "title": "Canada's Interac hit by AI-assisted security incident",
+          "url": "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-07T15:29:00+00:00",
+          "summary": "Canadian payments network Interac says that it has suffered an AI-assisted \"data security incident\".",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "5ea423191769",
+          "title": "The Fintech Times: Abu Dhabi Finance Week 2026 Special Edition",
+          "url": "https://thefintechtimes.com/the-fintech-times-adfw-2026-special-edition",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "admin",
+          "published": "2026-12-07T05:00:00+00:00",
+          "summary": "The Fintech Times: Abu Dhabi Finance Week 2026 Special Edition admin Mon, 7 Dec 2026 - 05:00",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "e63f9ec90eb1",
+          "title": "Preparing for Nairobi: briefings and webinar recordings",
+          "url": "https://taxjustice.net/2026/12/03/preparing-for-nairobi-briefings-and-webinar-recordings/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bob Michel",
+          "published": "2026-12-03T10:33:02+00:00",
+          "summary": "Between 30 November and 10 December 2026, countries will gather in Nairobi for the sixth session of negotiations of the United Nations Framework Convention on International Tax Cooperation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "4d7db65d088f",
+          "title": "Regulations Regarding Payment of Tax by Commercially Acceptable Means; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24135/regulations-regarding-payment-of-tax-by-commercially-acceptable-means-correction",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "This document includes corrections to Treasury Decision 10060 published in the Federal Register on Monday, October 19, 2026. Treasury Decision 10060 contains final regulations regarding the payment of tax by commercially acceptable means.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "feebfe47ccd3",
+          "title": "Agency Information Collection Activities; Comment Request on Form To Submit Civil Rights Complaint",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24133/agency-information-collection-activities-comment-request-on-form-to-submit-civil-rights-complaint",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-11-27T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "ba06500c684f",
+          "title": "COP31 failed in Antalya. Nairobi is where we can start fixing it",
+          "url": "https://taxjustice.net/2026/11/24/cop31-failed-in-antalya-nairobi-is-where-we-can-start-fixing-it/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Sergio Chaparro-Hernandez",
+          "published": "2026-11-24T07:19:52+00:00",
+          "summary": "The world woke up this week to headlines declaring COP31 in Antalya a failure. What exactly failed, and who is to blame, is already in dispute.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "d1be2dd7bac7",
+          "title": "The EU’s Multiannual Financial Frameworks Negotiations: Five Own Resource Questions Answered",
+          "url": "https://taxfoundation.org/blog/eu-budget-digital-services-tax-questions/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Martha Caziero",
+          "published": null,
+          "summary": "Ahead of the European Council’s December summit on the EU’s Multiannual Financial Framework 2028-2034, we answer some essential questions to navigate the potential outcomes of the negotiation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "f0c1c08d9bb2",
+          "title": "IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump’s Other Tariffs, Study Finds",
+          "url": "https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Alex Durante",
+          "published": null,
+          "summary": "New research finds that imports covered by the IEEPA tariffs declined less, and producer prices rose less, than what would have been expected given historical data.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "02107144bd03",
+          "title": "Chs. 14 & 15: Start Small and Iterate",
+          "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-07T14:00:00+00:00",
+          "summary": "We made it! After a full year of reading Continuous Discovery Habits together, we've arrived at the final month of our book club. This December, we're reading the book's closing chapters—a powerful reminder that while this book may be ending, your continuous",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "30b7e2079ec1",
+          "title": "Product Ethics in the Age of AI",
+          "url": "https://www.romanpichler.com/blog/product-ethics-in-the-age-of-ai/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-10-05T09:39:41+00:00",
+          "summary": "AI is changing not only what product teams can build, but also what they need to take responsibility for.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "9c635c989ec3",
+          "title": "Suno wants to redefine what counts as AI-generated music with new label",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Ivan Mehta",
+          "published": "2026-12-07T20:00:00+00:00",
+          "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "f23d278f39f8",
+          "title": "Meet the quantum diamond microscope. It could soon peer inside your brain.",
+          "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Tim De Chant",
+          "published": "2026-12-07T19:56:22+00:00",
+          "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "cf9f30a7c4d3",
+          "title": "AI is making work measurably more stressful and decidedly less fun",
+          "url": "https://www.fastcompany.com/91653331/ai-is-making-work-measurably-more-stressful-and-decidedly-less-fun",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Sarah Bregel",
+          "published": "2026-12-07T19:15:00+00:00",
+          "summary": "Tech leaders are routinely touting the benefits of AI. It increases productivity, they say, and eases employees’ workloads. It also helps companies to flourish. However, if you ask tech workers about how helpful the speedy rollout of automation feels, many may disagree.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "31b13034a5a8",
+          "title": "Bose CEO Lila Snyder forces herself to do this one ‘scary’ thing every week",
+          "url": "https://www.fastcompany.com/91654386/bose-ceo-lila-snyder-forces-herself-to-do-this-one-scary-thing-every-week",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Peter Saalfield",
+          "published": "2026-12-07T19:00:00+00:00",
+          "summary": "Lila Snyder, CEO of audio electronics manufacturer Bose, says risk-taking is the best thing you can do for your professional development.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "590c6f86615c",
+          "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+          "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Kirsten Korosec",
+          "published": "2026-12-07T18:39:09+00:00",
+          "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "2b670a08f7cc",
+          "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+          "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Alex Daniel",
+          "published": "2026-12-07T18:08:42+00:00",
+          "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "01549ef386cf",
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-07T14:50:45+00:00",
+          "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "a0cbbc6954b3",
+          "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
+          "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Anna Betts",
+          "published": "2026-12-07T14:36:36+00:00",
+          "summary": "Times Company says platform to log and review films will remain free to access with paid subscription models The New York Times company has entered into an agreement to acquire Letterboxd, the popular social network for film enthusiasts, for $330m, the companies announced on Monday.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
