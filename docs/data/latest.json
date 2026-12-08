@@ -2,72 +2,72 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-08",
-    "date_long": "Tuesday, 8 December 2026",
+    "date": "2026-12-09",
+    "date_long": "Wednesday, 9 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-08T01:36+05:30",
+    "generated_at": "2026-12-09T00:27+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 44,
-    "reading_minutes": 11,
+    "total_articles": 47,
+    "reading_minutes": 14,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
-      "fintech-taxtech": 5,
+      "fintech-taxtech": 7,
       "tax-policy": 6,
-      "product-analysis": 7,
+      "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
       {
-        "term": "people",
-        "count": 6
-      },
-      {
-        "term": "companies",
-        "count": 6
-      },
-      {
-        "term": "december",
-        "count": 5
-      },
-      {
-        "term": "leader",
-        "count": 4
-      },
-      {
         "term": "world",
-        "count": 4
+        "count": 6
       },
       {
         "term": "product",
+        "count": 5
+      },
+      {
+        "term": "people",
         "count": 4
       },
       {
+        "term": "work",
+        "count": 4
+      },
+      {
+        "term": "growth",
+        "count": 4
+      },
+      {
+        "term": "company",
+        "count": 4
+      },
+      {
+        "term": "prime minister",
+        "count": 3
+      },
+      {
+        "term": "decades",
+        "count": 3
+      },
+      {
+        "term": "died",
+        "count": 3
+      },
+      {
+        "term": "time since",
+        "count": 2
+      },
+      {
+        "term": "far-right party",
+        "count": 2
+      },
+      {
         "term": "guardian view",
-        "count": 3
-      },
-      {
-        "term": "platform",
-        "count": 3
-      },
-      {
-        "term": "tesla",
-        "count": 3
-      },
-      {
-        "term": "vary widely",
-        "count": 2
-      },
-      {
-        "term": "spacex call",
-        "count": 2
-      },
-      {
-        "term": "elon musk's",
         "count": 2
       }
     ],
@@ -75,56 +75,56 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9204",
-        "change_pct": -0.59,
+        "display": "0.9220",
+        "change_pct": 0.17,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7701",
-        "change_pct": -0.28,
+        "display": "0.7698",
+        "change_pct": -0.04,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.73",
-        "change_pct": -0.27,
+        "display": "92.54",
+        "change_pct": -0.2,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "160.43",
-        "change_pct": -0.38,
+        "display": "160.66",
+        "change_pct": 0.14,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "47,684.00",
-        "change_pct": 2.1,
+        "display": "47,610.00",
+        "change_pct": 0.11,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,456.40",
-        "change_pct": 0.39,
+        "display": "1,438.85",
+        "change_pct": -1.34,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Liquidity",
-    "definition": "The ease with which an asset, security, or commodity can be converted into ready cash without affecting its market price.",
+    "term": "Arbitrage",
+    "definition": "The simultaneous purchase and sale of an asset in different markets to profit from a difference in the price.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 7",
-    "definition": "edit · refresh · view Word of the day for December 7 archisynagogue n (Judaism, obsolete except historical) The head of a synagogue, generally a layperson, who was responsible for various administrative matters such as selecting people to fulfil roles…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261207000000/en",
+    "word": "Word of the day for December 8",
+    "definition": "edit · refresh · view Word of the day for December 8 Maccabee n (Judaism, biblical, historical, chiefly in the plural, also attributive) A member or follower of the family of Judas Maccabeus, who led a revolt against the Seleucid…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261208000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,144 +136,144 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "1be51a28c78c",
-          "title": "What we know about New York subway killing of chef Liang Jie Cai",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+          "id": "bbc82080d61d",
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-07T20:04:54+00:00",
-          "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "4db5bf013c0d",
-          "title": "Dozens reported killed in second day of clashes in Somalia",
-          "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss",
-          "source": "Al Jazeera",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-07T19:13:29+00:00",
-          "summary": "Heavy fighting in southwestern Somalia has killed at least 20 people, although reports of casualty figures vary widely.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "9b6061cc7899",
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-07T17:49:22+00:00",
-          "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 13
-        },
-        {
-          "id": "509f694f1790",
-          "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
-          "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Edward Helmore",
-          "published": "2026-12-07T17:22:04+00:00",
-          "summary": "Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the Everglades A Canadian pilot who recently dropped leaflets over Cuba’s capital while flying a small plane on Friday is said to be missing after a crash in…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "4f8228145340",
-          "title": "Tesla and SpaceX call off a merger — at least for now",
-          "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Willa Rubin",
-          "published": "2026-12-07T15:38:23+00:00",
-          "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
+          "published": "2026-12-08T18:57:19+00:00",
+          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 14
         },
         {
-          "id": "50ad4f59abb1",
-          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+          "id": "6295d74c8463",
+          "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Esme Nicholson",
-          "published": "2026-12-07T15:38:13+00:00",
-          "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+          "author": "Andrea Hsu",
+          "published": "2026-12-08T18:31:00+00:00",
+          "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 26
+          "words": 30
         },
         {
-          "id": "4e856943017f",
-          "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-          "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
+          "id": "8f4d98b4b345",
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-07T11:11:22+00:00",
-          "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+          "published": "2026-12-08T18:23:44+00:00",
+          "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 16
+          "words": 23
         },
         {
-          "id": "b50fcb2702aa",
-          "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
-          "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+          "id": "57ee126b9d9c",
+          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Tiago Rogero in Rio de Janeiro",
-          "published": "2026-12-07T11:00:24+00:00",
-          "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most…",
+          "author": "Nick Robins-Early",
+          "published": "2026-12-08T18:22:05+00:00",
+          "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "c1c0853f82bc",
+          "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-08T18:21:33+00:00",
+          "summary": "For the first time since the fall of Nazi Germany, a far-right party has taken power in a German state.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "12a72cf79418",
+          "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+          "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Leyland Cecco in Toronto and agencies",
+          "published": "2026-12-08T16:52:36+00:00",
+          "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney’s Liberal government has increased its parliamentary majority after a series of byelections in Canada but also lost a previously safe district that progressives said indicated the prime…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "958d5e7da62c",
-          "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
-          "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
+          "id": "4353b0978b34",
+          "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
+          "url": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Karin Huster",
+          "published": "2026-12-08T15:48:09+00:00",
+          "summary": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "152b48e245de",
+          "title": "Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy",
+          "url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Khalid Ibrahim",
+          "published": "2026-12-08T15:16:13+00:00",
+          "summary": "A colleague traces Nabeel Rajab's three decades of rights work, from founding organisations to prison, house arrest and exile, where he died",
+          "full_html": "<p><em>Nabeel Rajab chose exile over silence, leaving a movement built on documenting abuses and protecting defenders</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy/\">Global Voices</a></p><p>Nabeel Rajab. <a href=\"https://commons.wikimedia.org/wiki/File:Bahrain_Irish_Delegation_meet_with_Nabeel_Rajab,_President,_Bahrain_Centre_for_Human_Rights..jpg\">Photo</a> by Conor McCabe on <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/2.0/deed.en\">CC BY-SA 2.0</a>).</p>\n<p>The career of prominent Bahraini human rights defender <a href=\"https://en.wikipedia.org/wiki/Nabeel_Rajab\">Nabeel Rajab</a> is one of the richest in the world, spanning more than three decades and continuing until he died in exile in Istanbul, Turkey, on November 17 at the age of 62.</p>\n<p>Born in Bahrain in 1964, Nabeel Ahmed Abdulrasool Rajab began his human rights activism in the late 1980s and 1990s. In September 2000, he co-founded the <a href=\"https://www.bahrainhrs.org/\">Bahrain Human Rights Society</a>. He also co-founded the <a href=\"https://bahrainrights.net/\">Bahrain Center for Human Rights (BCHR)</a> with prominent human rights defender <a href=\"https://www.gc4hr.org/defenders/abdulhadi-al-khawaja/\">Abdulhadi Al-Khawaja</a> in June 2002.</p>\n<p>He served as deputy secretary-general of the <a href=\"https://www.fidh.org/en\">International Federation for Human Rights (FIDH)</a> and was a member of the Middle East and North Africa Advisory Committee of <a href=\"https://www.hrw.org/\">Human Rights Watch (HRW)</a>.</p>\n<p>He also founded the Migrant Workers Protection Society in 2003. In October 2009, he was elected president of the <a href=\"https://caram-asia.org/\">Caram Asia</a> Network, which focused on the rights of migrant workers.</p>\n<h3><strong>Establishment of the Gulf Centre for Human Rights (GCHR)</strong></h3>\n<p>Nabeel Rajab, right, and Khalid Ibrahim, courtesy of the author</p>\n<p>On April 9, 2011, Abdulhadi Al-Khawaja, the co-founder of the Gulf Center for Human Rights (<a href=\"https://www.gc4hr.org/\">GCHR</a>), was arrested. Without hesitation, Nabeel took the lead in formally establishing the GCHR, becoming its first executive director that same year.</p>\n<p>Beirut witnessed Nabeel&#x27;s tireless and continuous work in that year and the years that followed to establish an independent, professional human rights organisation dedicated to supporting and protecting human rights defenders. He exerted every effort relentlessly, forming an advisory board comprised of international human rights figures whom he personally invited to join, and they all agreed.</p>\n<p>He oversaw the selection of the staff and the various activities. Without his sacrifices and initiatives, and his dedication as an international human rights figure, the GCHR would not have been able to stand on its own or achieve its current status as one of the most active human rights organisations in our region. During those years filled with success, we always raised our hands in a victory sign, despite the significant difficulties and challenges we faced in our daily work.</p>\n<p>Nabeel Rajab and colleagues at GCHR event. Photo courtesy of the author.</p>\n<p>Nabeel continued to support the GCHR. He provided guidance, inquired about important issues, and contributed to various activities whenever possible, including meetings of the GCHR’s advisory board. He found immense joy in meeting everybody.</p>\n<h3><strong>Arbitrary detention and unfair trials</strong></h3>\n<p>In Bahrain, Nabeel faced a series of arrests and ongoing trials, as well as a travel ban, because of his peaceful and legitimate human rights activism. He <a href=\"https://birdbh.org/2026/11/leading-bahraini-human-rights-defender-nabeel-rajab-62-passes-away/\">spent</a> approximately six years and four months in prison in separate periods between 2012 and 2020. Authorities in Bahrain sought to isolate and silence him because he was a well-known and highly influential international human rights figure.</p>\n<p>On December 30, 2016, a court <a href=\"https://www.gc4hr.org/human-rights-defender-nabeel-rajab-re-arrested-on-other-charges-despite-court-order-to-temporarily-release-him/\">ordered</a> his release on bail in a case concerning 2015 tweets in which he alleged torture in Jaw Prison and criticized Bahrain&#x27;s role in the Saudi-led war in Yemen. He was immediately re-arrested pending investigation into television interviews he gave in 2015 and January 2016.</p>\n<p>On February 21, 2018, a Bahraini court <a href=\"https://www.gc4hr.org/nabeel-rajab-sentenced-to-five-more-years-in-prison-for-tweeting-in-unfair-trial-proceedings-according-to-trial-observation-mission/\">sentenced</a> him to five years in prison for tweets he posted in 2015 criticizing Saudi Arabia&#x27;s role in the war in Yemen and alleging torture in Bahrain’s Jaw Prison. The Court of Cassation <a href=\"https://rsf.org/en/bahrain-bahraini-court-confirms-nabeel-rajab-s-five-year-jail-term?googsrc=ai-uk\">upheld</a> the sentence on December 31, 2018, which included his conviction on charges such as “spreading false rumors during wartime,” “insulting public authorities,” and “insulting a foreign state.” This sentence was added to a previous two-year prison term, also <a href=\"https://www.amnesty.org/en/documents/mde11/7722/2018/en/\">upheld</a> by the Court of Cassation on January 15, 2018, for “spreading rumors and misinformation” following television interviews in which he criticized the Bahraini government.</p>\n<p>He was <a href=\"https://www.gc4hr.org/nabeel-rajab-freed-from-prison-to-serve-rest-of-sentence-at-home/\">released</a> on June 9, 2020, after serving four years in prison, to spend the remaining three years of his sentence under house arrest, in accordance with the provisions of the Alternative Penalties Law, which allows for non-custodial sentences. The authorities stipulated that he refrain from engaging in any human rights activities during this period, or he would be imprisoned again.</p>\n<h3><strong>Awards </strong></h3>\n<p>His tireless human rights work, despite facing immense challenges, including repression and tyranny, has garnered him the admiration of freedom advocates worldwide, leading to several prestigious <a href=\"https://bahrainrights.net/?page_id=13767\">awards</a>. These include the British Silbury Prize in 2011; the Ion Ratiu Democracy Award, also in 2011 and the Index on Censorship Award in 2012, presented to him in recognition of his defense of freedom of expression.</p>\n<p>Nabeel Rajab receiving the Honorary Citizen award in Paris, France, June 2018.</p>\n<p>In June 2018, the City Council of Paris, France, granted him the title of “Honorary Citizen” in recognition of his struggle in the field of human rights. This decision was made while he was detained in Bahrain. On December 12, 2022, at a ceremony held at Paris City Hall, former Mayor Anne Hidalgo <a href=\"https://www.instagram.com/p/CmFK9shtJl0/?hl=en&amp;img_index=1\">presented</a> him with the honorary citizenship certificate.</p>\n<h3><strong>A book completed, and another awaiting completion</strong></h3>\n<p>Nabeel’s first novel, <em>Letter with Retroactive Effect</em>, a semi-autobiographical account drawing on his student years in India and his travels in Nepal and the Himalayas, which he began drafting in prison, was widely circulated after a book <a href=\"https://www.instagram.com/p/Cp0pBJajKma/?hl=en\">signing event</a> on March 14, 2023, in Manama, at his family’s old home.</p>\n<p>Nabeel Rajab with his novel ‘Letter with Retroactive Effect.’ Photo courtesy of the author.</p>\n<p>During an <a href=\"https://muwatin.net/46998/%d8%ad%d9%88%d8%a7%d8%b1-%d9%85%d8%b9-%d9%86%d8%a8%d9%8a%d9%84-%d8%b1%d8%ac%d8%a8/\">interview</a> on June 12, 2023 by Bahraini journalist <a href=\"https://x.com/Reem_Khalifa\">Reem Khalifa</a>, Nabeel spoke about this work, saying, “The importance of this novel lies in the fact that it is a true story that I lived a long time ago, and it left a great impact on my life.”</p>\n<p>He also explained his grandmother’s influence, saying, “My grandmother, Masouma, taught me from childhood not to easily relinquish my rights, nor to let those who steal them enjoy them.”</p>\n<p>Nabeel told those close to him that he was working on completing his second book, on his experience as a prisoner of conscience and its profound impact on his personality and thoughts, as well as the profound effects it had on those around him.</p>\n<p>Nabeel wielded considerable influence over public opinion in Bahrain and other countries. His <a href=\"https://x.com/NABEELRAJAB\">account on X</a> has over 317,000 followers, while <a href=\"https://www.instagram.com/nabeel.rajab/?hl=en\">his Instagram account</a> has 172,000, in addition to <a href=\"https://www.facebook.com/Nabeel.Rajab\">his Facebook page</a> that has over 5,000 followers. This provided him with a platform to disseminate his personal opinions, human rights activism, and the human rights violations he documented. This widespread public influence was a source of grave concern for the authorities, and they meticulously monitored his posts.</p>\n<h3><strong>The voice of the voiceless</strong></h3>\n<p>Nabeel Rajab leading a demonstration in Bahrain. Photo courtesy of the author.</p>\n<p>When the <a href=\"https://www.amnesty.org/en/documents/mde11/009/2011/en/\">popular uprising began</a> in Bahrain on February 14, 2011, encompassing widespread protests, Nabeel Rajab was at its heart as a prominent human rights leader. The authorities subsequently crushed the uprising through a combination of security measures, Gulf intervention, and the declaration of a state of emergency. Most of its leaders were imprisoned, and all dissenting voices were silenced, leaving Nabeel as one of the only remaining voices outside prison, reaching tens of thousands of followers on social media and the world at large.</p>\n<p>Those were incredibly dark and harsh days. Despite everything, Nabeel did not fear the authorities or their security apparatus. He knew that this courageous path would end in prison, but he persevered without hesitation. He documented events here, led marches there, and then spoke to the world online.</p>\n<p>He was the voice of the entire nation, a voice beloved by all. When he visited villages, residents would turn out to greet him like a conquering hero. How could they not, when he had given them love and hope for a future free from oppression and discrimination? Throughout this time, he prioritized meeting with the families of victims of human rights abuses, sitting with children, listening to them, and urging everyone to persevere.</p>\n<p>When you speak to him, you see his sincerity, kindness in his words, his enthusiasm, and his humanity. When you meet him, you receive great bursts of positive energy from his optimism, his cheerfulness, and his love for a free and dignified life for all.</p>\n<p>Before his passing, on November 3, he <a href=\"https://x.com/NABEELRAJAB/status/2117724026068173193\">wrote</a> about Palestine, which was at the heart of his concerns. He said, “These are not images of war, but rather documents of shame on the forehead of humanity,” a comment accompanying a photo of a man and woman from Gaza who had lost limbs in the war, hurrying into the unknown with their young child.</p>\n<h3><strong>His </strong><strong>d</strong><strong>eparture</strong></h3>\n<p>Nabeel Rajab in his last activity with GCHR. Photo courtesy of the author</p>\n<p>On March 27, Rajab published photos of the body of <a href=\"https://www.gc4hr.org/the-gulf-region-and-neighbouring-countries-ongoing-repression-by-authorities/\">Sayed Mohammed Abdulmohsen Al-Mousawi</a>, a 32-year-old man who had died in custody in Bahrain. His body bore clear signs of torture. Rajab realised that <a href=\"https://x.com/NABEELRAJAB/status/2038283425006719344\">speaking out</a> would have repercussions; therefore, on March 30, he made the difficult decision to leave the country and go into exile.</p>\n<p>His last human rights activity was a <a href=\"https://www.gc4hr.org/ar/joint-event-on-no-impunity-for-crimes-against-journalists-in-the-arab-region-beirut-2026/\">joint event</a> organised by the GCHR to commemorate the International Day to End Impunity for Crimes against Journalists, held on November 2, 2026, in Beirut. As always, he was very active and spoke to everyone with his bright face, charming smile, and kind heart.</p>\n<p>On the night before his passing, he was in contact with his fellow human rights defenders until late into the night, discussing ways to stop the grave violations taking place in Bahrain.</p>\n<p>He was killed in his exile by oppression, tyranny, and his distance from his country and people. As he <a href=\"https://muwatin.net/95648/nabeel-rajab-bahrain-human-rights-return-home/\">stated</a>, he was like a fish that could not bear to live outside the homeland. We will no longer be able to meet him with his unique personality and the kindness of his heart that transcends borders, and this is a pain deeper than mere sadness!</p>\n<h3><strong>Family</strong></h3>\n<p>Nabeel Rajab&#x27;s family; from left to right, Adam, Malak, Nabeel and Sumaya Rajab. Photo courtesy of the author.</p>\n<p>His wonderful and devoted <a href=\"https://www.facebook.com/photo.php?fbid=10158247729320938&amp;set=pb.687160937.-2207520000&amp;type=3\">family </a>— his wife, Sumaya Rajab, son, Adam, and daughter, Malak — provided him with unwavering support throughout his arduous human rights work and participated in some of his important activities. They suffered greatly from his constant absence from significant events in their lives. His wife, Sumaya, <a href=\"https://www.gc4hr.org/an-open-letter-from-the-family-of-human-rights-defender-nabeel-rajab-to-the-governments-of-the-usa-the-uk-and-all-governments-who-have-influence-on-bahrain-and-to-the-un-and-all-regional-and-inter/\">lost</a> her government job in Bahrain after being harassed because of Nabeel’s human rights activism.</p>\n<h3><strong>His legacy</strong></h3>\n<p>The <a href=\"https://www.hrw.org/news/2026/11/18/human-rights-watch-mourns-death-of-activist-nabeel-rajab\">legacy</a> left by Nabeel is immensely rich. He preferred living in exile to remaining silent and submitting to the oppression of tyrants, and he never hesitated to confront them if necessary. From him, we learned courage, boldness, and humility, and how to be human in the fullest sense of the word.</p>\n<p>His legacy lies in the institutions he helped found, which continue to operate with unwavering strength, and in the generations who learned from him what it means to be a human rights defender in our region, to risk your life to defend the rights of all without exception, and to spread love, peace, and harmony wherever you go or work.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/khalid/\">Khalid Ibrahim</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1870
+        },
+        {
+          "id": "a09a3cfe6e13",
+          "title": "Drones, commandos and goats: The hunt for a tiger on the loose in India",
+          "url": "https://www.bbc.co.uk/news/videos/cvx2x1pj1p7go?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – India",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-07T09:15:47+00:00",
-          "summary": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
+          "published": "2026-12-08T14:47:51+00:00",
+          "summary": "The 12-year-old tiger escaped from a wildlife rehabilitation centre near the southern city of Chennai.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "cc14b281113f",
+          "title": "Foreign investors return to India but its economy faces fresh challenges",
+          "url": "https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-08T00:20:08+00:00",
+          "summary": "Despite several emerging risks to growth, India's GDP is expected to grow in the 7-7.5% range in 2027.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 18
-        },
-        {
-          "id": "62d09072d475",
-          "title": "Capital flows while people are sidelined in China–Africa cooperation",
-          "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "Jean Sovon",
-          "published": "2026-12-07T08:46:17+00:00",
-          "summary": "On December 1, 2026, China announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries, including 35 European countries and not a single African nation included.",
-          "full_html": "<p><em>While China loosens visa restrictions for tourism, travel, and trade, African countries are left out</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/\">Global Voices</a></p><p>Africa covered by a Chinese flag. Screenshot from the YouTube channel <a href=\"https://www.youtube.com/watch?v=NBU83AnqBlc\">L&#x27;Express</a>.</p>\n<p>On December 1, 2026, Mao Ning, spokesperson for China’s Ministry of Foreign Affairs, announced the <a href=\"https://french.news.cn/20261201/5bbcc23c1fc847929a2efcee4324b4e7/c.html\">extension of its unilateral visa exemption policy</a> through December 31, 2028, for 49 countries. Of the countries on the list, <a href=\"https://fr.euronews.com/2026/12/01/la-chine-prolonge-lexemption-de-visa-pour-35-pays-europeens-jusqua-fin-2028\">35 are European</a>; no African nations are included.</p>\n<p>The contrast is striking. <a href=\"https://www.mfa.gov.cn/eng/xw/zyxw/202409/t20240905_11485993.html\">The 2024 FOCAC summit</a> adopted a declaration that describes the China–Africa relationship as a “community for all time.” Yet citizen mobility remains largely absent from concrete cooperation mechanisms.</p>\n<h3><b>Cooperation shifting away from major infrastructure projects</b></h3>\n<p>The China–Africa partnership has long been associated with investment and Chinese infrastructure projects in Africa. Yet the <a href=\"https://www.brookings.edu/articles/2024-focac-beijing-summit-a-new-chapter\">Brookings analysis of the 2024 summit</a> notes that China has committed to carrying out only 30 connectivity projects between 2025 and 2027, marking a shift away from megaprojects. In the 2010s, Chinese financiers financed an average of 71 projects per year, according to a <a href=\"https://www.bu.edu/gdp/files/2021/03/CARI-GDPC-Policy-Brief-China-Africa-Lending.pdf\">report from the China–Africa Research Initiative</a>.</p>\n<p>As cooperation gradually shifts toward “human capital,” the issue of mobility is likely to gain importance. This is not reflected in <a href=\"https://www.fmprc.gov.cn/eng/zy/gb/202409/t20240905_11485719.html\">Beijing’s 2025–2027 action plan</a>, which provides for training programs without making visa facilitation an explicit objective.</p>\n<p>Official rhetoric does, however, acknowledge this challenge. President Xi Jinping has stated that China will <a href=\"https://www.mfa.gov.cn/eng/xw/zyxw/202409/t20240906_11486351.html\">strengthen people-to-people and cultural exchanges with Africa</a>. Concrete commitments, however, remain modest: <a href=\"https://english.shanghai.gov.cn/en-editorspick-2024focac/20240906/d186844bbd474a87987695a5cb30abcd.html\">60,000 training opportunities</a>, primarily for women and young people, and about ten <a href=\"https://www.unesco.org/sdg4education2030/en/knowledge-hub/further-develop-luban-workshop-international-famous-brand-vocational-education-construct-platform\">Luban workshops</a> — vocational training programs launched by China in 2016. These measures concern Africans traveling to China, but they do not directly address their access to the country.</p>\n<h3><b>An exemption designed for tourists and business partners</b></h3>\n<p>The exemption policy was launched in late 2023 and has been renewed several times. <a href=\"https://www.service-public.gouv.fr/particuliers/actualites/A18703?ref=laudyssee.com\">Service-public</a> notes that the exemption for French passports, initially set to expire at the end of 2025, has been extended. Its unilateral and renewable nature makes it a discretionary political tool: Beijing can grant, extend, or revoke it without formal reciprocity negotiations.</p>\n<p>The selected countries appear to be chosen based on a set of priorities: high purchasing power, tourist flows to China, and relative control over risks associated with irregular residency. Europe accounts for 35 of the 49 countries concerned. Africa, with its 54 countries, is not included.</p>\n<p>Beijing does not present this selection as such. Nevertheless, it reflects a practical hierarchy: tourist markets, economic partners, and travelers whose stays pose fewer administrative risks take priority.</p>\n<h3><b>Why does African mobility remain marginal?</b></h3>\n<p>Studies on Africans in Guangzhou show that the problem isn’t limited to obtaining a visa. A 2014 study by <a href=\"https://chinafocus.ucsd.edu/2014/08/13/chinas-african-immigrants/\">UC San Diego’s China Focus</a> describes merchants who struggle to renew their visas because local authorities apply criteria different from those set in Beijing. Another rule requires applicants to reside in the province where they obtained their visa, which limits opportunities to circumvent the system. A visa exemption would therefore not resolve these obstacles, which pertain to residency, visa renewal, and local inspections.</p>\n<p>Chinese nationals who settle in Africa do so primarily under contracts, projects, or work permits linked to specific companies. Meanwhile, Africans in China are often independent merchants, whose activities sometimes fall outside formal channels. A 2010 report in the <a href=\"https://mg.co.za/article/2010-10-12-africans-face-crackdown-in-china\">Mail &amp; Guardian</a> described merchants who felt they were being targeted by heightened inspections during major events.</p>\n<p>For instance, in April 2020, at the start of the COVID-19 pandemic, authorities in Guangzhou carried out a campaign targeting Africans in the city. The <a href=\"https://dfrlab.org/2020/05/21/from-denial-to-justification-chinas-reaction-to-the-mistreatment-of-african-nationals\">Atlantic Council’s DFRLab</a> describes an official response that initially denied discrimination and then sought to justify it. A <a href=\"https://accesson.kr/jceasia/assets/pdf/34690/journal-19-2-148.pdf\">study published in the Journal of Contemporary Eastern Asia</a> attributes this campaign to a logic of social control, in which the African population is associated with informal settlements.</p>\n<p>This incident alone does not explain the current visa policy. However, it has reinforced, among many Africans, the perception that they are mistrusted and treated unequally in China.</p>\n<p>Furthermore, Sino-African summits focus on governments, businesses, financing, and major programs; individuals play only a secondary role. Mobility — which concerns societies and not just states — does not easily fit into this framework, even though it is a prerequisite for academic, entrepreneurial, cultural, and tourist exchanges.</p>\n<p>It is important to note that the continent does not speak with one voice on the issue of visas to China. The <a href=\"https://au.int/en/node/44422\">African Union</a> and the <a href=\"https://au.int/sites/default/files/documents/44401-doc-2024_AVOI_final_R3_20nov24_2_1.pdf\">African Development Bank</a> prioritize, above all, free movement among African countries. Mobility to China is therefore not yet a clearly defined common objective, and African capitals do not treat it as a central bargaining chip in negotiations with Beijing.</p>\n<h3><b>Asymmetrical visa agreements with Africa</b></h3>\n<p>Africa’s absence from the unilateral list does not mean that Beijing has not concluded any agreements with the continent. Such agreements do exist, but they apply almost exclusively to government officials.</p>\n<p>The Chinese Ministry of Foreign Affairs publishes a list of <a href=\"https://cs.mfa.gov.cn/zlbg/bgzl/lhqz/202506/t20250619_11653322.shtml\">reciprocal visa exemption agreements</a>. It shows that several African states have signed agreements limited to diplomatic or service passports, such as Equatorial Guinea (in effect since 2006) and Egypt (since 2007). These agreements apply to government officials and representatives, not to students, entrepreneurs, tourists, or ordinary workers.</p>\n<p>The case of São Tomé and Príncipe illustrates this logic. In 2017, <a href=\"https://www.ecofinagency.com/public-management/1311-37720-sao-tome-s-national-assembly-approves-mutual-visa-exemption-between-china-and-the-archipelago\">the country approved a reciprocal exemption agreement for diplomatic and service passports</a>. The authorities also wanted to grant ordinary Chinese citizens a 15-day entry visa — a gesture of openness on the African side that had no equivalent on the Chinese side.</p>\n<p>The Namibian case is even more telling. Namibian officials clarified that the <a href=\"https://www.namibian.com.na/?p=877862\">exemption negotiated with Beijing applied only to holders of diplomatic and official passports</a>. The Ministry of the Interior presented this agreement as reciprocal, while justifying it as a means to attract Chinese tourists, whose numbers had fallen sharply following the pandemic. The project was contested by the Namibian opposition, which viewed it as a political maneuver.</p>\n<p>Paradoxically, Chinese citizens can travel visa-free to several African countries. A <a href=\"https://news.yahoo.com/factbox-countries-chinese-passport-holders-103037314.html\">summary published by Reuters</a> lists Gabon, Morocco, Mozambique, Tunisia, Zambia, Angola, and Benin among the countries offering a unilateral visa exemption to Chinese passport holders. The same document indicates that China has concluded a reciprocal visa exemption agreement with Mauritius and the Seychelles for ordinary passports.</p>\n<p>The asymmetry, therefore, is not simply that Africa is closing its doors to China. It is twofold: Africans generally must obtain a visa to enter China, while several African countries facilitate entry for Chinese nationals, without Beijing granting a comparable reciprocal arrangement on a continental scale.</p>\n<p>Three observations follow from this. First, Chinese travel to Africa is facilitated, whereas African travel to China is not. Second, existing agreements remain limited to the elites: diplomatic passports do not apply to students, entrepreneurs, or tourists. Finally, political leverage remains largely untapped. African coordination, or more ambitious bilateral negotiations, could make travel facilitation a tangible focus of Sino-African cooperation.</p>\n<h3><b>An asymmetry that is not inevitable</b></h3>\n<p>This imbalance does not necessarily stem from a systematic refusal on Beijing’s part. Rather, it reflects an approach that treats African citizens more as populations to be controlled than as partners to be welcomed.</p>\n<p>Commitments to training and people-to-people exchanges do exist, but they do not address the fundamental issue of the right to freedom of movement. As long as mobility is not integrated into the priorities of cooperation, the relationship will remain asymmetrical, and Africans will have to continue applying for visas to visit a partner that their continent considers central.</p>\n<p>Africa’s absence from the visa waiver list is likely not merely a technical oversight. It reveals a hierarchy of priorities in which capital, goods, and projects take precedence over the movement of people.</p>\n<p>Human mobility thus remains a blind spot in Sino–African cooperation, even though it is a prerequisite for academic, entrepreneurial, and cultural exchanges. It could become one of the most revealing indicators of the true depth of this partnership.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/jean-sovon/\">Jean Sovon</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1330
         }
       ]
     },
@@ -282,6 +282,62 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "19368cff21aa",
+          "title": "Germany’s Nazi past makes this AfD breakthrough a shocking moment | Katja Hoyer",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/08/germany-afd-nazi-past-far-right-party-europe",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Katja Hoyer",
+          "published": "2026-12-08T17:26:58+00:00",
+          "summary": "The far-right party will be in charge of a small region, but its policies will affect the whole country – and by extension all of Europe For the first time since the second world war, a far-right party has gained control of a state government…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "55dec83addca",
+          "title": "Is JD Vance a conservative, a communist – or just a raging hypocrite? | Arwa Mahdawi",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/08/jd-vance-samford-speech-conservative-communist-raging-hypocrite",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Arwa Mahdawi",
+          "published": "2026-12-08T17:16:28+00:00",
+          "summary": "With Maga in its death throes, the vice-president’s self-serving speech last week said a lot about the Republican party’s identity crisis You can tell a snake is about to shed its skin when its eyes become cloudy and blue.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "09f20c0a349a",
+          "title": "For the love of God, can't we leave Meghan alone? This obsessive loathing is just embarrassing | Rhiannon Lucy Cosslett",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/08/meghan-duchess-of-sussex-loathing-uk-care",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Rhiannon Lucy Cosslett",
+          "published": "2026-12-08T16:34:51+00:00",
+          "summary": "Some ask if the Duchess of Sussex should be allowed in the UK at all. I have a better question: why do you all care so much?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "917f9af2752f",
+          "title": "How the Balochistan insurgency reached a Canadian-backed mine",
+          "url": "https://theconversation.com/how-the-balochistan-insurgency-reached-a-canadian-backed-mine-298457",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Saira Bano, Assistant Professor in Political Science, Thompson Rivers University",
+          "published": "2026-12-08T15:13:14+00:00",
+          "summary": "The Baloch insurgency is rooted in a complaint Balochistan has carried for decades: the province is Pakistan’s largest by territory and richest in natural resources, yet still its poorest.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
         {
           "id": "13350f15d7a5",
           "title": "The Guardian view on health inequality: Britain cannot grow its way out of sickness",
@@ -311,48 +367,6 @@
           "words": 14
         },
         {
-          "id": "e126cbe8ca16",
-          "title": "Exploitation, discontent, rebellion: the Manchester United protests go beyond football and have become a tale for our times | Jonathan Liew",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/manchester-united-protests-football-tale-of-our-times",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Jonathan Liew",
-          "published": "2026-12-07T17:14:42+00:00",
-          "summary": "This is an age when people feel anger and powerlessness. It manifested this time among sports fans, but where next?",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "4d8dfad32a50",
-          "title": "What will Labour’s education plan mean for England’s left-behind children? This headteacher told me | Polly Toynbee",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/labour-education-plan-england-children-teacher-schools-exam",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Polly Toynbee",
-          "published": "2026-12-07T16:33:48+00:00",
-          "summary": "The era of schools as miserable exam factories has failed many.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 11
-        },
-        {
-          "id": "1ce0ba188151",
-          "title": "What a groundbreaking – and forgotten – book teaches us about modern masculinity | Liz Canner",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/alpha-male-illusion-shere-hite",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Liz Canner",
-          "published": "2026-12-07T15:12:27+00:00",
-          "summary": "The right wing want to restore a past ideal.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 9
-        },
-        {
           "id": "92a884f937c8",
           "title": "Netanyahu brought Israel condemnation and isolation. Here’s what a new leader will (and won’t) mean for the region",
           "url": "https://theconversation.com/netanyahu-brought-israel-condemnation-and-isolation-heres-what-a-new-leader-will-and-wont-mean-for-the-region-298477",
@@ -379,20 +393,6 @@
           "license": "",
           "license_url": "",
           "words": 18
-        },
-        {
-          "id": "d4875186f12e",
-          "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-06T17:30:00+00:00",
-          "summary": "The UN peacekeeping mission to the country is coming to an end. Renewal is desperately needed The shocking scale and scope of Israel’s spring pummelling of Lebanon rocked a nation already bitterly familiar with war.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 35
         }
       ]
     },
@@ -402,18 +402,88 @@
       "kicker": "Technology & Money",
       "articles": [
         {
-          "id": "a7dc5fe0c460",
-          "title": "Metro Bank business customers shut out of accounts for several days",
-          "url": "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "id": "bfa7c58c89e2",
+          "title": "OpenAI Foundation to send fellow to financial health non-profit SaverLife",
+          "url": "https://www.finextra.com/newsarticle/48873/openai-foundation-to-send-fellow-to-financial-health-non-profit-saverlife?utm_medium=rssfinextra&utm_source=finextrafeed",
           "source": "Finextra",
           "section": "fintech-taxtech",
           "author": "",
-          "published": "2026-12-07T18:54:00+00:00",
-          "summary": "Metro Bank says that it has finally fixed an outage that saw thousands of business customers locked out their accounts for several days.",
+          "published": "2026-12-08T15:46:00+00:00",
+          "summary": "SaverLife, a nonprofit working to boost the financial health of people on lower incomes, has been picked to host an OpenAI Foundation Fellow who will provide their artificial intelligence expertise for a two-year stint.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 23
+          "words": 34
+        },
+        {
+          "id": "852b1a47f872",
+          "title": "Obin raises $28m to scale agentic transformation across financial services",
+          "url": "https://www.finextra.com/newsarticle/48872/obin-raises-28m-to-scale-agentic-transformation-across-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-08T15:26:00+00:00",
+          "summary": "Fintech startup Obin has raised $28 million in Series A funding for its platform that enables financial institutions to deploy AI agents across their organisations.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "e0a24ddc1cf6",
+          "title": "Payward secure conditional approval for national trust bank charter",
+          "url": "https://www.finextra.com/newsarticle/48871/payward-secure-conditional-approval-for-national-trust-bank-charter?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-08T14:55:00+00:00",
+          "summary": "Payward, the parent company of crypto exchange Kraken, has been granted conditional approval from the Office of the Comptroller of the Currency to charter a digital assets-focused national bank.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "2612e0e347e5",
+          "title": "When the machine presses pay: who protects the customer?",
+          "url": "https://thefintechtimes.com/payments/when-machine-presses-pay-who-protects-customer",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-08T09:37:21+00:00",
+          "summary": "When the machine presses pay: who protects the customer? ai_editor Tue, 8 Dec 2026 - 09:37",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "93ccd02d70f4",
+          "title": "Intelligent finance: measure the impact, not the adoption rate",
+          "url": "https://thefintechtimes.com/ai-ml/intelligent-finance-measure-impact-not-adoption-rate",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-08T09:37:12+00:00",
+          "summary": "Intelligent finance: measure the impact, not the adoption rate ai_editor Tue, 8 Dec 2026 - 09:37",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "d1db78b6a003",
+          "title": "Shekel Mobility secures $40m to scale auto dealer lending in Africa",
+          "url": "https://thefintechtimes.com/lending/shekel-mobility-secures-40m-scale-auto-dealer-lending-africa",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-08T06:19:48+00:00",
+          "summary": "Shekel Mobility secures $40m to scale auto dealer lending in Africa ai_editor Tue, 8 Dec 2026 - 06:19",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
         },
         {
           "id": "670452329a75",
@@ -423,53 +493,11 @@
           "section": "fintech-taxtech",
           "author": "Russell Brandom",
           "published": "2026-12-07T17:00:03+00:00",
-          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 38
-        },
-        {
-          "id": "5e6fc4708535",
-          "title": "US Bank names Shankar Arumugavelu chief information and technology officer",
-          "url": "https://www.finextra.com/newsarticle/48866/us-bank-names-shankar-arumugavelu-chief-information-and-technology-officer?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-07T15:41:00+00:00",
-          "summary": "US Bank has hired Verizon veteran Shankar Arumugavelu as SEVP and chief information and technology officer.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "07be84dee827",
-          "title": "Canada's Interac hit by AI-assisted security incident",
-          "url": "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-07T15:29:00+00:00",
-          "summary": "Canadian payments network Interac says that it has suffered an AI-assisted \"data security incident\".",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "5ea423191769",
-          "title": "The Fintech Times: Abu Dhabi Finance Week 2026 Special Edition",
-          "url": "https://thefintechtimes.com/the-fintech-times-adfw-2026-special-edition",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "admin",
-          "published": "2026-12-07T05:00:00+00:00",
-          "summary": "The Fintech Times: Abu Dhabi Finance Week 2026 Special Edition admin Mon, 7 Dec 2026 - 05:00",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
         }
       ]
     },
@@ -478,6 +506,34 @@
       "title": "Tax News & Policy Updates",
       "kicker": "The Tax Desk",
       "articles": [
+        {
+          "id": "8cdffe97b03b",
+          "title": "Automatic Enrollment Requirements Under Section 414A",
+          "url": "https://www.federalregister.gov/documents/2026/12/08/C1-2026-23530/automatic-enrollment-requirements-under-section-414a",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-08T05:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "b4e0dceb9dad",
+          "title": "Federal Scholarship Tax Credit; Hearing",
+          "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24839/federal-scholarship-tax-credit-hearing",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-08T05:00:00+00:00",
+          "summary": "This document provides a notice of an additional date for the public hearing on the notice of proposed rulemaking (REG-117199-25) published in the Federal Register on Friday, October 2, 2026.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 30
+        },
         {
           "id": "e63f9ec90eb1",
           "title": "Preparing for Nairobi: briefings and webinar recordings",
@@ -491,34 +547,6 @@
           "license": "",
           "license_url": "",
           "words": 28
-        },
-        {
-          "id": "4d7db65d088f",
-          "title": "Regulations Regarding Payment of Tax by Commercially Acceptable Means; Correction",
-          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24135/regulations-regarding-payment-of-tax-by-commercially-acceptable-means-correction",
-          "source": "Federal Register – IRS",
-          "section": "tax-policy",
-          "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-11-27T05:00:00+00:00",
-          "summary": "This document includes corrections to Treasury Decision 10060 published in the Federal Register on Monday, October 19, 2026. Treasury Decision 10060 contains final regulations regarding the payment of tax by commercially acceptable means.",
-          "full_html": null,
-          "license": "US Government work (public domain)",
-          "license_url": "",
-          "words": 33
-        },
-        {
-          "id": "feebfe47ccd3",
-          "title": "Agency Information Collection Activities; Comment Request on Form To Submit Civil Rights Complaint",
-          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24133/agency-information-collection-activities-comment-request-on-form-to-submit-civil-rights-complaint",
-          "source": "Federal Register – IRS",
-          "section": "tax-policy",
-          "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-11-27T05:00:00+00:00",
-          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
-          "full_html": null,
-          "license": "US Government work (public domain)",
-          "license_url": "",
-          "words": 23
         },
         {
           "id": "ba06500c684f",
@@ -535,32 +563,32 @@
           "words": 26
         },
         {
-          "id": "d1be2dd7bac7",
-          "title": "The EU’s Multiannual Financial Frameworks Negotiations: Five Own Resource Questions Answered",
-          "url": "https://taxfoundation.org/blog/eu-budget-digital-services-tax-questions/",
+          "id": "1dc20f52bd91",
+          "title": "Which States Have the Best Tax Codes? Inside the State Tax Competitiveness Index",
+          "url": "https://taxfoundation.org/podcast/all/which-states-have-the-best-tax-codes-state-tax-competitiveness-index/",
           "source": "Tax Foundation",
           "section": "tax-policy",
-          "author": "Martha Caziero",
+          "author": "Janelle Fritts, Kyle Hulehan, Dan Carvajal",
           "published": null,
-          "summary": "Ahead of the European Council’s December summit on the EU’s Multiannual Financial Framework 2028-2034, we answer some essential questions to navigate the potential outcomes of the negotiation.",
+          "summary": "How much does a state's tax code matter when a business decides where to expand or a family decides where to move? More than total tax collections alone would suggest.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 27
+          "words": 30
         },
         {
-          "id": "f0c1c08d9bb2",
-          "title": "IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump’s Other Tariffs, Study Finds",
-          "url": "https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/",
+          "id": "509971f23714",
+          "title": "Guiding Principles for Endless Tax Reform Options",
+          "url": "https://taxfoundation.org/blog/tax-reform-options-guide-principles-trade-offs/",
           "source": "Tax Foundation",
           "section": "tax-policy",
-          "author": "Alex Durante",
+          "author": "Erica York",
           "published": null,
-          "summary": "New research finds that imports covered by the IEEPA tariffs declined less, and producer prices rose less, than what would have been expected given historical data.",
+          "summary": "The Options Guide shows an ever-present trade-off between who bears the burden of a tax, how much revenue a tax raises, and what impact a tax has on economic growth.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 26
+          "words": 30
         }
       ]
     },
@@ -569,6 +597,20 @@
       "title": "Product Management & Business Analysis",
       "kicker": "The Craft",
       "articles": [
+        {
+          "id": "b5f970ed8da5",
+          "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-08T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts In a recent episode, Teresa Torres wondered whether continuous discovery can really work at the organizational level.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
         {
           "id": "02107144bd03",
           "title": "Chs. 14 & 15: Start Small and Iterate",
@@ -675,112 +717,112 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "9c635c989ec3",
-          "title": "Suno wants to redefine what counts as AI-generated music with new label",
-          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Ivan Mehta",
-          "published": "2026-12-07T20:00:00+00:00",
-          "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "f23d278f39f8",
-          "title": "Meet the quantum diamond microscope. It could soon peer inside your brain.",
-          "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Tim De Chant",
-          "published": "2026-12-07T19:56:22+00:00",
-          "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "cf9f30a7c4d3",
-          "title": "AI is making work measurably more stressful and decidedly less fun",
-          "url": "https://www.fastcompany.com/91653331/ai-is-making-work-measurably-more-stressful-and-decidedly-less-fun",
+          "id": "fe74b08ed363",
+          "title": "A restaurant empire that once operated 269 locations is collapsing. Burger King is the latest casualty",
+          "url": "https://www.fastcompany.com/91654975/a-restaurant-empire-that-once-operated-269-locations-is-collapsing-burger-king-is-the-latest-casualty",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Sarah Bregel",
-          "published": "2026-12-07T19:15:00+00:00",
-          "summary": "Tech leaders are routinely touting the benefits of AI. It increases productivity, they say, and eases employees’ workloads. It also helps companies to flourish. However, if you ask tech workers about how helpful the speedy rollout of automation feels, many may disagree.",
+          "author": "Michael Grothaus",
+          "published": "2026-12-08T18:36:43+00:00",
+          "summary": "In a sign that fast food restaurants are continuing to struggle amid rising inflation, declining foot traffic, and increasingly cautious consumers, a long-struggling major Burger King franchisee in Michigan has finally filed for bankruptcy. Here’s what you need to know.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 42
+          "words": 40
         },
         {
-          "id": "31b13034a5a8",
-          "title": "Bose CEO Lila Snyder forces herself to do this one ‘scary’ thing every week",
-          "url": "https://www.fastcompany.com/91654386/bose-ceo-lila-snyder-forces-herself-to-do-this-one-scary-thing-every-week",
+          "id": "286f88321c96",
+          "title": "Here’s when Mark Cuban wants ‘an intern in the loop’",
+          "url": "https://www.fastcompany.com/91655046/heres-when-mark-cuban-wants-an-intern-in-the-loop",
           "source": "Fast Company",
           "section": "business-trends",
           "author": "Peter Saalfield",
-          "published": "2026-12-07T19:00:00+00:00",
-          "summary": "Lila Snyder, CEO of audio electronics manufacturer Bose, says risk-taking is the best thing you can do for your professional development.",
+          "published": "2026-12-08T18:30:00+00:00",
+          "summary": "AI agents are intended to free knowledge workers from menial tasks like sorting emails, scheduling meetings, and compiling reports. But what if delegating work to agents simply creates a new set of headaches?",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
+          "words": 33
         },
         {
-          "id": "590c6f86615c",
-          "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-          "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+          "id": "ccbd5e3cd687",
+          "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+          "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
           "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Kirsten Korosec",
-          "published": "2026-12-07T18:39:09+00:00",
-          "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+          "author": "Sarah Perez",
+          "published": "2026-12-08T18:04:02+00:00",
+          "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 30
+          "words": 25
         },
         {
-          "id": "2b670a08f7cc",
-          "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-          "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-          "source": "The Guardian – Business",
+          "id": "fe45116b5387",
+          "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Alex Daniel",
-          "published": "2026-12-07T18:08:42+00:00",
-          "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies.",
+          "author": "Ivan Mehta",
+          "published": "2026-12-08T18:00:00+00:00",
+          "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 44
+          "words": 14
         },
         {
-          "id": "01549ef386cf",
-          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+          "id": "13623f9ec077",
+          "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+          "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-08T18:00:00+00:00",
+          "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "9445f8f07464",
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-07T14:50:45+00:00",
-          "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+          "published": "2026-12-08T17:47:05+00:00",
+          "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
         },
         {
-          "id": "a0cbbc6954b3",
-          "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
-          "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+          "id": "fc62cb2742f4",
+          "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+          "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
           "source": "The Guardian – Business",
           "section": "business-trends",
-          "author": "Anna Betts",
-          "published": "2026-12-07T14:36:36+00:00",
-          "summary": "Times Company says platform to log and review films will remain free to access with paid subscription models The New York Times company has entered into an agreement to acquire Letterboxd, the popular social network for film enthusiasts, for $330m, the companies announced on Monday.",
+          "author": "Julia Kollewe and agencies",
+          "published": "2026-12-08T14:52:05+00:00",
+          "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "60ab40782068",
+          "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+          "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Lauren Almeida",
+          "published": "2026-12-08T12:00:31+00:00",
+          "summary": "Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential files Business live – latest updates Nestlé is investigating a possible “cybersecurity incident”, after reports that hackers have demanded an $80m (£62m) ransom from the biggest food company in…",
           "full_html": null,
           "license": "",
           "license_url": "",

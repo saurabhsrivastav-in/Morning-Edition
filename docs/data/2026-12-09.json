@@ -1,0 +1,1008 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-09",
+    "date_long": "Wednesday, 9 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-09T00:27+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 47,
+    "reading_minutes": 14,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 7,
+      "tax-policy": 6,
+      "product-analysis": 8,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "world",
+        "count": 6
+      },
+      {
+        "term": "product",
+        "count": 5
+      },
+      {
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "work",
+        "count": 4
+      },
+      {
+        "term": "growth",
+        "count": 4
+      },
+      {
+        "term": "company",
+        "count": 4
+      },
+      {
+        "term": "prime minister",
+        "count": 3
+      },
+      {
+        "term": "decades",
+        "count": 3
+      },
+      {
+        "term": "died",
+        "count": 3
+      },
+      {
+        "term": "time since",
+        "count": 2
+      },
+      {
+        "term": "far-right party",
+        "count": 2
+      },
+      {
+        "term": "guardian view",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9220",
+        "change_pct": 0.17,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7698",
+        "change_pct": -0.04,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.54",
+        "change_pct": -0.2,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "160.66",
+        "change_pct": 0.14,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "47,610.00",
+        "change_pct": 0.11,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,438.85",
+        "change_pct": -1.34,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Arbitrage",
+    "definition": "The simultaneous purchase and sale of an asset in different markets to profit from a difference in the price.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 8",
+    "definition": "edit · refresh · view Word of the day for December 8 Maccabee n (Judaism, biblical, historical, chiefly in the plural, also attributive) A member or follower of the family of Judas Maccabeus, who led a revolt against the Seleucid…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261208000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "bbc82080d61d",
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-08T18:57:19+00:00",
+          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "6295d74c8463",
+          "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Andrea Hsu",
+          "published": "2026-12-08T18:31:00+00:00",
+          "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "8f4d98b4b345",
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-08T18:23:44+00:00",
+          "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "57ee126b9d9c",
+          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Nick Robins-Early",
+          "published": "2026-12-08T18:22:05+00:00",
+          "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "c1c0853f82bc",
+          "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-08T18:21:33+00:00",
+          "summary": "For the first time since the fall of Nazi Germany, a far-right party has taken power in a German state.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "12a72cf79418",
+          "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+          "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Leyland Cecco in Toronto and agencies",
+          "published": "2026-12-08T16:52:36+00:00",
+          "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney’s Liberal government has increased its parliamentary majority after a series of byelections in Canada but also lost a previously safe district that progressives said indicated the prime…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "4353b0978b34",
+          "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
+          "url": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Karin Huster",
+          "published": "2026-12-08T15:48:09+00:00",
+          "summary": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "152b48e245de",
+          "title": "Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy",
+          "url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Khalid Ibrahim",
+          "published": "2026-12-08T15:16:13+00:00",
+          "summary": "A colleague traces Nabeel Rajab's three decades of rights work, from founding organisations to prison, house arrest and exile, where he died",
+          "full_html": "<p><em>Nabeel Rajab chose exile over silence, leaving a movement built on documenting abuses and protecting defenders</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy/\">Global Voices</a></p><p>Nabeel Rajab. <a href=\"https://commons.wikimedia.org/wiki/File:Bahrain_Irish_Delegation_meet_with_Nabeel_Rajab,_President,_Bahrain_Centre_for_Human_Rights..jpg\">Photo</a> by Conor McCabe on <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/2.0/deed.en\">CC BY-SA 2.0</a>).</p>\n<p>The career of prominent Bahraini human rights defender <a href=\"https://en.wikipedia.org/wiki/Nabeel_Rajab\">Nabeel Rajab</a> is one of the richest in the world, spanning more than three decades and continuing until he died in exile in Istanbul, Turkey, on November 17 at the age of 62.</p>\n<p>Born in Bahrain in 1964, Nabeel Ahmed Abdulrasool Rajab began his human rights activism in the late 1980s and 1990s. In September 2000, he co-founded the <a href=\"https://www.bahrainhrs.org/\">Bahrain Human Rights Society</a>. He also co-founded the <a href=\"https://bahrainrights.net/\">Bahrain Center for Human Rights (BCHR)</a> with prominent human rights defender <a href=\"https://www.gc4hr.org/defenders/abdulhadi-al-khawaja/\">Abdulhadi Al-Khawaja</a> in June 2002.</p>\n<p>He served as deputy secretary-general of the <a href=\"https://www.fidh.org/en\">International Federation for Human Rights (FIDH)</a> and was a member of the Middle East and North Africa Advisory Committee of <a href=\"https://www.hrw.org/\">Human Rights Watch (HRW)</a>.</p>\n<p>He also founded the Migrant Workers Protection Society in 2003. In October 2009, he was elected president of the <a href=\"https://caram-asia.org/\">Caram Asia</a> Network, which focused on the rights of migrant workers.</p>\n<h3><strong>Establishment of the Gulf Centre for Human Rights (GCHR)</strong></h3>\n<p>Nabeel Rajab, right, and Khalid Ibrahim, courtesy of the author</p>\n<p>On April 9, 2011, Abdulhadi Al-Khawaja, the co-founder of the Gulf Center for Human Rights (<a href=\"https://www.gc4hr.org/\">GCHR</a>), was arrested. Without hesitation, Nabeel took the lead in formally establishing the GCHR, becoming its first executive director that same year.</p>\n<p>Beirut witnessed Nabeel&#x27;s tireless and continuous work in that year and the years that followed to establish an independent, professional human rights organisation dedicated to supporting and protecting human rights defenders. He exerted every effort relentlessly, forming an advisory board comprised of international human rights figures whom he personally invited to join, and they all agreed.</p>\n<p>He oversaw the selection of the staff and the various activities. Without his sacrifices and initiatives, and his dedication as an international human rights figure, the GCHR would not have been able to stand on its own or achieve its current status as one of the most active human rights organisations in our region. During those years filled with success, we always raised our hands in a victory sign, despite the significant difficulties and challenges we faced in our daily work.</p>\n<p>Nabeel Rajab and colleagues at GCHR event. Photo courtesy of the author.</p>\n<p>Nabeel continued to support the GCHR. He provided guidance, inquired about important issues, and contributed to various activities whenever possible, including meetings of the GCHR’s advisory board. He found immense joy in meeting everybody.</p>\n<h3><strong>Arbitrary detention and unfair trials</strong></h3>\n<p>In Bahrain, Nabeel faced a series of arrests and ongoing trials, as well as a travel ban, because of his peaceful and legitimate human rights activism. He <a href=\"https://birdbh.org/2026/11/leading-bahraini-human-rights-defender-nabeel-rajab-62-passes-away/\">spent</a> approximately six years and four months in prison in separate periods between 2012 and 2020. Authorities in Bahrain sought to isolate and silence him because he was a well-known and highly influential international human rights figure.</p>\n<p>On December 30, 2016, a court <a href=\"https://www.gc4hr.org/human-rights-defender-nabeel-rajab-re-arrested-on-other-charges-despite-court-order-to-temporarily-release-him/\">ordered</a> his release on bail in a case concerning 2015 tweets in which he alleged torture in Jaw Prison and criticized Bahrain&#x27;s role in the Saudi-led war in Yemen. He was immediately re-arrested pending investigation into television interviews he gave in 2015 and January 2016.</p>\n<p>On February 21, 2018, a Bahraini court <a href=\"https://www.gc4hr.org/nabeel-rajab-sentenced-to-five-more-years-in-prison-for-tweeting-in-unfair-trial-proceedings-according-to-trial-observation-mission/\">sentenced</a> him to five years in prison for tweets he posted in 2015 criticizing Saudi Arabia&#x27;s role in the war in Yemen and alleging torture in Bahrain’s Jaw Prison. The Court of Cassation <a href=\"https://rsf.org/en/bahrain-bahraini-court-confirms-nabeel-rajab-s-five-year-jail-term?googsrc=ai-uk\">upheld</a> the sentence on December 31, 2018, which included his conviction on charges such as “spreading false rumors during wartime,” “insulting public authorities,” and “insulting a foreign state.” This sentence was added to a previous two-year prison term, also <a href=\"https://www.amnesty.org/en/documents/mde11/7722/2018/en/\">upheld</a> by the Court of Cassation on January 15, 2018, for “spreading rumors and misinformation” following television interviews in which he criticized the Bahraini government.</p>\n<p>He was <a href=\"https://www.gc4hr.org/nabeel-rajab-freed-from-prison-to-serve-rest-of-sentence-at-home/\">released</a> on June 9, 2020, after serving four years in prison, to spend the remaining three years of his sentence under house arrest, in accordance with the provisions of the Alternative Penalties Law, which allows for non-custodial sentences. The authorities stipulated that he refrain from engaging in any human rights activities during this period, or he would be imprisoned again.</p>\n<h3><strong>Awards </strong></h3>\n<p>His tireless human rights work, despite facing immense challenges, including repression and tyranny, has garnered him the admiration of freedom advocates worldwide, leading to several prestigious <a href=\"https://bahrainrights.net/?page_id=13767\">awards</a>. These include the British Silbury Prize in 2011; the Ion Ratiu Democracy Award, also in 2011 and the Index on Censorship Award in 2012, presented to him in recognition of his defense of freedom of expression.</p>\n<p>Nabeel Rajab receiving the Honorary Citizen award in Paris, France, June 2018.</p>\n<p>In June 2018, the City Council of Paris, France, granted him the title of “Honorary Citizen” in recognition of his struggle in the field of human rights. This decision was made while he was detained in Bahrain. On December 12, 2022, at a ceremony held at Paris City Hall, former Mayor Anne Hidalgo <a href=\"https://www.instagram.com/p/CmFK9shtJl0/?hl=en&amp;img_index=1\">presented</a> him with the honorary citizenship certificate.</p>\n<h3><strong>A book completed, and another awaiting completion</strong></h3>\n<p>Nabeel’s first novel, <em>Letter with Retroactive Effect</em>, a semi-autobiographical account drawing on his student years in India and his travels in Nepal and the Himalayas, which he began drafting in prison, was widely circulated after a book <a href=\"https://www.instagram.com/p/Cp0pBJajKma/?hl=en\">signing event</a> on March 14, 2023, in Manama, at his family’s old home.</p>\n<p>Nabeel Rajab with his novel ‘Letter with Retroactive Effect.’ Photo courtesy of the author.</p>\n<p>During an <a href=\"https://muwatin.net/46998/%d8%ad%d9%88%d8%a7%d8%b1-%d9%85%d8%b9-%d9%86%d8%a8%d9%8a%d9%84-%d8%b1%d8%ac%d8%a8/\">interview</a> on June 12, 2023 by Bahraini journalist <a href=\"https://x.com/Reem_Khalifa\">Reem Khalifa</a>, Nabeel spoke about this work, saying, “The importance of this novel lies in the fact that it is a true story that I lived a long time ago, and it left a great impact on my life.”</p>\n<p>He also explained his grandmother’s influence, saying, “My grandmother, Masouma, taught me from childhood not to easily relinquish my rights, nor to let those who steal them enjoy them.”</p>\n<p>Nabeel told those close to him that he was working on completing his second book, on his experience as a prisoner of conscience and its profound impact on his personality and thoughts, as well as the profound effects it had on those around him.</p>\n<p>Nabeel wielded considerable influence over public opinion in Bahrain and other countries. His <a href=\"https://x.com/NABEELRAJAB\">account on X</a> has over 317,000 followers, while <a href=\"https://www.instagram.com/nabeel.rajab/?hl=en\">his Instagram account</a> has 172,000, in addition to <a href=\"https://www.facebook.com/Nabeel.Rajab\">his Facebook page</a> that has over 5,000 followers. This provided him with a platform to disseminate his personal opinions, human rights activism, and the human rights violations he documented. This widespread public influence was a source of grave concern for the authorities, and they meticulously monitored his posts.</p>\n<h3><strong>The voice of the voiceless</strong></h3>\n<p>Nabeel Rajab leading a demonstration in Bahrain. Photo courtesy of the author.</p>\n<p>When the <a href=\"https://www.amnesty.org/en/documents/mde11/009/2011/en/\">popular uprising began</a> in Bahrain on February 14, 2011, encompassing widespread protests, Nabeel Rajab was at its heart as a prominent human rights leader. The authorities subsequently crushed the uprising through a combination of security measures, Gulf intervention, and the declaration of a state of emergency. Most of its leaders were imprisoned, and all dissenting voices were silenced, leaving Nabeel as one of the only remaining voices outside prison, reaching tens of thousands of followers on social media and the world at large.</p>\n<p>Those were incredibly dark and harsh days. Despite everything, Nabeel did not fear the authorities or their security apparatus. He knew that this courageous path would end in prison, but he persevered without hesitation. He documented events here, led marches there, and then spoke to the world online.</p>\n<p>He was the voice of the entire nation, a voice beloved by all. When he visited villages, residents would turn out to greet him like a conquering hero. How could they not, when he had given them love and hope for a future free from oppression and discrimination? Throughout this time, he prioritized meeting with the families of victims of human rights abuses, sitting with children, listening to them, and urging everyone to persevere.</p>\n<p>When you speak to him, you see his sincerity, kindness in his words, his enthusiasm, and his humanity. When you meet him, you receive great bursts of positive energy from his optimism, his cheerfulness, and his love for a free and dignified life for all.</p>\n<p>Before his passing, on November 3, he <a href=\"https://x.com/NABEELRAJAB/status/2117724026068173193\">wrote</a> about Palestine, which was at the heart of his concerns. He said, “These are not images of war, but rather documents of shame on the forehead of humanity,” a comment accompanying a photo of a man and woman from Gaza who had lost limbs in the war, hurrying into the unknown with their young child.</p>\n<h3><strong>His </strong><strong>d</strong><strong>eparture</strong></h3>\n<p>Nabeel Rajab in his last activity with GCHR. Photo courtesy of the author</p>\n<p>On March 27, Rajab published photos of the body of <a href=\"https://www.gc4hr.org/the-gulf-region-and-neighbouring-countries-ongoing-repression-by-authorities/\">Sayed Mohammed Abdulmohsen Al-Mousawi</a>, a 32-year-old man who had died in custody in Bahrain. His body bore clear signs of torture. Rajab realised that <a href=\"https://x.com/NABEELRAJAB/status/2038283425006719344\">speaking out</a> would have repercussions; therefore, on March 30, he made the difficult decision to leave the country and go into exile.</p>\n<p>His last human rights activity was a <a href=\"https://www.gc4hr.org/ar/joint-event-on-no-impunity-for-crimes-against-journalists-in-the-arab-region-beirut-2026/\">joint event</a> organised by the GCHR to commemorate the International Day to End Impunity for Crimes against Journalists, held on November 2, 2026, in Beirut. As always, he was very active and spoke to everyone with his bright face, charming smile, and kind heart.</p>\n<p>On the night before his passing, he was in contact with his fellow human rights defenders until late into the night, discussing ways to stop the grave violations taking place in Bahrain.</p>\n<p>He was killed in his exile by oppression, tyranny, and his distance from his country and people. As he <a href=\"https://muwatin.net/95648/nabeel-rajab-bahrain-human-rights-return-home/\">stated</a>, he was like a fish that could not bear to live outside the homeland. We will no longer be able to meet him with his unique personality and the kindness of his heart that transcends borders, and this is a pain deeper than mere sadness!</p>\n<h3><strong>Family</strong></h3>\n<p>Nabeel Rajab&#x27;s family; from left to right, Adam, Malak, Nabeel and Sumaya Rajab. Photo courtesy of the author.</p>\n<p>His wonderful and devoted <a href=\"https://www.facebook.com/photo.php?fbid=10158247729320938&amp;set=pb.687160937.-2207520000&amp;type=3\">family </a>— his wife, Sumaya Rajab, son, Adam, and daughter, Malak — provided him with unwavering support throughout his arduous human rights work and participated in some of his important activities. They suffered greatly from his constant absence from significant events in their lives. His wife, Sumaya, <a href=\"https://www.gc4hr.org/an-open-letter-from-the-family-of-human-rights-defender-nabeel-rajab-to-the-governments-of-the-usa-the-uk-and-all-governments-who-have-influence-on-bahrain-and-to-the-un-and-all-regional-and-inter/\">lost</a> her government job in Bahrain after being harassed because of Nabeel’s human rights activism.</p>\n<h3><strong>His legacy</strong></h3>\n<p>The <a href=\"https://www.hrw.org/news/2026/11/18/human-rights-watch-mourns-death-of-activist-nabeel-rajab\">legacy</a> left by Nabeel is immensely rich. He preferred living in exile to remaining silent and submitting to the oppression of tyrants, and he never hesitated to confront them if necessary. From him, we learned courage, boldness, and humility, and how to be human in the fullest sense of the word.</p>\n<p>His legacy lies in the institutions he helped found, which continue to operate with unwavering strength, and in the generations who learned from him what it means to be a human rights defender in our region, to risk your life to defend the rights of all without exception, and to spread love, peace, and harmony wherever you go or work.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/khalid/\">Khalid Ibrahim</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1870
+        },
+        {
+          "id": "a09a3cfe6e13",
+          "title": "Drones, commandos and goats: The hunt for a tiger on the loose in India",
+          "url": "https://www.bbc.co.uk/news/videos/cvx2x1pj1p7go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-08T14:47:51+00:00",
+          "summary": "The 12-year-old tiger escaped from a wildlife rehabilitation centre near the southern city of Chennai.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "cc14b281113f",
+          "title": "Foreign investors return to India but its economy faces fresh challenges",
+          "url": "https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-08T00:20:08+00:00",
+          "summary": "Despite several emerging risks to growth, India's GDP is expected to grow in the 7-7.5% range in 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "19368cff21aa",
+          "title": "Germany’s Nazi past makes this AfD breakthrough a shocking moment | Katja Hoyer",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/08/germany-afd-nazi-past-far-right-party-europe",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Katja Hoyer",
+          "published": "2026-12-08T17:26:58+00:00",
+          "summary": "The far-right party will be in charge of a small region, but its policies will affect the whole country – and by extension all of Europe For the first time since the second world war, a far-right party has gained control of a state government…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "55dec83addca",
+          "title": "Is JD Vance a conservative, a communist – or just a raging hypocrite? | Arwa Mahdawi",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/08/jd-vance-samford-speech-conservative-communist-raging-hypocrite",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Arwa Mahdawi",
+          "published": "2026-12-08T17:16:28+00:00",
+          "summary": "With Maga in its death throes, the vice-president’s self-serving speech last week said a lot about the Republican party’s identity crisis You can tell a snake is about to shed its skin when its eyes become cloudy and blue.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "09f20c0a349a",
+          "title": "For the love of God, can't we leave Meghan alone? This obsessive loathing is just embarrassing | Rhiannon Lucy Cosslett",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/08/meghan-duchess-of-sussex-loathing-uk-care",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Rhiannon Lucy Cosslett",
+          "published": "2026-12-08T16:34:51+00:00",
+          "summary": "Some ask if the Duchess of Sussex should be allowed in the UK at all. I have a better question: why do you all care so much?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "917f9af2752f",
+          "title": "How the Balochistan insurgency reached a Canadian-backed mine",
+          "url": "https://theconversation.com/how-the-balochistan-insurgency-reached-a-canadian-backed-mine-298457",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Saira Bano, Assistant Professor in Political Science, Thompson Rivers University",
+          "published": "2026-12-08T15:13:14+00:00",
+          "summary": "The Baloch insurgency is rooted in a complaint Balochistan has carried for decades: the province is Pakistan’s largest by territory and richest in natural resources, yet still its poorest.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "13350f15d7a5",
+          "title": "The Guardian view on health inequality: Britain cannot grow its way out of sickness",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/the-guardian-view-on-health-inequality-britain-cannot-grow-its-way-out-of-sickness",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-07T18:30:33+00:00",
+          "summary": "The country has become richer while its collective resources have dwindled. Reversing that trend could improve both public health and economic prosperity Conventional wisdom holds that economic growth comes first and better health follows.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "c3eafa11e21e",
+          "title": "The Guardian view on Le Pen’s meeting with Meloni: another wake-up call for Brussels | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/the-guardian-view-on-le-pens-meeting-with-meloni-another-wake-up-call-for-brussels",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-07T18:30:16+00:00",
+          "summary": "The National Rally leader hopes to forge a closer alliance with Italy’s prime minister.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "92a884f937c8",
+          "title": "Netanyahu brought Israel condemnation and isolation. Here’s what a new leader will (and won’t) mean for the region",
+          "url": "https://theconversation.com/netanyahu-brought-israel-condemnation-and-isolation-heres-what-a-new-leader-will-and-wont-mean-for-the-region-298477",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Amin Saikal, Emeritus Professor of Middle Eastern Studies, Australian National University; The University of Western Australia; Victoria University",
+          "published": "2026-12-07T04:18:10+00:00",
+          "summary": "Benjamin Netanyahu’s successor Gadi Eisenkot will inherit a polarised nation at odds with the world.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "e7bdb65aa23d",
+          "title": "Israel looks set for a new prime minister – but the big election story is still the sidelining of Arabs",
+          "url": "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Arie Perliger, Director of Security Studies and Professor of Criminology and Justice Studies, UMass Lowell",
+          "published": "2026-12-06T23:03:16+00:00",
+          "summary": "Despite historic gains for Arab-led parties, almost all Jewish parties have refused to see them as potential partners.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "bfa7c58c89e2",
+          "title": "OpenAI Foundation to send fellow to financial health non-profit SaverLife",
+          "url": "https://www.finextra.com/newsarticle/48873/openai-foundation-to-send-fellow-to-financial-health-non-profit-saverlife?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-08T15:46:00+00:00",
+          "summary": "SaverLife, a nonprofit working to boost the financial health of people on lower incomes, has been picked to host an OpenAI Foundation Fellow who will provide their artificial intelligence expertise for a two-year stint.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "852b1a47f872",
+          "title": "Obin raises $28m to scale agentic transformation across financial services",
+          "url": "https://www.finextra.com/newsarticle/48872/obin-raises-28m-to-scale-agentic-transformation-across-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-08T15:26:00+00:00",
+          "summary": "Fintech startup Obin has raised $28 million in Series A funding for its platform that enables financial institutions to deploy AI agents across their organisations.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "e0a24ddc1cf6",
+          "title": "Payward secure conditional approval for national trust bank charter",
+          "url": "https://www.finextra.com/newsarticle/48871/payward-secure-conditional-approval-for-national-trust-bank-charter?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-08T14:55:00+00:00",
+          "summary": "Payward, the parent company of crypto exchange Kraken, has been granted conditional approval from the Office of the Comptroller of the Currency to charter a digital assets-focused national bank.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "2612e0e347e5",
+          "title": "When the machine presses pay: who protects the customer?",
+          "url": "https://thefintechtimes.com/payments/when-machine-presses-pay-who-protects-customer",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-08T09:37:21+00:00",
+          "summary": "When the machine presses pay: who protects the customer? ai_editor Tue, 8 Dec 2026 - 09:37",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "93ccd02d70f4",
+          "title": "Intelligent finance: measure the impact, not the adoption rate",
+          "url": "https://thefintechtimes.com/ai-ml/intelligent-finance-measure-impact-not-adoption-rate",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-08T09:37:12+00:00",
+          "summary": "Intelligent finance: measure the impact, not the adoption rate ai_editor Tue, 8 Dec 2026 - 09:37",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "d1db78b6a003",
+          "title": "Shekel Mobility secures $40m to scale auto dealer lending in Africa",
+          "url": "https://thefintechtimes.com/lending/shekel-mobility-secures-40m-scale-auto-dealer-lending-africa",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-08T06:19:48+00:00",
+          "summary": "Shekel Mobility secures $40m to scale auto dealer lending in Africa ai_editor Tue, 8 Dec 2026 - 06:19",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "670452329a75",
+          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+          "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Russell Brandom",
+          "published": "2026-12-07T17:00:03+00:00",
+          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "8cdffe97b03b",
+          "title": "Automatic Enrollment Requirements Under Section 414A",
+          "url": "https://www.federalregister.gov/documents/2026/12/08/C1-2026-23530/automatic-enrollment-requirements-under-section-414a",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-08T05:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "b4e0dceb9dad",
+          "title": "Federal Scholarship Tax Credit; Hearing",
+          "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24839/federal-scholarship-tax-credit-hearing",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-08T05:00:00+00:00",
+          "summary": "This document provides a notice of an additional date for the public hearing on the notice of proposed rulemaking (REG-117199-25) published in the Federal Register on Friday, October 2, 2026.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "e63f9ec90eb1",
+          "title": "Preparing for Nairobi: briefings and webinar recordings",
+          "url": "https://taxjustice.net/2026/12/03/preparing-for-nairobi-briefings-and-webinar-recordings/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bob Michel",
+          "published": "2026-12-03T10:33:02+00:00",
+          "summary": "Between 30 November and 10 December 2026, countries will gather in Nairobi for the sixth session of negotiations of the United Nations Framework Convention on International Tax Cooperation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "ba06500c684f",
+          "title": "COP31 failed in Antalya. Nairobi is where we can start fixing it",
+          "url": "https://taxjustice.net/2026/11/24/cop31-failed-in-antalya-nairobi-is-where-we-can-start-fixing-it/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Sergio Chaparro-Hernandez",
+          "published": "2026-11-24T07:19:52+00:00",
+          "summary": "The world woke up this week to headlines declaring COP31 in Antalya a failure. What exactly failed, and who is to blame, is already in dispute.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "1dc20f52bd91",
+          "title": "Which States Have the Best Tax Codes? Inside the State Tax Competitiveness Index",
+          "url": "https://taxfoundation.org/podcast/all/which-states-have-the-best-tax-codes-state-tax-competitiveness-index/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Janelle Fritts, Kyle Hulehan, Dan Carvajal",
+          "published": null,
+          "summary": "How much does a state's tax code matter when a business decides where to expand or a family decides where to move? More than total tax collections alone would suggest.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "509971f23714",
+          "title": "Guiding Principles for Endless Tax Reform Options",
+          "url": "https://taxfoundation.org/blog/tax-reform-options-guide-principles-trade-offs/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Erica York",
+          "published": null,
+          "summary": "The Options Guide shows an ever-present trade-off between who bears the burden of a tax, how much revenue a tax raises, and what impact a tax has on economic growth.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "b5f970ed8da5",
+          "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-08T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts In a recent episode, Teresa Torres wondered whether continuous discovery can really work at the organizational level.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "02107144bd03",
+          "title": "Chs. 14 & 15: Start Small and Iterate",
+          "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-07T14:00:00+00:00",
+          "summary": "We made it! After a full year of reading Continuous Discovery Habits together, we've arrived at the final month of our book club. This December, we're reading the book's closing chapters—a powerful reminder that while this book may be ending, your continuous",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "30b7e2079ec1",
+          "title": "Product Ethics in the Age of AI",
+          "url": "https://www.romanpichler.com/blog/product-ethics-in-the-age-of-ai/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-10-05T09:39:41+00:00",
+          "summary": "AI is changing not only what product teams can build, but also what they need to take responsibility for.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "fe74b08ed363",
+          "title": "A restaurant empire that once operated 269 locations is collapsing. Burger King is the latest casualty",
+          "url": "https://www.fastcompany.com/91654975/a-restaurant-empire-that-once-operated-269-locations-is-collapsing-burger-king-is-the-latest-casualty",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Michael Grothaus",
+          "published": "2026-12-08T18:36:43+00:00",
+          "summary": "In a sign that fast food restaurants are continuing to struggle amid rising inflation, declining foot traffic, and increasingly cautious consumers, a long-struggling major Burger King franchisee in Michigan has finally filed for bankruptcy. Here’s what you need to know.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "286f88321c96",
+          "title": "Here’s when Mark Cuban wants ‘an intern in the loop’",
+          "url": "https://www.fastcompany.com/91655046/heres-when-mark-cuban-wants-an-intern-in-the-loop",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Peter Saalfield",
+          "published": "2026-12-08T18:30:00+00:00",
+          "summary": "AI agents are intended to free knowledge workers from menial tasks like sorting emails, scheduling meetings, and compiling reports. But what if delegating work to agents simply creates a new set of headaches?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "ccbd5e3cd687",
+          "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+          "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Sarah Perez",
+          "published": "2026-12-08T18:04:02+00:00",
+          "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "fe45116b5387",
+          "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Ivan Mehta",
+          "published": "2026-12-08T18:00:00+00:00",
+          "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "13623f9ec077",
+          "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+          "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-08T18:00:00+00:00",
+          "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "9445f8f07464",
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-08T17:47:05+00:00",
+          "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "fc62cb2742f4",
+          "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+          "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Julia Kollewe and agencies",
+          "published": "2026-12-08T14:52:05+00:00",
+          "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "60ab40782068",
+          "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+          "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Lauren Almeida",
+          "published": "2026-12-08T12:00:31+00:00",
+          "summary": "Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential files Business live – latest updates Nestlé is investigating a possible “cybersecurity incident”, after reports that hackers have demanded an $80m (£62m) ransom from the biggest food company in…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
