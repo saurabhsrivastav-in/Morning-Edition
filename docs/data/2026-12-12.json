@@ -1,0 +1,1036 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-12",
+    "date_long": "Saturday, 12 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-12T05:22+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 49,
+    "reading_minutes": 13,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 8,
+      "tax-policy": 7,
+      "product-analysis": 8,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "world",
+        "count": 5
+      },
+      {
+        "term": "management",
+        "count": 5
+      },
+      {
+        "term": "product",
+        "count": 5
+      },
+      {
+        "term": "work",
+        "count": 4
+      },
+      {
+        "term": "payments",
+        "count": 4
+      },
+      {
+        "term": "guardian view",
+        "count": 3
+      },
+      {
+        "term": "financial",
+        "count": 3
+      },
+      {
+        "term": "three",
+        "count": 3
+      },
+      {
+        "term": "trump",
+        "count": 3
+      },
+      {
+        "term": "think either",
+        "count": 2
+      },
+      {
+        "term": "prepared copy",
+        "count": 2
+      },
+      {
+        "term": "meetings accordance",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9242",
+        "change_pct": 0.32,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7718",
+        "change_pct": 0.43,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.42",
+        "change_pct": -0.39,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "161.20",
+        "change_pct": 0.0,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "46,906.00",
+        "change_pct": -0.13,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,447.56",
+        "change_pct": -0.06,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Amortization",
+    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 11",
+    "definition": "edit · refresh · view Word of the day for December 11 latke n (chiefly in Jewish contexts) A pancake fried in oil, usually made from potatoes and sometimes also onions, traditionally served during Hanukkah.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261211000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "3ce0f6c4ea05",
+          "title": "Scene inside mosque moments after Milwaukee shooter stopped",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-11T23:38:40+00:00",
+          "summary": "Video from inside the Milwaukee Islamic Dawah Center shows the moments after a gunman was taken down.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "3bfacee2ffb0",
+          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-11T23:37:14+00:00",
+          "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "bdee5ac86707",
+          "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Stephan Bisaha",
+          "published": "2026-12-11T22:58:14+00:00",
+          "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "ca9a7cd206d4",
+          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-11T22:21:56+00:00",
+          "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "e8b5b48c6257",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-11T22:08:16+00:00",
+          "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "2acccaa578da",
+          "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Carrie Kahn",
+          "published": "2026-12-11T22:05:31+00:00",
+          "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "b85730a905bf",
+          "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
+          "url": "https://globalvoices.org/2026/12/11/conservation-and-justice-in-an-indian-jungle-the-pipes-outside-bahubalis-forest/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "GV Contributor",
+          "published": "2026-12-11T18:29:32+00:00",
+          "summary": "Sometimes doing something, for the environment or for anything else, isn’t as hard as we think. And we aren’t as small as we think either.",
+          "full_html": "<p><em>How two lawyers in India noticed an environmental issue and made lasting change for a community</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/11/conservation-and-justice-in-an-indian-jungle-the-pipes-outside-bahubalis-forest/\">Global Voices</a></p><p>Bahubali hills. Image via <a href=\"https://commons.wikimedia.org/wiki/File:Bahubali_hills.jpg\">Wikimedia Commons</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>.</p>\n<p><em>This post was written by Rashika Narain and is part of Global Voices’ November 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/justice-as-infrastructure/\">Justice as infrastructure</a>.” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law (<a href=\"https://hiil.org/\">HiiL</a>) to highlight the ways justice functions as critical infrastructure for any society. You can support this coverage by donating <a href=\"https://globalvoices.org/2026/10/28/support-global-voices-spotlight-justice-as-infrastructure/\">here</a>.</em></p>\n<p>Abhay and I care about the same thing. We just came to it from opposite ends.</p>\n<p>I spent my early years litigating before the National Green Tribunal (NGT) in New Delhi, the national court specialised in environmental cases, mostly defending violators. Environmental law for the bad guys, as I like to put it. Abhay spent his years on environmental action: getting young people out, organised and loud. Environmental law for the good guys, if you like.</p>\n<p>Abhay, Swapnil and Rashika, Gwalior. Image from author. Used with permission.</p>\n<p>Sometime during a lunch break at the 2024 Agami Summit in Panchgani, a conference aimed at transforming law and justice in India, we decided to try something of our own: take the environmental problems around Shivpuri, a town in Madhya Pradesh, India, and put them before a court. He knew the environmental realities on the ground; I’d spent enough time navigating the NGT to steer us. </p>\n<p>Over the last 2 and a half years, we filed a lot of applications — solid waste management compliance, wetland protection, stopping concretisation of lake fronts. Some we won, some we lost, and some we won only on paper. </p>\n<p>After a very good hearing, one client once said to me, “<em>Ca</em><i>se haar jaate, par taalab bas bach jaaye,</i>” meaning “Lose the case if you have to, as long as the lake survives.” He said this because while our orders always read beautifully — judges were ruling in our favour — the lake kept getting polluted anyway. I think about that line more than I think about most judgments. We never could save that lake, no matter what the ruling looked like on paper. </p>\n<p>This isn’t a story about that lake, though. It’s about a road trip and a case that changed how we view justice and social responsibility. </p>\n<h3><b>Bahubali</b></h3>\n<p>In April 2026, Abhay wanted to show me the big cats of Madhya Pradesh. There’s a saying in Hindi: एक जंगल में दो शेर नहीं रहते, loosely translated as “two lions cannot live in the same territory.” Yet, here we were, doing exactly that: a Delhi defence lawyer on an activist’s home ground.</p>\n<p>Bahubali the leopard at Kuno National Park. Image used with permission.</p>\n<p>The joke was on Abhay. For all his years in these forests, he had never seen a leopard. In Kuno, we saw one together. Her name is Bahubali.</p>\n<p>She crossed the track in front of us, unhurried, and disappeared into the grass. She was beautiful.</p>\n<p>On the drive back to Shivpuri, outside the forest, we saw discarded pipes. Not a few. Kilometres of them — huge, old, cracked and bleached by the sun. Some lay along the road, some were in farmers’ fields, some were well inside the protected nature reserve where Bahubali hunts.</p>\n<p>The story behind them is quite boring, which is how most environmental damage happens. In 2023 the Shivpuri Nagar Palika, the municipal council that governs Shivpuri town, hired a contractor, Banco Construction, to replace the water pipeline that runs from Madikheda Dam to the town under the Sindh Jalavardhan Yojana. The new pipe went in. The old pipe was dug out and simply left along the side of the road.</p>\n<p>Old GRP pipes along the road through the forest. Image used with permission.</p>\n<p>Those pipes are glass-reinforced plastic (GRP). GRP does not rot. Left in the sun and rain, it slowly <a href=\"https://mdpi.com/2073-4360/17/14/1980\">breaks down into microplastics</a> and fibreglass dust, which get into the soil, the water and the air. The <a href=\"https://bspcb.bihar.gov.in/guide_thermoset.pdf\">Central Pollution Control Board’s guidelines</a> say that to dispose of it properly, it should go to a cement kiln or a secured landfill. It should not sit in a tiger reserve. These had been sitting there, out in the open, since at least 2023 — for more than three years.</p>\n<p>We were angry. Then, very quickly, we felt helpless. Who do you even tell about such a problem?</p>\n<p>It turned out we could tell someone; we spoke to Aditya Shrivastava, a lawyer and concerned citizen who lives in Shivpuri. Shrivastava had written to the NGT about the dumping in June 2025. Nothing happened. In April 2026, a few days after our visit, he filed a Right to Information request (RTI) asking for the contract and the disposal records. Still nothing. The pipes stayed where they were.</p>\n<h3><b>Taking action</b></h3>\n<p>So we did the one thing we know how to do. Aditya became our applicant. Abhay, Vaishnavi Bhatia, Preksha Diwakar, Gajendra Negi and I drafted a case with his photographs of the pipes, his letter and his RTI. We filed it before the NGT’s Central Zone Bench in Bhopal on September 11, 2026.</p>\n<p>We asked for three things: pick the pipes up, dispose of them properly, and make the people responsible pay for it.</p>\n<p>The matter came up for its first hearing on September 25. Justice Sheo Kumar Singh and Expert Member Ishwar Singh, the two judges hearing the case, <a href=\"https://www.greentribunal.gov.in/gen_pdf_test.php?filepath=L25ndF9kb2N1bWVudHMvbmd0L2Nhc2Vkb2MvanVkZ2VtZW50cy9CSE9QQUwvMjAyNi0wOS0yNS8xNzkwMzk4ODQxMTgzNTAxMTY5MzZhYjc1MTc5N2Q3MzgucGRm\">ruled on the spot</a>. Such cases often get drawn out as judges ask the government agencies involved to respond in writing, or schedule months of further hearings. Instead, they directed the agencies to remove the GRP pipes across Madhav Tiger Reserve within 30 days and told the Director of the reserve to make sure it happened.</p>\n<p>Though we were immediately relieved and elated, we were still nervous. We had been here before. <i>Paper pe toh jeet jaate hain — </i>On paper, we always win.</p>\n<p>Then the local newspapers picked up our case. The news outlet Patrika ran a headline entitled “Old pipes lying in the tiger reserve, fields and roadsides to be removed in 30 days.” Naidunia called the old line “a threat to the environment” and wrote that if the pipes weren’t gone in time, contempt proceedings against officials were as good as certain. Suddenly the government’s 30 days were public and were getting widespread attention.</p>\n<p>The Patrika headline discussing the pipes ruling. Used with permission.</p>\n<p>We were still apprehensive. An order and a headline are not a cleared forest.</p>\n<h3><b>Two months later</b></h3>\n<p>Today, a little under two months after the order, about 80 percent of the pipes are gone.</p>\n<p>The tempting moral here is that it took specialists to make real change: two lawyers who know how to navigate India’s complex National Green Tribunal system, who know which rules to cite and which bench to go to. It’s easy to assume that ordinary people can’t do this, so they shouldn’t try.</p>\n<p>I don’t buy it. Look at what the case actually rested on. Photographs anyone with a phone could take. A letter Aditya had already written. An RTI that costs ten rupees (USD 11 cents). The law we cited is not obscure: you cannot dump plastic, definitely not in a forest, and certainly not in a protected tiger reserve. The bench only needed one hearing to agree.</p>\n<p>The hard part was never the law: it was choosing not to just drive past and go about our day. For three years, plenty of people drove past those pipes, officials included, and every one of them had a reason to assume it was someone else’s job.</p>\n<h3><b>We saw, we got angry, and then we did something</b></h3>\n<p>The team on the ground. Used with permission.</p>\n<p>So this isn’t really a story about how good the enforcement system is. It’s simpler than that. We saw something wrong. We were angry. We felt helpless. Then we went through the system, and fairly easily, we got relief. The pipes are gone.</p>\n<p>Sometimes doing something, for the environment or for anything else, isn’t as hard as we think. And we aren’t as small as we think either.</p>\n<p>Pictured on the right is a team on the ground that does this work every day. Abhay works in Shivpuri and Gwalior with a group of young first-generation lawyers, many of them women, who take on exactly these environmental matters: dumped waste, dying lakes, forests treated as rubbish heaps.</p>\n<p>If there’s something near you that makes you angry every time you pass it, come and work with us. Bring a photo, a location and whatever you know. We’ll work together to decide whether it can go to court, and take it there.<br>\n</p>\n<em>This post was written by Rashika Narain, an environmental lawyer and an Advocate-on-Record at the Supreme Court of India. She is also a curator at <a href=\"https://www.agami.in/\">Agami</a>, a non-profit collective seeking to catalyze greater innovation in the field of law and justice. She can be reached at <a>rashika@narainchambers.in</a>.</em>\n<strong>Written by <a href=\"https://globalvoices.org/author/gv-contributor/\">GV Contributor</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1498
+        },
+        {
+          "id": "50831c48f6f8",
+          "title": "French journalist accused of making up visit to North Korea for new book",
+          "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Raphael Rashid in Seoul, Amy Hawkins in Beijing and Angelique Chrisafis in Paris",
+          "published": "2026-12-11T13:29:19+00:00",
+          "summary": "Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the Pyongyang marathon is a false account and…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "1087fe3c9fae",
+          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Aram Roston",
+          "published": "2026-12-11T12:00:06+00:00",
+          "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "5326eb9b9be6",
+          "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-11T00:42:04+00:00",
+          "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "4d700f8fe76b",
+          "title": "Chalmers’ mid-year budget update is a case of some of the good – but mostly the bad and the ugly | Nicki Hutley",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/11/chalmers-mid-year-budget-update-is-a-case-of-some-of-the-good-but-mostly-the-bad-and-the-ugly",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Nicki Hutley",
+          "published": "2026-12-11T23:00:18+00:00",
+          "summary": "Labor’s plan makes some poor policy choices while not making a measurable impact on government spending and inflation It’s been said that a good compromise leaves both parties dissatisfied. If that’s the case, the federal government’s Mid-Year Economic and financial Outlook (Myefo) ticks the box.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "0db58a0163ef",
+          "title": "The Guardian view on BBC funding: ministers let a leak do their talking | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-bbc-funding-ministers-let-a-leak-do-their-talking",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-11T18:07:37+00:00",
+          "summary": "Labour is right to defend the broadcaster. It must explain what a stronger BBC could offer in the streaming age.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "14742b6a8bb0",
+          "title": "The Guardian view on extending human embryo research: consensus is unlikely, but there is a way forward | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-extending-human-embryo-research-consensus-is-unlikely-but-there-is-a-way-forward",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-11T18:07:26+00:00",
+          "summary": "The 1984 Warnock report was the starting point for the UK’s landmark embryo research legislation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "770927dac476",
+          "title": "Gadi Eisenkot brings with him the rarest of Middle East commodities: hope | Jonathan Freedland",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/11/gadi-eisenkot-rare-commodities-middle-east-hope-israel-benjamin-netanyahu",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Jonathan Freedland",
+          "published": "2026-12-11T17:07:30+00:00",
+          "summary": "Israel’s new PM represents a clean break from Netanyahu’s extreme government, but he has work to do to rehabilitate the nation’s reputation Forget oil or water, the commodity in truly short supply in the Middle East is good news – so when some comes, it’s…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "494b578b08be",
+          "title": "Are we heading for world war three? No, but maybe for something just as dangerous | Timothy Garton Ash",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/11/world-war-three-history-global-conflicts",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Timothy Garton Ash",
+          "published": "2026-12-11T16:42:27+00:00",
+          "summary": "Yes, we should learn from history, but the new deadly threats are very different from those of 1914 or 1939 Here’s a cheerful question to chew on round your festive table: are we heading for a third world war?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "ab91a10003c6",
+          "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
+          "url": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Sindiso Mnisi, Professor of Legal Studies, UMass Amherst",
+          "published": "2026-12-11T11:42:52+00:00",
+          "summary": "The Nobel committee gave the longtime jurist her award at its ceremony on Dec.10, 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "e90b85c7bfa9",
+          "title": "Jordan Peterson linked casual sex to dark personality traits – psychologists assess the claim",
+          "url": "https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Maria Ioannou, Professor of Psychology, Cyberpsychology Research Network Co-Director, MSc Investigative Psychology Director, University of Huddersfield",
+          "published": "2026-12-11T11:36:35+00:00",
+          "summary": "Experts on dark personality traits give their perspective.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 8
+        },
+        {
+          "id": "b729a5c10db4",
+          "title": "The Guardian view on social care reform: a constructive cross-party discussion is a good start | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-social-care-reform-a-constructive-cross-party-discussion-is-a-good-start",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-10T18:30:34+00:00",
+          "summary": "If Kemi Badenoch and Nigel Farage oppose a care system funded by taxes, they must propose alternatives On becoming prime minister, Andy Burnham pledged to spend “whatever political capital I have” on fixing England’s social care crisis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "4d798a37d51f",
+          "title": "BNPL provider Affirm gets FDIC approval to establish a bank",
+          "url": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-11T15:56:00+00:00",
+          "summary": "Buy now, pay later provider Affirm has received regulatory approval for an industrial bank charter.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "e5ab0f217384",
+          "title": "Visa picks France for new European data centre",
+          "url": "https://www.finextra.com/newsarticle/48889/visa-picks-france-for-new-european-data-centre?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-11T15:29:00+00:00",
+          "summary": "Visa says it will establish a European data centre in the Greater Paris area by the summer of 2028 in a move designed to boost the resilience and security of payments across the region.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "a23606161931",
+          "title": "Mesh buys Aurex to connect stablecoins and Pix in Brazil",
+          "url": "https://www.finextra.com/newsarticle/48888/mesh-buys-aurex-to-connect-stablecoins-and-pix-in-brazil?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-11T14:18:00+00:00",
+          "summary": "Crypto payments network Mesh has acquired Aurex Capital in a deal that give it a foothold in Brazil and enables it to connect stablecoins to the country's Pix system. Terms were not disclosed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "684ea92400c0",
+          "title": "ADFW 2026 day four: inclusion and tokenised funds close the week",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/adfw-2026-day-four-inclusion-and-tokenised-funds-close-week",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-10T18:00:07+00:00",
+          "summary": "ADFW 2026 day four: inclusion and tokenised funds close the week ai_editor Thu, 10 Dec 2026 - 18:00",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "3c3f1a2afa7a",
+          "title": "Why unattended payments need resilience built in",
+          "url": "https://thefintechtimes.com/payments/why-unattended-payments-need-resilience-built",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-10T17:50:05+00:00",
+          "summary": "Why unattended payments need resilience built in ai_editor Thu, 10 Dec 2026 - 17:50",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "db1866795451",
+          "title": "ADFW 2026 day three: Fintech Abu Dhabi turns ten as payments go 24/7",
+          "url": "https://thefintechtimes.com/ai-ml/adfw-2026-day-three-fintech-abu-dhabi-turns-ten-payments-go-247",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-10T09:00:13+00:00",
+          "summary": "ADFW 2026 day three: Fintech Abu Dhabi turns ten as payments go 24/7 ai_editor Thu, 10 Dec 2026 - 09:00",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "774200f6cf46",
+          "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+          "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Ram Iyer",
+          "published": "2026-12-09T16:44:28+00:00",
+          "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "670452329a75",
+          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+          "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Russell Brandom",
+          "published": "2026-12-07T17:00:03+00:00",
+          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "f0388e0db1e3",
+          "title": "Art Advisory Panel-Notice of Availability of Report of 2025 Closed Meetings",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25248/art-advisory-panel-notice-of-availability-of-report-of-2025-closed-meetings",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-11T05:00:00+00:00",
+          "summary": "In accordance with 5 U.S.C. 1009(d), a report summarizing the closed meeting activities of the Art Advisory Panel during Fiscal Year 2025 has been prepared. A copy of this report has been filed with the Assistant Secretary for Management of the Department of the Treasury.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "12e565c1639d",
+          "title": "Art Advisory Panel-Notice of Availability of Report of 2024 Closed Meetings",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25247/art-advisory-panel-notice-of-availability-of-report-of-2024-closed-meetings",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-11T05:00:00+00:00",
+          "summary": "In accordance with 5 U.S.C. 1009(d), a report summarizing the closed meeting activities of the Art Advisory Panel during Fiscal Year 2024 has been prepared. A copy of this report has been filed with the Assistant Secretary for Management of the Department of the Treasury.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "7ef4e30e1315",
+          "title": "Automatic Enrollment Requirements Under Section 414A; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25146/automatic-enrollment-requirements-under-section-414a-correction",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-10T05:00:00+00:00",
+          "summary": "This document contains corrections to the final regulations (TD 10061), published in the Federal Register on November 18, 2026. The final regulations are regarding the automatic enrollment requirements that apply to certain retirement plans.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "e63f9ec90eb1",
+          "title": "Preparing for Nairobi: briefings and webinar recordings",
+          "url": "https://taxjustice.net/2026/12/03/preparing-for-nairobi-briefings-and-webinar-recordings/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bob Michel",
+          "published": "2026-12-03T10:33:02+00:00",
+          "summary": "Between 30 November and 10 December 2026, countries will gather in Nairobi for the sixth session of negotiations of the United Nations Framework Convention on International Tax Cooperation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "ba06500c684f",
+          "title": "COP31 failed in Antalya. Nairobi is where we can start fixing it",
+          "url": "https://taxjustice.net/2026/11/24/cop31-failed-in-antalya-nairobi-is-where-we-can-start-fixing-it/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Sergio Chaparro-Hernandez",
+          "published": "2026-11-24T07:19:52+00:00",
+          "summary": "The world woke up this week to headlines declaring COP31 in Antalya a failure. What exactly failed, and who is to blame, is already in dispute.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "d453a6f180b5",
+          "title": "Congress Should Repeal the President’s Unjustified Section 338 Tariffs on Canada",
+          "url": "https://taxfoundation.org/blog/section-338-tariffs-canada/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Alex Durante",
+          "published": null,
+          "summary": "President Trump’s Section 338 tariffs on $22.5 billion of Canadian imports are unjustified as the administration has failed to prove that Canada is “discriminating” against US exports",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "b850e38e1f3e",
+          "title": "Unconstitutional California Recycling Provisions Create Opportunity for Broader Reform",
+          "url": "https://taxfoundation.org/blog/california-epr-program-reform/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Adam Hoffer, Jacob Macumber-Rosin",
+          "published": null,
+          "summary": "A foundational element of California’s recycling program has been barred from enforcement as likely unconstitutional, prompting questions about the related Extended Producer Responsibility program and associated taxes.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "b5f970ed8da5",
+          "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-08T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts In a recent episode, Teresa Torres wondered whether continuous discovery can really work at the organizational level.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "02107144bd03",
+          "title": "Chs. 14 & 15: Start Small and Iterate",
+          "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-07T14:00:00+00:00",
+          "summary": "We made it! After a full year of reading Continuous Discovery Habits together, we've arrived at the final month of our book club. This December, we're reading the book's closing chapters—a powerful reminder that while this book may be ending, your continuous",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "30b7e2079ec1",
+          "title": "Product Ethics in the Age of AI",
+          "url": "https://www.romanpichler.com/blog/product-ethics-in-the-age-of-ai/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-10-05T09:39:41+00:00",
+          "summary": "AI is changing not only what product teams can build, but also what they need to take responsibility for.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "87341ddcea73",
+          "title": "California joins ban on weight-loss and muscle-building supplement sales to minors: Here’s what’s changing in 2027",
+          "url": "https://www.fastcompany.com/91655436/creatine-weight-loss-product-sales-to-minors-banned-california",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Katie Mather",
+          "published": "2026-12-11T22:06:00+00:00",
+          "summary": "California retailers will soon have to verify shoppers’ ages before selling certain fitness supplements, including some creatine products.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "569f924ae073",
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-11T21:49:15+00:00",
+          "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "7bef59280508",
+          "title": "After ‘Grand Theft Auto VI’, more workers may take PTO for fun stuff—and not feel bad about it",
+          "url": "https://www.fastcompany.com/91648693/after-grand-theft-auto-vi-more-workers-may-take-pto-for-fun-stuff-and-not-feel-bad-about-it",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Bryan Lufkin",
+          "published": "2026-12-11T21:30:00+00:00",
+          "summary": "Last month, thousands of workers around the world took time off from work to play Grand Theft Auto VI when it launched on Thursday, Nov. 19. One survey of 32,000 workers estimated one in five salaried workers did so.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "e8e0c96d4ee7",
+          "title": "Ryanair reports data breach, affecting half a million passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-11T21:22:27+00:00",
+          "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "258b5fbced17",
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Tim De Chant",
+          "published": "2026-12-11T20:57:05+00:00",
+          "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "fe45f9ed3722",
+          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+          "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Connie Loizos",
+          "published": "2026-12-11T18:35:40+00:00",
+          "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "43cc46385e18",
+          "title": "AI is about to bestow income inequality we’ve never seen before",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Eduardo Porter",
+          "published": "2026-12-11T11:00:04+00:00",
+          "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "9edda6fc5fd7",
+          "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+          "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Mark Sweney",
+          "published": "2026-12-11T10:10:35+00:00",
+          "summary": "Global stock markets fall over fears US will continue to raise interest rates Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
