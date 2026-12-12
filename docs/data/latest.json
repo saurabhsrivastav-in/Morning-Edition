@@ -2,64 +2,48 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-12",
-    "date_long": "Saturday, 12 December 2026",
+    "date": "2026-12-13",
+    "date_long": "Sunday, 13 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-12T05:22+05:30",
+    "generated_at": "2026-12-13T04:09+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 49,
-    "reading_minutes": 13,
-    "source_count": 23,
+    "total_articles": 45,
+    "reading_minutes": 10,
+    "source_count": 24,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
-      "fintech-taxtech": 8,
+      "fintech-taxtech": 4,
       "tax-policy": 7,
       "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
       {
-        "term": "world",
-        "count": 5
-      },
-      {
         "term": "management",
-        "count": 5
+        "count": 6
       },
       {
         "term": "product",
-        "count": 5
+        "count": 6
+      },
+      {
+        "term": "must",
+        "count": 3
+      },
+      {
+        "term": "advisory",
+        "count": 3
       },
       {
         "term": "work",
-        "count": 4
-      },
-      {
-        "term": "payments",
-        "count": 4
+        "count": 3
       },
       {
         "term": "guardian view",
-        "count": 3
-      },
-      {
-        "term": "financial",
-        "count": 3
-      },
-      {
-        "term": "three",
-        "count": 3
-      },
-      {
-        "term": "trump",
-        "count": 3
-      },
-      {
-        "term": "think either",
         "count": 2
       },
       {
@@ -67,7 +51,23 @@
         "count": 2
       },
       {
-        "term": "meetings accordance",
+        "term": "panel-notice availability",
+        "count": 2
+      },
+      {
+        "term": "meeting activities",
+        "count": 2
+      },
+      {
+        "term": "call",
+        "count": 2
+      },
+      {
+        "term": "muslim",
+        "count": 2
+      },
+      {
+        "term": "leaders",
         "count": 2
       }
     ],
@@ -103,28 +103,28 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "46,906.00",
-        "change_pct": -0.13,
+        "display": "48,067.00",
+        "change_pct": 2.85,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,447.56",
-        "change_pct": -0.06,
+        "display": "1,469.08",
+        "change_pct": 1.74,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Amortization",
-    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
+    "term": "EBITDA",
+    "definition": "Earnings Before Interest, Taxes, Depreciation, and Amortization—a measure of a company's overall financial performance.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 11",
-    "definition": "edit · refresh · view Word of the day for December 11 latke n (chiefly in Jewish contexts) A pancake fried in oil, usually made from potatoes and sometimes also onions, traditionally served during Hanukkah.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261211000000/en",
+    "word": "Word of the day for December 12",
+    "definition": "edit · refresh · view Word of the day for December 12 Hanukkah bush n (chiefly Canada, US) A small real or artificial evergreen tree decorated with ornaments, which is used by some Jewish families who do not celebrate Christmas…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261212000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,18 +136,102 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "3ce0f6c4ea05",
-          "title": "Scene inside mosque moments after Milwaukee shooter stopped",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss",
+          "id": "44db5c41607b",
+          "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-11T23:38:40+00:00",
-          "summary": "Video from inside the Milwaukee Islamic Dawah Center shows the moments after a gunman was taken down.",
+          "published": "2026-12-12T21:41:21+00:00",
+          "summary": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 17
+        },
+        {
+          "id": "e13ecdf87029",
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-12T21:08:28+00:00",
+          "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "fa0937dc61fc",
+          "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Chandelis Duster",
+          "published": "2026-12-12T20:20:28+00:00",
+          "summary": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "1fb88cff184e",
+          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-12T19:36:43+00:00",
+          "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "e201b648ca06",
+          "title": "Amit Shah ‘Kathmulla’ remark: J&K Congress chief urges Muslim nations to cut ties with India",
+          "url": "https://indianexpress.com/article/india/jk-congress-tariq-hameed-karra-amit-shah-kathmulla-remark-11003185/",
+          "source": "The Indian Express – India",
+          "section": "national-international",
+          "author": "Bashaarat Masood",
+          "published": "2026-12-12T17:51:47+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "b900783c8232",
+          "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
+          "url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Franca Umasoye Igwe",
+          "published": "2026-12-12T01:37:10+00:00",
+          "summary": "Kambai A̱ka̱u is a minoritized language activist dedicated to the preservation, promotion, and intergenerational transmission of Tyap and other Nenzit (Platoid) languages in Nigeria’s Middle Belt.",
+          "full_html": "<p><em>When Kambai decided to learn Tyap, he couldn&#x27;t find any material in the language.</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist/\">Global Voices</a></p><p>Photo of Kambai Akau, used with permission.</p>\n<p>This interview is part of the African Languages Digital Activism series by Rising Voices, highlighting the personal journeys of activists working to preserve, promote, and revitalise African languages. Through their stories, the series explores the role of digital platforms, community initiatives, and local knowledge in strengthening the presence of African languages both online and offline.</p>\n<p>In this edition, Umasoye speaks with Kambai Akau, a language activist from Nigeria working to promote the <a href=\"https://en.wikipedia.org/wiki/Tyap\">Tyap Language</a>. He co-founded the Tyap Wikimedians User Group, registered in Nigeria as the Tyap Wikimedians Organisation, and established the Tyap Language Institute of Nigeria (TyaLIN). Through these initiatives, he advances language development, open knowledge, literacy, mentorship, community building, and cultural advocacy through online and in-person programs. He sees himself as an ambassador for the Middle Belt’s linguistic and cultural heritage.</p>\n<p>In this interview, he shares his  journey into language activism, the challenges and opportunities facing Tyap, and the initiatives helping to ensure its continued use and transmission to future generations.</p>\n<p><b>Rising Voices (RV): </b><b>Tell us about yourself, your language and your connection to it.</b></p>\n<blockquote><p><strong>Kambai Akau (KA):</strong> I am Kambai, a minoritized language advocate who would love to see all human languages declared official in their respective countries. I speak Tyap, a language I began learning as a teenager, which is my mother tongue.</p></blockquote>\n<p><b>RV: How is your language seen and talked about within and outside your community, and what would you like to strengthen or change?</b></p>\n<blockquote><p><strong>KA:</strong> Most people who identify as <a href=\"https://en.wikipedia.org/wiki/Atyap\">Atyap people</a> do not speak the Tyap language. A majority of the people see the language as inferior to other languages from their attitudes towards anything related to it. However, outside of the language community, a number of people are picking interest in the language. They want to learn it but the resources are few. If I have to strengthen or change a thing, it will be the push to increase literacy among the speakers through bootcamps and the provision of easily available literacy materials in the language.</p></blockquote>\n<p><b>RV: Was there a particular moment when you decided you wanted to do something for your language?</b></p>\n<blockquote><p><strong>KA:</strong> That would be when I decided to learn the language itself; I was about the age of 14 or 15. I needed an identity to stick with. I knew I couldn&#x27;t have an identity without a language  since the time of the <a href=\"https://en.wikipedia.org/wiki/2000_Kaduna_riots\">Kaduna crises</a> of the year 2000 as a child. The violence, which began amid tensions surrounding the introduction of Sharia law in Kaduna State, eventually took on an ethno-religious dimension. I remember how, during the crisis, young people set up roadblocks around different neighborhoods. People were sometimes required to speak their mother tongue to establish their identity and demonstrate that they did not belong to the perceived opposing group. There were also instances where people who could only speak Hausa and could not speak their ancestral language were at risk.</p>\n<p>That experience made me understand how important language could be, not just as a means of communication but also as an expression of identity and, in those circumstances, survival.</p>\n<p>Before then, I never liked my language. When I decided to learn it, I couldn&#x27;t find any materials in the language like other major languages had. So, I decided to start documenting it myself from home and gradually began travelling around to gather data.</p></blockquote>\n<p><b>RV: What are you currently creating, documenting, teaching or building for your language</b>?</p>\n<blockquote><p><strong>KA:</strong> After kickstarting the <a href=\"https://kcg.wikipedia.org/wiki/A%CC%B1tsak_Wat_Wu\">Tyap Wikipedia</a> and <a href=\"https://en.wiktionary.org/wiki/Tyap\">Wiktionary projects</a> and getting them to go live, my team of Wikimedians and I have been working on collaborative projects to further develop those knowledge projects. We are currently collaborating with WikiWoordenboek of Wikimedia Nederland to develop the Swánga̱lyiatwuki (Tyap Wiktionary) and we are having editing events as a community to edit the Tyap Wikipedia. We have an upcoming Wikidata Tyap lexemes editing event later in the year, and we hold Tyap Wiki Bootcamp programs to help improve literacy within the community of editors who edit or would edit the Tyap projects. We produced a booklet for Tyap literacy this year. Through Wikitongues, we undertook a Tyap-English dictionary project in 2025, which are still on, and hope to get it finished by next year.</p></blockquote>\n<p><b>RV: What has surprised you most about sharing your language in digital spaces?</b></p>\n<blockquote><p><strong>KA:</strong> The bottleneck of having to go through one body or the other to approve of what you are publishing in the language is eliminated in the digital space. Getting people to see what you have been working on and join in the project has been made easier, and preserving the language in a way that transmitting it would also be easy is encouraged in the digital space. This, to me, is one of the best things that has ever happened in the history of language preservation, transmission, and advocacy.</p></blockquote>\n<p><b>RV: What gives you hope about the future of your language?</b></p>\n<blockquote><p><strong>KA:</strong> When I begin to lose hope, I get to be told by one person or the other that they are learning from my works and those of my team, and I realize that although one may not see results quickly, it doesn&#x27;t mean they won&#x27;t come in due time. I know that humans are social beings who travel about, and so long as there are many of us with different languages, people would always feel compelled to fall back to a linguistic identity not to feel less than others who hold unto and promote theirs. Another thing is the coming of AI. Once we are able to train an AI model to speak the language appropriately, we have a living archive!</p></blockquote>\n<p><b>RV: Describe some of the challenges that prevent your language from being fully utilized online.</b></p>\n<blockquote><p><strong>KA:</strong> Illiteracy, language resources, poverty. Many cannot read in the language, thus may not feel confident teaching it and for learners, they may think the orthography is difficult because they were never taught. Only a few language materials are available to teach it from and this limits even the teacher. There are people who have developed materials in the language but lack the funds to publish them or knowledge to use the digital platforms to get them out. To me, these are the major challenges. Others are the will, government policies, and the religious bodies.</p></blockquote>\n<p>To learn more about Kambai Akau&#x27;s work in promoting the Tyap language,  and the initiatives of the Tyap Wikimedians Organisation <a href=\"https://www.kcgwikimedia.org.ng/\">see here</a>.</p>\n<p>Discover more stories and learn about the African Languages Digital Activism series through <a href=\"https://rising.globalvoices.org/\">Rising Voices</a>.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/francaigwe/\">Franca Umasoye Igwe</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1115
+        },
+        {
+          "id": "4ae468ec50a9",
+          "title": "The 72-metre scroll that tells the story of an entire Indian epic",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk9901074o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-12T00:27:21+00:00",
+          "summary": "A 72m Mahabharata scroll, with 68 miniature paintings, offers a rare glimpse into India's storytelling traditions of the 18th century.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
         },
         {
           "id": "3bfacee2ffb0",
@@ -162,76 +246,6 @@
           "license": "",
           "license_url": "",
           "words": 25
-        },
-        {
-          "id": "bdee5ac86707",
-          "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Stephan Bisaha",
-          "published": "2026-12-11T22:58:14+00:00",
-          "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "ca9a7cd206d4",
-          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-11T22:21:56+00:00",
-          "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
-          "id": "e8b5b48c6257",
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-11T22:08:16+00:00",
-          "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "2acccaa578da",
-          "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Carrie Kahn",
-          "published": "2026-12-11T22:05:31+00:00",
-          "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
-        },
-        {
-          "id": "b85730a905bf",
-          "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
-          "url": "https://globalvoices.org/2026/12/11/conservation-and-justice-in-an-indian-jungle-the-pipes-outside-bahubalis-forest/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "GV Contributor",
-          "published": "2026-12-11T18:29:32+00:00",
-          "summary": "Sometimes doing something, for the environment or for anything else, isn’t as hard as we think. And we aren’t as small as we think either.",
-          "full_html": "<p><em>How two lawyers in India noticed an environmental issue and made lasting change for a community</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/11/conservation-and-justice-in-an-indian-jungle-the-pipes-outside-bahubalis-forest/\">Global Voices</a></p><p>Bahubali hills. Image via <a href=\"https://commons.wikimedia.org/wiki/File:Bahubali_hills.jpg\">Wikimedia Commons</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>.</p>\n<p><em>This post was written by Rashika Narain and is part of Global Voices’ November 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/justice-as-infrastructure/\">Justice as infrastructure</a>.” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law (<a href=\"https://hiil.org/\">HiiL</a>) to highlight the ways justice functions as critical infrastructure for any society. You can support this coverage by donating <a href=\"https://globalvoices.org/2026/10/28/support-global-voices-spotlight-justice-as-infrastructure/\">here</a>.</em></p>\n<p>Abhay and I care about the same thing. We just came to it from opposite ends.</p>\n<p>I spent my early years litigating before the National Green Tribunal (NGT) in New Delhi, the national court specialised in environmental cases, mostly defending violators. Environmental law for the bad guys, as I like to put it. Abhay spent his years on environmental action: getting young people out, organised and loud. Environmental law for the good guys, if you like.</p>\n<p>Abhay, Swapnil and Rashika, Gwalior. Image from author. Used with permission.</p>\n<p>Sometime during a lunch break at the 2024 Agami Summit in Panchgani, a conference aimed at transforming law and justice in India, we decided to try something of our own: take the environmental problems around Shivpuri, a town in Madhya Pradesh, India, and put them before a court. He knew the environmental realities on the ground; I’d spent enough time navigating the NGT to steer us. </p>\n<p>Over the last 2 and a half years, we filed a lot of applications — solid waste management compliance, wetland protection, stopping concretisation of lake fronts. Some we won, some we lost, and some we won only on paper. </p>\n<p>After a very good hearing, one client once said to me, “<em>Ca</em><i>se haar jaate, par taalab bas bach jaaye,</i>” meaning “Lose the case if you have to, as long as the lake survives.” He said this because while our orders always read beautifully — judges were ruling in our favour — the lake kept getting polluted anyway. I think about that line more than I think about most judgments. We never could save that lake, no matter what the ruling looked like on paper. </p>\n<p>This isn’t a story about that lake, though. It’s about a road trip and a case that changed how we view justice and social responsibility. </p>\n<h3><b>Bahubali</b></h3>\n<p>In April 2026, Abhay wanted to show me the big cats of Madhya Pradesh. There’s a saying in Hindi: एक जंगल में दो शेर नहीं रहते, loosely translated as “two lions cannot live in the same territory.” Yet, here we were, doing exactly that: a Delhi defence lawyer on an activist’s home ground.</p>\n<p>Bahubali the leopard at Kuno National Park. Image used with permission.</p>\n<p>The joke was on Abhay. For all his years in these forests, he had never seen a leopard. In Kuno, we saw one together. Her name is Bahubali.</p>\n<p>She crossed the track in front of us, unhurried, and disappeared into the grass. She was beautiful.</p>\n<p>On the drive back to Shivpuri, outside the forest, we saw discarded pipes. Not a few. Kilometres of them — huge, old, cracked and bleached by the sun. Some lay along the road, some were in farmers’ fields, some were well inside the protected nature reserve where Bahubali hunts.</p>\n<p>The story behind them is quite boring, which is how most environmental damage happens. In 2023 the Shivpuri Nagar Palika, the municipal council that governs Shivpuri town, hired a contractor, Banco Construction, to replace the water pipeline that runs from Madikheda Dam to the town under the Sindh Jalavardhan Yojana. The new pipe went in. The old pipe was dug out and simply left along the side of the road.</p>\n<p>Old GRP pipes along the road through the forest. Image used with permission.</p>\n<p>Those pipes are glass-reinforced plastic (GRP). GRP does not rot. Left in the sun and rain, it slowly <a href=\"https://mdpi.com/2073-4360/17/14/1980\">breaks down into microplastics</a> and fibreglass dust, which get into the soil, the water and the air. The <a href=\"https://bspcb.bihar.gov.in/guide_thermoset.pdf\">Central Pollution Control Board’s guidelines</a> say that to dispose of it properly, it should go to a cement kiln or a secured landfill. It should not sit in a tiger reserve. These had been sitting there, out in the open, since at least 2023 — for more than three years.</p>\n<p>We were angry. Then, very quickly, we felt helpless. Who do you even tell about such a problem?</p>\n<p>It turned out we could tell someone; we spoke to Aditya Shrivastava, a lawyer and concerned citizen who lives in Shivpuri. Shrivastava had written to the NGT about the dumping in June 2025. Nothing happened. In April 2026, a few days after our visit, he filed a Right to Information request (RTI) asking for the contract and the disposal records. Still nothing. The pipes stayed where they were.</p>\n<h3><b>Taking action</b></h3>\n<p>So we did the one thing we know how to do. Aditya became our applicant. Abhay, Vaishnavi Bhatia, Preksha Diwakar, Gajendra Negi and I drafted a case with his photographs of the pipes, his letter and his RTI. We filed it before the NGT’s Central Zone Bench in Bhopal on September 11, 2026.</p>\n<p>We asked for three things: pick the pipes up, dispose of them properly, and make the people responsible pay for it.</p>\n<p>The matter came up for its first hearing on September 25. Justice Sheo Kumar Singh and Expert Member Ishwar Singh, the two judges hearing the case, <a href=\"https://www.greentribunal.gov.in/gen_pdf_test.php?filepath=L25ndF9kb2N1bWVudHMvbmd0L2Nhc2Vkb2MvanVkZ2VtZW50cy9CSE9QQUwvMjAyNi0wOS0yNS8xNzkwMzk4ODQxMTgzNTAxMTY5MzZhYjc1MTc5N2Q3MzgucGRm\">ruled on the spot</a>. Such cases often get drawn out as judges ask the government agencies involved to respond in writing, or schedule months of further hearings. Instead, they directed the agencies to remove the GRP pipes across Madhav Tiger Reserve within 30 days and told the Director of the reserve to make sure it happened.</p>\n<p>Though we were immediately relieved and elated, we were still nervous. We had been here before. <i>Paper pe toh jeet jaate hain — </i>On paper, we always win.</p>\n<p>Then the local newspapers picked up our case. The news outlet Patrika ran a headline entitled “Old pipes lying in the tiger reserve, fields and roadsides to be removed in 30 days.” Naidunia called the old line “a threat to the environment” and wrote that if the pipes weren’t gone in time, contempt proceedings against officials were as good as certain. Suddenly the government’s 30 days were public and were getting widespread attention.</p>\n<p>The Patrika headline discussing the pipes ruling. Used with permission.</p>\n<p>We were still apprehensive. An order and a headline are not a cleared forest.</p>\n<h3><b>Two months later</b></h3>\n<p>Today, a little under two months after the order, about 80 percent of the pipes are gone.</p>\n<p>The tempting moral here is that it took specialists to make real change: two lawyers who know how to navigate India’s complex National Green Tribunal system, who know which rules to cite and which bench to go to. It’s easy to assume that ordinary people can’t do this, so they shouldn’t try.</p>\n<p>I don’t buy it. Look at what the case actually rested on. Photographs anyone with a phone could take. A letter Aditya had already written. An RTI that costs ten rupees (USD 11 cents). The law we cited is not obscure: you cannot dump plastic, definitely not in a forest, and certainly not in a protected tiger reserve. The bench only needed one hearing to agree.</p>\n<p>The hard part was never the law: it was choosing not to just drive past and go about our day. For three years, plenty of people drove past those pipes, officials included, and every one of them had a reason to assume it was someone else’s job.</p>\n<h3><b>We saw, we got angry, and then we did something</b></h3>\n<p>The team on the ground. Used with permission.</p>\n<p>So this isn’t really a story about how good the enforcement system is. It’s simpler than that. We saw something wrong. We were angry. We felt helpless. Then we went through the system, and fairly easily, we got relief. The pipes are gone.</p>\n<p>Sometimes doing something, for the environment or for anything else, isn’t as hard as we think. And we aren’t as small as we think either.</p>\n<p>Pictured on the right is a team on the ground that does this work every day. Abhay works in Shivpuri and Gwalior with a group of young first-generation lawyers, many of them women, who take on exactly these environmental matters: dumped waste, dying lakes, forests treated as rubbish heaps.</p>\n<p>If there’s something near you that makes you angry every time you pass it, come and work with us. Bring a photo, a location and whatever you know. We’ll work together to decide whether it can go to court, and take it there.<br>\n</p>\n<em>This post was written by Rashika Narain, an environmental lawyer and an Advocate-on-Record at the Supreme Court of India. She is also a curator at <a href=\"https://www.agami.in/\">Agami</a>, a non-profit collective seeking to catalyze greater innovation in the field of law and justice. She can be reached at <a>rashika@narainchambers.in</a>.</em>\n<strong>Written by <a href=\"https://globalvoices.org/author/gv-contributor/\">GV Contributor</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1498
         },
         {
           "id": "50831c48f6f8",
@@ -260,20 +274,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "5326eb9b9be6",
-          "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-11T00:42:04+00:00",
-          "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
         }
       ]
     },
@@ -283,18 +283,60 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "4d700f8fe76b",
-          "title": "Chalmers’ mid-year budget update is a case of some of the good – but mostly the bad and the ugly | Nicki Hutley",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/11/chalmers-mid-year-budget-update-is-a-case-of-some-of-the-good-but-mostly-the-bad-and-the-ugly",
+          "id": "31bd47f11bb0",
+          "title": "Labor needed Myefo to win back voters. Instead it sided with corporate interests – again | Zoe Daniel",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/13/labor-myefo-betrayed-voters-again-midyear-budget-update-2026-jim-chalmers",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Nicki Hutley",
-          "published": "2026-12-11T23:00:18+00:00",
-          "summary": "Labor’s plan makes some poor policy choices while not making a measurable impact on government spending and inflation It’s been said that a good compromise leaves both parties dissatisfied. If that’s the case, the federal government’s Mid-Year Economic and financial Outlook (Myefo) ticks the box.",
+          "author": "Zoe Daniel",
+          "published": "2026-12-12T19:00:45+00:00",
+          "summary": "Labor’s rejection of a gas tax and refusal to roll back the diesel fuel rebates for big mining is more than bad optics.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 23
+        },
+        {
+          "id": "ca8f811b5854",
+          "title": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Peter Lewis",
+          "published": "2026-12-12T19:00:44+00:00",
+          "summary": "What if we have a better chance of harnessing the benefits of the technology by taking things a little slower?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "08e4241160db",
+          "title": "Ganges Water Treaty: India’s generosity must come with reciprocity",
+          "url": "https://indianexpress.com/article/opinion/columns/ganges-water-treaty-india-bangladesh-tarique-rahaman-11002922/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "Sanjay K Bhardwaj",
+          "published": "2026-12-12T11:47:46+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "31608fe308e5",
+          "title": "From Germany and France to Spain and Italy, Europe’s rightward turn and the unravelling of the old political order",
+          "url": "https://indianexpress.com/article/opinion/columns/from-germany-france-spain-italy-europes-right-11002848/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "Harsh V. Pant",
+          "published": "2026-12-12T10:41:22+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
         },
         {
           "id": "0db58a0163ef",
@@ -325,34 +367,6 @@
           "words": 15
         },
         {
-          "id": "770927dac476",
-          "title": "Gadi Eisenkot brings with him the rarest of Middle East commodities: hope | Jonathan Freedland",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/11/gadi-eisenkot-rare-commodities-middle-east-hope-israel-benjamin-netanyahu",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Jonathan Freedland",
-          "published": "2026-12-11T17:07:30+00:00",
-          "summary": "Israel’s new PM represents a clean break from Netanyahu’s extreme government, but he has work to do to rehabilitate the nation’s reputation Forget oil or water, the commodity in truly short supply in the Middle East is good news – so when some comes, it’s…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "494b578b08be",
-          "title": "Are we heading for world war three? No, but maybe for something just as dangerous | Timothy Garton Ash",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/11/world-war-three-history-global-conflicts",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Timothy Garton Ash",
-          "published": "2026-12-11T16:42:27+00:00",
-          "summary": "Yes, we should learn from history, but the new deadly threats are very different from those of 1914 or 1939 Here’s a cheerful question to chew on round your festive table: are we heading for a third world war?",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
           "id": "ab91a10003c6",
           "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
           "url": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
@@ -379,20 +393,6 @@
           "license": "",
           "license_url": "",
           "words": 8
-        },
-        {
-          "id": "b729a5c10db4",
-          "title": "The Guardian view on social care reform: a constructive cross-party discussion is a good start | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-social-care-reform-a-constructive-cross-party-discussion-is-a-good-start",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-10T18:30:34+00:00",
-          "summary": "If Kemi Badenoch and Nigel Farage oppose a care system funded by taxes, they must propose alternatives On becoming prime minister, Andy Burnham pledged to spend “whatever political capital I have” on fixing England’s social care crisis.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
         }
       ]
     },
@@ -401,48 +401,6 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
-        {
-          "id": "4d798a37d51f",
-          "title": "BNPL provider Affirm gets FDIC approval to establish a bank",
-          "url": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-11T15:56:00+00:00",
-          "summary": "Buy now, pay later provider Affirm has received regulatory approval for an industrial bank charter.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "e5ab0f217384",
-          "title": "Visa picks France for new European data centre",
-          "url": "https://www.finextra.com/newsarticle/48889/visa-picks-france-for-new-european-data-centre?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-11T15:29:00+00:00",
-          "summary": "Visa says it will establish a European data centre in the Greater Paris area by the summer of 2028 in a move designed to boost the resilience and security of payments across the region.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 34
-        },
-        {
-          "id": "a23606161931",
-          "title": "Mesh buys Aurex to connect stablecoins and Pix in Brazil",
-          "url": "https://www.finextra.com/newsarticle/48888/mesh-buys-aurex-to-connect-stablecoins-and-pix-in-brazil?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-11T14:18:00+00:00",
-          "summary": "Crypto payments network Mesh has acquired Aurex Capital in a deal that give it a foothold in Brazil and enables it to connect stablecoins to the country's Pix system. Terms were not disclosed.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
-        },
         {
           "id": "684ea92400c0",
           "title": "ADFW 2026 day four: inclusion and tokenised funds close the week",
@@ -470,20 +428,6 @@
           "license": "",
           "license_url": "",
           "words": 14
-        },
-        {
-          "id": "db1866795451",
-          "title": "ADFW 2026 day three: Fintech Abu Dhabi turns ten as payments go 24/7",
-          "url": "https://thefintechtimes.com/ai-ml/adfw-2026-day-three-fintech-abu-dhabi-turns-ten-payments-go-247",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-10T09:00:13+00:00",
-          "summary": "ADFW 2026 day three: Fintech Abu Dhabi turns ten as payments go 24/7 ai_editor Thu, 10 Dec 2026 - 09:00",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
         },
         {
           "id": "774200f6cf46",
@@ -521,6 +465,20 @@
       "kicker": "The Tax Desk",
       "articles": [
         {
+          "id": "a3f7c11ba822",
+          "title": "Electronic Tax Administration Advisory Committee; Request for Nominations",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25336/electronic-tax-administration-advisory-committee-request-for-nominations",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-14T05:00:00+00:00",
+          "summary": "The Internal Revenue Service (IRS) is requesting applications from individuals with experience in such areas as state tax administration, cybersecurity and information security, tax software development, tax return preparation, payroll and tax financial product processing, systems management and improvement, implementation of customer service initiatives, public…",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 45
+        },
+        {
           "id": "f0388e0db1e3",
           "title": "Art Advisory Panel-Notice of Availability of Report of 2025 Closed Meetings",
           "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25248/art-advisory-panel-notice-of-availability-of-report-of-2025-closed-meetings",
@@ -547,20 +505,6 @@
           "license": "US Government work (public domain)",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "7ef4e30e1315",
-          "title": "Automatic Enrollment Requirements Under Section 414A; Correction",
-          "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25146/automatic-enrollment-requirements-under-section-414a-correction",
-          "source": "Federal Register – IRS",
-          "section": "tax-policy",
-          "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-12-10T05:00:00+00:00",
-          "summary": "This document contains corrections to the final regulations (TD 10061), published in the Federal Register on November 18, 2026. The final regulations are regarding the automatic enrollment requirements that apply to certain retirement plans.",
-          "full_html": null,
-          "license": "US Government work (public domain)",
-          "license_url": "",
-          "words": 34
         },
         {
           "id": "e63f9ec90eb1",
@@ -745,88 +689,102 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "87341ddcea73",
-          "title": "California joins ban on weight-loss and muscle-building supplement sales to minors: Here’s what’s changing in 2027",
-          "url": "https://www.fastcompany.com/91655436/creatine-weight-loss-product-sales-to-minors-banned-california",
-          "source": "Fast Company",
+          "id": "2314ab1e43fe",
+          "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+          "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+          "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Katie Mather",
-          "published": "2026-12-11T22:06:00+00:00",
-          "summary": "California retailers will soon have to verify shoppers’ ages before selling certain fitness supplements, including some creatine products.",
+          "author": "Anthony Ha",
+          "published": "2026-12-12T22:10:44+00:00",
+          "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 18
+          "words": 15
         },
         {
-          "id": "569f924ae073",
-          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
+          "id": "1092c7a737a3",
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "source": "TechCrunch",
           "section": "business-trends",
-          "author": "",
-          "published": "2026-12-11T21:49:15+00:00",
-          "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+          "author": "Anthony Ha",
+          "published": "2026-12-12T20:50:56+00:00",
+          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 18
+          "words": 12
         },
         {
-          "id": "7bef59280508",
-          "title": "After ‘Grand Theft Auto VI’, more workers may take PTO for fun stuff—and not feel bad about it",
-          "url": "https://www.fastcompany.com/91648693/after-grand-theft-auto-vi-more-workers-may-take-pto-for-fun-stuff-and-not-feel-bad-about-it",
-          "source": "Fast Company",
+          "id": "87c7978c7804",
+          "title": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+          "source": "The Guardian – Business",
           "section": "business-trends",
-          "author": "Bryan Lufkin",
-          "published": "2026-12-11T21:30:00+00:00",
-          "summary": "Last month, thousands of workers around the world took time off from work to play Grand Theft Auto VI when it launched on Thursday, Nov. 19. One survey of 32,000 workers estimated one in five salaried workers did so.",
+          "author": "Heather Timmons",
+          "published": "2026-12-12T12:00:33+00:00",
+          "summary": "As food companies find new ways to cut costs, US bakers are finding that ingredient changes and shrinking packaging is wreaking havoc on beloved family recipes Bernie remembers when her favorite recipe for a chocolate bundt cake required just a single box of cake mix.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 39
+          "words": 45
+        },
+        {
+          "id": "c576a287b4ab",
+          "title": "Why ‘silent speech’ is AI’s new frontier",
+          "url": "https://www.fastcompany.com/91652738/why-silent-speech-is-ais-new-frontier",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Jesus Diaz",
+          "published": "2026-12-12T12:00:00+00:00",
+          "summary": "We are headed into the era of the always-on AI agent in which we will all have one or several personal minions ready to obey our every command. It’s the premise of Meta’s Muse Charm or OpenAI’s Dots. Speak thy word, Master.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
         },
         {
           "id": "e8e0c96d4ee7",
-          "title": "Ryanair reports data breach, affecting half a million passengers",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
           "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-11T21:22:27+00:00",
-          "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+          "published": "2026-12-12T11:14:55+00:00",
+          "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 13
+          "words": 21
         },
         {
-          "id": "258b5fbced17",
-          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-          "source": "TechCrunch",
+          "id": "11288d24bef8",
+          "title": "College football programs are using fake NIL deals to cheat, and regulators can’t stop it",
+          "url": "https://www.fastcompany.com/91656942/college-football-programs-are-using-fake-nil-deals-to-cheat-and-regulators-cant-stop-it",
+          "source": "Fast Company",
           "section": "business-trends",
-          "author": "Tim De Chant",
-          "published": "2026-12-11T20:57:05+00:00",
-          "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+          "author": "Paul Mueller",
+          "published": "2026-12-12T11:00:00+00:00",
+          "summary": "Remember when colleges cheated by paying student-athletes the old-fashioned way: under the table, off the books, through wealthy boosters? Those were the days. Now, top college athletes can make millions selling the rights to their name, image, and likeness (NIL).",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 40
         },
         {
-          "id": "fe45f9ed3722",
-          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-          "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-          "source": "TechCrunch",
+          "id": "e974d7c5ef30",
+          "title": "Lego owner set to take over UK theme park giant",
+          "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
           "section": "business-trends",
-          "author": "Connie Loizos",
-          "published": "2026-12-11T18:35:40+00:00",
-          "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+          "author": "",
+          "published": "2026-12-12T07:25:38+00:00",
+          "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
+          "words": 18
         },
         {
           "id": "43cc46385e18",
@@ -841,20 +799,6 @@
           "license": "",
           "license_url": "",
           "words": 36
-        },
-        {
-          "id": "9edda6fc5fd7",
-          "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-          "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Mark Sweney",
-          "published": "2026-12-11T10:10:35+00:00",
-          "summary": "Global stock markets fall over fears US will continue to raise interest rates Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     }
@@ -906,13 +850,6 @@
       "name": "Federal Register – IRS",
       "site": "https://www.federalregister.gov",
       "license": "US Government work (public domain)",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "Finextra",
-      "site": "https://www.finextra.com",
-      "license": "",
       "license_url": "",
       "full_text": false
     },
@@ -1020,17 +957,30 @@
       "license": "",
       "license_url": "",
       "full_text": false
+    },
+    {
+      "name": "The Indian Express – India",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – Opinion",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
     }
   ],
   "errors": [
-    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
-    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
-    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Finextra: 403 Client Error: Forbidden for url: https://www.finextra.com/rss/headlines.aspx",
+    "FinTech Futures: 404 Client Error: Not Found for url: https://www.fintechfutures.com/feed",
     "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
     "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
-    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76a49d799760>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
   ]
 }

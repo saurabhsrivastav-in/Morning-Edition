@@ -1,0 +1,986 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-13",
+    "date_long": "Sunday, 13 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-13T04:09+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 45,
+    "reading_minutes": 10,
+    "source_count": 24,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 4,
+      "tax-policy": 7,
+      "product-analysis": 8,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "management",
+        "count": 6
+      },
+      {
+        "term": "product",
+        "count": 6
+      },
+      {
+        "term": "must",
+        "count": 3
+      },
+      {
+        "term": "advisory",
+        "count": 3
+      },
+      {
+        "term": "work",
+        "count": 3
+      },
+      {
+        "term": "guardian view",
+        "count": 2
+      },
+      {
+        "term": "prepared copy",
+        "count": 2
+      },
+      {
+        "term": "panel-notice availability",
+        "count": 2
+      },
+      {
+        "term": "meeting activities",
+        "count": 2
+      },
+      {
+        "term": "call",
+        "count": 2
+      },
+      {
+        "term": "muslim",
+        "count": 2
+      },
+      {
+        "term": "leaders",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9242",
+        "change_pct": 0.32,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7718",
+        "change_pct": 0.43,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.42",
+        "change_pct": -0.39,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "161.20",
+        "change_pct": 0.0,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "48,067.00",
+        "change_pct": 2.85,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,469.08",
+        "change_pct": 1.74,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "EBITDA",
+    "definition": "Earnings Before Interest, Taxes, Depreciation, and Amortization—a measure of a company's overall financial performance.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 12",
+    "definition": "edit · refresh · view Word of the day for December 12 Hanukkah bush n (chiefly Canada, US) A small real or artificial evergreen tree decorated with ornaments, which is used by some Jewish families who do not celebrate Christmas…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261212000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "44db5c41607b",
+          "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-12T21:41:21+00:00",
+          "summary": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "e13ecdf87029",
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-12T21:08:28+00:00",
+          "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "fa0937dc61fc",
+          "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Chandelis Duster",
+          "published": "2026-12-12T20:20:28+00:00",
+          "summary": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "1fb88cff184e",
+          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-12T19:36:43+00:00",
+          "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "e201b648ca06",
+          "title": "Amit Shah ‘Kathmulla’ remark: J&K Congress chief urges Muslim nations to cut ties with India",
+          "url": "https://indianexpress.com/article/india/jk-congress-tariq-hameed-karra-amit-shah-kathmulla-remark-11003185/",
+          "source": "The Indian Express – India",
+          "section": "national-international",
+          "author": "Bashaarat Masood",
+          "published": "2026-12-12T17:51:47+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "b900783c8232",
+          "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
+          "url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Franca Umasoye Igwe",
+          "published": "2026-12-12T01:37:10+00:00",
+          "summary": "Kambai A̱ka̱u is a minoritized language activist dedicated to the preservation, promotion, and intergenerational transmission of Tyap and other Nenzit (Platoid) languages in Nigeria’s Middle Belt.",
+          "full_html": "<p><em>When Kambai decided to learn Tyap, he couldn&#x27;t find any material in the language.</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist/\">Global Voices</a></p><p>Photo of Kambai Akau, used with permission.</p>\n<p>This interview is part of the African Languages Digital Activism series by Rising Voices, highlighting the personal journeys of activists working to preserve, promote, and revitalise African languages. Through their stories, the series explores the role of digital platforms, community initiatives, and local knowledge in strengthening the presence of African languages both online and offline.</p>\n<p>In this edition, Umasoye speaks with Kambai Akau, a language activist from Nigeria working to promote the <a href=\"https://en.wikipedia.org/wiki/Tyap\">Tyap Language</a>. He co-founded the Tyap Wikimedians User Group, registered in Nigeria as the Tyap Wikimedians Organisation, and established the Tyap Language Institute of Nigeria (TyaLIN). Through these initiatives, he advances language development, open knowledge, literacy, mentorship, community building, and cultural advocacy through online and in-person programs. He sees himself as an ambassador for the Middle Belt’s linguistic and cultural heritage.</p>\n<p>In this interview, he shares his  journey into language activism, the challenges and opportunities facing Tyap, and the initiatives helping to ensure its continued use and transmission to future generations.</p>\n<p><b>Rising Voices (RV): </b><b>Tell us about yourself, your language and your connection to it.</b></p>\n<blockquote><p><strong>Kambai Akau (KA):</strong> I am Kambai, a minoritized language advocate who would love to see all human languages declared official in their respective countries. I speak Tyap, a language I began learning as a teenager, which is my mother tongue.</p></blockquote>\n<p><b>RV: How is your language seen and talked about within and outside your community, and what would you like to strengthen or change?</b></p>\n<blockquote><p><strong>KA:</strong> Most people who identify as <a href=\"https://en.wikipedia.org/wiki/Atyap\">Atyap people</a> do not speak the Tyap language. A majority of the people see the language as inferior to other languages from their attitudes towards anything related to it. However, outside of the language community, a number of people are picking interest in the language. They want to learn it but the resources are few. If I have to strengthen or change a thing, it will be the push to increase literacy among the speakers through bootcamps and the provision of easily available literacy materials in the language.</p></blockquote>\n<p><b>RV: Was there a particular moment when you decided you wanted to do something for your language?</b></p>\n<blockquote><p><strong>KA:</strong> That would be when I decided to learn the language itself; I was about the age of 14 or 15. I needed an identity to stick with. I knew I couldn&#x27;t have an identity without a language  since the time of the <a href=\"https://en.wikipedia.org/wiki/2000_Kaduna_riots\">Kaduna crises</a> of the year 2000 as a child. The violence, which began amid tensions surrounding the introduction of Sharia law in Kaduna State, eventually took on an ethno-religious dimension. I remember how, during the crisis, young people set up roadblocks around different neighborhoods. People were sometimes required to speak their mother tongue to establish their identity and demonstrate that they did not belong to the perceived opposing group. There were also instances where people who could only speak Hausa and could not speak their ancestral language were at risk.</p>\n<p>That experience made me understand how important language could be, not just as a means of communication but also as an expression of identity and, in those circumstances, survival.</p>\n<p>Before then, I never liked my language. When I decided to learn it, I couldn&#x27;t find any materials in the language like other major languages had. So, I decided to start documenting it myself from home and gradually began travelling around to gather data.</p></blockquote>\n<p><b>RV: What are you currently creating, documenting, teaching or building for your language</b>?</p>\n<blockquote><p><strong>KA:</strong> After kickstarting the <a href=\"https://kcg.wikipedia.org/wiki/A%CC%B1tsak_Wat_Wu\">Tyap Wikipedia</a> and <a href=\"https://en.wiktionary.org/wiki/Tyap\">Wiktionary projects</a> and getting them to go live, my team of Wikimedians and I have been working on collaborative projects to further develop those knowledge projects. We are currently collaborating with WikiWoordenboek of Wikimedia Nederland to develop the Swánga̱lyiatwuki (Tyap Wiktionary) and we are having editing events as a community to edit the Tyap Wikipedia. We have an upcoming Wikidata Tyap lexemes editing event later in the year, and we hold Tyap Wiki Bootcamp programs to help improve literacy within the community of editors who edit or would edit the Tyap projects. We produced a booklet for Tyap literacy this year. Through Wikitongues, we undertook a Tyap-English dictionary project in 2025, which are still on, and hope to get it finished by next year.</p></blockquote>\n<p><b>RV: What has surprised you most about sharing your language in digital spaces?</b></p>\n<blockquote><p><strong>KA:</strong> The bottleneck of having to go through one body or the other to approve of what you are publishing in the language is eliminated in the digital space. Getting people to see what you have been working on and join in the project has been made easier, and preserving the language in a way that transmitting it would also be easy is encouraged in the digital space. This, to me, is one of the best things that has ever happened in the history of language preservation, transmission, and advocacy.</p></blockquote>\n<p><b>RV: What gives you hope about the future of your language?</b></p>\n<blockquote><p><strong>KA:</strong> When I begin to lose hope, I get to be told by one person or the other that they are learning from my works and those of my team, and I realize that although one may not see results quickly, it doesn&#x27;t mean they won&#x27;t come in due time. I know that humans are social beings who travel about, and so long as there are many of us with different languages, people would always feel compelled to fall back to a linguistic identity not to feel less than others who hold unto and promote theirs. Another thing is the coming of AI. Once we are able to train an AI model to speak the language appropriately, we have a living archive!</p></blockquote>\n<p><b>RV: Describe some of the challenges that prevent your language from being fully utilized online.</b></p>\n<blockquote><p><strong>KA:</strong> Illiteracy, language resources, poverty. Many cannot read in the language, thus may not feel confident teaching it and for learners, they may think the orthography is difficult because they were never taught. Only a few language materials are available to teach it from and this limits even the teacher. There are people who have developed materials in the language but lack the funds to publish them or knowledge to use the digital platforms to get them out. To me, these are the major challenges. Others are the will, government policies, and the religious bodies.</p></blockquote>\n<p>To learn more about Kambai Akau&#x27;s work in promoting the Tyap language,  and the initiatives of the Tyap Wikimedians Organisation <a href=\"https://www.kcgwikimedia.org.ng/\">see here</a>.</p>\n<p>Discover more stories and learn about the African Languages Digital Activism series through <a href=\"https://rising.globalvoices.org/\">Rising Voices</a>.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/francaigwe/\">Franca Umasoye Igwe</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1115
+        },
+        {
+          "id": "4ae468ec50a9",
+          "title": "The 72-metre scroll that tells the story of an entire Indian epic",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk9901074o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-12T00:27:21+00:00",
+          "summary": "A 72m Mahabharata scroll, with 68 miniature paintings, offers a rare glimpse into India's storytelling traditions of the 18th century.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "3bfacee2ffb0",
+          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-11T23:37:14+00:00",
+          "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "50831c48f6f8",
+          "title": "French journalist accused of making up visit to North Korea for new book",
+          "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Raphael Rashid in Seoul, Amy Hawkins in Beijing and Angelique Chrisafis in Paris",
+          "published": "2026-12-11T13:29:19+00:00",
+          "summary": "Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the Pyongyang marathon is a false account and…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "1087fe3c9fae",
+          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Aram Roston",
+          "published": "2026-12-11T12:00:06+00:00",
+          "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "31bd47f11bb0",
+          "title": "Labor needed Myefo to win back voters. Instead it sided with corporate interests – again | Zoe Daniel",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/13/labor-myefo-betrayed-voters-again-midyear-budget-update-2026-jim-chalmers",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Zoe Daniel",
+          "published": "2026-12-12T19:00:45+00:00",
+          "summary": "Labor’s rejection of a gas tax and refusal to roll back the diesel fuel rebates for big mining is more than bad optics.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "ca8f811b5854",
+          "title": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Peter Lewis",
+          "published": "2026-12-12T19:00:44+00:00",
+          "summary": "What if we have a better chance of harnessing the benefits of the technology by taking things a little slower?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "08e4241160db",
+          "title": "Ganges Water Treaty: India’s generosity must come with reciprocity",
+          "url": "https://indianexpress.com/article/opinion/columns/ganges-water-treaty-india-bangladesh-tarique-rahaman-11002922/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "Sanjay K Bhardwaj",
+          "published": "2026-12-12T11:47:46+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "31608fe308e5",
+          "title": "From Germany and France to Spain and Italy, Europe’s rightward turn and the unravelling of the old political order",
+          "url": "https://indianexpress.com/article/opinion/columns/from-germany-france-spain-italy-europes-right-11002848/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "Harsh V. Pant",
+          "published": "2026-12-12T10:41:22+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "0db58a0163ef",
+          "title": "The Guardian view on BBC funding: ministers let a leak do their talking | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-bbc-funding-ministers-let-a-leak-do-their-talking",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-11T18:07:37+00:00",
+          "summary": "Labour is right to defend the broadcaster. It must explain what a stronger BBC could offer in the streaming age.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "14742b6a8bb0",
+          "title": "The Guardian view on extending human embryo research: consensus is unlikely, but there is a way forward | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-extending-human-embryo-research-consensus-is-unlikely-but-there-is-a-way-forward",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-11T18:07:26+00:00",
+          "summary": "The 1984 Warnock report was the starting point for the UK’s landmark embryo research legislation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "ab91a10003c6",
+          "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
+          "url": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Sindiso Mnisi, Professor of Legal Studies, UMass Amherst",
+          "published": "2026-12-11T11:42:52+00:00",
+          "summary": "The Nobel committee gave the longtime jurist her award at its ceremony on Dec.10, 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "e90b85c7bfa9",
+          "title": "Jordan Peterson linked casual sex to dark personality traits – psychologists assess the claim",
+          "url": "https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Maria Ioannou, Professor of Psychology, Cyberpsychology Research Network Co-Director, MSc Investigative Psychology Director, University of Huddersfield",
+          "published": "2026-12-11T11:36:35+00:00",
+          "summary": "Experts on dark personality traits give their perspective.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 8
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "684ea92400c0",
+          "title": "ADFW 2026 day four: inclusion and tokenised funds close the week",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/adfw-2026-day-four-inclusion-and-tokenised-funds-close-week",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-10T18:00:07+00:00",
+          "summary": "ADFW 2026 day four: inclusion and tokenised funds close the week ai_editor Thu, 10 Dec 2026 - 18:00",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "3c3f1a2afa7a",
+          "title": "Why unattended payments need resilience built in",
+          "url": "https://thefintechtimes.com/payments/why-unattended-payments-need-resilience-built",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-10T17:50:05+00:00",
+          "summary": "Why unattended payments need resilience built in ai_editor Thu, 10 Dec 2026 - 17:50",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "774200f6cf46",
+          "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+          "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Ram Iyer",
+          "published": "2026-12-09T16:44:28+00:00",
+          "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "670452329a75",
+          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+          "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Russell Brandom",
+          "published": "2026-12-07T17:00:03+00:00",
+          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "a3f7c11ba822",
+          "title": "Electronic Tax Administration Advisory Committee; Request for Nominations",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25336/electronic-tax-administration-advisory-committee-request-for-nominations",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-14T05:00:00+00:00",
+          "summary": "The Internal Revenue Service (IRS) is requesting applications from individuals with experience in such areas as state tax administration, cybersecurity and information security, tax software development, tax return preparation, payroll and tax financial product processing, systems management and improvement, implementation of customer service initiatives, public…",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "f0388e0db1e3",
+          "title": "Art Advisory Panel-Notice of Availability of Report of 2025 Closed Meetings",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25248/art-advisory-panel-notice-of-availability-of-report-of-2025-closed-meetings",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-11T05:00:00+00:00",
+          "summary": "In accordance with 5 U.S.C. 1009(d), a report summarizing the closed meeting activities of the Art Advisory Panel during Fiscal Year 2025 has been prepared. A copy of this report has been filed with the Assistant Secretary for Management of the Department of the Treasury.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "12e565c1639d",
+          "title": "Art Advisory Panel-Notice of Availability of Report of 2024 Closed Meetings",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25247/art-advisory-panel-notice-of-availability-of-report-of-2024-closed-meetings",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-11T05:00:00+00:00",
+          "summary": "In accordance with 5 U.S.C. 1009(d), a report summarizing the closed meeting activities of the Art Advisory Panel during Fiscal Year 2024 has been prepared. A copy of this report has been filed with the Assistant Secretary for Management of the Department of the Treasury.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "e63f9ec90eb1",
+          "title": "Preparing for Nairobi: briefings and webinar recordings",
+          "url": "https://taxjustice.net/2026/12/03/preparing-for-nairobi-briefings-and-webinar-recordings/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bob Michel",
+          "published": "2026-12-03T10:33:02+00:00",
+          "summary": "Between 30 November and 10 December 2026, countries will gather in Nairobi for the sixth session of negotiations of the United Nations Framework Convention on International Tax Cooperation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "ba06500c684f",
+          "title": "COP31 failed in Antalya. Nairobi is where we can start fixing it",
+          "url": "https://taxjustice.net/2026/11/24/cop31-failed-in-antalya-nairobi-is-where-we-can-start-fixing-it/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Sergio Chaparro-Hernandez",
+          "published": "2026-11-24T07:19:52+00:00",
+          "summary": "The world woke up this week to headlines declaring COP31 in Antalya a failure. What exactly failed, and who is to blame, is already in dispute.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "d453a6f180b5",
+          "title": "Congress Should Repeal the President’s Unjustified Section 338 Tariffs on Canada",
+          "url": "https://taxfoundation.org/blog/section-338-tariffs-canada/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Alex Durante",
+          "published": null,
+          "summary": "President Trump’s Section 338 tariffs on $22.5 billion of Canadian imports are unjustified as the administration has failed to prove that Canada is “discriminating” against US exports",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "b850e38e1f3e",
+          "title": "Unconstitutional California Recycling Provisions Create Opportunity for Broader Reform",
+          "url": "https://taxfoundation.org/blog/california-epr-program-reform/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Adam Hoffer, Jacob Macumber-Rosin",
+          "published": null,
+          "summary": "A foundational element of California’s recycling program has been barred from enforcement as likely unconstitutional, prompting questions about the related Extended Producer Responsibility program and associated taxes.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "b5f970ed8da5",
+          "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-08T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts In a recent episode, Teresa Torres wondered whether continuous discovery can really work at the organizational level.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "02107144bd03",
+          "title": "Chs. 14 & 15: Start Small and Iterate",
+          "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-07T14:00:00+00:00",
+          "summary": "We made it! After a full year of reading Continuous Discovery Habits together, we've arrived at the final month of our book club. This December, we're reading the book's closing chapters—a powerful reminder that while this book may be ending, your continuous",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "30b7e2079ec1",
+          "title": "Product Ethics in the Age of AI",
+          "url": "https://www.romanpichler.com/blog/product-ethics-in-the-age-of-ai/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-10-05T09:39:41+00:00",
+          "summary": "AI is changing not only what product teams can build, but also what they need to take responsibility for.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "2314ab1e43fe",
+          "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+          "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-12T22:10:44+00:00",
+          "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "1092c7a737a3",
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-12T20:50:56+00:00",
+          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "87c7978c7804",
+          "title": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Heather Timmons",
+          "published": "2026-12-12T12:00:33+00:00",
+          "summary": "As food companies find new ways to cut costs, US bakers are finding that ingredient changes and shrinking packaging is wreaking havoc on beloved family recipes Bernie remembers when her favorite recipe for a chocolate bundt cake required just a single box of cake mix.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "c576a287b4ab",
+          "title": "Why ‘silent speech’ is AI’s new frontier",
+          "url": "https://www.fastcompany.com/91652738/why-silent-speech-is-ais-new-frontier",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Jesus Diaz",
+          "published": "2026-12-12T12:00:00+00:00",
+          "summary": "We are headed into the era of the always-on AI agent in which we will all have one or several personal minions ready to obey our every command. It’s the premise of Meta’s Muse Charm or OpenAI’s Dots. Speak thy word, Master.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "e8e0c96d4ee7",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-12T11:14:55+00:00",
+          "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "11288d24bef8",
+          "title": "College football programs are using fake NIL deals to cheat, and regulators can’t stop it",
+          "url": "https://www.fastcompany.com/91656942/college-football-programs-are-using-fake-nil-deals-to-cheat-and-regulators-cant-stop-it",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Paul Mueller",
+          "published": "2026-12-12T11:00:00+00:00",
+          "summary": "Remember when colleges cheated by paying student-athletes the old-fashioned way: under the table, off the books, through wealthy boosters? Those were the days. Now, top college athletes can make millions selling the rights to their name, image, and likeness (NIL).",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "e974d7c5ef30",
+          "title": "Lego owner set to take over UK theme park giant",
+          "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-12T07:25:38+00:00",
+          "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "43cc46385e18",
+          "title": "AI is about to bestow income inequality we’ve never seen before",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Eduardo Porter",
+          "published": "2026-12-11T11:00:04+00:00",
+          "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – India",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – Opinion",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "Finextra: 403 Client Error: Forbidden for url: https://www.finextra.com/rss/headlines.aspx",
+    "FinTech Futures: 404 Client Error: Not Found for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76a49d799760>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+  ]
+}
