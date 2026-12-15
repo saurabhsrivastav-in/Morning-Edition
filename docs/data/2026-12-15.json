@@ -1,0 +1,952 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-15",
+    "date_long": "Tuesday, 15 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-15T08:01+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 43,
+    "reading_minutes": 11,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 6,
+      "tax-policy": 4,
+      "product-analysis": 7,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "public",
+        "count": 5
+      },
+      {
+        "term": "recent",
+        "count": 5
+      },
+      {
+        "term": "product",
+        "count": 5
+      },
+      {
+        "term": "world",
+        "count": 4
+      },
+      {
+        "term": "monday",
+        "count": 4
+      },
+      {
+        "term": "trump",
+        "count": 4
+      },
+      {
+        "term": "guardian view",
+        "count": 3
+      },
+      {
+        "term": "must",
+        "count": 3
+      },
+      {
+        "term": "indigenous",
+        "count": 3
+      },
+      {
+        "term": "supreme court",
+        "count": 2
+      },
+      {
+        "term": "raoni metuktire",
+        "count": 2
+      },
+      {
+        "term": "continuous discovery",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9299",
+        "change_pct": 0.61,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7768",
+        "change_pct": 0.65,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.19",
+        "change_pct": -0.25,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "161.87",
+        "change_pct": 0.42,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "45,626.00",
+        "change_pct": -4.34,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,392.61",
+        "change_pct": -5.78,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Arbitrage",
+    "definition": "The simultaneous purchase and sale of an asset in different markets to profit from a difference in the price.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 15",
+    "definition": "edit · refresh · view Word of the day for December 15 slippery slope n (idiomatic) A chain of events that, once started, cannot be stopped, especially one in which the final outcome is precarious or undesirable. (by extension, logic…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261215000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "b6a21e79ea01",
+          "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+          "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-15T02:03:09+00:00",
+          "summary": "President Faye decrees Senegal's 2027 budget, bypassing parliament again to unlock a $2.2bn IMF loan.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "a2e16073b4ed",
+          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-15T00:57:29+00:00",
+          "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "28bf0a49e407",
+          "title": "How India became the world's 'protest capital'",
+          "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-15T00:31:52+00:00",
+          "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "006d745e2625",
+          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-14T23:27:58+00:00",
+          "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "5a466527d7d8",
+          "title": "Morocco appoints first ambassador to Israel to deepen ties",
+          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Reuters",
+          "published": "2026-12-14T22:54:23+00:00",
+          "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "5d57ca6c7bfc",
+          "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Nina Totenberg",
+          "published": "2026-12-14T22:01:23+00:00",
+          "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "5b4d016e6d01",
+          "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Tiago Rogero in Rio de Janeiro",
+          "published": "2026-12-14T20:12:46+00:00",
+          "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "aade57fc43ac",
+          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Júlia Dias Carneiro",
+          "published": "2026-12-14T19:04:49+00:00",
+          "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "80c0f704b5b5",
+          "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-14T07:54:07+00:00",
+          "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "53d71b706ac8",
+          "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
+          "url": "https://globalvoices.org/2026/12/14/how-corporate-control-of-seeds-threatens-farmers-autonomy-in-bolivia/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Carlos E. Flores",
+          "published": "2026-12-14T06:00:48+00:00",
+          "summary": "Highlighting the difficulties rural and Indigenous communities face in preserving their crops, researcher Georgina Catacora Vargas challenges the power of the seed industry and the promises of industrial agriculture.",
+          "full_html": "<p><em>Why preserving traditional seeds is essential to protecting food sovereignty and rural communities</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/14/how-corporate-control-of-seeds-threatens-farmers-autonomy-in-bolivia/\">Global Voices</a></p><p>Researcher Georgina Catacora Vargas. Personal photo archive. Used with permission.</p>\n<p>Even before studying agronomy, Georgina Catacora Vargas was already fascinated by seeds. She was captivated by their colors, sizes, and shapes, as well as by the leaves, stones, and seashells she found on beaches. “I actually spend more time looking at the ground than at the path ahead,” she laughs. First, she discovered their beauty; later, their biological importance. Now, her interactions with farmers allow her to recognize their social and political dimensions as well.</p>\n<p>People in rural communities feel a deep attachment toward varieties that have been preserved for generations: losing seeds because of climate change or the introduction of commercial varieties can bring sadness; recovering them can bring joy and peace of mind. Through these interactions, Catacora Vargas — a professor and researcher at the <a href=\"https://es.wikipedia.org/wiki/Unidades_Académicas_Campesinas_UCB\">Tiahuanacu Academic Unit for Rural Communities of the Bolivian Catholic University</a> and president of the <a href=\"https://soclaglobal.com\">Latin American Scientific Society of Agroecology</a> (SOCLA) — has come to understand the seeds’ connection to knowledge, culture, and the continuity of rural life.</p>\n<p>She spoke with Global Voices during the 21st Latin American Congress of Nutrition (<a href=\"https://iuns.org/2026/06/slan-2026-to-bring-latin-american-nutrition-leaders-together-in-santiago-chileslan-2026-congress/\">SLAN 2026</a>), held in Santiago, Chile.</p>\n<h3>The seeds of our food</h3>\n<p>Someone buying food at a supermarket may never wonder where the seed that produced the corn on their plate came from. Yet, the researcher explains, seed varieties influence characteristics such as flavor, color, and the nutritional composition of crops. They are also part of the traditional recipes and food preferences of different cultures.</p>\n<p>Native corn grown in its place of origin, for example, can offer flavors, colors, and culinary possibilities that differ from those of a standardized variety developed for other purposes — but the relationship between seeds and our food also has economic consequences. What we buy helps sustain certain forms of production and benefits those involved in them.</p>\n<p>When a farming family saves, reproduces, and stores its seeds, it preserves a way of producing food rooted in its knowledge and culture. Industrial systems based on commercial seeds, by contrast, can impose different conditions on their use, replanting, and exchange.</p>\n<p>This is where the struggle for control over seeds begins. Catacora Vargas describes regulatory restrictions that <a href=\"https://www.upov.int/en/plant-variety-protection/learn/faqs/\">limit their use, storage, reproduction, and exchange</a>, as well as biological restrictions that can make it difficult to reproduce certain commercial varieties. These conditions can affect the income of farming families, who must then allocate resources to purchasing seeds, rather than continuing to reproduce them independently.</p>\n<p>The issue extends to the rules governing seed marketing. In a sector run by a handful of companies, the economic power of the seed industry translates, in her analysis, into political influence that can be used to promote regulations favoring corporate interests. One consequence of this is the creation of obstacles that prevent farmers from continuing to preserve and share their own varieties.</p>\n<p>The historical contradiction is particularly striking. For millennia, farmers and Indigenous peoples domesticated the species that are cultivated today, sharing seeds and knowledge with other communities. Now, certain companies <a href=\"https://www.fao.org/4/y5714e/y5714e02.htm?utm_source=chatgpt.com\">can claim ownership</a> over these resources and impose restrictions on how they are used.</p>\n<p>Catacora Vargas considers it “ironic and ruthless” that those who carried out this historical work are among the most adversely affected by commercial, regulatory, and biological restrictions. Seeds that generations of farmers have developed and shared thus become part of business models in which corporate interests seek to control their use and reproduction.</p>\n<h3>The industrial promise of ending hunger</h3>\n<p>The debate over seeds also raises questions about certain promises the industrial agriculture industry has made.</p>\n<p>Since the <a href=\"https://academic.oup.com/edited-volume/61800/chapter/546412022\">Green Revolution</a>, which began in the mid-20th century and expanded over the following decades, commercial plant breeding and technological packages have been presented as solutions for increasing production and eradicating hunger. Later, Catacora Vargas recalls, similar arguments accompanied genetic modification and the digitalization of agriculture.</p>\n<p>Here, she draws an important distinction. Farmers also engage in crop breeding, but through different practices and by collectively sharing the varieties they develop. Her criticism is not directed at seed improvement itself, but rather at commercial approaches that restrict the use and circulation of seeds.</p>\n<p>The promise of feeding the world, she argues, must be examined in light of the persistence of hunger. Catacora Vargas cites approximately USD 850 billion in annual subsidies to the agribusiness sector and questions why, despite this financial support, the industry <a href=\"https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/S2452263523000010?\">continues to present</a> increased production as a solution to eradicating hunger.</p>\n<p>She also questions what happens to surplus food. Under the industrial model she describes, some of the food is ultimately destroyed or discarded as a way of regulating prices. As a result, increased production can coexist with populations that continue to suffer from hunger.</p>\n<p>For Catacora Vargas, this situation is connected to inequality, restrictions on access to seeds, insufficient support for certain producers, and resources disproportionately directed toward industrial agriculture. Added to these concerns are environmental and social consequences: pollution, dependence on fossil fuels and external inputs, and contributions to climate change. Such challenges become particularly significant amid climate, energy, and social crises.</p>\n<p>Among the alternatives she proposes are agroecological practices aimed at restoring soil health, diversifying crops, encouraging relationships between species, and reducing dependence on synthetic fertilizers and pesticides. She also highlights their social and economic viability — and not just in Bolivia. Farming and Indigenous communities in different regions, particularly across the Global South, <a href=\"https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2026.1743959/full\">continue to</a> preserve seeds and pass on traditional knowledge <a href=\"https://grain.org/en/article/7353-the-battle-over-seeds-in-latin-america-the-legal-siege-and-people-s-response\">despite the challenges</a> they face.</p>\n<p>Their initiatives include community seed houses and networks that enable farmers to exchange varieties. These efforts, which are complemented by initiatives to restore the nutritional and cultural value of traditional local seeds, also benefit from the participation of academics and researchers committed to these processes.</p>\n<p>Catacora Vargas emphasizes a key political distinction: free seeds should benefit farmers and Indigenous nations, not the industry. Although she acknowledges the lack of support and the gradual loss of traditional knowledge, she maintains that these collective initiatives continue to grow and provide solutions emerging directly from the communities themselves.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/carlos-e-flores/\">Carlos E. Flores</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1027
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "6ccb14111681",
+          "title": "The end of primary school brings home the hardest lesson of parenting: you don’t get to do it all again | Myke Bartlett",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/15/the-end-of-primary-school-brings-home-the-hardest-lesson-of-parenting-you-dont-get-to-do-it-all-again",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Myke Bartlett",
+          "published": "2026-12-15T01:50:31+00:00",
+          "summary": "As our 11-year-old dons her uniform for the last time, I won’t miss the WhatsApp groups and school lunches but I will miss the possibilities they brought This week, our 11-year-old will don her school uniform for the last time and run into the waves…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "03d901422929",
+          "title": "Look beyond the shiny packages at Christmas – paying yourself forward is the ultimate gift | Justine Toh",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/15/look-beyond-the-shiny-packages-at-christmas-paying-yourself-forward-is-the-ultimate-gift",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Justine Toh",
+          "published": "2026-12-14T22:00:03+00:00",
+          "summary": "Many of us are trapped on an achievement track that prioritises getting over giving – and missing out on the things that are truly worthwhile Making sense of it is a column about spirituality and how it can be used to navigate everyday life “What…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "b55299ae70e3",
+          "title": "Trump is driving up our legal costs",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/14/trump-is-driving-up-our-legal-costs",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Kai Falkenberg, US general counsel",
+          "published": "2026-12-14T20:40:35+00:00",
+          "summary": "I’m the Guardian’s chief US lawyer. In 2026, our legal expenses ballooned As the Guardian’s chief US legal counsel, I make sure our reporting is defensible – and I defend press freedom in court. In 2026, our legal expenses have ballooned. Continue reading...",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "e1246d19df43",
+          "title": "As Xi and Trump prepare to meet again, China’s exports to the world are up 30%. Here’s why",
+          "url": "https://theconversation.com/as-xi-and-trump-prepare-to-meet-again-chinas-exports-to-the-world-are-up-30-heres-why-298724",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Felicity Deane, Professor of Trade Law and Taxation, Queensland University of Technology",
+          "published": "2026-12-14T18:49:11+00:00",
+          "summary": "The world’s growing dependence on Chinese manufacturing matters well beyond the United States.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "1e0e872f87a2",
+          "title": "The Guardian view on violence against women and girls: shame must change sides | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/14/the-guardian-view-on-violence-against-women-and-girls-shame-must-change-sides",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-14T18:42:09+00:00",
+          "summary": "New and emergent forms of sexual offending demand a response from the public as well as politicians The courageous warning of Joanne Young, whose ex-husband was convicted last month of a years-long campaign of drug-facilitated sexual abuse against her, is that “this could happen to…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "a3eb3a4a3607",
+          "title": "The Guardian view on Europe’s youthful far-right voters: mainstream political leaders must wake up | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/14/the-guardian-view-on-europes-youthful-far-right-voters-mainstream-political-leaders-must-wake-up",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-14T18:41:45+00:00",
+          "summary": "The far right, as well as the radical left, is profiting from gen Z’s political disillusionment and desire for rupture According to recent data from Spain’s Centre for Sociological Research (CiS), close to one in four young Spaniards hold a favourable view of Vox, the…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "4287848c9aa5",
+          "title": "Canada’s ‘trusted partner’ reset with India risks sidelining security and democratic values",
+          "url": "https://theconversation.com/canadas-trusted-partner-reset-with-india-risks-sidelining-security-and-democratic-values-298847",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Reeta Tremblay, Adjunct and Professor Emerita, Politics, University of Victoria",
+          "published": "2026-12-13T20:45:08+00:00",
+          "summary": "Have Canada and India moved beyond their earlier roller-coaster relationship? Or will ongoing irritants derail the recent progress in trade and investment?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "9e3426594455",
+          "title": "The Guardian view on refurbishing parliament: partisan obstruction is dangerously shortsighted | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/13/the-guardian-view-on-refurbishing-parliament-partisan-obstruction-is-dangerously-shortsighted",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-13T17:30:09+00:00",
+          "summary": "Kemi Badenoch’s jibe about a ‘Dubai hotel’ demonstrates failure to engage with the seriousness of the peril facing a national landmark In 1943, when Winston Churchill addressed MPs on the subject of repairing war damage to parliament, he was confident that the Commons would prove…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "f3781697cf0c",
+          "title": "UK fintech hiring growth slows in 2026",
+          "url": "https://www.finextra.com/newsarticle/48896/uk-fintech-hiring-growth-slows-in-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-15T00:01:00+00:00",
+          "summary": "UK fintech vacancies are forecast to rise by just six per cent in 2026, a slowdown from growth of 28% in 2025, according to a report from Morgan McKinley and Vacancysoft Fintech.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "34c7f734bef0",
+          "title": "Plaid eyes early 2027 IPO - WSJ",
+          "url": "https://www.finextra.com/newsarticle/48897/plaid-eyes-early-2027-ipo---wsj?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-14T19:44:00+00:00",
+          "summary": "Open finance fintech Plaid is targeting an initial public offering at a valuation of around $15 billion in early 2027, according to the Wall Street Journal.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "efcf2dd85478",
+          "title": "Amazon and Santander launch BNPL options in Ireland",
+          "url": "https://www.finextra.com/newsarticle/48895/amazon-and-santander-launch-bnpl-options-in-ireland?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-14T15:15:00+00:00",
+          "summary": "Amazon and Santander's digital consumer finance platform, Openbank Pay, have launched flexible instalment payment options for the US e-commerce giant's Irish customers.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "4ee9dd228424",
+          "title": "New Zealand card payments set for steady growth to 2030, says GlobalData",
+          "url": "https://thefintechtimes.com/payments/new-zealand-card-payments-set-steady-growth-2030-says-globaldata",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-14T05:18:23+00:00",
+          "summary": "New Zealand card payments set for steady growth to 2030, says GlobalData ai_editor Mon, 14 Dec 2026 - 05:18",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "774200f6cf46",
+          "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+          "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Ram Iyer",
+          "published": "2026-12-09T16:44:28+00:00",
+          "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "670452329a75",
+          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+          "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Russell Brandom",
+          "published": "2026-12-07T17:00:03+00:00",
+          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "3a4e41fdc698",
+          "title": "Rudolf Elmer: the Rebirth of Swiss Banking Secrecy",
+          "url": "https://taxjustice.net/2026/12/14/rudolf-elmer-the-rebirth-of-swiss-banking-secrecy/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Naomi Fowler",
+          "published": "2026-12-14T18:49:33+00:00",
+          "summary": "We’ve written previously about whistleblower Rudolph Elmer and his offshore experiences. In Switzerland, as in various secrecy jurisdictions, breaking bank secrecy is deemed a criminal offence, incurring penalties that include imprisonment and fines.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "a3f7c11ba822",
+          "title": "Electronic Tax Administration Advisory Committee; Request for Nominations",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25336/electronic-tax-administration-advisory-committee-request-for-nominations",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-14T05:00:00+00:00",
+          "summary": "The Internal Revenue Service (IRS) is requesting applications from individuals with experience in such areas as state tax administration, cybersecurity and information security, tax software development, tax return preparation, payroll and tax financial product processing, systems management and improvement, implementation of customer service initiatives, public…",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "56a9c0574d77",
+          "title": "Corporate Tax Rates Around the World, 2026",
+          "url": "https://taxfoundation.org/data/all/global/corporate-tax-rates-by-country-2026/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Cristina Enache",
+          "published": null,
+          "summary": "The worldwide average statutory corporate income tax rate, measured across 181 jurisdictions, is 23.52 percent. The worldwide average statutory corporate tax rate has consistently decreased since 1980 but has leveled off in recent years.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "9ae140799bcb",
+          "title": "Extending the Expiring OBBBA Tax Cuts in 2028 Would Cost Over Half a Trillion Dollars",
+          "url": "https://taxfoundation.org/blog/obbba-tax-cuts-expiring-2028/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Andrew Lautz, Garrett Watson",
+          "published": null,
+          "summary": "The 120th Congress will face the expiration of several tax cuts from the One Big Beautiful Bill Act (OBBBA) on December 31, 2028. The tips, overtime, auto loan interest, and enhanced senior deduction expire after 2028, as does full expensing for manufacturing structures.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "a1cc06fede89",
+          "title": "Is Scrum Still Relevant for Product Managers?",
+          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-12-14T08:55:52+00:00",
+          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b5f970ed8da5",
+          "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-08T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts In a recent episode, Teresa Torres wondered whether continuous discovery can really work at the organizational level.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "02107144bd03",
+          "title": "Chs. 14 & 15: Start Small and Iterate",
+          "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-07T14:00:00+00:00",
+          "summary": "We made it! After a full year of reading Continuous Discovery Habits together, we've arrived at the final month of our book club. This December, we're reading the book's closing chapters—a powerful reminder that while this book may be ending, your continuous",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "34bcc91bb8c4",
+          "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+          "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Julie Bort",
+          "published": "2026-12-15T01:06:42+00:00",
+          "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "aa83af113eb3",
+          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Julie Bort",
+          "published": "2026-12-15T00:46:47+00:00",
+          "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "8f5298d21854",
+          "title": "Will the Nvidia scandal help rival chip makers?",
+          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-15T00:03:13+00:00",
+          "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "2d11116426ae",
+          "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Kirsten Korosec",
+          "published": "2026-12-14T23:13:28+00:00",
+          "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "8f0e62e6b6b1",
+          "title": "OpenAI’s Skydive AI model can see your screen, listen to your commands, and operate desktop software in real time",
+          "url": "https://www.fastcompany.com/91658001/openai-skydive-ai-model-release",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Mark Sullivan",
+          "published": "2026-12-14T21:34:03+00:00",
+          "summary": "OpenAI may have finally delivered on the long-sought-after goal of controlling a computer using one’s voice. The company announced on Monday an AI-powered computer-use interface called Skydive, which is presented as a new feature within ChatGPT.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "cdcd6a828b10",
+          "title": "Chipotle vows it will ‘transition to a new cooking procedure’ as grill rollout provokes a customer backlash",
+          "url": "https://www.fastcompany.com/91657949/chipotle-vows-it-will-transition-to-a-new-cooking-procedure-as-customers-express-safety-concerns-over-grills",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "María José Gutiérrez Chávez",
+          "published": "2026-12-14T21:22:00+00:00",
+          "summary": "Chipotle fans on social media are pushing back on its rollout of new grills, and the fast-casual Mexican chain has taken notice.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "96a18fafdebb",
+          "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+          "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Gaya Gupta",
+          "published": "2026-12-14T17:21:14+00:00",
+          "summary": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal Donald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a closed-door hearing over whether to…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "0404b0b036ac",
+          "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Aisha Down and Robert Booth",
+          "published": "2026-12-14T15:35:35+00:00",
+          "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
