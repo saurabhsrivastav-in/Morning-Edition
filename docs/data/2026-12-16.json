@@ -1,0 +1,952 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-16",
+    "date_long": "Wednesday, 16 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-16T08:04+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 43,
+    "reading_minutes": 11,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 7,
+      "fintech-taxtech": 8,
+      "tax-policy": 4,
+      "product-analysis": 6,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "trump",
+        "count": 5
+      },
+      {
+        "term": "product",
+        "count": 5
+      },
+      {
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "public",
+        "count": 4
+      },
+      {
+        "term": "month",
+        "count": 4
+      },
+      {
+        "term": "global",
+        "count": 4
+      },
+      {
+        "term": "million",
+        "count": 4
+      },
+      {
+        "term": "guardian view",
+        "count": 3
+      },
+      {
+        "term": "three",
+        "count": 3
+      },
+      {
+        "term": "prisoner exchange",
+        "count": 2
+      },
+      {
+        "term": "supreme court",
+        "count": 2
+      },
+      {
+        "term": "social care",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9317",
+        "change_pct": 0.2,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7797",
+        "change_pct": 0.37,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.00",
+        "change_pct": -0.21,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "162.04",
+        "change_pct": 0.11,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "44,491.00",
+        "change_pct": -2.41,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,384.27",
+        "change_pct": -0.49,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Hedging",
+    "definition": "An investment position intended to offset potential losses or gains that may be incurred by a companion investment.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 16",
+    "definition": "edit · refresh · view Word of the day for December 16 Beethovenian adj (chiefly music) Of or relating to Ludwig van Beethoven, his style of music, or his theories of music composition.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261216000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "b34c32b1a379",
+          "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-16T02:09:22+00:00",
+          "summary": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "87523e24da4f",
+          "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Nina Totenberg",
+          "published": "2026-12-16T02:03:40+00:00",
+          "summary": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "47b2df43169d",
+          "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+          "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Eva Corlett in Wellington",
+          "published": "2026-12-16T01:50:29+00:00",
+          "summary": "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "18242001953d",
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-16T01:44:27+00:00",
+          "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "f0b588e075b1",
+          "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+          "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-16T00:42:39+00:00",
+          "summary": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "2b4d2ee5e287",
+          "title": "BBC lawyers to question Trump under oath next month in defamation case",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "David Folkenflik",
+          "published": "2026-12-15T22:37:17+00:00",
+          "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "b3385468a2e1",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-15T21:32:38+00:00",
+          "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "a14a7a242d66",
+          "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
+          "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Jean Sovon",
+          "published": "2026-12-15T20:48:47+00:00",
+          "summary": "From legal battles against restrictive cybercrime laws to disputes over content moderation, Kenya’s online activists are finding new ways to hold authorities accountable and protect digital participation.",
+          "full_html": "<p><em>Kenya’s digital communities face growing challenges in defending online freedom, digital rights, and inclusive civic spaces</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/\">Global Voices</a></p><p>Angela Minayo, Kenyan human rights lawyer and Digital Rights and Policy Programs Officer at Article 19 Eastern Africa. Image from Jean Sovon. Used with permission.</p>\n<p><em>This post is part of Global Voices’ December 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/digital-communities/\">Digital communities</a>.” In this Spotlight, Global Voices, in partnership with <a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by <a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\">donating here</a>.</em></p>\n<p>As digital spaces increasingly become platforms for freedom of expression, civic engagement and social mobilization, protecting these spaces has become a major concern for human rights defenders. In Kenya, where digital communities play an active role in public debate and regularly hold authorities accountable, online freedom continues to face significant challenges, including censorship, surveillance, restrictive laws and unequal access to the internet.</p>\n<p>It is against this backdrop that Global Voices met <a href=\"https://www.linkedin.com/in/angela-minayo-835228154/\">Angela Minayo</a>, Kenyan human rights lawyer and Digital Rights and Policy Programs Officer at <a href=\"https://www.linkedin.com/company/article-19-eastern-africa/home/\">Article 19 Eastern Africa</a>, on the sidelines of the <a href=\"https://www.igf2026.ke/\">Internet Governance Forum</a> (IGF), taking place from December 14 to 18, 2026, in Nairobi, Kenya. She also works on freedom of expression online, accessibility of the internet, and data protection</p>\n<p>In this interview, she discusses the challenges facing digital communities in Kenya, the resilience strategies they are developing, and the role of civil society in defending a free, open, and inclusive digital space.</p>\n<p><b>Jean Sovon (JS): What are the main challenges facing digital communities in Kenya today?</b></p>\n<p><b>Angela Minayo (AM)</b>: Sure, it’s a thriving community. We’re very active online. You might know of Kenyans on Twitter. We call out the government for excesses. We try to innovate and make the community our own as much as possible.</p>\n<p>But we do face challenges. Some of the challenges include laws such as the <a href=\"https://kenyalaw.org/akn/ke/act/2018/5/eng@2025-11-04\">Computer Misuse and Cybercrimes Act</a> (2018), which has some very retrogressive laws. Albeit we were successful.</p>\n<p>We went to the High Court and then the Court of Appeal to challenge some sections of that law. Two of those sections were declared to be unconstitutional. One was on publication of false information, and the other one was on publication of false information about someone’s character.</p>\n<p>So we still continue to have issues around how governments see online communities as threats. They see bloggers and influencers as people they want to control, rather than people who are necessary for a thriving digital community.</p>\n<p>The main challenges facing digital communities are censorship, surveillance, and we still have issues around connectivity. There are still parts of the country that are not connected to the internet. So these are things that maybe you might take for granted. But we don’t experience the online environment the same, just because connectivity can change.</p>\n<p><b>JS: How are online activities and digital communities dealing with censorship, surveillance and online harassment? </b></p>\n<p><b>AM</b>: We’re a very resilient community. I would say we continue to hold the government accountable whenever we feel that repression has gone a bit overboard beyond international human rights standards on free expression. We’ve gone to court. We’ve gone to the streets to protest. We’ve done interviews with both local and international media saying how important it is to have open digital spaces and asking that the government not go beyond necessary and lawful limitations on freedom of expression.</p>\n<p><b>JS: Does the government hear your advocacy? </b></p>\n<p><b>AM</b>: They do hear our advocacy. Sometimes they disagree with us. But the most important thing is to continue the engagement, not to close those doors. We still need governments to make better laws. And that means we cannot just shut them down because they have failed in one legal attempt or the other.</p>\n<p>We continue to engage government agencies like the Communications Authority of Kenya and the Media Council of Kenya, because these are necessary sectors, our players that we need partnerships with to make the freedom online a reality for the majority of Kenyans who are online.</p>\n<p><b>JS: What are you (<a href=\"https://www.article19.org/\">Article 19</a>) doing to protect freedom of expression and ensure a safe and inclusive digital space for everyone in Kenya? </b></p>\n<p><b>AM</b>: We do a lot of research, especially on new and emerging technologies and how they impact freedom of expression. We also go to court.</p>\n<p>As I’ve told you in the <a href=\"https://www.article19.org/resources/kenya-cybercrime-provisions-on-false-information-are-unconstitutional/\">case that we just won at the Court of Appeal</a> on Sections 22 and 23 of the Computer Misuse and Cybercrimes Act, we engage the government, through trainings, meetings, events like this, just to explain to them the importance of freedom of expression for people.</p>\n<p>I know that governments have their own priorities, but as civil society, we continue to remind them of their human rights obligations to safeguard freedom of expression and access to information for all Kenyans. In terms of inclusion, we try to talk to other stakeholder groups, but for the digital rights program, we are very much interested in the online community, who we think are most affected by content moderation actions, platform policies and operations that sometimes would lead to suspension of accounts, removal of comment posts, and things like that.</p>\n<p>Last year, we made a submission to the <a href=\"https://www.oversightboard.com/news/excessive-ban-suppressed-kenyan-political-speech/\">Oversight Board</a>, which is META’s complaints handling body, on a post that was removed in Kenya containing the word <em>tugege</em>. Tugege is a vernacular language here, meaning “imbecile” or “zombie.” But the context in which it was used was actually in a political context.</p>\n<p>Tugege refers to people who follow the government blindly, without questioning or critical thoughts. And so we explained to the board that such a comment should not be removed just because it contains that word. This shows the importance of engaging local communities when regulating content online, because we have more context than some AI systems might have, for instance.</p>\n<p><b>JS: Do you think an event like this IGF can change something in your country or in our region?</b></p>\n<p><b>AM</b>: Yes, it does. The IGF provides a unique platform where governments, tech companies, and civil society organizations can sit together and talk about problems that happen when we’re trying to govern the internet.</p>\n<p>Sometimes the governments need such forums to hear different diverse opinions beyond cabinet meetings and legislative proposals that have been drafted. This is an important forum to hold the government accountable as well, to tell them that what you did is wrong, like the session we just had on <a href=\"https://gfmd.info/rightscon-2026-cancellation-statement/\">Zambia canceling RightsCon</a>. We are able to speak freely and tell them that this was wrong, that this sends a bad message to other governments regarding human rights convenings like this one. So the IGF remains a necessary multistakeholder process.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/jean-sovon/\">Jean Sovon</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1121
+        },
+        {
+          "id": "031f62f59088",
+          "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+          "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Oliver Milman",
+          "published": "2026-12-15T17:31:49+00:00",
+          "summary": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "47f4c6aa21b5",
+          "title": "Top court asks for Air India crash report to be submitted confidentially",
+          "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-15T11:29:12+00:00",
+          "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "819032718757",
+          "title": "I know it is the season for giving, but please – for the love of God – don’t give my child plastic crap this Christmas | Joe Hinchliffe",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/16/please-for-the-love-of-god-dont-give-my-child-plastic-crap-this-christmas",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Joe Hinchliffe",
+          "published": "2026-12-15T22:27:31+00:00",
+          "summary": "The sight of presents fills me with anxiety. I’m grateful that people want to tell my kid that they love her but does it have to be this way?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "a3710ddc6922",
+          "title": "The Guardian view on the care commission: time to reckon with a ‘broken inheritance’ | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-the-care-commission-time-to-reckon-with-a-broken-inheritance",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-15T18:32:40+00:00",
+          "summary": "Louise Casey makes a convincing case for social care reform as a process involving the NHS and benefits as well As is the custom with policy reviews, Louise Casey has split her social care commission into two stages.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "c4ee16bf2a3e",
+          "title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-15T18:30:09+00:00",
+          "summary": "Since the pandemic, water and energy bills have risen nearly twice as fast as wages. Isabella Weber explains why governments needn’t be powerless Ahead of this week’s publication of Andy Burnham’s 10-year plan, the BBC asked him which sectors needed to be publicly controlled.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "b22efa753a29",
+          "title": "The Casey report lays bare the failures in social care for all to see. Now our leaders have no excuse |. Frances Ryan",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/15/social-care-louise-casey-report-england",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Frances Ryan",
+          "published": "2026-12-15T16:08:00+00:00",
+          "summary": "Today’s analysis of the state of care in England is shocking, but what is needed is simple: a system that offers help and dignity, not chaos and injustice When Louise Casey’s long-anticipated report called for a “reckoning” for England’s social care system on Tuesday, I…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "4f924c8c4f93",
+          "title": "Australians are crying out for someone to make sense of this chaotic year. It’s not too late for Albanese to reset | Peter Lewis",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/16/australians-are-crying-out-for-someone-to-make-sense-of-this-chaotic-year-albanese-g20-summit2026",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Peter Lewis",
+          "published": "2026-12-15T14:00:03+00:00",
+          "summary": "The test of leadership in a time of global crisis is more than simply managing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "e1246d19df43",
+          "title": "As Xi and Trump prepare to meet again, China’s exports to the world are up 30%. Here’s why",
+          "url": "https://theconversation.com/as-xi-and-trump-prepare-to-meet-again-chinas-exports-to-the-world-are-up-30-heres-why-298724",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Felicity Deane, Professor of Trade Law and Taxation, Queensland University of Technology",
+          "published": "2026-12-14T18:49:11+00:00",
+          "summary": "The world’s growing dependence on Chinese manufacturing matters well beyond the United States.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "1e0e872f87a2",
+          "title": "The Guardian view on drug-facilitated rape: shame must change sides | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/14/the-guardian-view-on-violence-against-women-and-girls-shame-must-change-sides",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-14T18:42:09+00:00",
+          "summary": "New and emergent forms of sexual offending demand a response from the public as well as politicians The courageous warning of Joanne Young, whose ex-husband was convicted last month of a years-long campaign of drug-facilitated sexual abuse against her, is that “this could happen to…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "ec93d21636a1",
+          "title": "Rewards challenger Yonder raises funds for European push",
+          "url": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-16T00:01:00+00:00",
+          "summary": "British credit and debit card rewards firm Yonder has raised £38.6 million in equity and debt funding to back a move into European markets.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "56d682ea0a55",
+          "title": "Lloyds offers customers travel eSIMs",
+          "url": "https://www.finextra.com/newsarticle/48904/lloyds-offers-customers-travel-esims?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-15T18:22:00+00:00",
+          "summary": "British banking giant Lloyds has teamed up with Telecom-as-a-Service platform Gigs to offer customers travel eSIMs.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "527c16d90b8d",
+          "title": "MetLife confirms data breach",
+          "url": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-15T15:37:00+00:00",
+          "summary": "MetLife is the latest in string of financial services firms to confirm that it has suffered a data breach that has left some information exposed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "2ae306a6047f",
+          "title": "Thailand should check who stablecoins go to, not who can send them",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/thailand-should-check-who-stablecoins-go-not-who-can-send-them",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-14T17:20:04+00:00",
+          "summary": "Thailand should check who stablecoins go to, not who can send them ai_editor Mon, 14 Dec 2026 - 17:20",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "4a38be52babd",
+          "title": "M1X Global on what SEC registration changes for USDM1",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/m1x-global-what-sec-registration-changes-usdm1",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-14T13:55:03+00:00",
+          "summary": "M1X Global on what SEC registration changes for USDM1 ai_editor Mon, 14 Dec 2026 - 13:55",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "2eb1c14f49be",
+          "title": "Figure issues first AAA-rated bonds settled natively on-chain",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/figure-issues-first-aaa-rated-bonds-settled-natively-chain",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-14T05:21:55+00:00",
+          "summary": "Figure issues first AAA-rated bonds settled natively on-chain ai_editor Mon, 14 Dec 2026 - 05:21",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "774200f6cf46",
+          "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+          "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Ram Iyer",
+          "published": "2026-12-09T16:44:28+00:00",
+          "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "670452329a75",
+          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+          "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Russell Brandom",
+          "published": "2026-12-07T17:00:03+00:00",
+          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "3a4e41fdc698",
+          "title": "Rudolf Elmer: the Rebirth of Swiss Banking Secrecy",
+          "url": "https://taxjustice.net/2026/12/14/rudolf-elmer-the-rebirth-of-swiss-banking-secrecy/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Naomi Fowler",
+          "published": "2026-12-14T18:49:33+00:00",
+          "summary": "We’ve written previously about whistleblower Rudolph Elmer and his offshore experiences. In Switzerland, as in various secrecy jurisdictions, breaking bank secrecy is deemed a criminal offence, incurring penalties that include imprisonment and fines.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "a3f7c11ba822",
+          "title": "Electronic Tax Administration Advisory Committee; Request for Nominations",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25336/electronic-tax-administration-advisory-committee-request-for-nominations",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-14T05:00:00+00:00",
+          "summary": "The Internal Revenue Service (IRS) is requesting applications from individuals with experience in such areas as state tax administration, cybersecurity and information security, tax software development, tax return preparation, payroll and tax financial product processing, systems management and improvement, implementation of customer service initiatives, public…",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "d89501cc44fb",
+          "title": "2026 Tax Policy Year in Review: Tariffs, Wealth Taxes, and What’s Next in 2027",
+          "url": "https://taxfoundation.org/podcast/all/2026-tax-policy-review/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Garrett Watson, Katherine Loughead, Kyle Hulehan, Dan Carvajal",
+          "published": null,
+          "summary": "2026 was a big year for tax policy. The Supreme Court struck down the IEEPA tariffs, midterm elections flipped Congress, and voters weighed in on tax measures in states across the country.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "efbe57bda375",
+          "title": "Rental Housing Investment Act Would Add 640,000 New Homes and Grow the Economy",
+          "url": "https://taxfoundation.org/blog/rental-housing-investment-act-rhia-housing-supply-analysis/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Richard DiSalvo",
+          "published": null,
+          "summary": "The proposed Rental Housing Investment Act (RHIA) would be a step toward full expensing, allowing developers to immediately deduct up to $150,000 of construction costs per new rental unit ($250,000 for units meeting affordability tests).",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "a38b3c291e8e",
+          "title": "2026 Retro: AI Experiments - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-15T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts Teresa Torres asked her readers what they're most excited to learn in 2027. Every single answer, without exception, was AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "a1cc06fede89",
+          "title": "Is Scrum Still Relevant for Product Managers?",
+          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-12-14T08:55:52+00:00",
+          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "b258456c2442",
+          "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+          "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-16T00:30:00+00:00",
+          "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "4f464c6360f1",
+          "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+          "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Connie Loizos",
+          "published": "2026-12-16T00:28:40+00:00",
+          "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "bd28d21d3296",
+          "title": "Tesco plans grocery deliveries by drone",
+          "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-16T00:16:03+00:00",
+          "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "2a7742fde169",
+          "title": "Getting hired takes a lot longer than it did just 10 years ago, but why?",
+          "url": "https://www.fastcompany.com/91658584/getting-hired-takes-longer-interview-to-job-offer-study",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "María José Gutiérrez Chávez",
+          "published": "2026-12-15T22:09:00+00:00",
+          "summary": "Escaping employer ghosting and landing an interview is hard enough in today’s job market, but getting across the finish line and actually landing the job has only gotten harder.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "6dd274aebeba",
+          "title": "Did OpenAI just eat Apple’s lunch?",
+          "url": "https://www.fastcompany.com/91658591/did-openai-just-eat-apples-lunch",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Mark Sullivan",
+          "published": "2026-12-15T21:52:39+00:00",
+          "summary": "Apple’s superpower is providing an artful hardware-software experience that mediates between a human user and digital technology. OpenAI just made a bold move to edge its way onto that turf.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "3e268951cce1",
+          "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+          "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Jillian Ambrose Energy correspondent",
+          "published": "2026-12-15T19:02:17+00:00",
+          "summary": "Strategy from new CEO Meg O’Neill seeks ‘almost double’ returns of existing investment to drive debt reduction plan BP has pushed back its forecast for the global decline in oil and gas demand to 2035 as it set out plans to make bigger returns from…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "d85c45e8de16",
+          "title": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Jeremy Barr",
+          "published": "2026-12-15T17:36:26+00:00",
+          "summary": "The president will be interviewed for seven hours ‘on the record’ over a two-day period next month After months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump finally agreed to dates – from 19 January to 20 January – for the…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "3e51323a050a",
+          "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+          "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-15T16:46:39+00:00",
+          "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
