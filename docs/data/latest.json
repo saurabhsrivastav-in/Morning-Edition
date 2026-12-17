@@ -2,60 +2,60 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-16",
-    "date_long": "Wednesday, 16 December 2026",
+    "date": "2026-12-17",
+    "date_long": "Thursday, 17 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-16T23:00+05:30",
+    "generated_at": "2026-12-17T06:02+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 48,
-    "reading_minutes": 12,
-    "source_count": 23,
+    "total_articles": 46,
+    "reading_minutes": 9,
+    "source_count": 24,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
-      "fintech-taxtech": 8,
-      "tax-policy": 6,
-      "product-analysis": 8,
+      "fintech-taxtech": 7,
+      "tax-policy": 8,
+      "product-analysis": 5,
       "business-trends": 8
     },
     "keywords": [
       {
         "term": "product",
-        "count": 7
+        "count": 6
       },
       {
-        "term": "management",
-        "count": 5
-      },
-      {
-        "term": "trump",
+        "term": "order",
         "count": 4
       },
       {
-        "term": "needs",
+        "term": "global",
+        "count": 4
+      },
+      {
+        "term": "public",
+        "count": 4
+      },
+      {
+        "term": "benefits",
+        "count": 4
+      },
+      {
+        "term": "service",
+        "count": 4
+      },
+      {
+        "term": "need",
+        "count": 4
+      },
+      {
+        "term": "policy",
         "count": 4
       },
       {
         "term": "guardian view",
-        "count": 3
-      },
-      {
-        "term": "case",
-        "count": 3
-      },
-      {
-        "term": "president",
-        "count": 3
-      },
-      {
-        "term": "syria",
-        "count": 3
-      },
-      {
-        "term": "care",
         "count": 3
       },
       {
@@ -103,28 +103,28 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "42,913.00",
-        "change_pct": -4.37,
+        "display": "44,189.00",
+        "change_pct": -0.83,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,315.01",
-        "change_pct": -5.11,
+        "display": "1,362.91",
+        "change_pct": -1.87,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Hedging",
-    "definition": "An investment position intended to offset potential losses or gains that may be incurred by a companion investment.",
+    "term": "Venture Capital",
+    "definition": "A form of private equity and a type of financing that investors provide to startup companies and small businesses that are believed to have long-term growth potential.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 16",
-    "definition": "edit · refresh · view Word of the day for December 16 Beethovenian adj (chiefly music) Of or relating to Ludwig van Beethoven, his style of music, or his theories of music composition.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261216000000/en",
+    "word": "Word of the day for December 17",
+    "definition": "edit · refresh · view Word of the day for December 17 according to adv Based on what is said or stated by; on the authority of; by the order of. Depending on.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261217000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,13 +136,69 @@
       "kicker": "The World Today",
       "articles": [
         {
+          "id": "f7abb1d037a5",
+          "title": "Another miserable night in Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-17T00:07:52+00:00",
+          "summary": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "d1d82e395f97",
+          "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Hansi Lo Wang",
+          "published": "2026-12-16T22:57:06+00:00",
+          "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "86c209514a40",
+          "title": "Modi Global South’s clearest voice at G20, says Misri; Kant flags missing consensus",
+          "url": "https://indianexpress.com/article/india/modi-global-souths-clearest-voice-at-g20-says-misri-kant-flags-missing-consensus-11009181/",
+          "source": "The Indian Express – India",
+          "section": "national-international",
+          "author": "Shubhajit Roy",
+          "published": "2026-12-16T22:38:35+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "f8602e692291",
+          "title": "Latvian security guard jailed for spying for Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-16T22:15:30+00:00",
+          "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
           "id": "f1f82a8a2f79",
-          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
           "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-16T16:54:50+00:00",
+          "published": "2026-12-16T21:50:42+00:00",
           "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
           "full_html": null,
           "license": "",
@@ -150,46 +206,32 @@
           "words": 19
         },
         {
-          "id": "85d62c0eb5e4",
-          "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
+          "id": "1b5d4f9f8757",
+          "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+          "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+          "source": "The Guardian – World",
           "section": "national-international",
-          "author": "",
-          "published": "2026-12-16T16:46:13+00:00",
-          "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+          "author": "Leyland Cecco in Toronto",
+          "published": "2026-12-16T20:48:09+00:00",
+          "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 45
         },
         {
-          "id": "5cc869ec8c79",
-          "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
-          "source": "NPR News",
+          "id": "d676de39dff4",
+          "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
+          "url": "https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/",
+          "source": "Global Voices",
           "section": "national-international",
-          "author": "Dave Davies",
-          "published": "2026-12-16T16:45:02+00:00",
-          "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
-          "id": "e2d4dbd682e9",
-          "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Michelle Andrews",
-          "published": "2026-12-16T16:32:04+00:00",
-          "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
+          "author": "Hong Kong Free Press",
+          "published": "2026-12-16T20:11:50+00:00",
+          "summary": "Journalists also reported higher degrees of self-censorship and difficulty in obtaining information.",
+          "full_html": "<p><em>The public perception is that the media was hesitant to criticize the government</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/\">Global Voices</a></p><p>Hong Kong Journalists Association chairperson Selina Cheng delivering the results of the group’s latest press freedom survey on December 12, 2026. Photo: Hillary Leung/<a href=\"https://hongkongfp.com/2026/12/10/hong-kong-press-freedom-index-hits-record-low-among-public-journalists-group-finds/\">HKFP</a>.</p>\n<p><em>This article was originally written by Hillary Leung and <a href=\"https://hongkongfp.com/2026/12/10/hong-kong-press-freedom-index-hits-record-low-among-public-journalists-group-finds/\">published</a> by Hong Kong Free Press on December 10, 2026. The following version has been edited and republished on Global Voices under a content partnership agreement. </em></p>\n<p>Public perceptions of press freedom in Hong Kong have fallen to a record low, with a survey finding that residents believe media self-censorship and reluctance to criticize the government have increased.</p>\n<p>The Hong Kong Journalists Association published the results of its press freedom survey on Thursday, December 10, 2026, splitting its findings into two ratings — one based on the views of the general public, and the other reflecting the views of journalists.</p>\n<p>The public score of 40.2 is the lowest since the index began, down two percentage points from the previous survey in 2024. The decrease marks the first statistically significant drop in seven years.</p>\n<p>The public survey was not conducted last year due to “environmental and budget factors,” the group said.</p>\n<h3>Press freedom index as surveyed by the Hong Kong Journalists Association (HKJA)</h3>\n<p>Hong Kong’s press freedom index has plummeted over the years, reaching a record low in the 2025 public index survey.</p>\n<p>No public survey was conducted for 2024. Source: Hong Kong Journalists Association. <a href=\"https://datawrapper.dwcdn.net/DyBkf/1/#\">Get the data</a>. Created with <a href=\"https://www.datawrapper.de/_/DyBkf\">Datawrapper</a>. Image via <a href=\"https://hongkongfp.com/2026/12/10/hong-kong-press-freedom-index-hits-record-low-among-public-journalists-group-finds/\">HKFP</a>. Used with permission.</p>\n<p>A total of 506 people were interviewed over the phone in September by the Hong Kong Public Opinion Research Institute, a polling organization commissioned by the HKJA. Respondents were asked about various factors affecting press freedom.</p>\n<p>The steepest increase was in the perception that the media was hesitant to criticize the government, according to the survey.</p>\n<p>Respondents also gave higher ratings to perceptions of self-censorship among reporters and editors, as well as the prevalence of harassment, threats or violence against journalists.</p>\n<h3>Now TV censorship</h3>\n<p>Selina Cheng, chairperson of the HKJA, said during a press conference on December 10 that the survey was conducted before reports that a news director from NOW News axed an episode marking the one-year anniversary of the Wang Fuk Court fire.</p>\n<p>Late last month, a leaked recording of media veteran Chan Tit-piu <a href=\"https://hongkongfp.com/2026/11/30/now-tv-news-head-apologises-after-calling-tai-po-fire-a-national-security-matter-and-banning-negative-report/\">telling reporters</a> that he pulled the episode because he considered the fire a “national security matter” and that he did not want to “give off negativity” went viral.</p>\n<p>Censorship in media organizations happens often but is almost never made known, Cheng said.</p>\n<p>“This is one of the many incidents throughout the years of internal censorship that finally broke… [into] the public eye,” she said.</p>\n<p>“We sort of always know that there has been some form of media control in Hong Kong in the past couple years, but we don’t know what’s been left out in the news,” she said.</p>\n<p>Cheng added that the incident could increase the public’s distrust in the media industry, especially the TV station involved.</p>\n<h3>Journalists’ survey</h3>\n<p>The press freedom index, based on the survey conducted among journalists, was 28.1 — down from 28.9.</p>\n<p>A total of 199 responses were collected between September 9 and October 14 from journalists across different types of media, including television, newspapers and online outlets.</p>\n<p>Scores for two factors — self-censorship and difficulty in obtaining information — increased.</p>\n<p>Asked whether their media organizations faced official pressure over specific news coverage or editorial stances, 51.3 percent of respondents answered “occasionally” or “frequently.”</p>\n<p>Over 60 percent of reporters said it was difficult to conduct critical reporting “occasionally” or “frequently” under current laws.</p>\n<p>Press freedom in Hong Kong has faced growing pressure since the passing of the Beijing-imposed national security law in 2020. Independent news outlets Apple Daily and Stand News closed following raids and arrests, and senior management have been charged and jailed under the security law.</p>\n<p>Journalists have also <a href=\"https://hongkongfp.com/2026/04/08/hong-kong-independent-media-outlet-says-reporters-harassed-and-stalked/\">reported being followed</a> by unknown individuals or harassed online.</p>\n<p>Authorities, however, have maintained that press freedom is intact.</p>\n<p>“The media enjoy the freedom to comment on and criticize government policies, meanwhile, like everyone else, must abide by all the laws; as long as this is not in violation of the law, their right to exercise the freedom is entirely unrestricted,” the government <a href=\"https://www.info.gov.hk/gia/general/202612/06/P2026120600561.htm\">said</a> on December 6, in response to a joint statement by the US, Australia, Japan and other countries raising concerns about human rights in Hong Kong and mainland China.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/hong-kong-free-press/\">Hong Kong Free Press</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 755
         },
         {
           "id": "9c5d8e62c09c",
@@ -200,34 +242,6 @@
           "author": "Patrick Wintour Diplomatic editor",
           "published": "2026-12-16T16:31:39+00:00",
           "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "1706736af820",
-          "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-          "source": "Al Jazeera",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-16T16:20:50+00:00",
-          "summary": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "a3838441ba7b",
-          "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-          "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Oliver Milman",
-          "published": "2026-12-16T11:01:36+00:00",
-          "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will…",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -246,20 +260,6 @@
           "license": "",
           "license_url": "",
           "words": 22
-        },
-        {
-          "id": "667c75a1078b",
-          "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
-          "url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "Franca Umasoye Igwe",
-          "published": "2026-12-16T06:29:37+00:00",
-          "summary": "Juliana Kageni Loshiro, popularly known as the Bee Whisperer, is working to revitalise Yaakunte, the endangered language of Kenya's Yaaku community. Inspired by the knowledge passed down by her grandfather.",
-          "full_html": "<p><em>African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/\">Global Voices</a></p><p>A photo of Julina Kageni Loshiro, used with permission</p>\n<p>This interview is part of the African Languages Digital Activism series by Rising Voices, highlighting the personal journeys of activists working to preserve, promote, and revitalize African languages. Through their stories, the series explores the role of digital platforms, community initiatives, and local knowledge in strengthening the presence of African languages both online and offline.</p>\n<p>In this edition, Umasoye speaks with Juliana Kageni Loshiro, a Yaaku Indigenous language activist from Mukogodo Forest in Laikipia County, Kenya, popularly known as the Bee Whisperer. Juliana was raised by her grandfather, Mzee Stephen Leriman, one of the remaining fluent Yaakunte speakers and custodians of Yaaku knowledge. From him, she inherited a deep connection to her language and traditions, including the traditional art of whispering to bees and identifying indigenous herbs used to care for them. Today, she runs a bee clinic and works to protect Indigenous knowledge and the natural environment.</p>\n<p>Through her work with BOHO IN, Juliana is bringing together language revitalization, cultural preservation and environmental conservation. Inspired by the knowledge passed down by her grandfather, she is working to reconnect younger generations with <a href=\"https://en.wikipedia.org/wiki/Yaaku_people\">Yaakunte, the language of the Yaaku people</a>, while documenting traditional knowledge about bees, indigenous herbs and the forest. She shares her personal journey, the initiatives helping to revitalize Yaakunte, and her vision for giving the language a place in digital spaces and future generations.</p>\n<strong>Rising Voices (RV): Tell us about yourself, your language and your connection to it.</strong>\n<blockquote><p><strong>Juliana Kageni Loshiro (JKL):</strong> I am Juliana Loshiro, a Yaaku Indigenous woman from Mukogodo Forest in Kenya. My connection to Yaakunte and our traditional knowledge began with my grandfather, Mzee Stephen Leriman, who raised me after I lost my parents. From the age of nine, he became my teacher, sharing our language, stories, cultural practices and knowledge of nature. He taught me not only how to speak Yaakunte but also how to whisper to bees, understand their behaviour and identify indigenous herbs used to care for sick bees. These teachings shaped who I am today. I have come to understand that language, nature and cultural knowledge are deeply connected. I carry the identity of the Bee Whisperer because I believe our ancestral knowledge is something we must practise, protect and pass on to future generations.</p></blockquote>\n<p><strong>RV: How is your language seen and talked about within and outside your community, and what would you like to strengthen or change?</strong></p>\n<blockquote><p><strong>JKL:</strong> For many years, Yaakunte has been viewed as a language that is disappearing, and some people have come to believe that it has no future. UNESCO classified it as extinct, although a few fluent speakers remain in our community. Within the community, many younger people have grown up speaking other languages, and some have not had the opportunity to learn Yaakunte. Outside our community, there is limited awareness of our language and cultural identity. I want to change the narrative from a language that is disappearing to a language that is being reclaimed. I want our children to speak it proudly, our elders to be recognised as knowledge holders, and Yaakunte to have a meaningful place in education, technology and digital spaces.</p></blockquote>\n<p><strong>RV: Was there a particular moment when you decided you wanted to do something for your language?</strong></p>\n<blockquote><p><strong>JKL:</strong> Growing up with my grandfather, I realised that he carried knowledge that could easily disappear with his generation. As one of the remaining fluent Yaakunte speakers, his knowledge represented generations of our history, identity and relationship with nature. I became concerned that our children might grow up without knowing their mother tongue or the traditional practices that define our community. I did not want Yaakunte to become something remembered only by elders. I wanted our children to hear it, speak it and learn through it. This inspired me to dedicate myself to language revitalisation, documentation and teaching. I eventually established community initiatives to create opportunities for children to learn and reconnect with their identity. I see this work as a responsibility to my people and future generations.</p></blockquote>\n<p><strong>RV: What are you currently creating, documenting, teaching or building for your language?</strong></p>\n<blockquote><p><strong>JKL:</strong> Through the BOHO IN Community Based Organisation, I work with elders, children and community members to bring Yaakunte back into everyday learning. At the Yaaku Centre of Hope, we create opportunities for children to learn vocabulary, sentences, songs and stories. We are developing the Word Forest Dictionary, documenting more than 3,000 words and sentences, recording traditional songs and producing educational materials such as flashcards and storybooks.</p>\n<p>Beyond language, I am also preserving our Indigenous knowledge of bees and medicinal herbs. Through my work as the Bee Whisperer, I have established a bee clinic where I care for sick and struggling bees using traditional knowledge and indigenous herbs. I believe our language and environmental knowledge must be preserved together because both carry the wisdom of our ancestors.</p></blockquote>\n<p><strong>RV: What has surprised you most about sharing your language in digital spaces?</strong></p>\n<blockquote><p><strong>JKL:</strong> I have been surprised by how digital technology can take a language from a small community in Mukogodo Forest to people across the world. Sharing Yaakunte online allows people to discover our words, stories and cultural identity. It has also made me realise that Indigenous languages deserve a place in artificial intelligence, digital education and online communication. However, our language remains underrepresented, and there is still a need for proper digital documentation, recordings and learning tools. I want to see Yaakunte not only documented in archives but actively used on digital platforms where children and future generations can learn, communicate and create in their own language.</p></blockquote>\n<p><strong>RV: What gives you hope about the future of your language?</strong></p>\n<blockquote><p><strong>JKL:</strong> The children give me hope. Every time I see a child learning a Yaakunte word, singing a traditional song or asking an elder about our culture, I see the possibility of a new generation reclaiming its identity. My grandfather also gives me hope because he continues to share his knowledge and reminds me that our heritage is still alive. I believe language revitalisation must go hand in hand with protecting our Indigenous knowledge, including our relationship with bees, forests and medicinal plants. My dream is to see children speaking Yaakunte confidently, using technology in their mother tongue and growing up knowing that their language and culture are valuable. I want our voices to remain alive for generations.</p></blockquote>\n<p><strong>RV: Describe some of the challenges that prevent your language from being fully used online.</strong></p>\n<blockquote><p><strong>JKL:</strong> One of the biggest challenges is the lack of digital infrastructure and resources for underrepresented languages like Yaakunte. We have very limited written and digital materials, and the language is not adequately represented in mainstream digital platforms, translation systems and artificial intelligence tools. There are also very few fluent speakers available to support documentation, verification and the creation of reliable learning materials. Internet connectivity, funding, equipment and technical skills are additional barriers for our rural community.</p>\n<p>Another challenge is ensuring that our cultural knowledge is documented ethically and that the community retains ownership of its language resources. We need technology developers, researchers and institutions to work with Indigenous communities rather than simply collecting our knowledge.</p></blockquote>\n<p>To learn more about Juliana Kageni Loshiro’s work and the revitalization of Yaakunte, explore her <a href=\"https://globe-docs-web.lovable.app\">website</a> and watch these stories about her work and the Yaaku community: <a href=\"https://www.youtube.com/watch?v=gY-G0wSdaj0\">Video 1</a> and <a href=\"https://youtu.be/B9Nj4Un7UFw\">Video 2</a>.</p>\n<p>You can also read more about her efforts to revitalize Yaakunte and preserve the community’s heritage in <a href=\"https://www.theguardian.com/global-development/2024/oct/01/kenya-endangered-languages-extinction-yaaku-yaakunte-maasai-forest\">The Guardian&#x27;s feature on the Yaaku language</a>.</p>\n<p>Discover more stories from African language activists through the <a href=\"https://rising.globalvoices.org/\">African Languages Digital Activism series by Rising Voices</a>.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/francaigwe/\">Franca Umasoye Igwe</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1293
         },
         {
           "id": "f0b588e075b1",
@@ -283,32 +283,60 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "d5809d58421f",
-          "title": "Trump is worse than just a war hawk. He is a ‘phantom dove’ | Stephen Wertheim",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/16/trump-foreign-policy-wars",
-          "source": "The Guardian – Opinion",
+          "id": "7a02a2ca636b",
+          "title": "The Guardian view on funding the BBC: a botched public argument has jeopardised trust | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-funding-the-bbc-a-botched-public-argument-has-jeopardised-trust",
+          "source": "The Guardian – Editorials",
           "section": "editorials-opinion",
-          "author": "Stephen Wertheim",
-          "published": "2026-12-16T15:30:41+00:00",
-          "summary": "The president lacks an underlying view of where in the world US interests lie, of what needs protecting and what does not Donald Trump has found a new purpose for threatening military withdrawals: to keep a war going.",
+          "author": "Editorial",
+          "published": "2026-12-16T18:35:33+00:00",
+          "summary": "The government’s chaotic handling of charter renewal is making it hard to justify the case for universal contribution to pay for a vital service A political row over BBC funding at a time of straitened public and household finances is a problem the government could…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 38
+          "words": 45
         },
         {
-          "id": "73df9eda08c2",
-          "title": "Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027? | Greg Jericho",
-          "url": "https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment",
+          "id": "8cad924babfe",
+          "title": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Greg Jericho",
-          "published": "2026-12-16T14:00:42+00:00",
-          "summary": "The past 12 months were prosperous and highly profitable – if you’re a fossil fuel company As we leave 2026 behind us, let us look back at the economic stories of the year.",
+          "author": "Editorial",
+          "published": "2026-12-16T18:35:03+00:00",
+          "summary": "The US president used the summit in Miami to promote bilateral deals and revel in the spotlight rather than to address urgent challenges When leaders of the countries accounting for about 80% of the world’s GDP and 60% of its population meet, there should be…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 33
+          "words": 45
+        },
+        {
+          "id": "edaa5e3648b7",
+          "title": "Burnham’s 10-year plan must reverse Britain’s betrayal of its young – or it’s worthless | Aditya Chakrabortty",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/16/burnhams-10-year-plan-must-reverse-britains-betrayal-of-its-young-or-its-worthless",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Aditya Chakrabortty",
+          "published": "2026-12-16T18:27:21+00:00",
+          "summary": "The generation supposed to deliver a new Britain did what Tony Blair and his heirs urged, and today they are in crisis. We need a reckoning and a solution After more than a decade of Tory misrule, a new Labour man sits inside No 10.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "b282496e60f8",
+          "title": "After Punjab Congress leader Kamal Kishore Singh’s killing, politics around law and order",
+          "url": "https://indianexpress.com/article/opinion/columns/punjab-elections-law-and-order-congress-leader-killed-chandigarh-11008849/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "Manraj Grewal Sharma",
+          "published": "2026-12-16T14:23:18+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
         },
         {
           "id": "cc96b31a8f3f",
@@ -339,18 +367,18 @@
           "words": 24
         },
         {
-          "id": "53062d8352cd",
-          "title": "Amid the row over a £150 licence fee, know this: a viable BBC is essential to Britain. It’s a battle Labour must win | David Blunkett",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/16/150-pound-licence-fee-row-bbc-britain-labour",
-          "source": "The Guardian – Opinion",
+          "id": "be2838ec27a0",
+          "title": "Parliament needs a fixed calendar. Enough with the ad hoc treatment",
+          "url": "https://indianexpress.com/article/opinion/columns/parliament-needs-a-fixed-calendar-enough-with-the-ad-hoc-treatment-11008682/",
+          "source": "The Indian Express – Opinion",
           "section": "editorials-opinion",
-          "author": "David Blunkett",
-          "published": "2026-12-16T13:37:45+00:00",
-          "summary": "Anyone who thinks we should rely on foreign entities and corporations for information has no real idea of patriotism and sovereignty David Blunkett was Labour home secretary from 2001 to 2004 It is a measure of the febrile nature of our democracy that a critical…",
+          "author": "Shashi Tharoor",
+          "published": "2026-12-16T12:13:44+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 0
         },
         {
           "id": "a3710ddc6922",
@@ -365,34 +393,6 @@
           "license": "",
           "license_url": "",
           "words": 38
-        },
-        {
-          "id": "c4ee16bf2a3e",
-          "title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-15T18:30:09+00:00",
-          "summary": "Since the pandemic, water and energy bills have risen nearly twice as fast as wages. Isabella Weber explains why governments needn’t be powerless Ahead of this week’s publication of Andy Burnham’s 10-year plan, the BBC asked him which sectors needed to be publicly controlled.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 44
-        },
-        {
-          "id": "1e0e872f87a2",
-          "title": "The Guardian view on drug-facilitated rape: shame must change sides | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/14/the-guardian-view-on-violence-against-women-and-girls-shame-must-change-sides",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-14T18:42:09+00:00",
-          "summary": "New and emergent forms of sexual offending demand a response from the public as well as politicians The courageous warning of Joanne Young, whose ex-husband was convicted last month of a years-long campaign of drug-facilitated sexual abuse against her, is that “this could happen to…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     },
@@ -401,6 +401,34 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "2b1d87d2d850",
+          "title": "Coinflow raises $42m",
+          "url": "https://www.finextra.com/newsarticle/48909/coinflow-raises-42m?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-17T00:01:00+00:00",
+          "summary": "Global payments infrastructure company Coinflow has raised $42 million in a funding round led by HSG, with participation from Cohen Private Ventures and Lightspeed Faction.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "ba6355a43ad8",
+          "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+          "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-16T22:40:04+00:00",
+          "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
         {
           "id": "0f5b778915e1",
           "title": "Ramp raises $3bn at $78bn valuation",
@@ -428,20 +456,6 @@
           "license": "",
           "license_url": "",
           "words": 31
-        },
-        {
-          "id": "d30ec40f0e7e",
-          "title": "Klarna pays $16m to settle FTC buyer protection case",
-          "url": "https://www.finextra.com/newsarticle/48906/klarna-pays-16m-to-settle-ftc-buyer-protection-case?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-16T15:16:00+00:00",
-          "summary": "Klarna will pay $16 million to settle Federal Trade Commission allegations that the BNPL provider deceived consumers by falsely claiming that it provides buyer protection on every purchase.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
         },
         {
           "id": "a2a991b81f5c",
@@ -484,34 +498,6 @@
           "license": "",
           "license_url": "",
           "words": 16
-        },
-        {
-          "id": "774200f6cf46",
-          "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-          "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-          "source": "TechCrunch – Fintech",
-          "section": "fintech-taxtech",
-          "author": "Ram Iyer",
-          "published": "2026-12-09T16:44:28+00:00",
-          "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "670452329a75",
-          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-          "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-          "source": "TechCrunch – Fintech",
-          "section": "fintech-taxtech",
-          "author": "Russell Brandom",
-          "published": "2026-12-07T17:00:03+00:00",
-          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
         }
       ]
     },
@@ -520,6 +506,48 @@
       "title": "Tax News & Policy Updates",
       "kicker": "The Tax Desk",
       "articles": [
+        {
+          "id": "34161bc608e5",
+          "title": "Bombay HC Refuses to Quash ₹11,526 Crore Customs SCN against Skoda Auto Volkswagen [Read Order]",
+          "url": "https://www.taxscan.in/excise-customs/bombay-hc-refuses-to-quash-11526-crore-customs-scn-against-skoda-auto-volkswagen-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kavi Priya",
+          "published": "2026-12-16T12:10:25+00:00",
+          "summary": "Delay in finalising provisional customs assessments does not automatically result in deemed finalisation, particularly where the importer has not furnished the required documents.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "81eda4a2f0f1",
+          "title": "ULIP Plans: What Should You Know About Fund Switching, Charges and Policy Benefits?",
+          "url": "https://www.taxscan.in/news-updates/ulip-plans-what-should-you-know-about-fund-switching-charges-and-policy-benefits",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Taxscan Team",
+          "published": "2026-12-16T12:06:20+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "927fc2489fb3",
+          "title": "GST Cancellation Order Uploaded Before Its Actual Passing Date: Allahabad HC Sets Aside Appellate Order Rejecting Appeal on Limitation [Read Order]",
+          "url": "https://www.taxscan.in/gst/gst-cancellation-order-uploaded-before-its-actual-passing-date-allahabad-hc-sets-aside-appellate-order-rejecting-appeal-on-limitation-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Solony Padhi",
+          "published": "2026-12-16T11:58:49+00:00",
+          "summary": "Allahabad HC Sets Aside GST Appeal Rejection After Finding Portal Upload Date Preceded Cancellation Order’s Actual Passing Date.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
         {
           "id": "f4ea96e3097e",
           "title": "2026: From demanding the impossible to reshaping the global tax system",
@@ -533,20 +561,6 @@
           "license": "",
           "license_url": "",
           "words": 34
-        },
-        {
-          "id": "3a4e41fdc698",
-          "title": "Rudolf Elmer: the Rebirth of Swiss Banking Secrecy",
-          "url": "https://taxjustice.net/2026/12/14/rudolf-elmer-the-rebirth-of-swiss-banking-secrecy/",
-          "source": "Tax Justice Network",
-          "section": "tax-policy",
-          "author": "Naomi Fowler",
-          "published": "2026-12-14T18:49:33+00:00",
-          "summary": "We’ve written previously about whistleblower Rudolph Elmer and his offshore experiences. In Switzerland, as in various secrecy jurisdictions, breaking bank secrecy is deemed a criminal offence, incurring penalties that include imprisonment and fines.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
         },
         {
           "id": "a3f7c11ba822",
@@ -640,46 +654,18 @@
           "words": 41
         },
         {
-          "id": "a1cc06fede89",
-          "title": "Is Scrum Still Relevant for Product Managers?",
-          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
-          "source": "Roman Pichler",
+          "id": "a38b3c291e8e",
+          "title": "2026 Retro: AI Experiments - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk",
           "section": "product-analysis",
-          "author": "Roman Pichler",
-          "published": "2026-12-14T08:55:52+00:00",
-          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
+          "author": "Teresa Torres",
+          "published": "2026-12-15T14:00:00+00:00",
+          "summary": "Listen to this episode on: Spotify | Apple Podcasts Teresa Torres asked her readers what they're most excited to learn in 2027. Every single answer, without exception, was AI.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "2c0c968ff1c7",
-          "title": "Why Product Management is Still Hard",
-          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
-          "source": "Roman Pichler",
-          "section": "product-analysis",
-          "author": "Roman Pichler",
-          "published": "2026-11-24T11:53:39+00:00",
-          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "b9e63452c6bd",
-          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
-          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
-          "source": "BA Times",
-          "section": "product-analysis",
-          "author": "Michael Roy",
-          "published": "2026-11-09T14:38:54+00:00",
-          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
+          "words": 29
         },
         {
           "id": "21f59dea13c6",
@@ -708,20 +694,6 @@
           "license": "",
           "license_url": "",
           "words": 34
-        },
-        {
-          "id": "95ac88e87dd6",
-          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
-          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
-          "source": "BA Times",
-          "section": "product-analysis",
-          "author": "Mohanaraman Namasivayam",
-          "published": "2026-07-29T19:43:39+00:00",
-          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
         }
       ]
     },
@@ -731,116 +703,116 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "c55bd909197e",
-          "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-          "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+          "id": "5d5f694a8826",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
           "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Tim De Chant",
-          "published": "2026-12-16T17:17:57+00:00",
-          "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+          "author": "Rebecca Bellan",
+          "published": "2026-12-17T00:21:58+00:00",
+          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 29
+          "words": 31
         },
         {
-          "id": "b718ccfc748d",
-          "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-          "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Zack Whittaker",
-          "published": "2026-12-16T16:03:47+00:00",
-          "summary": "That can fund a lot of nuclear weapons.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 8
-        },
-        {
-          "id": "16b5027d4f30",
-          "title": "As the MLB lockout continues, baseball fans show where they stand on the salary caps issue",
-          "url": "https://www.fastcompany.com/91659010/mlb-lockout-continues-baseball-fans-show-where-they-stand-salary-caps-issue",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Associated Press",
-          "published": "2026-12-16T16:00:14+00:00",
-          "summary": "Major League Baseball owners aren’t the only ones who believe their sport needs to get its finances in order. A significant chunk of the game’s fanbase does too, according to a new poll.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
-        },
-        {
-          "id": "2aea21cb556e",
-          "title": "The irony of the ‘American Dream’: More Americans now think it can be achieved by living abroad",
-          "url": "https://www.fastcompany.com/91659089/the-irony-of-the-american-dream-more-americans-now-think-it-can-be-achieved-by-living-abroad",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Sarah Bregel",
-          "published": "2026-12-16T15:45:00+00:00",
-          "summary": "More Americans are thinking about moving abroad than ever in 2026. It’s no question that living in the U.S. through modern political upheaval has strained our collective capacity for optimism.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
-          "id": "eb887cb657e3",
-          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "id": "193de4c2c4b1",
+          "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-16T14:30:12+00:00",
-          "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+          "published": "2026-12-17T00:18:13+00:00",
+          "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 20
         },
         {
-          "id": "89cbf796ca0e",
-          "title": "Travelodge criticised for ending bookings for rough sleepers",
-          "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+          "id": "61f399e23649",
+          "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+          "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-16T14:12:01+00:00",
-          "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+          "published": "2026-12-17T00:10:30+00:00",
+          "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 23
+          "words": 18
         },
         {
-          "id": "ff8dffefef9b",
-          "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
-          "url": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
-          "source": "The Guardian – Business",
+          "id": "e794e836ec9f",
+          "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+          "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Joanna Partridge",
-          "published": "2026-12-16T12:25:49+00:00",
-          "summary": "Lemme, which the reality TV star co-founded in 2022, is bought by German rival The Quality Group Business live – latest updates The reality TV star Kourtney Kardashian Barker has sold her Lemme vitamin and supplement brand for a reported $1bn (£780m).",
+          "author": "Kirsten Korosec",
+          "published": "2026-12-16T22:30:49+00:00",
+          "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 42
+          "words": 25
         },
         {
-          "id": "78c658c2aef4",
-          "title": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
-          "url": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
-          "source": "The Guardian – Business",
+          "id": "c3f8740808c0",
+          "title": "4 states suing Anthropic, OpenAI, Meta, SpaceX, Alphabet over AI safety concerns: Here’s what they’re demanding",
+          "url": "https://www.fastcompany.com/91659238/states-suing-anthropic-openai-meta-spacex-alphabet-over-ai-safety-concerns-what-theyre-demanding",
+          "source": "Fast Company",
           "section": "business-trends",
-          "author": "Michael Sainato",
-          "published": "2026-12-16T12:00:37+00:00",
-          "summary": "Healthcare workers and medical facilities begin to feel impacts of Trump’s cuts to Medicaid and Medicare Angel Hendrickson works in home care in LaPorte, Indiana, caring for clients with debilitating illnesses.",
+          "author": "Jennifer Mattson",
+          "published": "2026-12-16T21:00:00+00:00",
+          "summary": "Four U.S. states are sounding the alarm over AI. On Wednesday, attorneys general from Kentucky, New Hampshire, New Mexico, and Rhode Island sued major technology companies developing advanced “high-risk” artificial intelligence models, citing the risk of catastrophic danger on the scale of nuclear weapons.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 31
+          "words": 44
+        },
+        {
+          "id": "d71e908abc99",
+          "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
+          "url": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Jeremy Barr in Washington",
+          "published": "2026-12-16T20:59:39+00:00",
+          "summary": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential election Smartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting technology’s role in the 2020 presidential election, is doubling down…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "e08e0dc7bc2c",
+          "title": "The IRS says Americans born before this date could qualify for 2 valuable tax breaks",
+          "url": "https://www.fastcompany.com/91659154/the-irs-says-americans-born-before-this-date-could-qualify-for-2-valuable-tax-breaks",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Anna-Louise Jackson",
+          "published": "2026-12-16T20:15:00+00:00",
+          "summary": "Turning 65 is no longer synonymous with retirement for most Americans, but that milestone birthday still unlocks Medicare eligibility—and a relatively new tax break from the Internal Revenue Service.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "3292557a0d55",
+          "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Marina Dunbar",
+          "published": "2026-12-16T18:58:28+00:00",
+          "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators announced on Tuesday.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
         }
       ]
     }
@@ -849,13 +821,6 @@
     {
       "name": "Al Jazeera",
       "site": "https://www.aljazeera.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "BA Times",
-      "site": "https://www.batimes.com",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -924,13 +889,6 @@
       "full_text": false
     },
     {
-      "name": "Roman Pichler",
-      "site": "https://www.romanpichler.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
       "name": "Silicon Valley Product Group",
       "site": "https://www.svpg.com",
       "license": "",
@@ -947,6 +905,13 @@
     {
       "name": "Tax Justice Network",
       "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Taxscan (India)",
+      "site": "https://www.taxscan.in",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -1006,17 +971,30 @@
       "license": "",
       "license_url": "",
       "full_text": false
+    },
+    {
+      "name": "The Indian Express – India",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – Opinion",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
     }
   ],
   "errors": [
-    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
-    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
-    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
-    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Roman Pichler: 415 Client Error: Unsupported Media Type for url: https://www.romanpichler.com/feed/",
+    "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
+    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
     "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
