@@ -2,15 +2,15 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-17",
-    "date_long": "Thursday, 17 December 2026",
+    "date": "2026-12-18",
+    "date_long": "Friday, 18 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-17T19:10+05:30",
+    "generated_at": "2026-12-18T03:53+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 46,
-    "reading_minutes": 10,
+    "reading_minutes": 9,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
@@ -24,50 +24,50 @@
     "keywords": [
       {
         "term": "product",
-        "count": 9
+        "count": 7
       },
       {
-        "term": "president",
+        "term": "world",
         "count": 5
+      },
+      {
+        "term": "congress",
+        "count": 4
+      },
+      {
+        "term": "security",
+        "count": 4
+      },
+      {
+        "term": "plan",
+        "count": 4
+      },
+      {
+        "term": "role",
+        "count": 4
+      },
+      {
+        "term": "secretary",
+        "count": 4
       },
       {
         "term": "management",
-        "count": 5
-      },
-      {
-        "term": "trump",
         "count": 4
       },
       {
-        "term": "global",
-        "count": 4
-      },
-      {
-        "term": "public",
-        "count": 4
-      },
-      {
-        "term": "business",
-        "count": 4
+        "term": "donald trump",
+        "count": 3
       },
       {
         "term": "guardian view",
         "count": 3
       },
       {
-        "term": "found",
-        "count": 3
-      },
-      {
-        "term": "social media",
+        "term": "overrides trump",
         "count": 2
       },
       {
-        "term": "solution need",
-        "count": 2
-      },
-      {
-        "term": "need outcome",
+        "term": "trump veto",
         "count": 2
       }
     ],
@@ -75,50 +75,50 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9342",
-        "change_pct": 0.27,
+        "display": "0.9336",
+        "change_pct": -0.07,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7837",
-        "change_pct": 0.51,
+        "display": "0.7828",
+        "change_pct": -0.11,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.10",
-        "change_pct": 0.11,
+        "display": "92.30",
+        "change_pct": 0.22,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "162.01",
-        "change_pct": -0.02,
+        "display": "161.19",
+        "change_pct": -0.51,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "45,499.00",
-        "change_pct": 3.87,
+        "display": "45,635.00",
+        "change_pct": 3.77,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,439.12",
-        "change_pct": 5.14,
+        "display": "1,473.10",
+        "change_pct": 9.11,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Venture Capital",
-    "definition": "A form of private equity and a type of financing that investors provide to startup companies and small businesses that are believed to have long-term growth potential.",
+    "term": "Amortization",
+    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
@@ -136,144 +136,144 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "c900f571d1f0",
-          "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
-          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+          "id": "e53ffe2366d7",
+          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-17T22:21:37+00:00",
+          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "c4e9e528913e",
+          "title": "Trump blasts Congress for overriding his Epstein files bill",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-17T22:16:29+00:00",
+          "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 10
+        },
+        {
+          "id": "79686bb36987",
+          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-17T22:13:02+00:00",
+          "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "ed078a1cffb0",
+          "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-17T22:09:22+00:00",
+          "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "d8dcf0a7e0e2",
+          "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Associated Press",
-          "published": "2026-12-17T13:24:54+00:00",
-          "summary": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and…",
+          "author": "Reuters",
+          "published": "2026-12-17T21:58:47+00:00",
+          "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "1cb4de751033",
-          "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
-          "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
-          "source": "Al Jazeera",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-17T13:20:28+00:00",
-          "summary": "European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "8348bf3452a7",
-          "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-17T12:55:51+00:00",
-          "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "a8cde5b0fd0c",
-          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-17T12:29:05+00:00",
-          "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "0977c9c5ad6c",
-          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Brittney Melton",
-          "published": "2026-12-17T12:13:24+00:00",
-          "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
-        },
-        {
-          "id": "b1fafd57f3fa",
-          "title": "How to stop trying to fix yourself and unlock contentment",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Allison Aubrey",
-          "published": "2026-12-17T12:00:00+00:00",
-          "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
-        },
-        {
-          "id": "c7baabd21432",
-          "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-          "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+          "id": "3c96f6176c6c",
+          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Natricia Duncan in Kingston and Dale Elliott in Castries",
-          "published": "2026-12-17T11:00:40+00:00",
-          "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat.",
+          "author": "Tiago Rogero South America correspondent",
+          "published": "2026-12-17T19:21:42+00:00",
+          "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition”…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 44
+          "words": 45
         },
         {
-          "id": "25bf3541112c",
-          "title": "At the crossroads of climate and politics: The Caribbean in 2026",
-          "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/",
+          "id": "6f6bc3707744",
+          "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Ava Berger",
+          "published": "2026-12-17T19:04:18+00:00",
+          "summary": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "3b008ec6e7d0",
+          "title": "The critical work of maintaining our justice systems",
+          "url": "https://globalvoices.org/2026/12/17/the-critical-work-of-maintaining-our-justice-systems/",
           "source": "Global Voices",
           "section": "national-international",
-          "author": "Janine Mendes-Franco",
-          "published": "2026-12-17T06:36:42+00:00",
-          "summary": "The Caribbean continues — like other small nations — to bear the brunt of both the climate crisis and wider political actions.",
-          "full_html": "<p><em>The impact of global political decisions had ripple effects on the region</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/\">Global Voices</a></p><a href=\"https://www.canva.com/pro/\"></a><p>Feature image created using <a href=\"https://www.canva.com/pro/\">Canva Pro</a> elements.</p>\n<p>Regional stories this year were predominantly focused on environmental issues and politics, both of which have the power to acutely affect life across the Caribbean, which continues — like other small nations — to bear the brunt of both the climate crisis and wider political actions.</p>\n<h3>Considering the environment</h3>\n<p>Because the region is creative and largely solutions-oriented, many of the environmental stories we covered this year were hopeful: <a href=\"https://globalvoices.org/2026/03/29/community-micro-hydropower-plants-revolutionise-isolated-areas-of-the-dominican-republic/\">community micro-hydropower plants</a> in the Dominican Republic (DR), the success of centuries of <a href=\"https://globalvoices.org/2026/05/19/two-and-a-half-centuries-of-rainforest-protection-in-tobago/\">rainforest protection</a> in Tobago, the many ways in which <a href=\"https://globalvoices.org/2026/10/06/young-people-are-bridging-the-climate-divide-for-oceania-and-the-caribbean/\">young people have been getting involved</a> in <a href=\"https://globalvoices.org/2026/06/09/meet-three-young-people-driving-ecological-activism-in-the-dominican-republic/\">environmental activism</a>.</p>\n<p>But even as we were struck by the beauty and diversity of <a href=\"https://globalvoices.org/2026/04/22/this-earth-day-meet-some-of-the-caribbeans-national-birds/\">the region’s national birds</a>, we learned how some of the DR’s electricity policies and outdated infrastructure tended to favour fossil fuel-generated electricity over renewables, at considerable economic and environmental cost. The ongoing debate over <a href=\"https://globalvoices.org/2026/11/08/beyond-the-beaches-the-dominican-republic-and-the-global-debate-over-deep-sea-mining/\">deep-sea mining</a> and <a href=\"https://globalvoices.org/2026/09/21/what-deep-sea-mining-could-mean-for-jamaicas-fisherfolk/\">its potential effects</a> also continued this year.</p>\n<p>One of the most disheartening pieces of environmental news this year was <a href=\"https://globalvoices.org/2026/12/01/cop-31-was-a-flop-so-where-do-small-island-developing-states-go-from-here/\">the outcome of COP31</a>. The <a href=\"https://enb.iisd.org/antalya-un-climate-change-conference-cop31-22Nov2026\">lack of consensus</a> on the final draft of the conference’s cover decision hung on a few key sticking points, including the omission of any mention of fossil fuels in the cover decision’s language; the lack of consideration for science and the related overshoot of the <a href=\"https://globalvoices.org/2021/12/05/post-cop26-a-caribbean-view-on-climate-injustice-and-1-5-to-stay-alive/\">1.5 degrees Celsius</a> benchmark; and the inadequate adaptation financing for developing countries, leaving regions like ours wondering what the next step is.</p>\n<p>Thankfully, inspired by issues like Jamaica’s beach access controversy, there are people <a href=\"https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures/\">thinking about these very things</a>.</p>\n<h3>Political issues</h3>\n<p>The impact of global political decisions had ripple effects on the region. Jamaica, for instance, <a href=\"https://globalvoices.org/2026/03/14/concerns-grow-as-jamaica-ends-cuban-medical-programme/\">ended its medical exchange programme with Cuba</a> — an initiative dating back half a century — after the United States <a href=\"https://apnews.com/article/cuban-medical-missions-caribbean-50d1c8eefb14ceee1caf983e9a8e4edb\">introduced a policy</a> cracking down on Cuban medical missions.</p>\n<p>Haiti was also significantly affected by U.S. policy: in June, the Supreme Court deemed that the Temporary Protected Status (TPS) programme for Haitians should <a href=\"https://globalvoices.org/2026/07/04/what-the-ending-of-the-u-s-temporary-protection-status-could-mean-for-haiti/\">come to an end</a>. The decision placed about 350,000 Haitians at risk of deportation at a time when their country was in the throes of a humanitarian crisis marked by <a href=\"https://globalvoices.org/2026/06/25/haiti-fleeing-is-not-enough-in-port-au-prince-and-other-major-cities/\">gang violence</a>, <a href=\"https://globalvoices.org/2026/08/29/haitis-security-crisis-forces-displacement-and-relocation/\">displacement</a>, and <a href=\"https://globalvoices.org/2026/09/27/we-cannot-take-it-anymore-haitis-informal-vendors-protest-over-gang-warfare/\">political instability</a>.</p>\n<p>As is usually the case in a region that has developed out of a colonial past, challenges often produce triumphs; one Haitian doctor, in connecting the dots between her country’s current situation and the lack of civic action, <a href=\"https://globalvoices.org/2026/07/14/i-have-never-had-the-opportunity-to-vote-how-one-haitian-doctors-initiative-is-getting-people-involved-in-civic-life/\">started an initiative</a> that teaches people about their rights and duties as citizens, with a special focus on helping young people and women take an active part in political life.</p>\n<p>The long-lasting <a href=\"https://globalvoices.org/2026/07/07/labour-day-under-a-state-of-emergency-in-trinidad-and-tobago/\">state of emergency</a> and subsequent <a href=\"https://globalvoices.org/2026/09/24/trinidad-tobagos-special-operations-bill-and-the-geography-of-development/\">Special Operations Bill</a> in Trinidad and Tobago also spurred a few thought pieces about the effects of SoEs <a href=\"https://globalvoices.org/2026/04/18/young-men-masculinity-and-states-of-emergency-in-the-caribbean/\">on young men</a> and wider <a href=\"https://globalvoices.org/2026/07/12/states-of-emergency-and-the-caribbeans-development-challenge/\">developmental hurdles</a>.</p>\n<h3>Caribbean life</h3>\n<p>Regional stories about sport, <a href=\"https://globalvoices.org/2026/10/22/riddims-against-copyright/\">music</a> and culture are always popular, and this year was no different. With the FIFA World Cup taking place from mid-June to mid-July, the Caribbean was well represented by the presence of both Curaçao and Haiti. Even though the Grenadiers were eliminated during the Round of 32, the team <a href=\"https://globalvoices.org/2026/06/27/haitis-grenadiers-bring-hope-and-joyful-moments-at-world-cup-2026/\">brought joy and unity</a> to a country <a href=\"https://globalvoices.org/2026/09/27/we-cannot-take-it-anymore-haitis-informal-vendors-protest-over-gang-warfare/\">going through</a> <a href=\"https://globalvoices.org/2026/11/09/from-a-quiet-life-to-the-terror-of-armed-gangs-the-story-of-haitis-kenscoff-district/\">a traumatic time</a>, and showed the world a different side of Haiti.</p>\n<p>Haiti’s culture and history of resistance were also on display during the country’s <a href=\"https://globalvoices.org/2026/09/13/what-the-commemoration-of-the-235th-anniversary-of-bois-caiman-means-for-haitis-memory-and-future/\">Bois Caïman</a> and <a href=\"https://globalvoices.org/2026/12/07/memory-splits-to-make-the-world-of-ancestors-a-look-at-haitis-gede-celebrations\">Gede</a> celebrations.</p>\n<p>Bad Bunny’s <a href=\"https://www.youtube.com/watch?v=G6FuWd4wNd8\">Super Bowl LX performance</a> also <a href=\"https://globalvoices.org/2026/03/22/how-bad-bunny-brought-the-issue-of-puerto-ricos-power-grid-into-world-view/\">showed how</a> culture and sociopolitical commentary can brilliantly coexist.</p>\n<h3>Other highlights and sad farewells</h3>\n<p>Two issues that the Caribbean has been grappling with this year — LGBTQ+ rights and artificial intelligence — came to the fore through two stories: after a long fight, activist <a href=\"https://globalvoices.org/2026/11/12/trinbagonian-jason-jones-wins-landmark-privy-council-judgement-deeming-buggery-laws-unconstitutional/\">Jason Jones’ victory at the Privy Council</a>, which declared Trinidad and Tobago’s buggery laws unconstitutional, and <a href=\"https://globalvoices.org/2026/06/02/the-serpent-in-the-code-what-allegations-of-ai-usage-in-the-commonwealth-short-story-prize-mean-for-regions-like-the-caribbean/\">accusations that</a> the regionally beloved Commonwealth Short Story Prize was beleaguered by AI entries, which one AI expert called “a watershed moment for creativity.”</p>\n<p>The region was also forced to say some tough goodbyes this year. Jamaica lost two musical giants, Third World’s <a href=\"https://globalvoices.org/2026/01/20/third-worlds-stephen-cat-coore-a-jamaican-who-straddled-musical-genres-dies-at-69/\">Stephen “Cat” Coore</a>, who was remembered as “one of the architects of Jamaica’s global musical legacy,” and <a href=\"https://globalvoices.org/2026/01/27/sly-dunbar-one-half-of-the-groundbreaking-riddim-twins-of-jamaican-music-dies-at-73/\">Sly Dunbar</a>, the innovative drummer and reggae music producer.</p>\n<p>In July, Barbadian cricketing legend <a href=\"https://globalvoices.org/2026/07/18/crickets-greatest-all-rounder-barbados-sir-garfield-sobers-dies-at-89/\">Sir Garfield Sobers</a> died at the age of 89, prompting a global outpouring of love and respect. Later that month came the death of poet and author <a href=\"https://globalvoices.org/2026/07/29/west-indian-by-conviction-the-caribbean-says-farewell-to-poet-and-author-ian-mcdonald/\">Ian McDonald</a>, whose novel <em>The Hummingbird Tree</em> is considered a Caribbean literary classic.</p>\n<p>Another major loss was that of <a href=\"https://globalvoices.org/2026/09/28/bye-bye-birdie-the-calypso-king-of-the-world-dies-at-91/\">The Mighty Sparrow</a>, known as the Calypso King of the World. As one online tribute read, “He didn’t just sing calypso. He helped define it.”</p>\n<p>The issues that helped define the Caribbean this year were as multi-layered as Sparrow’s songs — and just as his tunes made room for celebration, underneath the surface lies the real work of social and political commentary, of tackling pressing issues in original, innovative, and engaging ways.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/janine-mendes-franco/\">Janine Mendes-Franco</a></strong>",
+          "author": "Malka Older",
+          "published": "2026-12-17T18:40:00+00:00",
+          "summary": "To work toward a just world, we need to recognize justice as a critical element in our societies. We hope this spotlight helps that to happen.",
+          "full_html": "<p><em>Justice is surprisingly invisible, considering how fundamental it is to the workings of our societies</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/17/the-critical-work-of-maintaining-our-justice-systems/\">Global Voices</a></p><p>Image via Canva Pro.</p>\n<p><em>This post is part of Global Voices’ November 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/justice-as-infrastructure/\">Justice as infrastructure</a>.” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law (<a href=\"https://hiil.org/\">HiiL</a>) to highlight the ways justice functions as critical infrastructure for any society. You can support this coverage by donating <a href=\"https://globalvoices.org/2026/10/28/support-global-voices-spotlight-justice-as-infrastructure/\">here</a>.</em></p>\n<p>When I was a teenager, a writing teacher gave my class an assignment to reference abstract terms using concrete images, starting with “justice.” I think I wrote something about marble columns. Now have to try not to be embarrassed by how trite an idea that was, but the real problem is less that it was obvious and overused than that it’s an entirely impersonal, distant conception of what justice means: something connected with wealth, status, image, and formality, rather than something that affects us all every day.</p>\n<p>Justice is surprisingly invisible, considering — or perhaps because of — how fundamental it is to the workings of our societies. It is both vast and arcane, mediated by lawyers, judges, and other professionals with years of training and specialized vocabularies. It can seem entirely disconnected from our concerns, and yet underpins nearly everything, from transactions to traffic to ownership to safety. </p>\n<p>That’s why I find Jude Udo Ilo’s <a href=\"https://globalvoices.org/2026/11/11/justice-is-the-infrastructure-the-world-keeps-forgetting/\">conceptualization of justice as infrastructure in the opening editorial of this spotlight</a> so apt, and so useful. To achieve more justice in the world, we need more people to realize that justice is important: not vaguely and distantly, like an unexamined sense that every country should have an impressive building with columns where weighty matters are discussed; but concretely and urgently, in the large and small ways that affect everyone. </p>\n<p>The range of examples in this spotlight help with that understanding. Justice, and injustice, go far beyond <a href=\"https://globalvoices.org/2026/11/20/the-ongoing-efforts-to-get-ecocide-recognized-at-the-international-criminal-court/\">raising questions of ecocide with the International Criminal Court</a> or the <a href=\"https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/\">ruling on the Myanmar genocide at the International Court of Justice</a>, though both of those are vitally important. It’s also <a href=\"https://globalvoices.org/2026/11/24/in-kyrgyzstan-public-meetings-with-the-president-turn-into-a-quest-to-seek-justice/\">people finding ways to make themselves heard in Kyrgyzstan</a> when the formal justice systems fail them; the tragic recourse to <a href=\"https://globalvoices.org/2026/11/25/jailed-for-being-poor-forgotten-by-slow-courts-in-nigeria-saved-by-strangers-online/\">going viral online when jailed for debt in Nigeria</a>; the way an <a href=\"https://globalvoices.org/2026/12/11/conservation-and-justice-in-an-indian-jungle-the-pipes-outside-bahubalis-forest/\">environmental injustice in India was finally remedied</a>; and <a href=\"https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings/\">small fishing communities in Uganda demanding accountability from an international organization</a>. Reading these stories reminds us of the many ways in which justice is fundamental, and how crucial it is to be aware when it fails us.  </p>\n<p>While these stories help us connect to the immediate needs and benefits of justice, we also need to connect that understanding to the systems that attempt to formalize justice in a country, and how those systems succeed and fail. The narrative analysis column <a href=\"https://globalvoices.org/special/undertones/\">Undertones</a> focused this month on the <a href=\"https://globalvoices.org/2026/09/21/russian-tiktokers-wanted-to-vote-for-an-anti-war-agenda-putins-farce-elections-did-not-allow-that/\">justice system in Venezuela</a>, and narratives about its importance during the complex, turbulent transition that country is currently experiencing. We also cover the rather telling pattern of <a href=\"https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/\">judicial reform progress in Senegal</a>, changes in <a href=\"https://globalvoices.org/2026/11/17/in-win-against-impunity-indonesian-court-orders-the-reform-of-military-justice-law/\">military law in Indonesia</a>, and the way that <a href=\"https://globalvoices.org/2026/11/16/making-injustice-legal-how-israeli-law-legitimizes-apartheid-genocide-and-impunity/\">unjust laws make injustice legal in Israel</a>.</p>\n<p>As those stories show, it’s important to be aware of the power of the judicial system to do harm, and several of the stories this month focus on the harm to activists and opposition when the power of the state is leveraged against them in legal ways. A <a href=\"https://globalvoices.org/2026/11/03/egypts-crackdown-on-independent-media-reaches-mada-masr-as-editor-faces-trial/\">crackdown on independent media in Egypt</a>, the <a href=\"https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/\">first sentencing under a national security law in Macau</a>, a <a href=\"https://globalvoices.org/2026/11/18/who-will-respond-jailed-hong-kong-pro-democracy-activist-joshua-wong-fears-being-forgotten-amid-10-year-sentence/\">jailed Hong Kong activist hoping his cause isn’t forgotten</a>, and a <a href=\"https://globalvoices.org/2026/11/14/letter-from-a-jailed-azerbaijani-political-prisoner-reveals-deadly-consequences-of-silence/\">letter from a political prisoner in Azerbaijan</a> all demonstrate the importance of distinguishing a system of laws and legal practitioners from a system aiming for justice.</p>\n<p>Physical infrastructure like roads and electrical grids is often taken for granted until it breaks, but fixing it after a failure is far less efficient than recognizing its value and maintaining it. Similarly, we might notice justice when it fails spectacularly or when the failure affects us directly, but that’s not enough. To work toward a just world, we need to recognize justice as a critical element in our societies. We hope this spotlight helps that to happen.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/malka-older/\">Malka Older</a></strong>",
           "license": "CC BY 3.0",
           "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 843
+          "words": 707
         },
         {
-          "id": "a601ed24888b",
-          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+          "id": "fab2d4342ea6",
+          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – India",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-17T06:22:05+00:00",
-          "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+          "published": "2026-12-17T14:42:20+00:00",
+          "summary": "India said the vessel was attacked on Wednesday and that two of the missing were Indian nationals.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 17
         },
         {
-          "id": "769fcad1af30",
-          "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-          "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+          "id": "b4dd27c32ede",
+          "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – India",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-17T01:42:43+00:00",
-          "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+          "published": "2026-12-17T08:47:00+00:00",
+          "summary": "The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 23
+          "words": 28
         }
       ]
     },
@@ -283,60 +283,102 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "c68d3ab28710",
-          "title": "Who runs Britain, and for whom? With this 10-year plan, this country is run by you, for you | Andy Burnham",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/britain-10-year-plan-andy-burnham-housing-transport-energy-water",
-          "source": "The Guardian – Opinion",
+          "id": "0c0039315659",
+          "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
+          "url": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
+          "source": "The Conversation",
           "section": "editorials-opinion",
-          "author": "Andy Burnham",
-          "published": "2026-12-17T13:31:29+00:00",
-          "summary": "Housing, transport, energy and water: people feel so many essentials are out of their control.",
+          "author": "Christopher Tounsel, Professor of History and Director of African Studies, University of Washington",
+          "published": "2026-12-17T19:55:25+00:00",
+          "summary": "Leading candidate to replace António Guterres as UN secretary-general has repeatedly denied that UAE was fueling one of the belligerents in Sudan’s civil war.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 15
+          "words": 24
         },
         {
-          "id": "b185a361e8f4",
-          "title": "The law needs to protect both AI innovation and human knowledge | Steohen LaPorte",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
-          "source": "The Guardian – Opinion",
+          "id": "407be1c77a43",
+          "title": "The Guardian view on Andy Burnham’s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism",
+          "source": "The Guardian – Editorials",
           "section": "editorials-opinion",
-          "author": "Stephen LaPorte",
-          "published": "2026-12-17T12:00:39+00:00",
-          "summary": "The Wikimedia Foundation’s general counsel argues that if courts choose between two absolutes, we’ll all lose The solution to our high-stakes battles over AI and copyright is expanding beyond an all-or-nothing framework of fair use, instead looking to one that gets specific about the ways…",
+          "author": "Editorial",
+          "published": "2026-12-17T18:44:54+00:00",
+          "summary": "From capping long-distance rail fares to abolishing the House of Lords, the prime minister gives fresh meaning to ‘take back control’ What does Andy Burnham want for the people of Britain?",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 31
         },
         {
-          "id": "f1e539e08502",
-          "title": "The genius gap: how Donald Trump rewrites who counts as brilliant | Luba Kassova",
-          "url": "https://www.theguardian.com/global-development/2026/dec/17/genius-donald-trump-analysis-words-racist-sexism-women",
-          "source": "The Guardian – Opinion",
+          "id": "9deaec77fb9a",
+          "title": "The Guardian view on the final demise of the Paris Métro ticket: a thin strip of slimline chic that will be missed | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-the-final-demise-of-the-paris-metro-ticket-a-thin-strip-of-slimline-chic-that-will-be-missed",
+          "source": "The Guardian – Editorials",
           "section": "editorials-opinion",
-          "author": "Luba Kassova",
-          "published": "2026-12-17T12:00:38+00:00",
-          "summary": "My analysis of the president’s words reveals a shocking picture of racist sexism that has set back women’s public standing President Trump loves geniuses. In recent weeks, as the Nvidia scandal exploded, Trump protectively hailed its CEO, Jensen Huang, as a genius.",
+          "author": "Editorial",
+          "published": "2026-12-17T18:42:39+00:00",
+          "summary": "The phasing out of a functional object that evoked a city is a melancholy moment. Paperless ticketing may be convenient, but it lacks romance “I’m the ticket-puncher at Lilas [station],” explains an imagined Paris Métro employee in a 1950s Serge Gainsbourg song.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 42
         },
         {
-          "id": "62b0cee4778b",
-          "title": "The UN can’t agree on a new secretary-general. What happens now?",
-          "url": "https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357",
-          "source": "The Conversation",
+          "id": "6cb06c1a84dc",
+          "title": "Does Andy Burnham’s 10-year plan live up to the hype? Our panel responds",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/andy-burnham-10-year-plan-hype-panel",
+          "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Ramesh Thakur, Professor of International Relations, Australian National University",
-          "published": "2026-12-17T05:08:52+00:00",
-          "summary": "UN Secretary-General António Guterres will finish his term at the end of 2026, and the nations of the world can’t settle on a successor.",
+          "author": "Astrid Barltrop, John McDonnell, Christopher Hayes, Penny East, Henry Hill and Anand Menon",
+          "published": "2026-12-17T16:17:25+00:00",
+          "summary": "The prime minister’s long-awaited vision statement is ambitious, but the devil is in the detail. Our writers ask how much is actually achievable Continue reading...",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 24
+          "words": 25
+        },
+        {
+          "id": "d29b74e3b4d6",
+          "title": "UN secretary general: why the deadlock over the top job matters for the world",
+          "url": "https://theconversation.com/un-secretary-general-why-the-deadlock-over-the-top-job-matters-for-the-world-299382",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Jago Salmon, Principal Policy Fellow, Politics and Governance, ODI Global",
+          "published": "2026-12-17T15:07:11+00:00",
+          "summary": "The UN security council is at loggerheads over the two leading candidates.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "1b33e68f4c60",
+          "title": "Spare a thought for Australia’s film nerds this Christmas – waiting for movies that won’t arrive until the juicy discourse is over | Rebecca Shaw",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/spare-a-thought-for-australias-film-nerds-this-christmas-waiting-for-movie-release-dates",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Rebecca Shaw",
+          "published": "2026-12-17T14:00:43+00:00",
+          "summary": "For an annoying loudmouth with opinions, this is a special form of torture at what is meant to be a wonderful time of year The month leading up to Christmas is meant to be a jolly time, filled with events and cheer and slacking off…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "17ab21d0e5e9",
+          "title": "It’s the end of the world as we know it (and AI don’t feel fine) | Paul Daley",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Paul Daley",
+          "published": "2026-12-17T14:00:42+00:00",
+          "summary": "Amid the clamour of cyber-attacks and international AI disruption, even the sounds of Test cricket and the siren call of a comfy beach can’t invoke the usual year’s end torpor Ever since the researchers at Anthropic warned a few months back that artificial intelligence could…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         },
         {
           "id": "7a02a2ca636b",
@@ -351,48 +393,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "8cad924babfe",
-          "title": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-16T18:35:03+00:00",
-          "summary": "The US president used the summit in Miami to promote bilateral deals and revel in the spotlight rather than to address urgent challenges When leaders of the countries accounting for about 80% of the world’s GDP and 60% of its population meet, there should be…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "cc96b31a8f3f",
-          "title": "Gadi Eisenkot’s fragile new government in Israel faces huge challenges",
-          "url": "https://theconversation.com/gadi-eisenkots-fragile-new-government-in-israel-faces-huge-challenges-299015",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Eitan Tzelgov, Associate Professor, Politics, University of East Anglia",
-          "published": "2026-12-16T13:58:45+00:00",
-          "summary": "Gadi Eisenkot has cobbled together a disparate coalition with many competing policy aims.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 13
-        },
-        {
-          "id": "a3710ddc6922",
-          "title": "The Guardian view on the care commission: time to reckon with a ‘broken inheritance’ | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-the-care-commission-time-to-reckon-with-a-broken-inheritance",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-15T18:32:40+00:00",
-          "summary": "Louise Casey makes a convincing case for social care reform as a process involving the NHS and benefits as well As is the custom with policy reviews, Louise Casey has split her social care commission into two stages.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
         }
       ]
     },
@@ -401,6 +401,48 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "a0ee223712d6",
+          "title": "Airwallex chooses Manchester for UK regional hub",
+          "url": "https://www.finextra.com/newsarticle/48915/airwallex-chooses-manchester-for-uk-regional-hub?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-17T18:09:00+00:00",
+          "summary": "Unicorn business payments outfit Airwallex has picked Manchester as its first UK regional hub, building on its London-based Emea headquarters.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "867457373b08",
+          "title": "Revolut launches credit cards in the UK",
+          "url": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-17T15:53:00+00:00",
+          "summary": "Revolut has launched its first credit cards in the UK as it continues its assault on traditional high street lenders.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "d5ccf22550ce",
+          "title": "Rabobank agrees 10-year mortgage deal with Cognizant",
+          "url": "https://www.finextra.com/newsarticle/48912/rabobank-agrees-10-year-mortgage-deal-with-cognizant?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-17T14:36:00+00:00",
+          "summary": "Rabobank has inked a 10-year deal with Cognizant to overhaul how it delivers and services mortgages. In conjunction, the Dutch bank is taking a minority stake in Cognizant's newly-formed mortgage utility.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
         {
           "id": "f7af860c3761",
           "title": "Beyond Payments: How Lulu Financial Connects Customers to Capital",
@@ -416,18 +458,32 @@
           "words": 16
         },
         {
-          "id": "2b1d87d2d850",
-          "title": "Coinflow raises $42m",
-          "url": "https://www.finextra.com/newsarticle/48909/coinflow-raises-42m?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
+          "id": "316efc03e558",
+          "title": "Capital.com secures CIRO registration for Canadian CFD launch",
+          "url": "https://thefintechtimes.com/fintech/capitalcom-secures-ciro-registration-canadian-cfd-launch",
+          "source": "The Fintech Times",
           "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-17T00:01:00+00:00",
-          "summary": "Global payments infrastructure company Coinflow has raised $42 million in a funding round led by HSG, with participation from Cohen Private Ventures and Lightspeed Faction.",
+          "author": "ai_editor",
+          "published": "2026-12-17T05:30:29+00:00",
+          "summary": "Capital.com secures CIRO registration for Canadian CFD launch ai_editor Thu, 17 Dec 2026 - 05:30",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 25
+          "words": 15
+        },
+        {
+          "id": "fd5ee4b69992",
+          "title": "Acclaim raises $7.4m seed to modernise insurance payment infrastructure",
+          "url": "https://thefintechtimes.com/insurance/acclaim-raises-74m-seed-modernise-insurance-payment-infrastructure",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-17T05:30:29+00:00",
+          "summary": "Acclaim raises $7.4m seed to modernise insurance payment infrastructure ai_editor Thu, 17 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
         },
         {
           "id": "ba6355a43ad8",
@@ -442,62 +498,6 @@
           "license": "",
           "license_url": "",
           "words": 14
-        },
-        {
-          "id": "66c72444863f",
-          "title": "AI shopping agents in 2027: trust, rails and who gets the credit",
-          "url": "https://thefintechtimes.com/ai-ml/ai-shopping-agents-2027-trust-rails-and-who-gets-credit",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-16T20:40:05+00:00",
-          "summary": "AI shopping agents in 2027: trust, rails and who gets the credit ai_editor Wed, 16 Dec 2026 - 20:40",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "44aa36242887",
-          "title": "OceanFirst Bank signs for FIS Commercial Loan Servicing",
-          "url": "https://www.finextra.com/pressarticle/111990/oceanfirst-bank-signs-for-fis-commercial-loan-servicing?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-16T16:18:00+00:00",
-          "summary": "FIS (NYSE: FIS), a global leader in financial technology, today announced that OceanFirst Bank has selected FIS Commercial Loan Servicing as part of its strategy to continue growing its commercial banking franchise.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
-        },
-        {
-          "id": "0f5b778915e1",
-          "title": "Ramp raises $3bn at $78bn valuation",
-          "url": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-16T16:04:00+00:00",
-          "summary": "Expense management behemoth Ramp has closed its third major raise in a matter of months, securing $3 billion in a primary financing round at a $78 billion valuation.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
-        },
-        {
-          "id": "a2a991b81f5c",
-          "title": "How Emirates NBD Is Building AI into Banking at Scale",
-          "url": "https://thefintechtimes.com/ai-ml/how-emirates-nbd-building-ai-banking-scale",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "abeer",
-          "published": "2026-12-16T09:12:07+00:00",
-          "summary": "How Emirates NBD Is Building AI into Banking at Scale abeer Wed, 16 Dec 2026 - 09:12",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
         }
       ]
     },
@@ -703,116 +703,116 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "4686a8443f57",
-          "title": "Why 2027’s AI economy will run on university-trained skills",
-          "url": "https://www.fastcompany.com/91658061/why-2027s-ai-economy-will-run-on-university-trained-skills",
-          "source": "Fast Company",
+          "id": "7557cda06207",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Jason Schupbach",
-          "published": "2026-12-17T13:00:00+00:00",
-          "summary": "Every few months, a new artificial intelligence tool arrives and sparks a now familiar conversation across boardrooms and design studios about how creative work is evolving.",
+          "author": "Amanda Silberling",
+          "published": "2026-12-17T22:16:36+00:00",
+          "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 26
+          "words": 27
         },
         {
-          "id": "b1167c88df6d",
-          "title": "‘You’re fired as a Service’: Companies can now outsource firing you, and the internet isn’t happy",
-          "url": "https://www.fastcompany.com/91659496/youre-fired-as-a-service-companies-can-now-outsource-firing-you-and-the-internet-isnt-happy",
+          "id": "3cccc1367c55",
+          "title": "Working from home isn’t the same experience for men and women",
+          "url": "https://www.fastcompany.com/91660031/working-from-home-isnt-the-same-experience-for-men-and-women",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "María José Gutiérrez Chávez",
-          "published": "2026-12-17T13:00:00+00:00",
-          "summary": "As layoffs become routine, firing has become a business of its own. Deel, a payroll and human resources platform, is drawing backlash on social media over the company’s newest product: Deel Termination Service. The new offering lets employers hand off terminations to Deel.",
+          "author": "Peter Saalfield",
+          "published": "2026-12-17T21:30:00+00:00",
+          "summary": "One of the most frequently touted benefits of remote work is that it makes it easier for employees to balance their professional and personal lives. But men may be reaping more of those benefits than women.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 43
+          "words": 36
         },
         {
-          "id": "b57d83f77c9c",
-          "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-          "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+          "id": "40c3cf6b0ec3",
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-17T12:20:07+00:00",
-          "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+          "published": "2026-12-17T21:20:29+00:00",
+          "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 16
         },
         {
-          "id": "1602d01abd2f",
-          "title": "How Higgsfield built a fast-growing business around AI video",
-          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "id": "5ec0fe81bee0",
+          "title": "Who’s to blame for the Nvidia scandal? According to Howard Lutnick, it’s not Howard Lutnick",
+          "url": "https://www.fastcompany.com/91659218/whos-to-blame-for-the-nvidia-scandal-according-to-howard-lutnick-its-not-howard-lutnick",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Issie Lapowsky",
+          "published": "2026-12-17T21:15:28+00:00",
+          "summary": "Secretary of Commerce Howard Lutnick was all smiles before the start of his congressional testimony Thursday, taking the unusual step of greeting members of the Senate Banking Committee behind the dais in a blustery early show of confidence.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "6b561a800bd7",
+          "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+          "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
           "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Kate Park",
-          "published": "2026-12-17T04:53:24+00:00",
-          "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+          "author": "Kirsten Korosec",
+          "published": "2026-12-17T21:03:48+00:00",
+          "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 14
         },
         {
-          "id": "fee296bf719f",
-          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-          "source": "TechCrunch",
+          "id": "62b8b2ab5862",
+          "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
           "section": "business-trends",
-          "author": "Connie Loizos",
-          "published": "2026-12-17T01:25:21+00:00",
-          "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+          "author": "",
+          "published": "2026-12-17T20:47:12+00:00",
+          "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 12
+          "words": 25
         },
         {
-          "id": "624cc6e8f081",
-          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Lucas Ropek",
-          "published": "2026-12-17T01:09:22+00:00",
-          "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "d71e908abc99",
-          "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
-          "url": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
+          "id": "dc4d4192a8d0",
+          "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
           "source": "The Guardian – Business",
           "section": "business-trends",
-          "author": "Jeremy Barr in Washington",
-          "published": "2026-12-16T20:59:39+00:00",
-          "summary": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential election Smartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting technology’s role in the 2020 presidential election, is doubling down…",
+          "author": "David Smith in Washington and Johana Bhuiyan",
+          "published": "2026-12-17T19:15:50+00:00",
+          "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick, the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "3292557a0d55",
-          "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-          "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+          "id": "6a383742a38d",
+          "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+          "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
           "source": "The Guardian – Business",
           "section": "business-trends",
-          "author": "Marina Dunbar",
-          "published": "2026-12-16T18:58:28+00:00",
-          "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators announced on Tuesday.",
+          "author": "Jennifer Rankin in Brussels",
+          "published": "2026-12-17T13:16:11+00:00",
+          "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 44
+          "words": 40
         }
       ]
     }

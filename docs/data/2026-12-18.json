@@ -1,0 +1,994 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-18",
+    "date_long": "Friday, 18 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-18T03:53+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 46,
+    "reading_minutes": 9,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 7,
+      "tax-policy": 5,
+      "product-analysis": 8,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "product",
+        "count": 7
+      },
+      {
+        "term": "world",
+        "count": 5
+      },
+      {
+        "term": "congress",
+        "count": 4
+      },
+      {
+        "term": "security",
+        "count": 4
+      },
+      {
+        "term": "plan",
+        "count": 4
+      },
+      {
+        "term": "role",
+        "count": 4
+      },
+      {
+        "term": "secretary",
+        "count": 4
+      },
+      {
+        "term": "management",
+        "count": 4
+      },
+      {
+        "term": "donald trump",
+        "count": 3
+      },
+      {
+        "term": "guardian view",
+        "count": 3
+      },
+      {
+        "term": "overrides trump",
+        "count": 2
+      },
+      {
+        "term": "trump veto",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9336",
+        "change_pct": -0.07,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7828",
+        "change_pct": -0.11,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.30",
+        "change_pct": 0.22,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "161.19",
+        "change_pct": -0.51,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "45,635.00",
+        "change_pct": 3.77,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,473.10",
+        "change_pct": 9.11,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Amortization",
+    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 17",
+    "definition": "edit · refresh · view Word of the day for December 17 according to adv Based on what is said or stated by; on the authority of; by the order of. Depending on.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261217000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "e53ffe2366d7",
+          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-17T22:21:37+00:00",
+          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "c4e9e528913e",
+          "title": "Trump blasts Congress for overriding his Epstein files bill",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-17T22:16:29+00:00",
+          "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 10
+        },
+        {
+          "id": "79686bb36987",
+          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-17T22:13:02+00:00",
+          "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "ed078a1cffb0",
+          "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-17T22:09:22+00:00",
+          "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "d8dcf0a7e0e2",
+          "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Reuters",
+          "published": "2026-12-17T21:58:47+00:00",
+          "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "3c96f6176c6c",
+          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Tiago Rogero South America correspondent",
+          "published": "2026-12-17T19:21:42+00:00",
+          "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition”…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "6f6bc3707744",
+          "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Ava Berger",
+          "published": "2026-12-17T19:04:18+00:00",
+          "summary": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "3b008ec6e7d0",
+          "title": "The critical work of maintaining our justice systems",
+          "url": "https://globalvoices.org/2026/12/17/the-critical-work-of-maintaining-our-justice-systems/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Malka Older",
+          "published": "2026-12-17T18:40:00+00:00",
+          "summary": "To work toward a just world, we need to recognize justice as a critical element in our societies. We hope this spotlight helps that to happen.",
+          "full_html": "<p><em>Justice is surprisingly invisible, considering how fundamental it is to the workings of our societies</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/17/the-critical-work-of-maintaining-our-justice-systems/\">Global Voices</a></p><p>Image via Canva Pro.</p>\n<p><em>This post is part of Global Voices’ November 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/justice-as-infrastructure/\">Justice as infrastructure</a>.” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law (<a href=\"https://hiil.org/\">HiiL</a>) to highlight the ways justice functions as critical infrastructure for any society. You can support this coverage by donating <a href=\"https://globalvoices.org/2026/10/28/support-global-voices-spotlight-justice-as-infrastructure/\">here</a>.</em></p>\n<p>When I was a teenager, a writing teacher gave my class an assignment to reference abstract terms using concrete images, starting with “justice.” I think I wrote something about marble columns. Now have to try not to be embarrassed by how trite an idea that was, but the real problem is less that it was obvious and overused than that it’s an entirely impersonal, distant conception of what justice means: something connected with wealth, status, image, and formality, rather than something that affects us all every day.</p>\n<p>Justice is surprisingly invisible, considering — or perhaps because of — how fundamental it is to the workings of our societies. It is both vast and arcane, mediated by lawyers, judges, and other professionals with years of training and specialized vocabularies. It can seem entirely disconnected from our concerns, and yet underpins nearly everything, from transactions to traffic to ownership to safety. </p>\n<p>That’s why I find Jude Udo Ilo’s <a href=\"https://globalvoices.org/2026/11/11/justice-is-the-infrastructure-the-world-keeps-forgetting/\">conceptualization of justice as infrastructure in the opening editorial of this spotlight</a> so apt, and so useful. To achieve more justice in the world, we need more people to realize that justice is important: not vaguely and distantly, like an unexamined sense that every country should have an impressive building with columns where weighty matters are discussed; but concretely and urgently, in the large and small ways that affect everyone. </p>\n<p>The range of examples in this spotlight help with that understanding. Justice, and injustice, go far beyond <a href=\"https://globalvoices.org/2026/11/20/the-ongoing-efforts-to-get-ecocide-recognized-at-the-international-criminal-court/\">raising questions of ecocide with the International Criminal Court</a> or the <a href=\"https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/\">ruling on the Myanmar genocide at the International Court of Justice</a>, though both of those are vitally important. It’s also <a href=\"https://globalvoices.org/2026/11/24/in-kyrgyzstan-public-meetings-with-the-president-turn-into-a-quest-to-seek-justice/\">people finding ways to make themselves heard in Kyrgyzstan</a> when the formal justice systems fail them; the tragic recourse to <a href=\"https://globalvoices.org/2026/11/25/jailed-for-being-poor-forgotten-by-slow-courts-in-nigeria-saved-by-strangers-online/\">going viral online when jailed for debt in Nigeria</a>; the way an <a href=\"https://globalvoices.org/2026/12/11/conservation-and-justice-in-an-indian-jungle-the-pipes-outside-bahubalis-forest/\">environmental injustice in India was finally remedied</a>; and <a href=\"https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings/\">small fishing communities in Uganda demanding accountability from an international organization</a>. Reading these stories reminds us of the many ways in which justice is fundamental, and how crucial it is to be aware when it fails us.  </p>\n<p>While these stories help us connect to the immediate needs and benefits of justice, we also need to connect that understanding to the systems that attempt to formalize justice in a country, and how those systems succeed and fail. The narrative analysis column <a href=\"https://globalvoices.org/special/undertones/\">Undertones</a> focused this month on the <a href=\"https://globalvoices.org/2026/09/21/russian-tiktokers-wanted-to-vote-for-an-anti-war-agenda-putins-farce-elections-did-not-allow-that/\">justice system in Venezuela</a>, and narratives about its importance during the complex, turbulent transition that country is currently experiencing. We also cover the rather telling pattern of <a href=\"https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/\">judicial reform progress in Senegal</a>, changes in <a href=\"https://globalvoices.org/2026/11/17/in-win-against-impunity-indonesian-court-orders-the-reform-of-military-justice-law/\">military law in Indonesia</a>, and the way that <a href=\"https://globalvoices.org/2026/11/16/making-injustice-legal-how-israeli-law-legitimizes-apartheid-genocide-and-impunity/\">unjust laws make injustice legal in Israel</a>.</p>\n<p>As those stories show, it’s important to be aware of the power of the judicial system to do harm, and several of the stories this month focus on the harm to activists and opposition when the power of the state is leveraged against them in legal ways. A <a href=\"https://globalvoices.org/2026/11/03/egypts-crackdown-on-independent-media-reaches-mada-masr-as-editor-faces-trial/\">crackdown on independent media in Egypt</a>, the <a href=\"https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/\">first sentencing under a national security law in Macau</a>, a <a href=\"https://globalvoices.org/2026/11/18/who-will-respond-jailed-hong-kong-pro-democracy-activist-joshua-wong-fears-being-forgotten-amid-10-year-sentence/\">jailed Hong Kong activist hoping his cause isn’t forgotten</a>, and a <a href=\"https://globalvoices.org/2026/11/14/letter-from-a-jailed-azerbaijani-political-prisoner-reveals-deadly-consequences-of-silence/\">letter from a political prisoner in Azerbaijan</a> all demonstrate the importance of distinguishing a system of laws and legal practitioners from a system aiming for justice.</p>\n<p>Physical infrastructure like roads and electrical grids is often taken for granted until it breaks, but fixing it after a failure is far less efficient than recognizing its value and maintaining it. Similarly, we might notice justice when it fails spectacularly or when the failure affects us directly, but that’s not enough. To work toward a just world, we need to recognize justice as a critical element in our societies. We hope this spotlight helps that to happen.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/malka-older/\">Malka Older</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 707
+        },
+        {
+          "id": "fab2d4342ea6",
+          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-17T14:42:20+00:00",
+          "summary": "India said the vessel was attacked on Wednesday and that two of the missing were Indian nationals.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "b4dd27c32ede",
+          "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-17T08:47:00+00:00",
+          "summary": "The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "0c0039315659",
+          "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
+          "url": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Christopher Tounsel, Professor of History and Director of African Studies, University of Washington",
+          "published": "2026-12-17T19:55:25+00:00",
+          "summary": "Leading candidate to replace António Guterres as UN secretary-general has repeatedly denied that UAE was fueling one of the belligerents in Sudan’s civil war.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "407be1c77a43",
+          "title": "The Guardian view on Andy Burnham’s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-17T18:44:54+00:00",
+          "summary": "From capping long-distance rail fares to abolishing the House of Lords, the prime minister gives fresh meaning to ‘take back control’ What does Andy Burnham want for the people of Britain?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "9deaec77fb9a",
+          "title": "The Guardian view on the final demise of the Paris Métro ticket: a thin strip of slimline chic that will be missed | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-the-final-demise-of-the-paris-metro-ticket-a-thin-strip-of-slimline-chic-that-will-be-missed",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-17T18:42:39+00:00",
+          "summary": "The phasing out of a functional object that evoked a city is a melancholy moment. Paperless ticketing may be convenient, but it lacks romance “I’m the ticket-puncher at Lilas [station],” explains an imagined Paris Métro employee in a 1950s Serge Gainsbourg song.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "6cb06c1a84dc",
+          "title": "Does Andy Burnham’s 10-year plan live up to the hype? Our panel responds",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/andy-burnham-10-year-plan-hype-panel",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Astrid Barltrop, John McDonnell, Christopher Hayes, Penny East, Henry Hill and Anand Menon",
+          "published": "2026-12-17T16:17:25+00:00",
+          "summary": "The prime minister’s long-awaited vision statement is ambitious, but the devil is in the detail. Our writers ask how much is actually achievable Continue reading...",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "d29b74e3b4d6",
+          "title": "UN secretary general: why the deadlock over the top job matters for the world",
+          "url": "https://theconversation.com/un-secretary-general-why-the-deadlock-over-the-top-job-matters-for-the-world-299382",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Jago Salmon, Principal Policy Fellow, Politics and Governance, ODI Global",
+          "published": "2026-12-17T15:07:11+00:00",
+          "summary": "The UN security council is at loggerheads over the two leading candidates.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "1b33e68f4c60",
+          "title": "Spare a thought for Australia’s film nerds this Christmas – waiting for movies that won’t arrive until the juicy discourse is over | Rebecca Shaw",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/spare-a-thought-for-australias-film-nerds-this-christmas-waiting-for-movie-release-dates",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Rebecca Shaw",
+          "published": "2026-12-17T14:00:43+00:00",
+          "summary": "For an annoying loudmouth with opinions, this is a special form of torture at what is meant to be a wonderful time of year The month leading up to Christmas is meant to be a jolly time, filled with events and cheer and slacking off…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "17ab21d0e5e9",
+          "title": "It’s the end of the world as we know it (and AI don’t feel fine) | Paul Daley",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Paul Daley",
+          "published": "2026-12-17T14:00:42+00:00",
+          "summary": "Amid the clamour of cyber-attacks and international AI disruption, even the sounds of Test cricket and the siren call of a comfy beach can’t invoke the usual year’s end torpor Ever since the researchers at Anthropic warned a few months back that artificial intelligence could…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "7a02a2ca636b",
+          "title": "The Guardian view on funding the BBC: a botched public argument has jeopardised trust | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-funding-the-bbc-a-botched-public-argument-has-jeopardised-trust",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-16T18:35:33+00:00",
+          "summary": "The government’s chaotic handling of charter renewal is making it hard to justify the case for universal contribution to pay for a vital service A political row over BBC funding at a time of straitened public and household finances is a problem the government could…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "a0ee223712d6",
+          "title": "Airwallex chooses Manchester for UK regional hub",
+          "url": "https://www.finextra.com/newsarticle/48915/airwallex-chooses-manchester-for-uk-regional-hub?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-17T18:09:00+00:00",
+          "summary": "Unicorn business payments outfit Airwallex has picked Manchester as its first UK regional hub, building on its London-based Emea headquarters.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "867457373b08",
+          "title": "Revolut launches credit cards in the UK",
+          "url": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-17T15:53:00+00:00",
+          "summary": "Revolut has launched its first credit cards in the UK as it continues its assault on traditional high street lenders.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "d5ccf22550ce",
+          "title": "Rabobank agrees 10-year mortgage deal with Cognizant",
+          "url": "https://www.finextra.com/newsarticle/48912/rabobank-agrees-10-year-mortgage-deal-with-cognizant?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-17T14:36:00+00:00",
+          "summary": "Rabobank has inked a 10-year deal with Cognizant to overhaul how it delivers and services mortgages. In conjunction, the Dutch bank is taking a minority stake in Cognizant's newly-formed mortgage utility.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "f7af860c3761",
+          "title": "Beyond Payments: How Lulu Financial Connects Customers to Capital",
+          "url": "https://thefintechtimes.com/blockchain/beyond-payments-how-lulu-financial-connects-customers-capital",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "abeer",
+          "published": "2026-12-17T08:49:46+00:00",
+          "summary": "Beyond Payments: How Lulu Financial Connects Customers to Capital abeer Thu, 17 Dec 2026 - 08:49",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "316efc03e558",
+          "title": "Capital.com secures CIRO registration for Canadian CFD launch",
+          "url": "https://thefintechtimes.com/fintech/capitalcom-secures-ciro-registration-canadian-cfd-launch",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-17T05:30:29+00:00",
+          "summary": "Capital.com secures CIRO registration for Canadian CFD launch ai_editor Thu, 17 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "fd5ee4b69992",
+          "title": "Acclaim raises $7.4m seed to modernise insurance payment infrastructure",
+          "url": "https://thefintechtimes.com/insurance/acclaim-raises-74m-seed-modernise-insurance-payment-infrastructure",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-17T05:30:29+00:00",
+          "summary": "Acclaim raises $7.4m seed to modernise insurance payment infrastructure ai_editor Thu, 17 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "ba6355a43ad8",
+          "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+          "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-16T22:40:04+00:00",
+          "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "f4ea96e3097e",
+          "title": "2026: From demanding the impossible to reshaping the global tax system",
+          "url": "https://taxjustice.net/2026/12/16/2026-from-demanding-the-impossible-to-reshaping-the-global-tax-system/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bemnet Agata",
+          "published": "2026-12-16T07:00:00+00:00",
+          "summary": "As 2026 draws to a close, the struggle over who gets to write the rules of the global economy, who contributes to public revenues and who benefits from them has rarely been more consequential.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "a3f7c11ba822",
+          "title": "Electronic Tax Administration Advisory Committee; Request for Nominations",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25336/electronic-tax-administration-advisory-committee-request-for-nominations",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-14T05:00:00+00:00",
+          "summary": "The Internal Revenue Service (IRS) is requesting applications from individuals with experience in such areas as state tax administration, cybersecurity and information security, tax software development, tax return preparation, payroll and tax financial product processing, systems management and improvement, implementation of customer service initiatives, public…",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "f0388e0db1e3",
+          "title": "Art Advisory Panel-Notice of Availability of Report of 2025 Closed Meetings",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25248/art-advisory-panel-notice-of-availability-of-report-of-2025-closed-meetings",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-11T05:00:00+00:00",
+          "summary": "In accordance with 5 U.S.C. 1009(d), a report summarizing the closed meeting activities of the Art Advisory Panel during Fiscal Year 2025 has been prepared. A copy of this report has been filed with the Assistant Secretary for Management of the Department of the Treasury.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "4d52badf0fed",
+          "title": "After Amount A: Exploring the US Role in a Destination-Based Stabilizing Framework",
+          "url": "https://taxfoundation.org/research/all/global/destination-based-corporate-tax-pillar-one-amount-a/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Alan Cole",
+          "published": null,
+          "summary": "In the last decade countries have increasingly attempted to tax cross-border business according to where the customer is, an approach known as destination-based taxation. However, many of today’s destination-based tax ideas, such as tariffs and digital services taxes (DSTs), are of poor quality.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "d89501cc44fb",
+          "title": "2026 Tax Policy Year in Review: Tariffs, Wealth Taxes, and What’s Next in 2027",
+          "url": "https://taxfoundation.org/podcast/all/2026-tax-policy-review/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Garrett Watson, Katherine Loughead, Kyle Hulehan, Dan Carvajal",
+          "published": null,
+          "summary": "2026 was a big year for tax policy. The Supreme Court struck down the IEEPA tariffs, midterm elections flipped Congress, and voters weighed in on tax measures in states across the country.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "4d0704235b36",
+          "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+          "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-16T14:05:00+00:00",
+          "summary": "Reading an article is the easy part. The hard part is figuring out what it means for your team, your product and your week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "2f866395d9ad",
+          "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+          "url": "https://www.producttalk.org/where-discovery-starts/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-16T14:00:00+00:00",
+          "summary": "When it comes to the discovery habits, something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "a1cc06fede89",
+          "title": "Is Scrum Still Relevant for Product Managers?",
+          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-12-14T08:55:52+00:00",
+          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "7557cda06207",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Amanda Silberling",
+          "published": "2026-12-17T22:16:36+00:00",
+          "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "3cccc1367c55",
+          "title": "Working from home isn’t the same experience for men and women",
+          "url": "https://www.fastcompany.com/91660031/working-from-home-isnt-the-same-experience-for-men-and-women",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Peter Saalfield",
+          "published": "2026-12-17T21:30:00+00:00",
+          "summary": "One of the most frequently touted benefits of remote work is that it makes it easier for employees to balance their professional and personal lives. But men may be reaping more of those benefits than women.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "40c3cf6b0ec3",
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-17T21:20:29+00:00",
+          "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "5ec0fe81bee0",
+          "title": "Who’s to blame for the Nvidia scandal? According to Howard Lutnick, it’s not Howard Lutnick",
+          "url": "https://www.fastcompany.com/91659218/whos-to-blame-for-the-nvidia-scandal-according-to-howard-lutnick-its-not-howard-lutnick",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Issie Lapowsky",
+          "published": "2026-12-17T21:15:28+00:00",
+          "summary": "Secretary of Commerce Howard Lutnick was all smiles before the start of his congressional testimony Thursday, taking the unusual step of greeting members of the Senate Banking Committee behind the dais in a blustery early show of confidence.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "6b561a800bd7",
+          "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+          "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Kirsten Korosec",
+          "published": "2026-12-17T21:03:48+00:00",
+          "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "62b8b2ab5862",
+          "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-17T20:47:12+00:00",
+          "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "dc4d4192a8d0",
+          "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "David Smith in Washington and Johana Bhuiyan",
+          "published": "2026-12-17T19:15:50+00:00",
+          "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick, the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "6a383742a38d",
+          "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+          "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Jennifer Rankin in Brussels",
+          "published": "2026-12-17T13:16:11+00:00",
+          "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
