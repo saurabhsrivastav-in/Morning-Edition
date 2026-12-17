@@ -5,29 +5,37 @@
     "date": "2026-12-17",
     "date_long": "Thursday, 17 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-17T06:02+05:30",
+    "generated_at": "2026-12-17T19:10+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 46,
-    "reading_minutes": 9,
-    "source_count": 24,
+    "reading_minutes": 10,
+    "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
       "fintech-taxtech": 7,
-      "tax-policy": 8,
-      "product-analysis": 5,
+      "tax-policy": 5,
+      "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
       {
         "term": "product",
-        "count": 6
+        "count": 9
       },
       {
-        "term": "order",
+        "term": "president",
+        "count": 5
+      },
+      {
+        "term": "management",
+        "count": 5
+      },
+      {
+        "term": "trump",
         "count": 4
       },
       {
@@ -39,19 +47,7 @@
         "count": 4
       },
       {
-        "term": "benefits",
-        "count": 4
-      },
-      {
-        "term": "service",
-        "count": 4
-      },
-      {
-        "term": "need",
-        "count": 4
-      },
-      {
-        "term": "policy",
+        "term": "business",
         "count": 4
       },
       {
@@ -59,15 +55,19 @@
         "count": 3
       },
       {
-        "term": "supreme court",
+        "term": "found",
+        "count": 3
+      },
+      {
+        "term": "social media",
         "count": 2
       },
       {
-        "term": "anti-financial crime",
+        "term": "solution need",
         "count": 2
       },
       {
-        "term": "crime tech",
+        "term": "need outcome",
         "count": 2
       }
     ],
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "44,189.00",
-        "change_pct": -0.83,
+        "display": "45,499.00",
+        "change_pct": 3.87,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,362.91",
-        "change_pct": -1.87,
+        "display": "1,439.12",
+        "change_pct": 5.14,
         "source": "CoinGecko"
       }
     ]
@@ -136,144 +136,144 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "f7abb1d037a5",
-          "title": "Another miserable night in Gaza",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+          "id": "c900f571d1f0",
+          "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Associated Press",
+          "published": "2026-12-17T13:24:54+00:00",
+          "summary": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "1cb4de751033",
+          "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+          "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-17T00:07:52+00:00",
-          "summary": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+          "published": "2026-12-17T13:20:28+00:00",
+          "summary": "European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
         },
         {
-          "id": "d1d82e395f97",
-          "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+          "id": "8348bf3452a7",
+          "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-17T12:55:51+00:00",
+          "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "a8cde5b0fd0c",
+          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-17T12:29:05+00:00",
+          "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "0977c9c5ad6c",
+          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Hansi Lo Wang",
-          "published": "2026-12-16T22:57:06+00:00",
-          "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
+          "author": "Brittney Melton",
+          "published": "2026-12-17T12:13:24+00:00",
+          "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 27
+          "words": 32
         },
         {
-          "id": "86c209514a40",
-          "title": "Modi Global South’s clearest voice at G20, says Misri; Kant flags missing consensus",
-          "url": "https://indianexpress.com/article/india/modi-global-souths-clearest-voice-at-g20-says-misri-kant-flags-missing-consensus-11009181/",
-          "source": "The Indian Express – India",
+          "id": "b1fafd57f3fa",
+          "title": "How to stop trying to fix yourself and unlock contentment",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+          "source": "NPR News",
           "section": "national-international",
-          "author": "Shubhajit Roy",
-          "published": "2026-12-16T22:38:35+00:00",
-          "summary": "",
+          "author": "Allison Aubrey",
+          "published": "2026-12-17T12:00:00+00:00",
+          "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 0
+          "words": 33
         },
         {
-          "id": "f8602e692291",
-          "title": "Latvian security guard jailed for spying for Russia",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-16T22:15:30+00:00",
-          "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "f1f82a8a2f79",
-          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-16T21:50:42+00:00",
-          "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "1b5d4f9f8757",
-          "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-          "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+          "id": "c7baabd21432",
+          "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+          "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Leyland Cecco in Toronto",
-          "published": "2026-12-16T20:48:09+00:00",
-          "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian…",
+          "author": "Natricia Duncan in Kingston and Dale Elliott in Castries",
+          "published": "2026-12-17T11:00:40+00:00",
+          "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 44
         },
         {
-          "id": "d676de39dff4",
-          "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
-          "url": "https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/",
+          "id": "25bf3541112c",
+          "title": "At the crossroads of climate and politics: The Caribbean in 2026",
+          "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/",
           "source": "Global Voices",
           "section": "national-international",
-          "author": "Hong Kong Free Press",
-          "published": "2026-12-16T20:11:50+00:00",
-          "summary": "Journalists also reported higher degrees of self-censorship and difficulty in obtaining information.",
-          "full_html": "<p><em>The public perception is that the media was hesitant to criticize the government</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/\">Global Voices</a></p><p>Hong Kong Journalists Association chairperson Selina Cheng delivering the results of the group’s latest press freedom survey on December 12, 2026. Photo: Hillary Leung/<a href=\"https://hongkongfp.com/2026/12/10/hong-kong-press-freedom-index-hits-record-low-among-public-journalists-group-finds/\">HKFP</a>.</p>\n<p><em>This article was originally written by Hillary Leung and <a href=\"https://hongkongfp.com/2026/12/10/hong-kong-press-freedom-index-hits-record-low-among-public-journalists-group-finds/\">published</a> by Hong Kong Free Press on December 10, 2026. The following version has been edited and republished on Global Voices under a content partnership agreement. </em></p>\n<p>Public perceptions of press freedom in Hong Kong have fallen to a record low, with a survey finding that residents believe media self-censorship and reluctance to criticize the government have increased.</p>\n<p>The Hong Kong Journalists Association published the results of its press freedom survey on Thursday, December 10, 2026, splitting its findings into two ratings — one based on the views of the general public, and the other reflecting the views of journalists.</p>\n<p>The public score of 40.2 is the lowest since the index began, down two percentage points from the previous survey in 2024. The decrease marks the first statistically significant drop in seven years.</p>\n<p>The public survey was not conducted last year due to “environmental and budget factors,” the group said.</p>\n<h3>Press freedom index as surveyed by the Hong Kong Journalists Association (HKJA)</h3>\n<p>Hong Kong’s press freedom index has plummeted over the years, reaching a record low in the 2025 public index survey.</p>\n<p>No public survey was conducted for 2024. Source: Hong Kong Journalists Association. <a href=\"https://datawrapper.dwcdn.net/DyBkf/1/#\">Get the data</a>. Created with <a href=\"https://www.datawrapper.de/_/DyBkf\">Datawrapper</a>. Image via <a href=\"https://hongkongfp.com/2026/12/10/hong-kong-press-freedom-index-hits-record-low-among-public-journalists-group-finds/\">HKFP</a>. Used with permission.</p>\n<p>A total of 506 people were interviewed over the phone in September by the Hong Kong Public Opinion Research Institute, a polling organization commissioned by the HKJA. Respondents were asked about various factors affecting press freedom.</p>\n<p>The steepest increase was in the perception that the media was hesitant to criticize the government, according to the survey.</p>\n<p>Respondents also gave higher ratings to perceptions of self-censorship among reporters and editors, as well as the prevalence of harassment, threats or violence against journalists.</p>\n<h3>Now TV censorship</h3>\n<p>Selina Cheng, chairperson of the HKJA, said during a press conference on December 10 that the survey was conducted before reports that a news director from NOW News axed an episode marking the one-year anniversary of the Wang Fuk Court fire.</p>\n<p>Late last month, a leaked recording of media veteran Chan Tit-piu <a href=\"https://hongkongfp.com/2026/11/30/now-tv-news-head-apologises-after-calling-tai-po-fire-a-national-security-matter-and-banning-negative-report/\">telling reporters</a> that he pulled the episode because he considered the fire a “national security matter” and that he did not want to “give off negativity” went viral.</p>\n<p>Censorship in media organizations happens often but is almost never made known, Cheng said.</p>\n<p>“This is one of the many incidents throughout the years of internal censorship that finally broke… [into] the public eye,” she said.</p>\n<p>“We sort of always know that there has been some form of media control in Hong Kong in the past couple years, but we don’t know what’s been left out in the news,” she said.</p>\n<p>Cheng added that the incident could increase the public’s distrust in the media industry, especially the TV station involved.</p>\n<h3>Journalists’ survey</h3>\n<p>The press freedom index, based on the survey conducted among journalists, was 28.1 — down from 28.9.</p>\n<p>A total of 199 responses were collected between September 9 and October 14 from journalists across different types of media, including television, newspapers and online outlets.</p>\n<p>Scores for two factors — self-censorship and difficulty in obtaining information — increased.</p>\n<p>Asked whether their media organizations faced official pressure over specific news coverage or editorial stances, 51.3 percent of respondents answered “occasionally” or “frequently.”</p>\n<p>Over 60 percent of reporters said it was difficult to conduct critical reporting “occasionally” or “frequently” under current laws.</p>\n<p>Press freedom in Hong Kong has faced growing pressure since the passing of the Beijing-imposed national security law in 2020. Independent news outlets Apple Daily and Stand News closed following raids and arrests, and senior management have been charged and jailed under the security law.</p>\n<p>Journalists have also <a href=\"https://hongkongfp.com/2026/04/08/hong-kong-independent-media-outlet-says-reporters-harassed-and-stalked/\">reported being followed</a> by unknown individuals or harassed online.</p>\n<p>Authorities, however, have maintained that press freedom is intact.</p>\n<p>“The media enjoy the freedom to comment on and criticize government policies, meanwhile, like everyone else, must abide by all the laws; as long as this is not in violation of the law, their right to exercise the freedom is entirely unrestricted,” the government <a href=\"https://www.info.gov.hk/gia/general/202612/06/P2026120600561.htm\">said</a> on December 6, in response to a joint statement by the US, Australia, Japan and other countries raising concerns about human rights in Hong Kong and mainland China.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/hong-kong-free-press/\">Hong Kong Free Press</a></strong>",
+          "author": "Janine Mendes-Franco",
+          "published": "2026-12-17T06:36:42+00:00",
+          "summary": "The Caribbean continues — like other small nations — to bear the brunt of both the climate crisis and wider political actions.",
+          "full_html": "<p><em>The impact of global political decisions had ripple effects on the region</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/\">Global Voices</a></p><a href=\"https://www.canva.com/pro/\"></a><p>Feature image created using <a href=\"https://www.canva.com/pro/\">Canva Pro</a> elements.</p>\n<p>Regional stories this year were predominantly focused on environmental issues and politics, both of which have the power to acutely affect life across the Caribbean, which continues — like other small nations — to bear the brunt of both the climate crisis and wider political actions.</p>\n<h3>Considering the environment</h3>\n<p>Because the region is creative and largely solutions-oriented, many of the environmental stories we covered this year were hopeful: <a href=\"https://globalvoices.org/2026/03/29/community-micro-hydropower-plants-revolutionise-isolated-areas-of-the-dominican-republic/\">community micro-hydropower plants</a> in the Dominican Republic (DR), the success of centuries of <a href=\"https://globalvoices.org/2026/05/19/two-and-a-half-centuries-of-rainforest-protection-in-tobago/\">rainforest protection</a> in Tobago, the many ways in which <a href=\"https://globalvoices.org/2026/10/06/young-people-are-bridging-the-climate-divide-for-oceania-and-the-caribbean/\">young people have been getting involved</a> in <a href=\"https://globalvoices.org/2026/06/09/meet-three-young-people-driving-ecological-activism-in-the-dominican-republic/\">environmental activism</a>.</p>\n<p>But even as we were struck by the beauty and diversity of <a href=\"https://globalvoices.org/2026/04/22/this-earth-day-meet-some-of-the-caribbeans-national-birds/\">the region’s national birds</a>, we learned how some of the DR’s electricity policies and outdated infrastructure tended to favour fossil fuel-generated electricity over renewables, at considerable economic and environmental cost. The ongoing debate over <a href=\"https://globalvoices.org/2026/11/08/beyond-the-beaches-the-dominican-republic-and-the-global-debate-over-deep-sea-mining/\">deep-sea mining</a> and <a href=\"https://globalvoices.org/2026/09/21/what-deep-sea-mining-could-mean-for-jamaicas-fisherfolk/\">its potential effects</a> also continued this year.</p>\n<p>One of the most disheartening pieces of environmental news this year was <a href=\"https://globalvoices.org/2026/12/01/cop-31-was-a-flop-so-where-do-small-island-developing-states-go-from-here/\">the outcome of COP31</a>. The <a href=\"https://enb.iisd.org/antalya-un-climate-change-conference-cop31-22Nov2026\">lack of consensus</a> on the final draft of the conference’s cover decision hung on a few key sticking points, including the omission of any mention of fossil fuels in the cover decision’s language; the lack of consideration for science and the related overshoot of the <a href=\"https://globalvoices.org/2021/12/05/post-cop26-a-caribbean-view-on-climate-injustice-and-1-5-to-stay-alive/\">1.5 degrees Celsius</a> benchmark; and the inadequate adaptation financing for developing countries, leaving regions like ours wondering what the next step is.</p>\n<p>Thankfully, inspired by issues like Jamaica’s beach access controversy, there are people <a href=\"https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures/\">thinking about these very things</a>.</p>\n<h3>Political issues</h3>\n<p>The impact of global political decisions had ripple effects on the region. Jamaica, for instance, <a href=\"https://globalvoices.org/2026/03/14/concerns-grow-as-jamaica-ends-cuban-medical-programme/\">ended its medical exchange programme with Cuba</a> — an initiative dating back half a century — after the United States <a href=\"https://apnews.com/article/cuban-medical-missions-caribbean-50d1c8eefb14ceee1caf983e9a8e4edb\">introduced a policy</a> cracking down on Cuban medical missions.</p>\n<p>Haiti was also significantly affected by U.S. policy: in June, the Supreme Court deemed that the Temporary Protected Status (TPS) programme for Haitians should <a href=\"https://globalvoices.org/2026/07/04/what-the-ending-of-the-u-s-temporary-protection-status-could-mean-for-haiti/\">come to an end</a>. The decision placed about 350,000 Haitians at risk of deportation at a time when their country was in the throes of a humanitarian crisis marked by <a href=\"https://globalvoices.org/2026/06/25/haiti-fleeing-is-not-enough-in-port-au-prince-and-other-major-cities/\">gang violence</a>, <a href=\"https://globalvoices.org/2026/08/29/haitis-security-crisis-forces-displacement-and-relocation/\">displacement</a>, and <a href=\"https://globalvoices.org/2026/09/27/we-cannot-take-it-anymore-haitis-informal-vendors-protest-over-gang-warfare/\">political instability</a>.</p>\n<p>As is usually the case in a region that has developed out of a colonial past, challenges often produce triumphs; one Haitian doctor, in connecting the dots between her country’s current situation and the lack of civic action, <a href=\"https://globalvoices.org/2026/07/14/i-have-never-had-the-opportunity-to-vote-how-one-haitian-doctors-initiative-is-getting-people-involved-in-civic-life/\">started an initiative</a> that teaches people about their rights and duties as citizens, with a special focus on helping young people and women take an active part in political life.</p>\n<p>The long-lasting <a href=\"https://globalvoices.org/2026/07/07/labour-day-under-a-state-of-emergency-in-trinidad-and-tobago/\">state of emergency</a> and subsequent <a href=\"https://globalvoices.org/2026/09/24/trinidad-tobagos-special-operations-bill-and-the-geography-of-development/\">Special Operations Bill</a> in Trinidad and Tobago also spurred a few thought pieces about the effects of SoEs <a href=\"https://globalvoices.org/2026/04/18/young-men-masculinity-and-states-of-emergency-in-the-caribbean/\">on young men</a> and wider <a href=\"https://globalvoices.org/2026/07/12/states-of-emergency-and-the-caribbeans-development-challenge/\">developmental hurdles</a>.</p>\n<h3>Caribbean life</h3>\n<p>Regional stories about sport, <a href=\"https://globalvoices.org/2026/10/22/riddims-against-copyright/\">music</a> and culture are always popular, and this year was no different. With the FIFA World Cup taking place from mid-June to mid-July, the Caribbean was well represented by the presence of both Curaçao and Haiti. Even though the Grenadiers were eliminated during the Round of 32, the team <a href=\"https://globalvoices.org/2026/06/27/haitis-grenadiers-bring-hope-and-joyful-moments-at-world-cup-2026/\">brought joy and unity</a> to a country <a href=\"https://globalvoices.org/2026/09/27/we-cannot-take-it-anymore-haitis-informal-vendors-protest-over-gang-warfare/\">going through</a> <a href=\"https://globalvoices.org/2026/11/09/from-a-quiet-life-to-the-terror-of-armed-gangs-the-story-of-haitis-kenscoff-district/\">a traumatic time</a>, and showed the world a different side of Haiti.</p>\n<p>Haiti’s culture and history of resistance were also on display during the country’s <a href=\"https://globalvoices.org/2026/09/13/what-the-commemoration-of-the-235th-anniversary-of-bois-caiman-means-for-haitis-memory-and-future/\">Bois Caïman</a> and <a href=\"https://globalvoices.org/2026/12/07/memory-splits-to-make-the-world-of-ancestors-a-look-at-haitis-gede-celebrations\">Gede</a> celebrations.</p>\n<p>Bad Bunny’s <a href=\"https://www.youtube.com/watch?v=G6FuWd4wNd8\">Super Bowl LX performance</a> also <a href=\"https://globalvoices.org/2026/03/22/how-bad-bunny-brought-the-issue-of-puerto-ricos-power-grid-into-world-view/\">showed how</a> culture and sociopolitical commentary can brilliantly coexist.</p>\n<h3>Other highlights and sad farewells</h3>\n<p>Two issues that the Caribbean has been grappling with this year — LGBTQ+ rights and artificial intelligence — came to the fore through two stories: after a long fight, activist <a href=\"https://globalvoices.org/2026/11/12/trinbagonian-jason-jones-wins-landmark-privy-council-judgement-deeming-buggery-laws-unconstitutional/\">Jason Jones’ victory at the Privy Council</a>, which declared Trinidad and Tobago’s buggery laws unconstitutional, and <a href=\"https://globalvoices.org/2026/06/02/the-serpent-in-the-code-what-allegations-of-ai-usage-in-the-commonwealth-short-story-prize-mean-for-regions-like-the-caribbean/\">accusations that</a> the regionally beloved Commonwealth Short Story Prize was beleaguered by AI entries, which one AI expert called “a watershed moment for creativity.”</p>\n<p>The region was also forced to say some tough goodbyes this year. Jamaica lost two musical giants, Third World’s <a href=\"https://globalvoices.org/2026/01/20/third-worlds-stephen-cat-coore-a-jamaican-who-straddled-musical-genres-dies-at-69/\">Stephen “Cat” Coore</a>, who was remembered as “one of the architects of Jamaica’s global musical legacy,” and <a href=\"https://globalvoices.org/2026/01/27/sly-dunbar-one-half-of-the-groundbreaking-riddim-twins-of-jamaican-music-dies-at-73/\">Sly Dunbar</a>, the innovative drummer and reggae music producer.</p>\n<p>In July, Barbadian cricketing legend <a href=\"https://globalvoices.org/2026/07/18/crickets-greatest-all-rounder-barbados-sir-garfield-sobers-dies-at-89/\">Sir Garfield Sobers</a> died at the age of 89, prompting a global outpouring of love and respect. Later that month came the death of poet and author <a href=\"https://globalvoices.org/2026/07/29/west-indian-by-conviction-the-caribbean-says-farewell-to-poet-and-author-ian-mcdonald/\">Ian McDonald</a>, whose novel <em>The Hummingbird Tree</em> is considered a Caribbean literary classic.</p>\n<p>Another major loss was that of <a href=\"https://globalvoices.org/2026/09/28/bye-bye-birdie-the-calypso-king-of-the-world-dies-at-91/\">The Mighty Sparrow</a>, known as the Calypso King of the World. As one online tribute read, “He didn’t just sing calypso. He helped define it.”</p>\n<p>The issues that helped define the Caribbean this year were as multi-layered as Sparrow’s songs — and just as his tunes made room for celebration, underneath the surface lies the real work of social and political commentary, of tackling pressing issues in original, innovative, and engaging ways.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/janine-mendes-franco/\">Janine Mendes-Franco</a></strong>",
           "license": "CC BY 3.0",
           "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 755
+          "words": 843
         },
         {
-          "id": "9c5d8e62c09c",
-          "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Patrick Wintour Diplomatic editor",
-          "published": "2026-12-16T16:31:39+00:00",
-          "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "3e0bfec1823f",
-          "title": "Baker becomes IPL's most expensive England player",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+          "id": "a601ed24888b",
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – India",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-16T09:14:47+00:00",
-          "summary": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+          "published": "2026-12-17T06:22:05+00:00",
+          "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
+          "words": 17
         },
         {
-          "id": "f0b588e075b1",
-          "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
-          "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+          "id": "769fcad1af30",
+          "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – India",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-16T00:42:39+00:00",
-          "summary": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
+          "published": "2026-12-17T01:42:43+00:00",
+          "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 23
         }
       ]
     },
@@ -282,6 +282,62 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "c68d3ab28710",
+          "title": "Who runs Britain, and for whom? With this 10-year plan, this country is run by you, for you | Andy Burnham",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/britain-10-year-plan-andy-burnham-housing-transport-energy-water",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Andy Burnham",
+          "published": "2026-12-17T13:31:29+00:00",
+          "summary": "Housing, transport, energy and water: people feel so many essentials are out of their control.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "b185a361e8f4",
+          "title": "The law needs to protect both AI innovation and human knowledge | Steohen LaPorte",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Stephen LaPorte",
+          "published": "2026-12-17T12:00:39+00:00",
+          "summary": "The Wikimedia Foundation’s general counsel argues that if courts choose between two absolutes, we’ll all lose The solution to our high-stakes battles over AI and copyright is expanding beyond an all-or-nothing framework of fair use, instead looking to one that gets specific about the ways…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "f1e539e08502",
+          "title": "The genius gap: how Donald Trump rewrites who counts as brilliant | Luba Kassova",
+          "url": "https://www.theguardian.com/global-development/2026/dec/17/genius-donald-trump-analysis-words-racist-sexism-women",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Luba Kassova",
+          "published": "2026-12-17T12:00:38+00:00",
+          "summary": "My analysis of the president’s words reveals a shocking picture of racist sexism that has set back women’s public standing President Trump loves geniuses. In recent weeks, as the Nvidia scandal exploded, Trump protectively hailed its CEO, Jensen Huang, as a genius.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "62b0cee4778b",
+          "title": "The UN can’t agree on a new secretary-general. What happens now?",
+          "url": "https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Ramesh Thakur, Professor of International Relations, Australian National University",
+          "published": "2026-12-17T05:08:52+00:00",
+          "summary": "UN Secretary-General António Guterres will finish his term at the end of 2026, and the nations of the world can’t settle on a successor.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
         {
           "id": "7a02a2ca636b",
           "title": "The Guardian view on funding the BBC: a botched public argument has jeopardised trust | Editorial",
@@ -300,7 +356,7 @@
           "id": "8cad924babfe",
           "title": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
           "url": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
-          "source": "The Guardian – Opinion",
+          "source": "The Guardian – Editorials",
           "section": "editorials-opinion",
           "author": "Editorial",
           "published": "2026-12-16T18:35:03+00:00",
@@ -309,34 +365,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "edaa5e3648b7",
-          "title": "Burnham’s 10-year plan must reverse Britain’s betrayal of its young – or it’s worthless | Aditya Chakrabortty",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/16/burnhams-10-year-plan-must-reverse-britains-betrayal-of-its-young-or-its-worthless",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Aditya Chakrabortty",
-          "published": "2026-12-16T18:27:21+00:00",
-          "summary": "The generation supposed to deliver a new Britain did what Tony Blair and his heirs urged, and today they are in crisis. We need a reckoning and a solution After more than a decade of Tory misrule, a new Labour man sits inside No 10.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "b282496e60f8",
-          "title": "After Punjab Congress leader Kamal Kishore Singh’s killing, politics around law and order",
-          "url": "https://indianexpress.com/article/opinion/columns/punjab-elections-law-and-order-congress-leader-killed-chandigarh-11008849/",
-          "source": "The Indian Express – Opinion",
-          "section": "editorials-opinion",
-          "author": "Manraj Grewal Sharma",
-          "published": "2026-12-16T14:23:18+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "cc96b31a8f3f",
@@ -351,34 +379,6 @@
           "license": "",
           "license_url": "",
           "words": 13
-        },
-        {
-          "id": "6cb8aa14c5c4",
-          "title": "Two years after the fall of Assad, many of Syria’s wounds remain unhealed",
-          "url": "https://theconversation.com/two-years-after-the-fall-of-assad-many-of-syrias-wounds-remain-unhealed-298653",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Pinar Dinc, Associate Professor of Political Science, Department of Political Science and Researcher, Centre for Advanced Middle Eastern Studies, Lund University",
-          "published": "2026-12-16T13:55:19+00:00",
-          "summary": "After nearly 14 years of internal conflict, there is much more to do across Syria from a transitional justice and reconstruction point of view.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
-        },
-        {
-          "id": "be2838ec27a0",
-          "title": "Parliament needs a fixed calendar. Enough with the ad hoc treatment",
-          "url": "https://indianexpress.com/article/opinion/columns/parliament-needs-a-fixed-calendar-enough-with-the-ad-hoc-treatment-11008682/",
-          "source": "The Indian Express – Opinion",
-          "section": "editorials-opinion",
-          "author": "Shashi Tharoor",
-          "published": "2026-12-16T12:13:44+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "a3710ddc6922",
@@ -402,6 +402,20 @@
       "kicker": "Technology & Money",
       "articles": [
         {
+          "id": "f7af860c3761",
+          "title": "Beyond Payments: How Lulu Financial Connects Customers to Capital",
+          "url": "https://thefintechtimes.com/blockchain/beyond-payments-how-lulu-financial-connects-customers-capital",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "abeer",
+          "published": "2026-12-17T08:49:46+00:00",
+          "summary": "Beyond Payments: How Lulu Financial Connects Customers to Capital abeer Thu, 17 Dec 2026 - 08:49",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
           "id": "2b1d87d2d850",
           "title": "Coinflow raises $42m",
           "url": "https://www.finextra.com/newsarticle/48909/coinflow-raises-42m?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -417,7 +431,7 @@
         },
         {
           "id": "ba6355a43ad8",
-          "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+          "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
           "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
           "source": "TechCrunch – Fintech",
           "section": "fintech-taxtech",
@@ -428,6 +442,34 @@
           "license": "",
           "license_url": "",
           "words": 14
+        },
+        {
+          "id": "66c72444863f",
+          "title": "AI shopping agents in 2027: trust, rails and who gets the credit",
+          "url": "https://thefintechtimes.com/ai-ml/ai-shopping-agents-2027-trust-rails-and-who-gets-credit",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-16T20:40:05+00:00",
+          "summary": "AI shopping agents in 2027: trust, rails and who gets the credit ai_editor Wed, 16 Dec 2026 - 20:40",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "44aa36242887",
+          "title": "OceanFirst Bank signs for FIS Commercial Loan Servicing",
+          "url": "https://www.finextra.com/pressarticle/111990/oceanfirst-bank-signs-for-fis-commercial-loan-servicing?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-16T16:18:00+00:00",
+          "summary": "FIS (NYSE: FIS), a global leader in financial technology, today announced that OceanFirst Bank has selected FIS Commercial Loan Servicing as part of its strategy to continue growing its commercial banking franchise.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
         },
         {
           "id": "0f5b778915e1",
@@ -444,20 +486,6 @@
           "words": 28
         },
         {
-          "id": "6be011099f58",
-          "title": "Google's revamped Gemini agent gets purchasing power",
-          "url": "https://www.finextra.com/newsarticle/48907/googles-revamped-gemini-agent-gets-purchasing-power?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-16T15:30:00+00:00",
-          "summary": "Google has given its Gemini AI agent the ability to make purchases for users as part of a wider revamp designed to help it compete with Meta's Muse and OpenAI's Dots.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
-        },
-        {
           "id": "a2a991b81f5c",
           "title": "How Emirates NBD Is Building AI into Banking at Scale",
           "url": "https://thefintechtimes.com/ai-ml/how-emirates-nbd-building-ai-banking-scale",
@@ -470,34 +498,6 @@
           "license": "",
           "license_url": "",
           "words": 17
-        },
-        {
-          "id": "f39b3ba3d1f7",
-          "title": "Anti-Financial Crime Tech Is an Industry of Small Specialists",
-          "url": "https://thefintechtimes.com/regulation/anti-financial-crime-tech-industry-small-specialists",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-16T08:40:12+00:00",
-          "summary": "Anti-Financial Crime Tech Is an Industry of Small Specialists ai_editor Wed, 16 Dec 2026 - 08:40",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "94aad2e0dbd5",
-          "title": "New Global Index to Rank Anti-Financial Crime Tech Ecosystems",
-          "url": "https://thefintechtimes.com/regulation/new-global-index-rank-anti-financial-crime-tech-ecosystems",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-16T08:40:05+00:00",
-          "summary": "New Global Index to Rank Anti-Financial Crime Tech Ecosystems ai_editor Wed, 16 Dec 2026 - 08:40",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
         }
       ]
     },
@@ -506,48 +506,6 @@
       "title": "Tax News & Policy Updates",
       "kicker": "The Tax Desk",
       "articles": [
-        {
-          "id": "34161bc608e5",
-          "title": "Bombay HC Refuses to Quash ₹11,526 Crore Customs SCN against Skoda Auto Volkswagen [Read Order]",
-          "url": "https://www.taxscan.in/excise-customs/bombay-hc-refuses-to-quash-11526-crore-customs-scn-against-skoda-auto-volkswagen-read-order",
-          "source": "Taxscan (India)",
-          "section": "tax-policy",
-          "author": "Kavi Priya",
-          "published": "2026-12-16T12:10:25+00:00",
-          "summary": "Delay in finalising provisional customs assessments does not automatically result in deemed finalisation, particularly where the importer has not furnished the required documents.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
-        },
-        {
-          "id": "81eda4a2f0f1",
-          "title": "ULIP Plans: What Should You Know About Fund Switching, Charges and Policy Benefits?",
-          "url": "https://www.taxscan.in/news-updates/ulip-plans-what-should-you-know-about-fund-switching-charges-and-policy-benefits",
-          "source": "Taxscan (India)",
-          "section": "tax-policy",
-          "author": "Taxscan Team",
-          "published": "2026-12-16T12:06:20+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "927fc2489fb3",
-          "title": "GST Cancellation Order Uploaded Before Its Actual Passing Date: Allahabad HC Sets Aside Appellate Order Rejecting Appeal on Limitation [Read Order]",
-          "url": "https://www.taxscan.in/gst/gst-cancellation-order-uploaded-before-its-actual-passing-date-allahabad-hc-sets-aside-appellate-order-rejecting-appeal-on-limitation-read-order",
-          "source": "Taxscan (India)",
-          "section": "tax-policy",
-          "author": "Solony Padhi",
-          "published": "2026-12-16T11:58:49+00:00",
-          "summary": "Allahabad HC Sets Aside GST Appeal Rejection After Finding Portal Upload Date Preceded Cancellation Order’s Actual Passing Date.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
         {
           "id": "f4ea96e3097e",
           "title": "2026: From demanding the impossible to reshaping the global tax system",
@@ -591,6 +549,20 @@
           "words": 45
         },
         {
+          "id": "4d52badf0fed",
+          "title": "After Amount A: Exploring the US Role in a Destination-Based Stabilizing Framework",
+          "url": "https://taxfoundation.org/research/all/global/destination-based-corporate-tax-pillar-one-amount-a/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Alan Cole",
+          "published": null,
+          "summary": "In the last decade countries have increasingly attempted to tax cross-border business according to where the customer is, an approach known as destination-based taxation. However, many of today’s destination-based tax ideas, such as tariffs and digital services taxes (DSTs), are of poor quality.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
           "id": "d89501cc44fb",
           "title": "2026 Tax Policy Year in Review: Tariffs, Wealth Taxes, and What’s Next in 2027",
           "url": "https://taxfoundation.org/podcast/all/2026-tax-policy-review/",
@@ -603,20 +575,6 @@
           "license": "",
           "license_url": "",
           "words": 32
-        },
-        {
-          "id": "efbe57bda375",
-          "title": "Rental Housing Investment Act Would Add 640,000 New Homes and Grow the Economy",
-          "url": "https://taxfoundation.org/blog/rental-housing-investment-act-rhia-housing-supply-analysis/",
-          "source": "Tax Foundation",
-          "section": "tax-policy",
-          "author": "Richard DiSalvo",
-          "published": null,
-          "summary": "The proposed Rental Housing Investment Act (RHIA) would be a step toward full expensing, allowing developers to immediately deduct up to $150,000 of construction costs per new rental unit ($250,000 for units meeting affordability tests).",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 35
         }
       ]
     },
@@ -654,18 +612,46 @@
           "words": 41
         },
         {
-          "id": "a38b3c291e8e",
-          "title": "2026 Retro: AI Experiments - All Things Product Podcast with Teresa Torres & Petra Wille",
-          "url": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille/",
-          "source": "Product Talk",
+          "id": "a1cc06fede89",
+          "title": "Is Scrum Still Relevant for Product Managers?",
+          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
+          "source": "Roman Pichler",
           "section": "product-analysis",
-          "author": "Teresa Torres",
-          "published": "2026-12-15T14:00:00+00:00",
-          "summary": "Listen to this episode on: Spotify | Apple Podcasts Teresa Torres asked her readers what they're most excited to learn in 2027. Every single answer, without exception, was AI.",
+          "author": "Roman Pichler",
+          "published": "2026-12-14T08:55:52+00:00",
+          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 29
+          "words": 36
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
         },
         {
           "id": "21f59dea13c6",
@@ -694,6 +680,20 @@
           "license": "",
           "license_url": "",
           "words": 34
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
         }
       ]
     },
@@ -703,74 +703,88 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "5d5f694a8826",
-          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-          "source": "TechCrunch",
+          "id": "4686a8443f57",
+          "title": "Why 2027’s AI economy will run on university-trained skills",
+          "url": "https://www.fastcompany.com/91658061/why-2027s-ai-economy-will-run-on-university-trained-skills",
+          "source": "Fast Company",
           "section": "business-trends",
-          "author": "Rebecca Bellan",
-          "published": "2026-12-17T00:21:58+00:00",
-          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+          "author": "Jason Schupbach",
+          "published": "2026-12-17T13:00:00+00:00",
+          "summary": "Every few months, a new artificial intelligence tool arrives and sparks a now familiar conversation across boardrooms and design studios about how creative work is evolving.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 31
+          "words": 26
         },
         {
-          "id": "193de4c2c4b1",
-          "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+          "id": "b1167c88df6d",
+          "title": "‘You’re fired as a Service’: Companies can now outsource firing you, and the internet isn’t happy",
+          "url": "https://www.fastcompany.com/91659496/youre-fired-as-a-service-companies-can-now-outsource-firing-you-and-the-internet-isnt-happy",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "María José Gutiérrez Chávez",
+          "published": "2026-12-17T13:00:00+00:00",
+          "summary": "As layoffs become routine, firing has become a business of its own. Deel, a payroll and human resources platform, is drawing backlash on social media over the company’s newest product: Deel Termination Service. The new offering lets employers hand off terminations to Deel.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "b57d83f77c9c",
+          "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+          "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-17T00:18:13+00:00",
-          "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+          "published": "2026-12-17T12:20:07+00:00",
+          "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "1602d01abd2f",
+          "title": "How Higgsfield built a fast-growing business around AI video",
+          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Kate Park",
+          "published": "2026-12-17T04:53:24+00:00",
+          "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 20
         },
         {
-          "id": "61f399e23649",
-          "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-          "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-17T00:10:30+00:00",
-          "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "e794e836ec9f",
-          "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+          "id": "fee296bf719f",
+          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
           "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Kirsten Korosec",
-          "published": "2026-12-16T22:30:49+00:00",
-          "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+          "author": "Connie Loizos",
+          "published": "2026-12-17T01:25:21+00:00",
+          "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 25
+          "words": 12
         },
         {
-          "id": "c3f8740808c0",
-          "title": "4 states suing Anthropic, OpenAI, Meta, SpaceX, Alphabet over AI safety concerns: Here’s what they’re demanding",
-          "url": "https://www.fastcompany.com/91659238/states-suing-anthropic-openai-meta-spacex-alphabet-over-ai-safety-concerns-what-theyre-demanding",
-          "source": "Fast Company",
+          "id": "624cc6e8f081",
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Jennifer Mattson",
-          "published": "2026-12-16T21:00:00+00:00",
-          "summary": "Four U.S. states are sounding the alarm over AI. On Wednesday, attorneys general from Kentucky, New Hampshire, New Mexico, and Rhode Island sued major technology companies developing advanced “high-risk” artificial intelligence models, citing the risk of catastrophic danger on the scale of nuclear weapons.",
+          "author": "Lucas Ropek",
+          "published": "2026-12-17T01:09:22+00:00",
+          "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 44
+          "words": 21
         },
         {
           "id": "d71e908abc99",
@@ -785,20 +799,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "e08e0dc7bc2c",
-          "title": "The IRS says Americans born before this date could qualify for 2 valuable tax breaks",
-          "url": "https://www.fastcompany.com/91659154/the-irs-says-americans-born-before-this-date-could-qualify-for-2-valuable-tax-breaks",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Anna-Louise Jackson",
-          "published": "2026-12-16T20:15:00+00:00",
-          "summary": "Turning 65 is no longer synonymous with retirement for most Americans, but that milestone birthday still unlocks Medicare eligibility—and a relatively new tax break from the Internal Revenue Service.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 29
         },
         {
           "id": "3292557a0d55",
@@ -821,6 +821,13 @@
     {
       "name": "Al Jazeera",
       "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -889,6 +896,13 @@
       "full_text": false
     },
     {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
       "name": "Silicon Valley Product Group",
       "site": "https://www.svpg.com",
       "license": "",
@@ -905,13 +919,6 @@
     {
       "name": "Tax Justice Network",
       "site": "https://taxjustice.net",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "Taxscan (India)",
-      "site": "https://www.taxscan.in",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -971,30 +978,17 @@
       "license": "",
       "license_url": "",
       "full_text": false
-    },
-    {
-      "name": "The Indian Express – India",
-      "site": "https://indianexpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "The Indian Express – Opinion",
-      "site": "https://indianexpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
     }
   ],
   "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
-    "Roman Pichler: 415 Client Error: Unsupported Media Type for url: https://www.romanpichler.com/feed/",
-    "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
-    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
     "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
