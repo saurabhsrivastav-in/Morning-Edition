@@ -5,69 +5,69 @@
     "date": "2026-12-18",
     "date_long": "Friday, 18 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-18T03:53+05:30",
+    "generated_at": "2026-12-18T18:44+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 46,
-    "reading_minutes": 9,
+    "total_articles": 47,
+    "reading_minutes": 12,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
       "fintech-taxtech": 7,
-      "tax-policy": 5,
+      "tax-policy": 6,
       "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
       {
-        "term": "product",
+        "term": "people",
         "count": 7
       },
       {
-        "term": "world",
-        "count": 5
+        "term": "product",
+        "count": 6
       },
       {
-        "term": "congress",
+        "term": "services",
         "count": 4
       },
       {
-        "term": "security",
+        "term": "time",
         "count": 4
       },
       {
-        "term": "plan",
+        "term": "trump",
         "count": 4
       },
       {
-        "term": "role",
+        "term": "need",
         "count": 4
       },
       {
-        "term": "secretary",
+        "term": "public",
         "count": 4
-      },
-      {
-        "term": "management",
-        "count": 4
-      },
-      {
-        "term": "donald trump",
-        "count": 3
       },
       {
         "term": "guardian view",
         "count": 3
       },
       {
-        "term": "overrides trump",
+        "term": "digital",
+        "count": 3
+      },
+      {
+        "term": "mangione faces",
         "count": 2
       },
       {
-        "term": "trump veto",
+        "term": "life prison",
+        "count": 2
+      },
+      {
+        "term": "luigi mangione",
         "count": 2
       }
     ],
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "45,635.00",
-        "change_pct": 3.77,
+        "display": "44,161.00",
+        "change_pct": -3.1,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,473.10",
-        "change_pct": 9.11,
+        "display": "1,432.03",
+        "change_pct": -0.54,
         "source": "CoinGecko"
       }
     ]
@@ -122,9 +122,9 @@
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 17",
-    "definition": "edit · refresh · view Word of the day for December 17 according to adv Based on what is said or stated by; on the authority of; by the order of. Depending on.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261217000000/en",
+    "word": "Word of the day for December 18",
+    "definition": "edit · refresh · view Word of the day for December 18 shaheed n (Islam, Sikhism) A Muslim or Sikh martyr, specifically, one who has died fulfilling a religious commandment and is thus promised a place in Paradise.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261218000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,144 +136,144 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "e53ffe2366d7",
-          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "id": "a23ede57b57a",
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-17T22:21:37+00:00",
-          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
-          "id": "c4e9e528913e",
-          "title": "Trump blasts Congress for overriding his Epstein files bill",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-          "source": "Al Jazeera",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-17T22:16:29+00:00",
-          "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 10
-        },
-        {
-          "id": "79686bb36987",
-          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-17T22:13:02+00:00",
-          "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+          "published": "2026-12-18T13:12:29+00:00",
+          "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
         },
         {
-          "id": "ed078a1cffb0",
-          "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+          "id": "f1f8259a0cd3",
+          "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+          "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-18T13:07:59+00:00",
+          "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "e6045eabd9be",
+          "title": "The organization Charlie Kirk founded looks to a post-Trump future",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
           "source": "NPR News",
           "section": "national-international",
-          "author": "The Associated Press",
-          "published": "2026-12-17T22:09:22+00:00",
-          "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+          "author": "Kate Bartlett",
+          "published": "2026-12-18T13:03:38+00:00",
+          "summary": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 26
+          "words": 18
         },
         {
-          "id": "d8dcf0a7e0e2",
-          "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-          "source": "The Guardian – World",
+          "id": "06b33772171a",
+          "title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
+          "url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
+          "source": "Al Jazeera",
           "section": "national-international",
-          "author": "Reuters",
-          "published": "2026-12-17T21:58:47+00:00",
-          "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board…",
+          "author": "",
+          "published": "2026-12-18T12:31:23+00:00",
+          "summary": "United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 20
         },
         {
-          "id": "3c96f6176c6c",
-          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Tiago Rogero South America correspondent",
-          "published": "2026-12-17T19:21:42+00:00",
-          "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition”…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "6f6bc3707744",
-          "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+          "id": "af581b936312",
+          "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+          "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Ava Berger",
-          "published": "2026-12-17T19:04:18+00:00",
-          "summary": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
+          "author": "Suzanne Nuyen",
+          "published": "2026-12-18T12:24:39+00:00",
+          "summary": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 23
+          "words": 32
         },
         {
-          "id": "3b008ec6e7d0",
-          "title": "The critical work of maintaining our justice systems",
-          "url": "https://globalvoices.org/2026/12/17/the-critical-work-of-maintaining-our-justice-systems/",
+          "id": "705e8d6ab60b",
+          "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+          "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Matt Andrews for MetDesk",
+          "published": "2026-12-18T11:17:06+00:00",
+          "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "e6980b327cac",
+          "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Michelle R Smith",
+          "published": "2026-12-18T11:00:06+00:00",
+          "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "305b2e19b480",
+          "title": "India mine blast toll rises to 42 as search for missing workers continues",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-18T06:13:25+00:00",
+          "summary": "The disaster has also raised questions about how many workers were inside the mine when the explosion occurred.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "4923cc6fa925",
+          "title": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
+          "url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak/",
           "source": "Global Voices",
           "section": "national-international",
-          "author": "Malka Older",
-          "published": "2026-12-17T18:40:00+00:00",
-          "summary": "To work toward a just world, we need to recognize justice as a critical element in our societies. We hope this spotlight helps that to happen.",
-          "full_html": "<p><em>Justice is surprisingly invisible, considering how fundamental it is to the workings of our societies</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/17/the-critical-work-of-maintaining-our-justice-systems/\">Global Voices</a></p><p>Image via Canva Pro.</p>\n<p><em>This post is part of Global Voices’ November 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/justice-as-infrastructure/\">Justice as infrastructure</a>.” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law (<a href=\"https://hiil.org/\">HiiL</a>) to highlight the ways justice functions as critical infrastructure for any society. You can support this coverage by donating <a href=\"https://globalvoices.org/2026/10/28/support-global-voices-spotlight-justice-as-infrastructure/\">here</a>.</em></p>\n<p>When I was a teenager, a writing teacher gave my class an assignment to reference abstract terms using concrete images, starting with “justice.” I think I wrote something about marble columns. Now have to try not to be embarrassed by how trite an idea that was, but the real problem is less that it was obvious and overused than that it’s an entirely impersonal, distant conception of what justice means: something connected with wealth, status, image, and formality, rather than something that affects us all every day.</p>\n<p>Justice is surprisingly invisible, considering — or perhaps because of — how fundamental it is to the workings of our societies. It is both vast and arcane, mediated by lawyers, judges, and other professionals with years of training and specialized vocabularies. It can seem entirely disconnected from our concerns, and yet underpins nearly everything, from transactions to traffic to ownership to safety. </p>\n<p>That’s why I find Jude Udo Ilo’s <a href=\"https://globalvoices.org/2026/11/11/justice-is-the-infrastructure-the-world-keeps-forgetting/\">conceptualization of justice as infrastructure in the opening editorial of this spotlight</a> so apt, and so useful. To achieve more justice in the world, we need more people to realize that justice is important: not vaguely and distantly, like an unexamined sense that every country should have an impressive building with columns where weighty matters are discussed; but concretely and urgently, in the large and small ways that affect everyone. </p>\n<p>The range of examples in this spotlight help with that understanding. Justice, and injustice, go far beyond <a href=\"https://globalvoices.org/2026/11/20/the-ongoing-efforts-to-get-ecocide-recognized-at-the-international-criminal-court/\">raising questions of ecocide with the International Criminal Court</a> or the <a href=\"https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/\">ruling on the Myanmar genocide at the International Court of Justice</a>, though both of those are vitally important. It’s also <a href=\"https://globalvoices.org/2026/11/24/in-kyrgyzstan-public-meetings-with-the-president-turn-into-a-quest-to-seek-justice/\">people finding ways to make themselves heard in Kyrgyzstan</a> when the formal justice systems fail them; the tragic recourse to <a href=\"https://globalvoices.org/2026/11/25/jailed-for-being-poor-forgotten-by-slow-courts-in-nigeria-saved-by-strangers-online/\">going viral online when jailed for debt in Nigeria</a>; the way an <a href=\"https://globalvoices.org/2026/12/11/conservation-and-justice-in-an-indian-jungle-the-pipes-outside-bahubalis-forest/\">environmental injustice in India was finally remedied</a>; and <a href=\"https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings/\">small fishing communities in Uganda demanding accountability from an international organization</a>. Reading these stories reminds us of the many ways in which justice is fundamental, and how crucial it is to be aware when it fails us.  </p>\n<p>While these stories help us connect to the immediate needs and benefits of justice, we also need to connect that understanding to the systems that attempt to formalize justice in a country, and how those systems succeed and fail. The narrative analysis column <a href=\"https://globalvoices.org/special/undertones/\">Undertones</a> focused this month on the <a href=\"https://globalvoices.org/2026/09/21/russian-tiktokers-wanted-to-vote-for-an-anti-war-agenda-putins-farce-elections-did-not-allow-that/\">justice system in Venezuela</a>, and narratives about its importance during the complex, turbulent transition that country is currently experiencing. We also cover the rather telling pattern of <a href=\"https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/\">judicial reform progress in Senegal</a>, changes in <a href=\"https://globalvoices.org/2026/11/17/in-win-against-impunity-indonesian-court-orders-the-reform-of-military-justice-law/\">military law in Indonesia</a>, and the way that <a href=\"https://globalvoices.org/2026/11/16/making-injustice-legal-how-israeli-law-legitimizes-apartheid-genocide-and-impunity/\">unjust laws make injustice legal in Israel</a>.</p>\n<p>As those stories show, it’s important to be aware of the power of the judicial system to do harm, and several of the stories this month focus on the harm to activists and opposition when the power of the state is leveraged against them in legal ways. A <a href=\"https://globalvoices.org/2026/11/03/egypts-crackdown-on-independent-media-reaches-mada-masr-as-editor-faces-trial/\">crackdown on independent media in Egypt</a>, the <a href=\"https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/\">first sentencing under a national security law in Macau</a>, a <a href=\"https://globalvoices.org/2026/11/18/who-will-respond-jailed-hong-kong-pro-democracy-activist-joshua-wong-fears-being-forgotten-amid-10-year-sentence/\">jailed Hong Kong activist hoping his cause isn’t forgotten</a>, and a <a href=\"https://globalvoices.org/2026/11/14/letter-from-a-jailed-azerbaijani-political-prisoner-reveals-deadly-consequences-of-silence/\">letter from a political prisoner in Azerbaijan</a> all demonstrate the importance of distinguishing a system of laws and legal practitioners from a system aiming for justice.</p>\n<p>Physical infrastructure like roads and electrical grids is often taken for granted until it breaks, but fixing it after a failure is far less efficient than recognizing its value and maintaining it. Similarly, we might notice justice when it fails spectacularly or when the failure affects us directly, but that’s not enough. To work toward a just world, we need to recognize justice as a critical element in our societies. We hope this spotlight helps that to happen.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/malka-older/\">Malka Older</a></strong>",
+          "author": "Gabriela Mesones Rojo",
+          "published": "2026-12-18T06:00:54+00:00",
+          "summary": "How do authoritarian governments manufacture online support and silence dissent? Mariví Marín explores digital propaganda, cross-border coordination and the fight to protect online communities in Latin America.",
+          "full_html": "<p><em>Mariví Marín Vázquez on when controlling the digital conversation becomes a tool for controlling society</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak/\">Global Voices</a></p><p>Collage created using Canva, featuring a photograph courtesy of the Fórum 2000 photography team. Used with permission.</p>\n<p><i>This post is part of Global Voices’ December 2026 Spotlight series, “</i><a href=\"https://globalvoices.org/special/digital-communities/\"><i>Digital communities</i></a><i>.” In this Spotlight, Global Voices, in partnership with <em><a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a></em>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by </i><a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\"><i>donating here</i></a><i>.</i></p>\n<p>For over a decade, Venezuelan political scientist Mariví Marín Vázquez has investigated how authoritarian governments in Latin America use digital spaces to consolidate power, manipulate public opinion and restrict civic freedoms. She is the founder and executive director of <a href=\"https://proboxve.org/en/\">Observatorio ProBox</a>, an independent digital observatory established in 2019, following initial research into online manipulation in Venezuela in 2018.</p>\n<p>Initially focused on <a href=\"https://proboxve.org/en/articulos/\">Venezuela</a>, ProBox expanded its investigations to <a href=\"https://proboxve.org/en/investigacion/category/cuba-en/\">Cuba</a> and <a href=\"https://proboxve.org/en/investigacion/category/nicaragua-en/\">Nicaragua</a> in 2021, and <a href=\"https://proboxve.org/en/investigacion/tag/el-salvador-en/\">El Salvador</a> in 2022. Today, its work extends across the region, examining how governments and political actors exploit social media platforms to shape public debate. Through data analysis, open-source intelligence and social listening, the organization identifies and documents coordinated networks, automated accounts, propaganda campaigns and disinformation strategies designed to influence online conversations.</p>\n<p>ProBox’s research goes beyond documenting manipulation within individual countries; it also examines how authoritarian governments reinforce one another’s narratives and communication strategies across borders. In particular, its investigations have highlighted how <a href=\"https://proboxve.org/en/investigacion/freedom-on-the-net-2026-en/\">Venezuela, Cuba and Nicaragua</a> amplify shared political messages, coordinate narratives around regional events, and use similar tactics to discredit critics, redirect public attention and manufacture the appearance of popular support. These strategies can be further reinforced by international alliances and the circulation of authoritarian narratives beyond the region.</p>\n<p>As digital platforms become increasingly central to political participation, protest movements and access to independent information, controlling the online environment has become another instrument of political control. Via WhatsApp and online, Global Voices spoke with Marín Vázquez about the ways in which censorship, surveillance, propaganda and coordinated disinformation can work together to make dissent less visible, undermine trust and discourage people from organizing.</p>\n<p><strong>Global Voices (GV): Over the last few years, how have the threats facing digital communities evolved? How are authoritarian governments changing the way they monitor, manipulate, intimidate or silence online communities, and what role is artificial intelligence (AI) beginning to play in these strategies?</strong></p>\n<blockquote><p><strong>Mariví Marín Vázquez (MMV):</strong> What has changed is how closely online threats are connected to what can happen to you offline. A post can lead to harassment, losing your job, or detention. And when authorities make someone’s punishment public, the fear reaches many more people. You don’t need to arrest everyone to make a whole community afraid to speak.</p>\n<p>At ProBox, we see censorship, propaganda, and surveillance working together. Governments block information while filling platforms with their own messages, making public support look larger and criticism seem more isolated. Nicaragua <a href=\"https://proboxve.org/wp-content/uploads/2025/03/ProBoxVE-Nicaragua-2023-2024-Report.pdf\">shows how far this can go</a>: the closure of independent media and civic organizations, persecution, and forced exile have left people with very little room to speak safely. That pressure also shapes what we see online. The absence of visible criticism cannot be taken as support for the government.</p>\n<p>AI gives governments more ways to expand that control. Our research on Cuba examines government surveillance and the <a href=\"https://proboxve.org/en/investigacion/cubas-new-identity-law/\">collection of biometric information</a>, while the majority of the people don’t have electricity the majority of the day. In Venezuela, the <a href=\"https://www.aspi.org.au/report/warning-signals/\">Australian Strategic Policy Institute (ASPI) report</a> I contributed to explores <a href=\"https://advox.globalvoices.org/2026/11/03/warning-signals-venezuela-and-the-risk-of-ai-powered-chinese-digital-authoritarianism/\">how Chinese AI could strengthen</a> existing surveillance systems. We cannot assume every announced capability is already operating, but we should demand answers before these tools become harder to challenge.</p></blockquote>\n<p><strong>GV: As governments have become more sophisticated in controlling digital spaces in recent years, digital activism and online protests have also changed. How have protest movements adapted their strategies? Are there new forms of digital resistance or ways of circumventing censorship and surveillance?</strong></p>\n<blockquote><p><strong>MMV:</strong> People are thinking much more carefully about what they share, where they share it, and who could be exposed. Sometimes resistance means keeping evidence safe, helping someone access blocked news, or making sure a story survives after the person who reported it has been silenced.</p>\n<p>Collaboration has become essential. Journalists inside a country can work with colleagues abroad, and several outlets can publish the same investigation. In Nicaragua, <a href=\"https://proboxve.org/2023/06/22/la-protesta-ciudadana-vs-la-ficcion-estatal-en-linea/\">preserving the memory</a> of the 2018 protests challenges the government’s effort to rewrite what happened. In Venezuela, Operation Retweet uses <a href=\"https://globalvoices.org/2024/08/19/venezuelans-use-ai-avatars-and-instagram-live-to-fight-back-maduros-repression/\">clearly identified AI avatars</a> to share verified news while protecting journalists’ identities.</p>\n<p>Meanwhile, generative AI has made manipulation more sophisticated and put it within reach of more people. It also helps us investigate: we can process information and find patterns faster — but when platforms close their <a href=\"https://en.wikipedia.org/wiki/API\">APIs</a> or deny meaningful access to data, they make that work much harder.</p>\n<p>I believe that trust remains central. People need someone they can turn to when they doubt a message or face a threat. Those relationships take years to build, and they need support beyond moments of crisis.</p></blockquote>\n<p><strong>GV: AI has made it easier to generate content, imitate real people, and flood digital spaces with competing narratives. Are you seeing a shift toward more coordinated disinformation campaigns? How can communities distinguish between organic online conversations and artificially amplified narratives?</strong></p>\n<blockquote><p><strong>MMV:</strong> Yes, although these campaigns existed long before generative AI. We have documented networks where automated accounts work alongside real people who receive instructions, and sometimes payments, to promote particular messages. AI makes it easier to produce more content, imitate credible voices, and adapt a message for different audiences.</p>\n<p>These issues are not only present in closed context; our work with partners in Colombia and Bolivia also shows how manipulation feeds on existing polarization, using electoral disputes and accusations of fraud to deepen distrust. The political contexts differ, but manipulation can exploit divisions in all of them.</p>\n<p>I would encourage people to look beyond a single post. Where did the information first appear? Are different accounts repeating exactly the same words? Is there independent reporting that supports the claim?</p>\n<p>These clues deserve investigation; they are not proof on their own. Real communities also coordinate, and repetition does not automatically mean bots. Likewise, an AI detector cannot settle whether something is authentic. A trending topic tells us what is getting attention on a platform. It cannot tell us, by itself, what a whole country thinks.</p></blockquote>\n<p><strong>GV: Looking ahead, what worries you most about the intersection of AI, authoritarianism, and digital communication? And what gives you hope?</strong></p>\n<blockquote><p><strong>MMV:</strong> I worry about how much governments can learn about people who have almost no way of knowing how their information is being used. AI could make that imbalance worse. I also worry about exhaustion: when people feel that everything might be false and speaking brings consequences, withdrawing can seem like the safest option.</p>\n<p>What gives me hope is seeing people continue to help one another, share knowledge, and report what is happening despite those risks. We see that commitment across the region.</p>\n<p>But commitment needs resources. Independent media and civil society need sustained funding, security support, and access to data. Governments and companies must answer for technologies used to repress people. And communities need a real say in decisions about the digital spaces they depend on.</p></blockquote>\n<strong>Written by <a href=\"https://globalvoices.org/author/gabriela-mesones-rojo/\">Gabriela Mesones Rojo</a></strong>",
           "license": "CC BY 3.0",
           "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 707
+          "words": 1215
         },
         {
           "id": "fab2d4342ea6",
-          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+          "title": "Two Indian sailors missing after fire breaks out on tanker off Djibouti's coast",
           "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – India",
           "section": "national-international",
           "author": "",
           "published": "2026-12-17T14:42:20+00:00",
-          "summary": "India said the vessel was attacked on Wednesday and that two of the missing were Indian nationals.",
+          "summary": "Seven people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "b4dd27c32ede",
-          "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-17T08:47:00+00:00",
-          "summary": "The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
+          "words": 22
         }
       ]
     },
@@ -282,6 +282,48 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "9fa21cdfcdd4",
+          "title": "The new TV ads about motor neurone disease are brutal. They need to be: take it from me, that’s the reality | Nick Varley",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/adverts-raising-awareness-motor-neurone-disease-brutal-reality",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Nick Varley",
+          "published": "2026-12-18T12:00:08+00:00",
+          "summary": "Celeb-driven coverage of MND undoubtedly helps, but it never shows the grim reality. These ads simply tell an important truth The past few weeks have been brutal. Absolutely brutal. In mid-September, I was walking. Not very well or very far.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "d33209e81749",
+          "title": "Donald Trump: you can’t hide the Epstein files anymore",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/donald-trump-epstein-files-congress",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Katie Phang",
+          "published": "2026-12-18T11:30:05+00:00",
+          "summary": "The historic vote in Congress is a first, and bipartisan, step toward justice Four hundred fifteen to five in the House. Ninety-eight to one in the Senate. Those are remarkable numbers for a Congress that usually can’t agree on the color of the sky.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "2a5331f7b675",
+          "title": "Americans may be losing interest in both parties. Are more votes up for grabs? | Justin Gest",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/democrats-republicans-votes",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Justin Gest",
+          "published": "2026-12-18T11:00:07+00:00",
+          "summary": "At a time of polarization, our research shows a striking number of Americans willing to consider candidates from across the aisle For the last two decades, American politics has been defined by the ideological purification of its political parties and an intensifying disdain for people…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
         {
           "id": "0c0039315659",
           "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
@@ -325,20 +367,6 @@
           "words": 42
         },
         {
-          "id": "6cb06c1a84dc",
-          "title": "Does Andy Burnham’s 10-year plan live up to the hype? Our panel responds",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/andy-burnham-10-year-plan-hype-panel",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Astrid Barltrop, John McDonnell, Christopher Hayes, Penny East, Henry Hill and Anand Menon",
-          "published": "2026-12-17T16:17:25+00:00",
-          "summary": "The prime minister’s long-awaited vision statement is ambitious, but the devil is in the detail. Our writers ask how much is actually achievable Continue reading...",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
           "id": "d29b74e3b4d6",
           "title": "UN secretary general: why the deadlock over the top job matters for the world",
           "url": "https://theconversation.com/un-secretary-general-why-the-deadlock-over-the-top-job-matters-for-the-world-299382",
@@ -351,34 +379,6 @@
           "license": "",
           "license_url": "",
           "words": 12
-        },
-        {
-          "id": "1b33e68f4c60",
-          "title": "Spare a thought for Australia’s film nerds this Christmas – waiting for movies that won’t arrive until the juicy discourse is over | Rebecca Shaw",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/spare-a-thought-for-australias-film-nerds-this-christmas-waiting-for-movie-release-dates",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Rebecca Shaw",
-          "published": "2026-12-17T14:00:43+00:00",
-          "summary": "For an annoying loudmouth with opinions, this is a special form of torture at what is meant to be a wonderful time of year The month leading up to Christmas is meant to be a jolly time, filled with events and cheer and slacking off…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "17ab21d0e5e9",
-          "title": "It’s the end of the world as we know it (and AI don’t feel fine) | Paul Daley",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Paul Daley",
-          "published": "2026-12-17T14:00:42+00:00",
-          "summary": "Amid the clamour of cyber-attacks and international AI disruption, even the sounds of Test cricket and the siren call of a comfy beach can’t invoke the usual year’s end torpor Ever since the researchers at Anthropic warned a few months back that artificial intelligence could…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         },
         {
           "id": "7a02a2ca636b",
@@ -402,6 +402,34 @@
       "kicker": "Technology & Money",
       "articles": [
         {
+          "id": "ab9fbca5e528",
+          "title": "Finextra & Volante release the sixth edition of The Payments Modernisation Survey",
+          "url": "https://www.finextra.com/newsarticle/48914/finextra--volante-release-the-sixth-edition-of-the-payments-modernisation-survey?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-18T09:00:00+00:00",
+          "summary": "This year’s 'Payments Modernisation Survey 2026’, offering a 2026 snapshot of the banking industry's payments modernisation agenda, is now available to download.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "e9809f2f6926",
+          "title": "Lloyds tackles data poverty with refurbished phones to help people access online services",
+          "url": "https://www.finextra.com/newsarticle/48916/lloyds-tackles-data-poverty-with-refurbished-phones-to-help-people-access-online-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-18T00:01:00+00:00",
+          "summary": "Lloyds Banking Group is working with Vodafone, Crisis and Madlug to help people facing digital exclusion get online and stay connected, providing around 500 refurbished smartphones alongside six months of mobile connectivity.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
           "id": "a0ee223712d6",
           "title": "Airwallex chooses Manchester for UK regional hub",
           "url": "https://www.finextra.com/newsarticle/48915/airwallex-chooses-manchester-for-uk-regional-hub?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -414,34 +442,6 @@
           "license": "",
           "license_url": "",
           "words": 20
-        },
-        {
-          "id": "867457373b08",
-          "title": "Revolut launches credit cards in the UK",
-          "url": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-17T15:53:00+00:00",
-          "summary": "Revolut has launched its first credit cards in the UK as it continues its assault on traditional high street lenders.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "d5ccf22550ce",
-          "title": "Rabobank agrees 10-year mortgage deal with Cognizant",
-          "url": "https://www.finextra.com/newsarticle/48912/rabobank-agrees-10-year-mortgage-deal-with-cognizant?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-17T14:36:00+00:00",
-          "summary": "Rabobank has inked a 10-year deal with Cognizant to overhaul how it delivers and services mortgages. In conjunction, the Dutch bank is taking a minority stake in Cognizant's newly-formed mortgage utility.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
         },
         {
           "id": "f7af860c3761",
@@ -472,18 +472,18 @@
           "words": 15
         },
         {
-          "id": "fd5ee4b69992",
-          "title": "Acclaim raises $7.4m seed to modernise insurance payment infrastructure",
-          "url": "https://thefintechtimes.com/insurance/acclaim-raises-74m-seed-modernise-insurance-payment-infrastructure",
+          "id": "3d87f0dd131e",
+          "title": "Mashreq adds crypto trading to mobile app via Aquanow tie-up",
+          "url": "https://thefintechtimes.com/banking/mashreq-adds-crypto-trading-mobile-app-aquanow-tie",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
           "published": "2026-12-17T05:30:29+00:00",
-          "summary": "Acclaim raises $7.4m seed to modernise insurance payment infrastructure ai_editor Thu, 17 Dec 2026 - 05:30",
+          "summary": "Mashreq adds crypto trading to mobile app via Aquanow tie-up ai_editor Thu, 17 Dec 2026 - 05:30",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 16
+          "words": 17
         },
         {
           "id": "ba6355a43ad8",
@@ -507,6 +507,34 @@
       "kicker": "The Tax Desk",
       "articles": [
         {
+          "id": "650c6422a5ae",
+          "title": "Trump Accounts",
+          "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25927/trump-accounts",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-18T05:00:00+00:00",
+          "summary": "This document reopens the period to submit comments for a notice of proposed rulemaking (CC-00226466-26), which was published in the Federal Register on Wednesday, September 30, 2026.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "39c08599a7bd",
+          "title": "Trump Accounts; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25926/trump-accounts-correction",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-18T05:00:00+00:00",
+          "summary": "This document contains corrections to Treasury Decision 10056 published in the Federal Register on Wednesday, September 30, 2026.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 18
+        },
+        {
           "id": "f4ea96e3097e",
           "title": "2026: From demanding the impossible to reshaping the global tax system",
           "url": "https://taxjustice.net/2026/12/16/2026-from-demanding-the-impossible-to-reshaping-the-global-tax-system/",
@@ -521,32 +549,32 @@
           "words": 34
         },
         {
-          "id": "a3f7c11ba822",
-          "title": "Electronic Tax Administration Advisory Committee; Request for Nominations",
-          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25336/electronic-tax-administration-advisory-committee-request-for-nominations",
-          "source": "Federal Register – IRS",
+          "id": "3a4e41fdc698",
+          "title": "Rudolf Elmer: the Rebirth of Swiss Banking Secrecy",
+          "url": "https://taxjustice.net/2026/12/14/rudolf-elmer-the-rebirth-of-swiss-banking-secrecy/",
+          "source": "Tax Justice Network",
           "section": "tax-policy",
-          "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-12-14T05:00:00+00:00",
-          "summary": "The Internal Revenue Service (IRS) is requesting applications from individuals with experience in such areas as state tax administration, cybersecurity and information security, tax software development, tax return preparation, payroll and tax financial product processing, systems management and improvement, implementation of customer service initiatives, public…",
+          "author": "Naomi Fowler",
+          "published": "2026-12-14T18:49:33+00:00",
+          "summary": "We’ve written previously about whistleblower Rudolph Elmer and his offshore experiences. In Switzerland, as in various secrecy jurisdictions, breaking bank secrecy is deemed a criminal offence, incurring penalties that include imprisonment and fines.",
           "full_html": null,
-          "license": "US Government work (public domain)",
+          "license": "",
           "license_url": "",
-          "words": 45
+          "words": 33
         },
         {
-          "id": "f0388e0db1e3",
-          "title": "Art Advisory Panel-Notice of Availability of Report of 2025 Closed Meetings",
-          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25248/art-advisory-panel-notice-of-availability-of-report-of-2025-closed-meetings",
-          "source": "Federal Register – IRS",
+          "id": "6affb231ea46",
+          "title": "Effective Tax Rates Have Moved Closer to Statutory Rates",
+          "url": "https://taxfoundation.org/blog/global-effective-tax-rates-statutory/",
+          "source": "Tax Foundation",
           "section": "tax-policy",
-          "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-12-11T05:00:00+00:00",
-          "summary": "In accordance with 5 U.S.C. 1009(d), a report summarizing the closed meeting activities of the Art Advisory Panel during Fiscal Year 2025 has been prepared. A copy of this report has been filed with the Assistant Secretary for Management of the Department of the Treasury.",
+          "author": "Daniel Bunn",
+          "published": null,
+          "summary": "Backward-looking effective tax rates, as measured in country-by-country data, have increased in recent years, and the gap between statutory rates and effective rates narrowed by 2.8 percentage points between 2018 and 2023.",
           "full_html": null,
-          "license": "US Government work (public domain)",
+          "license": "",
           "license_url": "",
-          "words": 45
+          "words": 32
         },
         {
           "id": "4d52badf0fed",
@@ -561,20 +589,6 @@
           "license": "",
           "license_url": "",
           "words": 43
-        },
-        {
-          "id": "d89501cc44fb",
-          "title": "2026 Tax Policy Year in Review: Tariffs, Wealth Taxes, and What’s Next in 2027",
-          "url": "https://taxfoundation.org/podcast/all/2026-tax-policy-review/",
-          "source": "Tax Foundation",
-          "section": "tax-policy",
-          "author": "Garrett Watson, Katherine Loughead, Kyle Hulehan, Dan Carvajal",
-          "published": null,
-          "summary": "2026 was a big year for tax policy. The Supreme Court struck down the IEEPA tariffs, midterm elections flipped Congress, and voters weighed in on tax measures in states across the country.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
         }
       ]
     },
@@ -703,116 +717,116 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "7557cda06207",
-          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Amanda Silberling",
-          "published": "2026-12-17T22:16:36+00:00",
-          "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
-        },
-        {
-          "id": "3cccc1367c55",
-          "title": "Working from home isn’t the same experience for men and women",
-          "url": "https://www.fastcompany.com/91660031/working-from-home-isnt-the-same-experience-for-men-and-women",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Peter Saalfield",
-          "published": "2026-12-17T21:30:00+00:00",
-          "summary": "One of the most frequently touted benefits of remote work is that it makes it easier for employees to balance their professional and personal lives. But men may be reaping more of those benefits than women.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "40c3cf6b0ec3",
-          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "id": "3ab3fd568d94",
+          "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-17T21:20:29+00:00",
-          "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+          "published": "2026-12-18T12:20:42+00:00",
+          "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 16
+          "words": 19
         },
         {
-          "id": "5ec0fe81bee0",
-          "title": "Who’s to blame for the Nvidia scandal? According to Howard Lutnick, it’s not Howard Lutnick",
-          "url": "https://www.fastcompany.com/91659218/whos-to-blame-for-the-nvidia-scandal-according-to-howard-lutnick-its-not-howard-lutnick",
+          "id": "562a2f410b8d",
+          "title": "Your holiday shopping list could be a privacy nightmare",
+          "url": "https://www.fastcompany.com/91659259/your-holiday-shopping-list-could-be-a-privacy-nightmare",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Issie Lapowsky",
-          "published": "2026-12-17T21:15:28+00:00",
-          "summary": "Secretary of Commerce Howard Lutnick was all smiles before the start of his congressional testimony Thursday, taking the unusual step of greeting members of the Senate Banking Committee behind the dais in a blustery early show of confidence.",
+          "author": "S.A. Applin",
+          "published": "2026-12-18T12:12:00+00:00",
+          "summary": "Selecting the perfect gift for someone can be challenging at any time, but these days, gifts in the form of subscriptions or electronic devices could be loaded with extra fees and act as siphons for personal data.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 38
+          "words": 37
         },
         {
-          "id": "6b561a800bd7",
-          "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-          "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-          "source": "TechCrunch",
+          "id": "2b6449e435cd",
+          "title": "The growing earning power of the nano-influencer",
+          "url": "https://www.fastcompany.com/91659315/the-growing-earning-power-of-the-nano-influencer",
+          "source": "Fast Company",
           "section": "business-trends",
-          "author": "Kirsten Korosec",
-          "published": "2026-12-17T21:03:48+00:00",
-          "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+          "author": "Ada Carlston",
+          "published": "2026-12-18T12:00:00+00:00",
+          "summary": "A social media following of 14,000 might not seem like much in the influencer economy. But for brands looking to reach consumers, creators with a smaller following are becoming increasingly valuable.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 14
+          "words": 31
         },
         {
-          "id": "62b8b2ab5862",
-          "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+          "id": "03c63dd3fbdc",
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-17T20:47:12+00:00",
-          "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+          "published": "2026-12-18T11:56:13+00:00",
+          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 25
+          "words": 18
         },
         {
-          "id": "dc4d4192a8d0",
-          "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+          "id": "719796927500",
+          "title": "Lina Khan on whether the blue wave can save consumer protections: ‘Corporate predation has gone unchecked’",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
           "source": "The Guardian – Business",
           "section": "business-trends",
-          "author": "David Smith in Washington and Johana Bhuiyan",
-          "published": "2026-12-17T19:15:50+00:00",
-          "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick, the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators…",
+          "author": "Heather Timmons",
+          "published": "2026-12-18T11:00:05+00:00",
+          "summary": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US Ever since the midterm elections, Lina Khan has been fielding calls from newly elected officials around the US who are asking…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "6a383742a38d",
-          "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-          "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-          "source": "The Guardian – Business",
+          "id": "1fd9096066a5",
+          "title": "Thinking Machines launches its real-time AI model in limited preview",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Jennifer Rankin in Brussels",
-          "published": "2026-12-17T13:16:11+00:00",
-          "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app.",
+          "author": "Connie Loizos",
+          "published": "2026-12-18T01:32:25+00:00",
+          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 40
+          "words": 22
+        },
+        {
+          "id": "31721e6b3099",
+          "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Sara Sneath",
+          "published": "2026-12-18T01:28:32+00:00",
+          "summary": "State grappling with dramatic increase in cases of silicosis among mostly Latino workers installing countertops California occupational health officials have approved a first-in-the-nation ban on the fabrication of certain artificial stone products as the state faces a worsening public health crisis of countertop workers contracting…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "7496165dde4f",
+          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-18T01:02:00+00:00",
+          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
         }
       ]
     }
