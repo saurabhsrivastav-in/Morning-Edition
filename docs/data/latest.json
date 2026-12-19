@@ -2,49 +2,61 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-19",
-    "date_long": "Saturday, 19 December 2026",
+    "date": "2026-12-20",
+    "date_long": "Sunday, 20 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-19T18:11+05:30",
+    "generated_at": "2026-12-20T03:07+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 45,
-    "reading_minutes": 5,
+    "reading_minutes": 11,
     "source_count": 23,
-    "full_text_count": 0,
+    "full_text_count": 1,
     "per_section": {
       "national-international": 10,
-      "editorials-opinion": 8,
+      "editorials-opinion": 6,
       "fintech-taxtech": 7,
-      "tax-policy": 8,
-      "product-analysis": 4,
+      "tax-policy": 6,
+      "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
       {
-        "term": "trump",
-        "count": 5
-      },
-      {
-        "term": "people",
-        "count": 4
-      },
-      {
         "term": "product",
+        "count": 6
+      },
+      {
+        "term": "every",
         "count": 4
       },
       {
-        "term": "found",
+        "term": "federal",
+        "count": 4
+      },
+      {
+        "term": "survivors",
         "count": 3
       },
       {
-        "term": "come",
+        "term": "public",
         "count": 3
       },
       {
-        "term": "industry",
+        "term": "become",
         "count": 3
+      },
+      {
+        "term": "women",
+        "count": 3
+      },
+      {
+        "term": "access",
+        "count": 3
+      },
+      {
+        "term": "donald trump",
+        "count": 2
       },
       {
         "term": "guardian view",
@@ -55,19 +67,7 @@
         "count": 2
       },
       {
-        "term": "federal register",
-        "count": 2
-      },
-      {
-        "term": "wednesday september",
-        "count": 2
-      },
-      {
-        "term": "comments",
-        "count": 2
-      },
-      {
-        "term": "chinese",
+        "term": "trump accounts",
         "count": 2
       }
     ],
@@ -103,22 +103,22 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "47,087.00",
-        "change_pct": 5.95,
+        "display": "47,151.00",
+        "change_pct": 3.46,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,559.52",
-        "change_pct": 8.55,
+        "display": "1,556.28",
+        "change_pct": 3.77,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "EBITDA",
-    "definition": "Earnings Before Interest, Taxes, Depreciation, and Amortization—a measure of a company's overall financial performance.",
+    "term": "Liquidity",
+    "definition": "The ease with which an asset, security, or commodity can be converted into ready cash without affecting its market price.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
@@ -136,36 +136,92 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "fe8e7746efa1",
-          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-19T12:37:58+00:00",
-          "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 10
-        },
-        {
-          "id": "4b2a87261479",
-          "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+          "id": "b5963100d97b",
+          "title": "Three survivors rescued after US boat strike in Pacific",
+          "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-19T12:10:09+00:00",
-          "summary": "Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Sakhar in central Iraq.",
+          "published": "2026-12-19T21:10:29+00:00",
+          "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "545d38e47f04",
+          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Michelle Aslam",
+          "published": "2026-12-19T21:00:36+00:00",
+          "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "633d774ffe07",
+          "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-19T20:38:17+00:00",
+          "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "a29ce7b73066",
+          "title": "A community project trains women to become grassroots paralegals in Brazil",
+          "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Fernanda Canofre",
+          "published": "2026-12-19T20:12:25+00:00",
+          "summary": "Inspired by community paralegal projects in other Latin American countries, Brazilians created a program to train women on legal empowerment and how to ensure access to justice",
+          "full_html": "<p><em>An estimated 50,000 women have been trained by different organizations for over three decades</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/\">Global Voices</a></p><p>A community paralegal class of women in Porto Alegre, southern Brazil. Image by <a href=\"https://themis.org.br/somos-historia/\">Themis</a>. Used with permission</p>\n<p>In 1992, less than a decade into its redemocratization process after two decades of <a href=\"https://en.wikipedia.org/wiki/Military_dictatorship_in_Brazil\">military dictatorship</a>, Brazil was reaching important milestones. In Rio de Janeiro, <a href=\"https://en.wikipedia.org/wiki/Earth_Summit\">ECO92, the United Nations Earth Summit</a>, established the UN Framework Convention on Climate Change (UNFCCC). It was the year Brazil finally signed the <a href=\"https://conectas.org/en/noticias/34-years-ago-brazil-ratified-the-american-convention-on-human-rights/\">San José Pact</a> (American Convention on Human Rights) to protect human rights. Also, in São Paulo, a group of feminist advocates from Chile, Argentina, Peru, and other countries gathered in<a href=\"https://juntas.geledes.org.br/145/\"> a meeting organized by Cladem</a> (Latin American and Caribbean Committee in Defense of Women’s Rights) to discuss popular legal education with a feminist lens.</p>\n<p>It was the seed of a project that has been going on for over 30 years and which has trained an estimated <a href=\"https://themis.org.br/fazemos-promotoras-legais-populares/\">50,000 women</a>, through different organizations in different regions, to work as effective community paralegals, instructing, guiding, and teaching other women about their rights, the law, and how to access and guarantee them. Entitled “<a href=\"https://themis.org.br/fazemos-promotoras-legais-populares/\">Promotoras Legais Populares</a>,” the idea was developed by <a href=\"https://themis.org.br/somos-historia/\">Themis</a>, a feminist NGO specializing in legal assistance and gender studies, based in Porto Alegre, the capital of Brazil’s southernmost state.</p>\n<p>“The project’s idea for legal empowerment, with a methodology for accessing the justice system, is to shorten the path traveled by women to guarantee their rights and also to cut barriers to this access,” explains Rafaela Caporal, coordinator of the Gender Violence Confrontation Area at Themis.</p>\n<p>“It is intended to train women who are already leaders in their communities and to give them knowledge about rights from a feminist and popular education perspective. These leaders then go on to act in an organized way in their territories to face violence against women and to ensure that women are heard, oriented, and forwarded to seek their rights,” she adds.</p>\n<p>Basically, they rely on the notion that if people don’t <a href=\"https://www.gov.br/mdh/pt-br/navegue-por-temas/politicas-para-mulheres/arquivo/arquivos-diversos/sev/lei-maria-da-penha/9-2-promotoras-legais-populares\">know their rights</a> and how to ensure their fulfillment, then the system, laws, and public policies are not serving their purpose.</p>\n<p>According to Themis&#x27;s website, the inspiration came from the Peruvian feminist organization <a href=\"https://www.flora.org.pe/\">Flora Tristán</a>, founded in 1979 and named after the <a href=\"https://en.wikipedia.org/wiki/Flora_Tristan\">historical socialist activist</a>, Flora Tristán, and other experiences in the region. It was adapted to the Brazilian context, which had by then a <a href=\"https://en.wikipedia.org/wiki/Constitution_of_Brazil\">brand-new constitution (1988)</a> that advanced civil rights in the wake of the redemocratization process.</p>\n<p>The current training program led by Themis lasts between three and four months — it used to be up to nine — during which women learn from actors working within the justice system, such as public defenders, prosecutors, attorneys, judges, and so on. Students learn about how the state works, public power accountability, legislation such as the <a href=\"https://globalvoices.org/2025/06/03/the-story-of-maria-da-penha-the-woman-whose-name-was-given-to-brazils-domestic-violence-law/\">Maria da Penha Law</a>, the legal framework for domestic gender violence cases in Brazil, services that victims can access, and other issues.</p>\n<p>Once they are more informed about how the system operates, the community paralegals can approach other women to pass the information along in supermarkets, pharmacy lines, and other everyday life spaces in their communities.</p>\n<p>“We believe that it is important to have these women occupying spaces and participating in the elaboration of public policies, monitoring them and what the public power has been doing, always with an intersectional perspective, able to encompass women’s multiple needs in different social markers,” says Caporal.</p>\n<p>“I got here by the hands of many women,” <a href=\"https://themis.org.br/themis-forma-novas-promotoras-legais-populares-na-restinga/\">said Fernanda Luisa Silva dos Santos</a>, a recently graduated <em>promotora popular</em>, who lives in the Restinga neighborhood in Porto Alegre, during the graduation speech of her class in September 2026.</p>\n<h3>The climate crisis as a gender issue</h3>\n<p>After the <a href=\"https://globalvoices.org/2024/05/09/rains-destruction-and-deaths-in-the-south-of-brazil-demand-a-new-term-to-define-a-climate-catastrophe/\">historic floods</a> that hit Rio Grande do Sul state in May 2024, the program inserted a <a href=\"https://themis.org.br/roda-de-conversa-destaca-atuacao-das-promotoras-legais-populares-na-defesa-de-direitos-durante-as-enchentes-de-2024/\">new module focused on the climate crisis</a>. Caporal explains that the need to discuss this perspective came after noticing many women led the response to the disaster in their territories and learning about situations where women and girls were more vulnerable than other people affected by the disaster.</p>\n<p>She remembers, for example, sexual harassment testimonies in some public shelters and women who ended up in the same place as their aggressors, even with protective measures in place.</p>\n<p>“Our idea was to prepare these women for a more organized and safe act, orienting a protocol for community action, so they know what they can do and also what to demand from governments,” says Caporal. “We do know that the climate crisis doesn’t create new violence, but it deepens the ones already existing in our society. If women are overloaded as caretakers, this will increase. They are also more susceptible to sexual violence during forced relocation. Women and girls are affected disproportionately, so we need to establish protocols and orientations to these situations.”</p>\n<h3>New roads, new communities</h3>\n<p>The training also aims for women to organically occupy spaces such as social services and health councils, where they can apply their knowledge actively, enhancing their political role as community leaders.</p>\n<p>Some women who participated in the first classes, in the 1990s, still work as <em>promotoras populares</em>, according to Themis. Others decided to pursue a college degree to advance their knowledge. A national network of community paralegals was formed, connecting projects and organizations that replicated the idea in different regions of Brazil. Recently, classes focused on training <a href=\"https://www.socioambiental.org/noticias-socioambientais/iniciativa-de-formacao-de-promotoras-legais-populares-indigenas-do-rio\">Indigenous community paralegals</a> in Amazonas state.  In 2023, they <a href=\"https://themis.org.br/curso-mulheres-multiplicadoras-de-cidadania-em-cabo-verde-tem-lancamento-internacional/\">launched a project in Cabo Verde</a> along with the organization Associação Cabo-Verdiana de Luta Contra Violência Baseada no Género (Cape-verdian Association for the Fight Against Gender Violence).</p>\n<p>A<a href=\"https://reachalliance.org/reports/access-to-justice-for-women-in-brazil/\"> University of Toronto</a> report on Themis’s work explains: “The PLP model is relevant to stakeholders seeking reforms that can outlast political shifts, maintain institutional accountability, and strengthen protection systems in communities where state legitimacy is limited.”</p>\n<p>“We have <em>promotoras legais populares</em> (community paralegals) that are a reference in their region, and from them can articulate the services network, promoting and pushing it, as part of this social space. It gives you a perspective of how effective this work is and how it makes a difference in women’s lives,” says Caporal.</p>\n<p>Even with advances in the past few decades, she stresses the importance of having the justice system infrastructure closer to citizens to face issues such as gender violence, racism, and others, having the law and the state infrastructure by their side.</p>\n<p>“It’s important that the justice system itself is aware of its importance to ensure people’s rights. The more we take a stand, demand that its operators position themselves this way, the more we can advance and impact women’s lives,” she says.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/fernanda-canofre/\">Fernanda Canofre</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1118
+        },
+        {
+          "id": "bf895e4f045a",
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-19T19:12:38+00:00",
+          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
         },
         {
+          "id": "1cb18d0a228e",
+          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Associated Press in Quito",
+          "published": "2026-12-19T18:33:08+00:00",
+          "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño, Ecuador’s president, Daniel Noboa…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
           "id": "441bd2091eb0",
-          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+          "title": "As in-laws take their property, these widows have no time to mourn",
           "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
           "source": "NPR News",
           "section": "national-international",
@@ -178,70 +234,14 @@
           "words": 31
         },
         {
-          "id": "fe732ab84a49",
-          "title": "Retired cop’s son found dead at Congress MP Tariq Anwar’s guest house in Patna",
-          "url": "https://indianexpress.com/article/india/retired-police-officer-son-found-dead-at-congress-mp-tariq-anwar-guest-house-in-patna-bihar-11012886/",
-          "source": "The Indian Express – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-19T11:48:58+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
           "id": "784ec660dcc5",
-          "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+          "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
           "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
           "source": "The Guardian – World",
           "section": "national-international",
           "author": "Tiago Rogero in Rio de Janeiro",
           "published": "2026-12-19T11:00:36+00:00",
           "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "9d8bf11a5f7e",
-          "title": "High fuel costs are eating into city budgets, which has a domino effect",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Natalie Weber",
-          "published": "2026-12-19T11:00:00+00:00",
-          "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "309b41b52f86",
-          "title": "US says thousands of Somali refugees could be deported",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-19T07:27:23+00:00",
-          "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "17cdd019e530",
-          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Tiago Rogero South America correspondent",
-          "published": "2026-12-19T06:49:56+00:00",
-          "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under…",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -283,18 +283,18 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "0b3f26ccd18a",
-          "title": "Child safety policies are only as good as their enforcement",
-          "url": "https://indianexpress.com/article/opinion/columns/child-safety-policies-are-enforcement-social-media-internet-11012848/",
-          "source": "The Indian Express – Opinion",
+          "id": "2278d5f4c8cf",
+          "title": "A measure honoring the WNBA champs has too much ‘DEI’ for Ted Cruz | Arwa Madhawi",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/wnba-ted-cruz-dei",
+          "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Shireen Vakil",
-          "published": "2026-12-19T11:38:49+00:00",
-          "summary": "",
+          "author": "Arwa Mahdawi",
+          "published": "2026-12-19T13:00:38+00:00",
+          "summary": "The senator blocked a resolution that mentioned ‘the advancement of women’s sports’ and celebrated diverse fans There’s nothing Republicans love more than guns, God, and women’s sports. They talk about the latter every single opportunity they can get.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 0
+          "words": 38
         },
         {
           "id": "72e27fa2545a",
@@ -309,20 +309,6 @@
           "license": "",
           "license_url": "",
           "words": 30
-        },
-        {
-          "id": "cb05f816348c",
-          "title": "I spent my 20s building a life. I got married in my 30s to share it",
-          "url": "https://indianexpress.com/article/opinion/columns/humans-of-bombay-spent-my-20s-building-a-life-marriage-11012563/",
-          "source": "The Indian Express – Opinion",
-          "section": "editorials-opinion",
-          "author": "",
-          "published": "2026-12-19T06:56:39+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "f6d0765b0409",
@@ -379,20 +365,6 @@
           "license": "",
           "license_url": "",
           "words": 17
-        },
-        {
-          "id": "0c0039315659",
-          "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
-          "url": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Christopher Tounsel, Professor of History and Director of African Studies, University of Washington",
-          "published": "2026-12-17T19:55:25+00:00",
-          "summary": "Leading candidate to replace António Guterres as UN secretary-general has repeatedly denied that UAE was fueling one of the belligerents in Sudan’s civil war.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
         }
       ]
     },
@@ -506,34 +478,6 @@
       "title": "Tax News & Policy Updates",
       "kicker": "The Tax Desk",
       "articles": [
-        {
-          "id": "043b0a6df77c",
-          "title": "ITAT Upholds Deletion of 38 Cr Notional Interest TP Adjustment on Quasi-Capital Funding to Overseas Subsidiaries [Read Order]",
-          "url": "https://www.taxscan.in/income-tax/itat-upholds-deletion-of-38-cr-notional-interest-tp-adjustment-on-quasi-capital-funding-to-overseas-subsidiaries-read-order",
-          "source": "Taxscan (India)",
-          "section": "tax-policy",
-          "author": "Kalyani B. Nair",
-          "published": "2026-12-19T12:17:19+00:00",
-          "summary": "Advances in the nature of quasi-capital contributions made for business objectives not liable to attract notional interest adjustment",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "72d597debf0d",
-          "title": "Oral Agreement for Brand Promotion Is Commercial Dispute: Kerala HC in T.T. Devassy Jewellery’s Recovery Suit Against Actress Samyuktha Menon [Read Order]",
-          "url": "https://www.taxscan.in/corporate-laws/oral-agreement-for-brand-promotion-is-commercial-dispute-kerala-hc-in-tt-devassy-jewellerys-recovery-suit-against-actress-samyuktha-menon-read-order",
-          "source": "Taxscan (India)",
-          "section": "tax-policy",
-          "author": "Kalyani B. Nair",
-          "published": "2026-12-19T10:35:27+00:00",
-          "summary": "Oral agreement may constitute commercial contract if the nature and purpose of the transaction satisfy the statutory requirements",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
         {
           "id": "650c6422a5ae",
           "title": "Trump Accounts",
@@ -654,6 +598,48 @@
           "words": 41
         },
         {
+          "id": "a1cc06fede89",
+          "title": "Is Scrum Still Relevant for Product Managers?",
+          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-12-14T08:55:52+00:00",
+          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
           "id": "21f59dea13c6",
           "title": "AI and the Future of the Product Role",
           "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
@@ -680,6 +666,20 @@
           "license": "",
           "license_url": "",
           "words": 34
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
         }
       ]
     },
@@ -688,6 +688,48 @@
       "title": "Emerging Business Trends & New Vocabulary",
       "kicker": "Ideas & Idioms",
       "articles": [
+        {
+          "id": "bf7e826993dd",
+          "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-19T21:26:42+00:00",
+          "summary": "NYC passed a separate ban on December 12.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 8
+        },
+        {
+          "id": "ec58ed4a7e9c",
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-19T20:43:28+00:00",
+          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "2c0deb85597d",
+          "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+          "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Gene Marks",
+          "published": "2026-12-19T12:00:38+00:00",
+          "summary": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on a city street, and it wasn’t the first…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
         {
           "id": "e301d1c8d74a",
           "title": "Private equity’s next target is your 401(k). How to keep risky ‘alternative assets’ out of your retirement nest egg",
@@ -715,34 +757,6 @@
           "license": "",
           "license_url": "",
           "words": 38
-        },
-        {
-          "id": "4be900d8dfa9",
-          "title": "Cybersecurity leaders are not alright",
-          "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Zack Whittaker",
-          "published": "2026-12-19T02:45:00+00:00",
-          "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
-        },
-        {
-          "id": "6471771f0208",
-          "title": "What Colossal didn’t say about its dire wolves",
-          "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Connie Loizos",
-          "published": "2026-12-19T01:10:18+00:00",
-          "summary": "The dire wolf story is coming apart.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 7
         },
         {
           "id": "03c63dd3fbdc",
@@ -785,20 +799,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "9e98e21252de",
-          "title": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
-          "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Simon Goodley",
-          "published": "2026-12-18T06:00:02+00:00",
-          "summary": "Undercover investigation reveals gruelling 12-hour shifts at warehouses in Midlands run by Shein and TikTok supplier Super Smart Service ‘It will be a tough day’: long shifts and low pay in the UK’s Chinese warehouses Tell us: have you seen pay irregularities in the UK…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     }
@@ -807,6 +807,13 @@
     {
       "name": "Al Jazeera",
       "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -854,6 +861,13 @@
       "full_text": false
     },
     {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
       "name": "NPR News",
       "site": "https://feeds.npr.org",
       "license": "",
@@ -863,6 +877,13 @@
     {
       "name": "Product Talk",
       "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -884,13 +905,6 @@
     {
       "name": "Tax Justice Network",
       "site": "https://taxjustice.net",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "Taxscan (India)",
-      "site": "https://www.taxscan.in",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -950,31 +964,17 @@
       "license": "",
       "license_url": "",
       "full_text": false
-    },
-    {
-      "name": "The Indian Express – India",
-      "site": "https://indianexpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "The Indian Express – Opinion",
-      "site": "https://indianexpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
     }
   ],
   "errors": [
-    "Global Voices: HTTPSConnectionPool(host='globalvoices.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='globalvoices.org', port=443) at 0x7f4f6cd890d0>, 'Connection to globalvoices.org timed out. (connect timeout=20)'))",
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
-    "Roman Pichler: 415 Client Error: Unsupported Media Type for url: https://www.romanpichler.com/feed/",
-    "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
-    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
-    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f4f6ce93740>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
