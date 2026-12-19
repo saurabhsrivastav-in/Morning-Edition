@@ -5,61 +5,49 @@
     "date": "2026-12-19",
     "date_long": "Saturday, 19 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-19T03:51+05:30",
+    "generated_at": "2026-12-19T18:11+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 47,
-    "reading_minutes": 15,
+    "total_articles": 45,
+    "reading_minutes": 5,
     "source_count": 23,
-    "full_text_count": 1,
+    "full_text_count": 0,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
       "fintech-taxtech": 7,
-      "tax-policy": 6,
-      "product-analysis": 8,
+      "tax-policy": 8,
+      "product-analysis": 4,
       "business-trends": 8
     },
     "keywords": [
       {
-        "term": "product",
-        "count": 6
-      },
-      {
-        "term": "people",
+        "term": "trump",
         "count": 5
       },
       {
-        "term": "trump",
+        "term": "people",
         "count": 4
       },
       {
-        "term": "federal",
+        "term": "product",
         "count": 4
+      },
+      {
+        "term": "found",
+        "count": 3
+      },
+      {
+        "term": "come",
+        "count": 3
+      },
+      {
+        "term": "industry",
+        "count": 3
       },
       {
         "term": "guardian view",
-        "count": 3
-      },
-      {
-        "term": "access",
-        "count": 3
-      },
-      {
-        "term": "workers",
-        "count": 3
-      },
-      {
-        "term": "role",
-        "count": 3
-      },
-      {
-        "term": "data",
-        "count": 3
-      },
-      {
-        "term": "farm bill",
         "count": 2
       },
       {
@@ -67,7 +55,19 @@
         "count": 2
       },
       {
-        "term": "register wednesday",
+        "term": "federal register",
+        "count": 2
+      },
+      {
+        "term": "wednesday september",
+        "count": 2
+      },
+      {
+        "term": "comments",
+        "count": 2
+      },
+      {
+        "term": "chinese",
         "count": 2
       }
     ],
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "45,987.00",
-        "change_pct": 0.51,
+        "display": "47,087.00",
+        "change_pct": 5.95,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,528.08",
-        "change_pct": 3.19,
+        "display": "1,559.52",
+        "change_pct": 8.55,
         "source": "CoinGecko"
       }
     ]
@@ -122,9 +122,9 @@
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 18",
-    "definition": "edit · refresh · view Word of the day for December 18 shaheed n (Islam, Sikhism) A Muslim or Sikh martyr, specifically, one who has died fulfilling a religious commandment and is thus promised a place in Paradise.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261218000000/en",
+    "word": "Word of the day for December 19",
+    "definition": "edit · refresh · view Word of the day for December 19 tarnish v (transitive) To cause (something) to become dull (“not shiny”) or to discolour; to discolour, to dull. (specifically) To cause (a metal surface) to become dull or…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261219000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,116 +136,130 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "0db1542d2018",
-          "title": "US government to extend Trump tariff refunds to small importers",
-          "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+          "id": "fe8e7746efa1",
+          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-19T12:37:58+00:00",
+          "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 10
+        },
+        {
+          "id": "4b2a87261479",
+          "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-18T22:14:40+00:00",
-          "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
+          "published": "2026-12-19T12:10:09+00:00",
+          "summary": "Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Sakhar in central Iraq.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
         },
         {
-          "id": "a23ede57b57a",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
+          "id": "441bd2091eb0",
+          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+          "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+          "source": "NPR News",
           "section": "national-international",
-          "author": "",
-          "published": "2026-12-18T21:45:15+00:00",
-          "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+          "author": "Sophie Neiman",
+          "published": "2026-12-19T11:58:09+00:00",
+          "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 31
         },
         {
-          "id": "029ccae4c659",
-          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
+          "id": "fe732ab84a49",
+          "title": "Retired cop’s son found dead at Congress MP Tariq Anwar’s guest house in Patna",
+          "url": "https://indianexpress.com/article/india/retired-police-officer-son-found-dead-at-congress-mp-tariq-anwar-guest-house-in-patna-bihar-11012886/",
+          "source": "The Indian Express – India",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-18T21:18:24+00:00",
-          "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+          "published": "2026-12-19T11:48:58+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 0
         },
         {
-          "id": "0a2ed5945fe8",
-          "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-          "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+          "id": "784ec660dcc5",
+          "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+          "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Adrian Horton",
-          "published": "2026-12-18T20:48:02+00:00",
-          "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma…",
+          "author": "Tiago Rogero in Rio de Janeiro",
+          "published": "2026-12-19T11:00:36+00:00",
+          "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "5e68c4bcf657",
-          "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+          "id": "9d8bf11a5f7e",
+          "title": "High fuel costs are eating into city budgets, which has a domino effect",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Natalie Weber",
+          "published": "2026-12-19T11:00:00+00:00",
+          "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "309b41b52f86",
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-19T07:27:23+00:00",
+          "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "17cdd019e530",
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Associated Press",
-          "published": "2026-12-18T20:06:26+00:00",
-          "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United…",
+          "author": "Tiago Rogero South America correspondent",
+          "published": "2026-12-19T06:49:56+00:00",
+          "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "5ee4069b0f85",
-          "title": "Resisting data centers: A shared narrative among community organizers",
-          "url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
-          "source": "Global Voices",
+          "id": "4d8d4994bfcd",
+          "title": "A little boy's thank you letter takes this Indian film to Oscars",
+          "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
           "section": "national-international",
-          "author": "Civic Media Observatory",
-          "published": "2026-12-18T18:37:30+00:00",
-          "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
-          "full_html": "<p><em>Local communities around the world are organizing both online and off to push back against data centers</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/\">Global Voices</a></p><p>Image created by Global Voices using <a href=\"https://www.canva.com/pro/\">Canva Pro</a>.</p>\n<p><em>This story is part of Undertones, Global Voices’ <a href=\"https://globalvoices.org/special/observatory/\">Civic Media Observatory’s</a> newsletter and column. <a href=\"https://globalvoices.us2.list-manage.com/subscribe?u=9307106bf78cc186e924ad999&amp;id=5633e3eb9a\">Subscribe to Undertones here</a>. It is also part of Global Voices’ December 2026 Spotlight series, “</em><a href=\"https://globalvoices.org/special/digital-communities/\"><em>Digital communities</em></a><em>.” In this Spotlight, Global Voices, in partnership with <a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by donating </em><a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\"><em>here</em></a><em>.</em></p>\n<p>Private sector representatives increasingly frame data centers as critical infrastructure, linking their expansion not only to technological innovation but also to economic growth and national sovereignty. US-based management consulting firm Bain &amp; Company <a href=\"https://www.bain.com/insights/ai-data-center-boom-can-we-build-it-if-they-come-technology-report-2026/\">estimates</a> that global investment in data center infrastructure could reach USD 5 to 6.5 trillion by 2030, nearly tripling existing capacity. </p>\n<p>Yet, the growing scale of this expansion has intensified scrutiny of its environmental and social consequences. <a href=\"https://www.wri.org/insights/us-data-center-growth-impacts\">Documented impacts</a> — including increased pressure on electricity grids, rising household utility bills, depleted water resources, and higher levels of air and noise pollution — have fueled growing community opposition to data center developments worldwide.</p>\n\n<h4>Read more: <a href=\"https://globalvoices.org/2026/04/29/the-human-cost-of-the-data-center-push-in-latin-america/\">The human cost of the data center push in Latin America</a></h4>\n\n<p>According to a <a href=\"https://news.gallup.com/poll/709772/americans-oppose-data-centers-area.aspx\">Gallup survey</a> conducted in March 2026, public opposition to artificial intelligence (AI) data centers in the United States is substantial: Seven in ten Americans oppose their construction in their local area, including 48 percent who are strongly opposed. Only around a quarter support such projects, with just 7 percent expressing strong support. This public sentiment <a href=\"https://datacenterwatch.substack.com/p/data-center-restrictions-take-center\">became a prominent issue</a> in the 2026 US electoral campaign. More than half (51 percent) of gubernatorial candidates supported regulating data centers or making their development conditional. The issue also appeared in the November 2026 election results, in which five candidates campaigning for a pause or halt to new data center projects in Texas, Ohio, Georgia, New Mexico, and Kansas won, according to <a href=\"https://www.forbes.com/sites/frankahrens/2026/11/30/will-the-midterms-stall-the-data-center-boom-what-the-vote-changed/\">Forbes</a>.</p>\n<p>Data centers in Europe have also faced growing public opposition. In November 2026, more than 100 local organizations joined forces under the <a href=\"https://stopdirtydatacentres.eu/\">Stop Dirty Data Centers</a> campaign to demand an immediate moratorium on large-scale AI data center construction across Europe. The campaign calls for a democratic process in which affected communities can determine how AI and data center infrastructure should be developed and governed, ensuring that these technologies serve the public interest rather than primarily advancing private interests.</p>\n<p>The sentiment has gained traction online. Across the world, those discontented with the development of data centers have come together in interactive digital spaces to document developments, exchange knowledge and resources, and coordinate initiatives opposing the proliferation of these infrastructures in their respective states and countries by inviting citizens to ensure their voices are considered in the decision-making process taking place in public offices.</p>\n<h3><strong>Narrative: The future should be shaped by local communities, not big tech</strong></h3>\n<p>In Brazil, more than eight civil society organizations have joined forces under the initiative <em><a href=\"https://deolhonosdatacenters.org/#viagem\">De olho nos data centers</a></em> (Keeping an eye on data centers), led by <a href=\"https://codingrights.org/en/\">Coding Rights</a>, to build a community that monitors existing and planned data centers across the country and coordinates efforts to oppose their construction. Their campaign is driven by the slogan <em>Não somos colônia de big techs</em> (We are not a colony of Big Tech) and argues for the country’s and citizens’ sovereignty.</p>\n<p>Their focus is mainly on mega data centers, as they argue that data centers were typically built near the cities they served to provide users with fast response times; however, now, AI training no longer depends on the same proximity or speed. Instead, this technology requires considerably more energy, which is why these facilities are increasingly being developed in regions where electricity, land, and water are cheaper, and where local opposition may be weaker than in countries that are already familiar with the negative environmental and social consequences of such infrastructure. For those joining the initiative, mega data centers have become a new form of <a href=\"https://www.tandfonline.com/doi/full/10.1080/03066150.2022.2069015#abstract\">extractivism</a>, and the task at hand is to coordinate to impede their construction.</p>\n<p>Screenshot from an <a href=\"https://www.instagram.com/p/DgsubvcJRLK/?bqrl=Zzkyc3dqaDJxcGxt\">Instagram post</a> by <a href=\"https://www.instagram.com/codingrights/\">Coding Rights</a> where the organization states, “Today, we are launching <em>De olho nos data centers</em> (Keeping an Eye on Data Centers) — a community-led mapping project and a tool for investigating and resisting mega data centers in Brazil.”</p>\n<p>Grounded in Brazil’s <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm\">Access to Information Law (Law No. 12,527/2011)</a>, <i>De Olho nos Data Centers</i> has developed a <a href=\"https://deolhonosdatacenters.org/pedidos-lai/\">roadmap and brought together resources</a> for local activists to hold public authorities accountable, scrutinize private-sector proposals, and monitor the planning and development of new hyperscale data centers — ensuring Brazilians’ rights and public resources remain central to decision-making. The site also offers a collaborative map for documenting existing, in-construction, and projected data centers around the country.</p>\n<p>In Victoria, Australia, local organizations have launched a <a href=\"https://datacentremoratorium.net/index.php/Resources:Data_Centre_Tracker\">community wiki site</a> demanding a moratorium on data centers. Along with a map <a href=\"https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAO__rctmoVUMENZWTFCTDBYS0RHOUNUMktUR0QxN1hINS4u\">fed by those joining the community</a> tracking existing, in-construction and projected data centers in the Australian state, the online space offers <a href=\"https://datacentremoratorium.net/index.php/Resources:Community_Group_Index\">contact information</a> for community groups and organizations involved in fighting data centers so people can join hyperlocal initiatives, and refers to a <a href=\"https://commonslibrary.org/?gad_source=1&amp;gad_campaignid=17576483693&amp;gbraid=0AAAAAClqxYgZff7_dIm5-Nl4KwjIKXbDo&amp;gclid=Cj0KCQiAofnYBhCxARIsANRuMWuLbWWygM-VAJN9T7a1m082r3OLNcq4IJw0_D76qvAztYjVMk8qAFAaAmRHEALw_wcB\">Commons Library</a> publication created to <a href=\"https://commonslibrary.org/how-to-stop-a-data-centre-in-australia/#Campaign_Tactics_During_Elections\">guide and offer resources</a> for local community organizers fighting against the development of this infrastructure in Australia. </p>\n<p>One resource for demanding the moratorium is a <a href=\"https://act.getup.org.au/act/data-centres\">GetUp! petition</a> that calls to “stop the drain,” and invites citizens to ask the ruling Australian Labor Party to “regulate data centers on our terms, not Big Tech’s,” emphasizing that development should be “on Australia’s terms and for Australia’s benefit,” sharing the belief that local populations should shape the future — not Big tech.</p>\n<p>Screenshot from <a href=\"https://act.getup.org.au/act/data-centres\">GetUp! petition webpage</a> calling Australians to “Tell Labor: Pause, plan, and make Big Tech pay.”</p>\n<p>These tactics are not exclusive to organizers in Brazil and Australia. Spain saw its fair share of digital organizing against data centers; for instance, in Cuarte, Huesca, a sub-municipality of the autonomous community of Aragon, neighbors <a href=\"https://www.xataka.com/magnet/pedania-huesca-rechaza-centro-datos-amazon-walqa-primera-consulta-vecinal-celebrada-aragon\">ran</a><a href=\"https://www.xataka.com/magnet/pedania-huesca-rechaza-centro-datos-amazon-walqa-primera-consulta-vecinal-celebrada-aragon\"> a non-binding referendum</a> on data centers via WhatsApp to document the community’s disagreement with Amazon Web Services’ plan to build new mega data centers. Local communities in Aragon have also organized under the campaign <a href=\"https://nocentrosdedatosaragon.org/\"><i>No es sequia es saqueo</i></a> (It’s not a drought; it’s plunder) to fight against data centers, stating they don’t want to be “an energy colony for tech giants.”</p>\n<p>In South Africa, five civil society organizations fostering online and offline communities — the Housing Assembly, Foxglove, Open Secrets, Research + Action, and the Planetary AI Collective — have jointly <a href=\"https://www.opensecrets.org.za/https-www-opensecrets-org-za-wp-content-uploads-2026-08-2026-08-20-pub-foxglove-sahrc-data-centre-submission-v265-pdf-2/\">submitted a report</a> to the South African Human Rights Commission examining the human rights implications of the country’s rapidly expanding data center industry. One of the key elements pointed out in <a href=\"https://www.foxglove.org.uk/wp-content/uploads/2026/08/2026_08_-20-PUB-Foxglove-SAHRC-Data-Centre-Submission-V265.pdf\">the report</a> hints at the analyzed narrative, as the organizations denounce that most operators in South Africa are US-owned, and a large share of the benefits is expected to flow out of the country — all while South Africans shoulder the water, electricity, and land costs, and have no say in the infrastructure development.</p>\n<h3><strong>The context surrounding the narrative</strong></h3>\n<p>Brazil is considered Latin America’s leading country for data center investments, driven by its <a href=\"https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/082726-brazil-leads-latin-america-in-data-center-growth-on-renewable-energy\">supposedly</a> substantial renewable energy capacity and high domestic data consumption. But local organizations <a href=\"https://deolhonosdatacenters.org/#viagem\">warn</a> that renewable energy sources also have environmental and social consequences. According to MapBiomas data released in November 2026, the area occupied by solar power plants and wind farms in Brazil’s Caatinga biome <a href=\"https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-11/solar-power-plants-encroach-caatingas-native-vegetation\">increased</a> from approximately 4,200 hectares in 2016 to 52,400 hectares in 2025. This expansion was accompanied by the loss of 31,300 hectares of native vegetation between 2015 and 2025. Additionally, data centers require a continuous electricity supply, operating around the clock regardless of weather conditions or the availability of sunlight and wind. As a result, over half of the electricity used by data centers worldwide <a href=\"https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai\">still comes from fossil fuels</a>, particularly coal and natural gas.</p>\n<p>Aware of the reputational risks of developing new mega data centers in Brazil, Big Tech companies have <a href=\"https://www.intercept.com.br/2026/03/05/big-techs-se-escondem-atras-outras-empresas-perar-data-centers-no-brasil/\">relied on intermediaries</a> with little or no sector experience to distance themselves from these projects and deflect public scrutiny — a strategy to shield themselves from accountability for the <a href=\"https://idec.org.br/pdf/idec_estudo-nao-somos-quintal-de-data-centers.pdf\">documented negative impacts</a> of such infrastructure on local communities, the environment, and the wider region.</p>\n<p>Some local authorities in Brazil are prioritizing large-scale technology developments without conducting adequate due diligence. In the state of Ceará, for example, the Secretariat of Water Resources <a href=\"https://www.intercept.com.br/2025/11/27/ceara-autoriza-data-center-tiktok-sete-vezes-mais-agua-licenciamento/\">authorized water use </a>for a TikTok data center without independently verifying whether local water supplies could meet the demand — they didn’t — and relied instead solely on information provided by the company itself. Similarly, Eldorado do Sul, a municipality in the state of Rio Grande do Sul, welcomed a multi-billion-dollar data center development while <a href=\"https://www.intercept.com.br/2025/06/23/eldorado-do-sul-abre-portas-para-projeto-bilionario-de-data-center/\">overlooking</a> its environmental and social consequences and sidelining the concerns raised by the local community</p>\n<p>According to <a href=\"https://www.cbre.com.au/insights/reports/why-australia-for-data-centres\">CBRE</a>, a US-based real estate services company with global operations, Australia’s strong economic fundamentals, accelerating digital adoption, and well-established regulatory framework make it an attractive destination for investment in hyperscale and colocation data centers. This investment landscape is further supported by the 2025 <a href=\"https://www.industry.gov.au/publications/national-ai-plan\">National AI Plan</a>, a whole-of-economy strategy aimed at growing the domestic AI industry, enhancing productivity, and establishing guidelines around safety, infrastructure, and copyright. This policy agenda subsequently advanced in July 2026, when Prime Minister Anthony Albanese <a href=\"https://www.pm.gov.au/media/ai-australias-interests-0\">announced</a> the establishment of the Office of AI, intended to accelerate approval processes for international investment.</p>\n<p>Both Victoria and New South Wales have established state-backed mechanisms to expedite approval for major data center developments. In Victoria, the Development Facilitation Program (DFP) <a href=\"https://planning-schemes.app.planning.vic.gov.au/Victoria%20Planning%20Provisions/ordinance/53.22\">allows</a> data center applications with a minimum investment of AUD 20 million in metropolitan Melbourne or AUD 10 million in regional Victoria to be referred directly to the Minister for Planning rather than being assessed by local councils. In New South Wales, the Investment Delivery Authority <a href=\"https://www.nsw.gov.au/departments-and-agencies/investment-nsw/ida\">focuses</a> on facilitating major private-sector investments, including data centers and technology projects. Its role is to streamline approval processes, address bottlenecks across government agencies, and coordinate government support. By March 2026, the Authority <a href=\"https://www.nsw.gov.au/departments-and-agencies/investment-nsw/ida/projects-by-ida\">had endorsed</a> 15 data center projects with a combined estimated value of approximately AUD 51.89 billion.</p>\n<p>In November 2026, Victoria’s state election saw the Liberal–National Coalition end 12 years of Australian Labor Party (ALP) government. The result, as reported by <a href=\"https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election\">Al Jazeera</a>, reflected growing voter dissatisfaction with the ALP, which governs at the federal level and has traditionally enjoyed strong support in Victoria. Although AI data centers <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-who-to-vote-for-should-policies-summary-state-victorian-vic-labor-liberal-greens-one-nation-ntwnfb\">were not a decisive factor</a> in the election, <a href=\"https://pursuit.unimelb.edu.au/articles/are-ai-data-centres-the-new-election-battleground\">an analysis by the University of Melbourne</a> suggests that opposition to proposed developments cost Labor votes in electorates where local residents had actively campaigned against them.</p>\n<p>In Spain, Aragon is one of the autonomous communities with the <a href=\"https://www.lavanguardia.com/neo/sociedad-neo/20260825/11618839/centros-datos-amazon-microsoft-resistencia-aragonesa-queremos-pagar-derroche-nuestra-factura.html\">most data centers</a> in the country, with numerous developments in progress. To counter this proliferation of data centers, Ecologistas en Acción Aragón <a href=\"https://www.ecologistasenaccion.org/356793/la-sociedad-civil-lleva-a-amazon-a-juicio-primer-contencioso-contra-los-centros-de-datos-en-espana/\">launched</a> Spain’s first administrative legal challenge against a hyperscale data center project, contesting before the High Court of Justice of Aragón (TSJA) the Plan de Interés General de Aragón (PIGA), the regional planning instrument authorizing Amazon Web Services’ expansion in Aragón and offering the company faster permitting and coordination with the local authorities, urbanization authority and regional interest status.</p>\n<p>In South Africa, Cape Town has emerged as a key <a href=\"https://www.dailymaverick.co.za/article/2026-07-14-two-giant-data-centres-secure-initial-green-light-from-cape-town-municipal-tribunal/\">data center hub</a>, combining established commercial facilities with a rapidly expanding hyperscale and AI infrastructure sector. This growth is intensifying competition while raising questions about the environmental and social implications of large-scale data center development.</p>\n<p>Technology justice organization Foxglove and community campaigners Housing Assembly are <a href=\"https://www.foxglove.org.uk/category/foxglove-and-housing-assembly-vs-equinix-cape-town-data-centre/\">legally challenging</a> the City of Cape Town’s rezoning approval for a major hyperscale data center project associated with Equinix at King Air Industria. </p>\n<p>In Khayelitsha and Langa, two Cape Town townships located less than 10 kilometers from one of the proposed data center sites. In a separate investigation, the <a href=\"https://storage.googleapis.com/sagov-ppsa-prod-cms-media/uploads/drupal-3e1cee3e25893bd03c1e92c6dcb119cca684bb44384e4be9f3882020593e8688/drupal-3e1cee3e25893bd03c1e92c6dcb119cca684bb44384e4be9f3882020593e8688.pdf\">Public Protector of South Africa</a> found that the City of Cape Town had failed to provide residents with adequate access to essential basic services, including water, sanitation, and electricity. Against this backdrop, expanding resource-intensive digital infrastructure raises broader questions about whose needs the city prioritizes in its development, how resources are allocated, and whether the benefits of the digital economy will be shared equitably.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/civic-media-observatory/\">Civic Media Observatory</a>, <a href=\"https://globalvoices.org/author/samanta-azpurua/\">Samanta Azpurua</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 2047
-        },
-        {
-          "id": "8478c0e8ab4b",
-          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Juliana Kim",
-          "published": "2026-12-18T15:53:15+00:00",
-          "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+          "author": "",
+          "published": "2026-12-19T00:01:55+00:00",
+          "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 20
-        },
-        {
-          "id": "dee134d263c2",
-          "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Camila Domonoske",
-          "published": "2026-12-18T15:52:14+00:00",
-          "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
         },
         {
           "id": "305b2e19b480",
@@ -260,20 +274,6 @@
           "license": "",
           "license_url": "",
           "words": 18
-        },
-        {
-          "id": "fab2d4342ea6",
-          "title": "Two Indian sailors missing after fire breaks out on tanker off Djibouti's coast",
-          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-17T14:42:20+00:00",
-          "summary": "Seven people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
         }
       ]
     },
@@ -283,32 +283,60 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "f53a32797357",
-          "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
-          "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
-          "source": "The Guardian – Opinion",
+          "id": "0b3f26ccd18a",
+          "title": "Child safety policies are only as good as their enforcement",
+          "url": "https://indianexpress.com/article/opinion/columns/child-safety-policies-are-enforcement-social-media-internet-11012848/",
+          "source": "The Indian Express – Opinion",
           "section": "editorials-opinion",
-          "author": "Leander Schaerlaeckens",
-          "published": "2026-12-18T19:45:27+00:00",
-          "summary": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. Everybody seems to like him.",
+          "author": "Shireen Vakil",
+          "published": "2026-12-19T11:38:49+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 37
+          "words": 0
         },
         {
-          "id": "b932eca5cb12",
-          "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+          "id": "72e27fa2545a",
+          "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/angry-bird-wounded-bear-trump-putin-world-war",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Neel Nanda",
-          "published": "2026-12-18T19:38:03+00:00",
-          "summary": "I spent years trying to ensure we would notice before AIs go rogue.",
+          "author": "Gaby Hinsliff",
+          "published": "2026-12-19T08:00:32+00:00",
+          "summary": "Two thin-skinned autocrats, both increasingly unpredictable. It’s a recipe for a chaotic world where any misstep could mean global war Not so much a lame duck as an angry bird.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 13
+          "words": 30
+        },
+        {
+          "id": "cb05f816348c",
+          "title": "I spent my 20s building a life. I got married in my 30s to share it",
+          "url": "https://indianexpress.com/article/opinion/columns/humans-of-bombay-spent-my-20s-building-a-life-marriage-11012563/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "",
+          "published": "2026-12-19T06:56:39+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "f6d0765b0409",
+          "title": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? | Steve Bloomfield",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Steve Bloomfield",
+          "published": "2026-12-19T06:00:31+00:00",
+          "summary": "Georgia’s Jon Ossoff has potential, but the sooner a strong candidate emerges, the better. Just because the Democrats should win doesn’t mean they will This should be a great time for the Democrats.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
         },
         {
           "id": "e2d2b89e571e",
@@ -365,34 +393,6 @@
           "license": "",
           "license_url": "",
           "words": 24
-        },
-        {
-          "id": "407be1c77a43",
-          "title": "The Guardian view on Andy Burnham’s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-17T18:44:54+00:00",
-          "summary": "From capping long-distance rail fares to abolishing the House of Lords, the prime minister gives fresh meaning to ‘take back control’ What does Andy Burnham want for the people of Britain?",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
-        },
-        {
-          "id": "d29b74e3b4d6",
-          "title": "UN secretary general: why the deadlock over the top job matters for the world",
-          "url": "https://theconversation.com/un-secretary-general-why-the-deadlock-over-the-top-job-matters-for-the-world-299382",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Jago Salmon, Principal Policy Fellow, Politics and Governance, ODI Global",
-          "published": "2026-12-17T15:07:11+00:00",
-          "summary": "The UN security council is at loggerheads over the two leading candidates.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 12
         }
       ]
     },
@@ -472,20 +472,6 @@
           "words": 18
         },
         {
-          "id": "316efc03e558",
-          "title": "Capital.com secures CIRO registration for Canadian CFD launch",
-          "url": "https://thefintechtimes.com/fintech/capitalcom-secures-ciro-registration-canadian-cfd-launch",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-17T05:30:29+00:00",
-          "summary": "Capital.com secures CIRO registration for Canadian CFD launch ai_editor Thu, 17 Dec 2026 - 05:30",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
           "id": "ba6355a43ad8",
           "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
           "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
@@ -498,6 +484,20 @@
           "license": "",
           "license_url": "",
           "words": 14
+        },
+        {
+          "id": "774200f6cf46",
+          "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+          "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Ram Iyer",
+          "published": "2026-12-09T16:44:28+00:00",
+          "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
         }
       ]
     },
@@ -506,6 +506,34 @@
       "title": "Tax News & Policy Updates",
       "kicker": "The Tax Desk",
       "articles": [
+        {
+          "id": "043b0a6df77c",
+          "title": "ITAT Upholds Deletion of 38 Cr Notional Interest TP Adjustment on Quasi-Capital Funding to Overseas Subsidiaries [Read Order]",
+          "url": "https://www.taxscan.in/income-tax/itat-upholds-deletion-of-38-cr-notional-interest-tp-adjustment-on-quasi-capital-funding-to-overseas-subsidiaries-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kalyani B. Nair",
+          "published": "2026-12-19T12:17:19+00:00",
+          "summary": "Advances in the nature of quasi-capital contributions made for business objectives not liable to attract notional interest adjustment",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "72d597debf0d",
+          "title": "Oral Agreement for Brand Promotion Is Commercial Dispute: Kerala HC in T.T. Devassy Jewellery’s Recovery Suit Against Actress Samyuktha Menon [Read Order]",
+          "url": "https://www.taxscan.in/corporate-laws/oral-agreement-for-brand-promotion-is-commercial-dispute-kerala-hc-in-tt-devassy-jewellerys-recovery-suit-against-actress-samyuktha-menon-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kalyani B. Nair",
+          "published": "2026-12-19T10:35:27+00:00",
+          "summary": "Oral agreement may constitute commercial contract if the nature and purpose of the transaction satisfy the statutory requirements",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
         {
           "id": "650c6422a5ae",
           "title": "Trump Accounts",
@@ -626,48 +654,6 @@
           "words": 41
         },
         {
-          "id": "a1cc06fede89",
-          "title": "Is Scrum Still Relevant for Product Managers?",
-          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
-          "source": "Roman Pichler",
-          "section": "product-analysis",
-          "author": "Roman Pichler",
-          "published": "2026-12-14T08:55:52+00:00",
-          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "2c0c968ff1c7",
-          "title": "Why Product Management is Still Hard",
-          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
-          "source": "Roman Pichler",
-          "section": "product-analysis",
-          "author": "Roman Pichler",
-          "published": "2026-11-24T11:53:39+00:00",
-          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "b9e63452c6bd",
-          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
-          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
-          "source": "BA Times",
-          "section": "product-analysis",
-          "author": "Michael Roy",
-          "published": "2026-11-09T14:38:54+00:00",
-          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
           "id": "21f59dea13c6",
           "title": "AI and the Future of the Product Role",
           "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
@@ -694,20 +680,6 @@
           "license": "",
           "license_url": "",
           "words": 34
-        },
-        {
-          "id": "95ac88e87dd6",
-          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
-          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
-          "source": "BA Times",
-          "section": "product-analysis",
-          "author": "Mohanaraman Namasivayam",
-          "published": "2026-07-29T19:43:39+00:00",
-          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
         }
       ]
     },
@@ -717,60 +689,60 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "0c9d9d2aa4c8",
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Sarah Perez",
-          "published": "2026-12-18T22:19:44+00:00",
-          "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "a28620162b4d",
-          "title": "Anna’s Archive shutdown: Social media mourns as shadow libraries, piracy face mounting legal troubles",
-          "url": "https://www.fastcompany.com/91660694/annas-archive-shut-down-social-media-mourns-as-shadow-libraries-piracy-face-mounting-legal-troubles",
+          "id": "e301d1c8d74a",
+          "title": "Private equity’s next target is your 401(k). How to keep risky ‘alternative assets’ out of your retirement nest egg",
+          "url": "https://www.fastcompany.com/91660238/private-equitys-next-target-is-your-401k-how-to-keep-risky-alternative-assets-out-of-your-retirement-nest-egg",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Jude Cramer",
-          "published": "2026-12-18T21:00:00+00:00",
-          "summary": "Another of the internet’s largest shadow libraries has shut down after a suspected enforcement action.",
+          "author": "Emily Guy Birken",
+          "published": "2026-12-19T11:00:00+00:00",
+          "summary": "Over the past 15 years, I’ve become suspicious of any claim that a new innovation will “democratize” an industry. Elizabeth Holmes claimed Theranos would democratize healthcare. Robinhood declared that its investing app would democratize Wall Street.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 15
+          "words": 36
         },
         {
-          "id": "d62a01499d2c",
-          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Rebecca Bellan",
-          "published": "2026-12-18T20:48:26+00:00",
-          "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 29
-        },
-        {
-          "id": "a7be91a471ac",
-          "title": "Olive Garden is ending 2026 on a big upswing, boosted by one menu staple that customers can’t get enough of",
-          "url": "https://www.fastcompany.com/91660721/olive-garden-is-on-a-major-upswing-this-year-boosted-by-one-menu-staple-that-customers-cant-get-enough-of",
+          "id": "2b23c31d4276",
+          "title": "This free grammar checker is like Grammarly without AI",
+          "url": "https://www.fastcompany.com/91653482/free-grammarly-alternative-no-ai",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Natasha Etzel",
-          "published": "2026-12-18T20:35:00+00:00",
-          "summary": "Darden Restaurants reported its fiscal second-quarter financial results on Friday, beating analysts’ estimates and marking an especially impressive quarter for its flagship Olive Garden brand.",
+          "author": "Jared Newman",
+          "published": "2026-12-19T10:00:00+00:00",
+          "summary": "Remember when grammar checkers like Grammarly didn’t do anything besides check your grammar? With every tech company seemingly under holy decree to insert AI everywhere, it’s not enough to merely ensure that your prose has no run-on sentences.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 25
+          "words": 38
+        },
+        {
+          "id": "4be900d8dfa9",
+          "title": "Cybersecurity leaders are not alright",
+          "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Zack Whittaker",
+          "published": "2026-12-19T02:45:00+00:00",
+          "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "6471771f0208",
+          "title": "What Colossal didn’t say about its dire wolves",
+          "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Connie Loizos",
+          "published": "2026-12-19T01:10:18+00:00",
+          "summary": "The dire wolf story is coming apart.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 7
         },
         {
           "id": "03c63dd3fbdc",
@@ -840,13 +812,6 @@
       "full_text": false
     },
     {
-      "name": "BA Times",
-      "site": "https://www.batimes.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
       "name": "BBC News – Business",
       "site": "https://feeds.bbci.co.uk",
       "license": "",
@@ -889,13 +854,6 @@
       "full_text": false
     },
     {
-      "name": "Global Voices",
-      "site": "https://globalvoices.org",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0/",
-      "full_text": true
-    },
-    {
       "name": "NPR News",
       "site": "https://feeds.npr.org",
       "license": "",
@@ -905,13 +863,6 @@
     {
       "name": "Product Talk",
       "site": "https://www.producttalk.org",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "Roman Pichler",
-      "site": "https://www.romanpichler.com",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -933,6 +884,13 @@
     {
       "name": "Tax Justice Network",
       "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Taxscan (India)",
+      "site": "https://www.taxscan.in",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -992,17 +950,31 @@
       "license": "",
       "license_url": "",
       "full_text": false
+    },
+    {
+      "name": "The Indian Express – India",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – Opinion",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
     }
   ],
   "errors": [
-    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Global Voices: HTTPSConnectionPool(host='globalvoices.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='globalvoices.org', port=443) at 0x7f4f6cd890d0>, 'Connection to globalvoices.org timed out. (connect timeout=20)'))",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
-    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
-    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
-    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
-    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+    "Roman Pichler: 415 Client Error: Unsupported Media Type for url: https://www.romanpichler.com/feed/",
+    "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
+    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f4f6ce93740>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
   ]
 }
