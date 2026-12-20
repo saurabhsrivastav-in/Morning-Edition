@@ -2,21 +2,21 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-20",
-    "date_long": "Sunday, 20 December 2026",
+    "date": "2026-12-21",
+    "date_long": "Monday, 21 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-20T18:16+05:30",
+    "generated_at": "2026-12-21T03:22+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 45,
+    "total_articles": 44,
     "reading_minutes": 10,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 6,
-      "fintech-taxtech": 7,
+      "fintech-taxtech": 6,
       "tax-policy": 6,
       "product-analysis": 8,
       "business-trends": 8
@@ -27,31 +27,15 @@
         "count": 6
       },
       {
-        "term": "time",
-        "count": 4
-      },
-      {
-        "term": "federal",
-        "count": 4
-      },
-      {
-        "term": "trump accounts",
-        "count": 3
-      },
-      {
-        "term": "president",
-        "count": 3
-      },
-      {
-        "term": "american",
-        "count": 3
-      },
-      {
-        "term": "million",
-        "count": 3
-      },
-      {
         "term": "people",
+        "count": 4
+      },
+      {
+        "term": "political",
+        "count": 3
+      },
+      {
+        "term": "work",
         "count": 3
       },
       {
@@ -59,15 +43,31 @@
         "count": 3
       },
       {
+        "term": "time",
+        "count": 3
+      },
+      {
+        "term": "need",
+        "count": 3
+      },
+      {
+        "term": "write",
+        "count": 3
+      },
+      {
         "term": "guardian view",
         "count": 2
       },
       {
-        "term": "bank secrecy",
+        "term": "federal register",
         "count": 2
       },
       {
-        "term": "wednesday september",
+        "term": "register wednesday",
+        "count": 2
+      },
+      {
+        "term": "trump accounts",
         "count": 2
       }
     ],
@@ -103,22 +103,22 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "46,477.00",
-        "change_pct": -1.44,
+        "display": "46,370.00",
+        "change_pct": -1.86,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,553.14",
-        "change_pct": -0.48,
+        "display": "1,537.92",
+        "change_pct": -1.6,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Liquidity",
-    "definition": "The ease with which an asset, security, or commodity can be converted into ready cash without affecting its market price.",
+    "term": "Arbitrage",
+    "definition": "The simultaneous purchase and sale of an asset in different markets to profit from a difference in the price.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
@@ -136,88 +136,102 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "656ded0cc474",
-          "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-          "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+          "id": "de89c6f608fb",
+          "title": "What will the end of the UN mission in Lebanon mean?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-20T12:33:11+00:00",
-          "summary": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+          "published": "2026-12-20T21:16:55+00:00",
+          "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "757914606eff",
+          "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-20T20:47:08+00:00",
+          "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 9
+        },
+        {
+          "id": "0f99f101285d",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-20T17:57:08+00:00",
+          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "633d774ffe07",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-20T17:12:28+00:00",
+          "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
         },
         {
-          "id": "cdb5d805f339",
-          "title": "Algerian goalkeeper praised for helping collapsed opponent",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
-          "source": "Al Jazeera",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-20T12:31:29+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "c6f2289b9040",
-          "title": "Jordan executes three men over deadly church shooting",
-          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-20T11:32:25+00:00",
-          "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "e50a62df7837",
-          "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-20T11:14:22+00:00",
-          "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "6b64617eeb07",
-          "title": "What to know about Trump Accounts — and its $1,000 gift",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+          "id": "bb6c2e59008d",
+          "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+          "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Stephan Bisaha",
-          "published": "2026-12-20T10:00:00+00:00",
-          "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+          "author": "Life Kit",
+          "published": "2026-12-20T17:02:00+00:00",
+          "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 16
+          "words": 38
         },
         {
-          "id": "caced050b46e",
-          "title": "4 million Americans have no vote in Congress. Who represents them?",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+          "id": "0d1d6059bb87",
+          "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Eric McDaniel",
-          "published": "2026-12-20T10:00:00+00:00",
-          "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+          "author": "Barbara Sprunt",
+          "published": "2026-12-20T15:23:20+00:00",
+          "summary": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 31
+        },
+        {
+          "id": "bc60099d7ea5",
+          "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Melody Schreiber",
+          "published": "2026-12-20T14:09:17+00:00",
+          "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
         },
         {
           "id": "334380b7d76d",
@@ -248,20 +262,6 @@
           "words": 1024
         },
         {
-          "id": "1cb18d0a228e",
-          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Associated Press in Quito",
-          "published": "2026-12-19T18:33:08+00:00",
-          "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño, Ecuador’s president, Daniel Noboa…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
           "id": "4d8d4994bfcd",
           "title": "A little boy's thank you letter takes this Indian film to Oscars",
           "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
@@ -283,6 +283,48 @@
       "kicker": "Opinion",
       "articles": [
         {
+          "id": "fe9a63813b78",
+          "title": "The Guardian view on healthcare in England: too urban for its own good | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-healthcare-in-england-too-urban-for-its-own-good",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-20T17:30:11+00:00",
+          "summary": "Some of the people with the greatest health needs live in locations where healthcare is difficult to access.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "bd20da19c6b9",
+          "title": "The Guardian view on Gianni Infantino’s re-election campaign: football deserves better – but money is talking | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-gianni-infantinos-re-election-campaign-football-deserves-better-but-money-is-talking",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-20T17:25:11+00:00",
+          "summary": "Despite multiple damning revelations, Fifa’s president is the favourite to win a fourth term in office in March.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "aa66375ff547",
+          "title": "Are you emotionally hoarding? How to let go of what keeps you stuck in the past | Leanne Schubert",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/21/why-we-struggle-to-let-go-emotional-hoarding-relationships-modern-mind-mental-health",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Leanne Schubert",
+          "published": "2026-12-20T14:00:10+00:00",
+          "summary": "Old resentments and past betrayals can shape how we approach relationships and everyday life.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
           "id": "9250b39fb1a6",
           "title": "It’s time for Americans to adopt Boxing Day | Dave Schilling",
           "url": "https://www.theguardian.com/commentisfree/2026/dec/20/its-time-for-americans-to-adopt-boxing-day",
@@ -297,62 +339,6 @@
           "words": 40
         },
         {
-          "id": "4791c7e800c3",
-          "title": "Will Burnham’s 10-year plan really change Britain? This family’s story shows the scale of the challenge | John Harris",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/andy-burnham-10-year-plan-britain-family-challenge",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "John Harris",
-          "published": "2026-12-20T12:00:09+00:00",
-          "summary": "Derya has been on the social housing waiting list for years.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 11
-        },
-        {
-          "id": "79b2fe95e7a3",
-          "title": "Christmas is a time when loneliness and loss are magnified. But I find solace in the quiet of the Welsh valleys | Kiran Sidhu",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/christmas-loneliness-loss-solace-welsh-valleys",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Kiran Sidhu",
-          "published": "2026-12-20T07:00:02+00:00",
-          "summary": "Since swapping city life for rural peace, I have learned that seasonal magic seldom exists amid the brash lights and bustle There is light above the valley where I live, the kind that turns a December sky into an amber hue.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 41
-        },
-        {
-          "id": "e2d2b89e571e",
-          "title": "The Guardian view on the Epstein files: a defeat for Trump – but more importantly, a victory for survivors | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/the-guardian-view-on-the-epstein-files-a-defeat-for-trump-but-more-importantly-a-victory-for-survivors",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-18T18:09:16+00:00",
-          "summary": "The congressional vote to release the remaining documents has happened only thanks to the courage of women. The fight for accountability continues The political verdict was clear: this was a punishing and self-inflicted wound by Donald Trump.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
-        },
-        {
-          "id": "ec717b90ab0a",
-          "title": "The Guardian view on Desert Island Discs: a Thermos mug with tea, milk and sugar | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/the-guardian-view-on-desert-island-discs-a-thermos-mug-with-tea-milk-and-sugar",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-18T18:08:29+00:00",
-          "summary": "As it enters its 85th year with a new presenter, the flagship radio programme must not be allowed to drift into the cosy chatosphere As if the world isn’t unsettling enough, 2026 has brought a change of hosts on Strictly Come Dancing, a fresh James…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
           "id": "43edf183e2b1",
           "title": "Kaliningrad: Russia’s plan for military buildup needs to be taken with a pinch of salt",
           "url": "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133",
@@ -365,6 +351,20 @@
           "license": "",
           "license_url": "",
           "words": 17
+        },
+        {
+          "id": "0c0039315659",
+          "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
+          "url": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Christopher Tounsel, Professor of History and Director of African Studies, University of Washington",
+          "published": "2026-12-17T19:55:25+00:00",
+          "summary": "Leading candidate to replace António Guterres as UN secretary-general has repeatedly denied that UAE was fueling one of the belligerents in Sudan’s civil war.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
         }
       ]
     },
@@ -400,20 +400,6 @@
           "license": "",
           "license_url": "",
           "words": 21
-        },
-        {
-          "id": "6abc7c8d513c",
-          "title": "Block agrees $964m settlement over Cash App AML failures",
-          "url": "https://www.finextra.com/newsarticle/48917/block-agrees-964m-settlement-over-cash-app-aml-failures?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-18T15:18:00+00:00",
-          "summary": "Block has agreed a $964 million settlement with the US Department of Justice over allegations that its Cash App payments service violated the Bank Secrecy Act by willfully failing to maintain an effective anti-money laundering programme.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
         },
         {
           "id": "f7af860c3761",
@@ -689,6 +675,48 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
+          "id": "a7de0e012d46",
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-20T21:48:42+00:00",
+          "summary": "\"If it replaces human creativity, then there's a problem.\"",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 9
+        },
+        {
+          "id": "b58f6db9e047",
+          "title": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-20T21:05:06+00:00",
+          "summary": "The House could take up the bill on Monday.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 9
+        },
+        {
+          "id": "58dc13e8be4e",
+          "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Joe Marshall",
+          "published": "2026-12-20T14:00:07+00:00",
+          "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
           "id": "717f0c7e87dd",
           "title": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
           "url": "https://www.fastcompany.com/91659475/the-great-ai-divide-is-only-getting-wider",
@@ -743,48 +771,6 @@
           "license": "",
           "license_url": "",
           "words": 18
-        },
-        {
-          "id": "bf7e826993dd",
-          "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Anthony Ha",
-          "published": "2026-12-19T21:26:42+00:00",
-          "summary": "NYC passed a separate ban on December 12.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 8
-        },
-        {
-          "id": "ec58ed4a7e9c",
-          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Anthony Ha",
-          "published": "2026-12-19T20:43:28+00:00",
-          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
-        },
-        {
-          "id": "a064e7997338",
-          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Anthony Ha",
-          "published": "2026-12-19T20:05:57+00:00",
-          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 9
         },
         {
           "id": "2c0deb85597d",
