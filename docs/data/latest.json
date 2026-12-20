@@ -5,12 +5,12 @@
     "date": "2026-12-20",
     "date_long": "Sunday, 20 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-20T03:07+05:30",
+    "generated_at": "2026-12-20T18:16+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 45,
-    "reading_minutes": 11,
+    "reading_minutes": 10,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
@@ -27,7 +27,7 @@
         "count": 6
       },
       {
-        "term": "every",
+        "term": "time",
         "count": 4
       },
       {
@@ -35,28 +35,28 @@
         "count": 4
       },
       {
-        "term": "survivors",
+        "term": "trump accounts",
         "count": 3
       },
       {
-        "term": "public",
+        "term": "president",
         "count": 3
       },
       {
-        "term": "become",
+        "term": "american",
         "count": 3
       },
       {
-        "term": "women",
+        "term": "million",
         "count": 3
       },
       {
-        "term": "access",
+        "term": "people",
         "count": 3
       },
       {
-        "term": "donald trump",
-        "count": 2
+        "term": "published",
+        "count": 3
       },
       {
         "term": "guardian view",
@@ -67,7 +67,7 @@
         "count": 2
       },
       {
-        "term": "trump accounts",
+        "term": "wednesday september",
         "count": 2
       }
     ],
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "47,151.00",
-        "change_pct": 3.46,
+        "display": "46,477.00",
+        "change_pct": -1.44,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,556.28",
-        "change_pct": 3.77,
+        "display": "1,553.14",
+        "change_pct": -0.48,
         "source": "CoinGecko"
       }
     ]
@@ -122,9 +122,9 @@
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 19",
-    "definition": "edit · refresh · view Word of the day for December 19 tarnish v (transitive) To cause (something) to become dull (“not shiny”) or to discolour; to discolour, to dull. (specifically) To cause (a metal surface) to become dull or…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261219000000/en",
+    "word": "Word of the day for December 20",
+    "definition": "edit · refresh · view Word of the day for December 20 palfrey n (equestrianism, historical) A small horse with a smooth, ambling gait, popular in the Middle Ages with nobles and (especially) women for riding (as contrasted with a…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261220000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,74 +136,116 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "b5963100d97b",
-          "title": "Three survivors rescued after US boat strike in Pacific",
-          "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+          "id": "656ded0cc474",
+          "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+          "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-19T21:10:29+00:00",
-          "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+          "published": "2026-12-20T12:33:11+00:00",
+          "summary": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "cdb5d805f339",
+          "title": "Algerian goalkeeper praised for helping collapsed opponent",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-20T12:31:29+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "c6f2289b9040",
+          "title": "Jordan executes three men over deadly church shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-20T11:32:25+00:00",
+          "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "e50a62df7837",
+          "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-20T11:14:22+00:00",
+          "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 17
         },
         {
-          "id": "545d38e47f04",
-          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+          "id": "6b64617eeb07",
+          "title": "What to know about Trump Accounts — and its $1,000 gift",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Michelle Aslam",
-          "published": "2026-12-19T21:00:36+00:00",
-          "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
-        },
-        {
-          "id": "633d774ffe07",
-          "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-19T20:38:17+00:00",
-          "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
-          "id": "a29ce7b73066",
-          "title": "A community project trains women to become grassroots paralegals in Brazil",
-          "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "Fernanda Canofre",
-          "published": "2026-12-19T20:12:25+00:00",
-          "summary": "Inspired by community paralegal projects in other Latin American countries, Brazilians created a program to train women on legal empowerment and how to ensure access to justice",
-          "full_html": "<p><em>An estimated 50,000 women have been trained by different organizations for over three decades</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/\">Global Voices</a></p><p>A community paralegal class of women in Porto Alegre, southern Brazil. Image by <a href=\"https://themis.org.br/somos-historia/\">Themis</a>. Used with permission</p>\n<p>In 1992, less than a decade into its redemocratization process after two decades of <a href=\"https://en.wikipedia.org/wiki/Military_dictatorship_in_Brazil\">military dictatorship</a>, Brazil was reaching important milestones. In Rio de Janeiro, <a href=\"https://en.wikipedia.org/wiki/Earth_Summit\">ECO92, the United Nations Earth Summit</a>, established the UN Framework Convention on Climate Change (UNFCCC). It was the year Brazil finally signed the <a href=\"https://conectas.org/en/noticias/34-years-ago-brazil-ratified-the-american-convention-on-human-rights/\">San José Pact</a> (American Convention on Human Rights) to protect human rights. Also, in São Paulo, a group of feminist advocates from Chile, Argentina, Peru, and other countries gathered in<a href=\"https://juntas.geledes.org.br/145/\"> a meeting organized by Cladem</a> (Latin American and Caribbean Committee in Defense of Women’s Rights) to discuss popular legal education with a feminist lens.</p>\n<p>It was the seed of a project that has been going on for over 30 years and which has trained an estimated <a href=\"https://themis.org.br/fazemos-promotoras-legais-populares/\">50,000 women</a>, through different organizations in different regions, to work as effective community paralegals, instructing, guiding, and teaching other women about their rights, the law, and how to access and guarantee them. Entitled “<a href=\"https://themis.org.br/fazemos-promotoras-legais-populares/\">Promotoras Legais Populares</a>,” the idea was developed by <a href=\"https://themis.org.br/somos-historia/\">Themis</a>, a feminist NGO specializing in legal assistance and gender studies, based in Porto Alegre, the capital of Brazil’s southernmost state.</p>\n<p>“The project’s idea for legal empowerment, with a methodology for accessing the justice system, is to shorten the path traveled by women to guarantee their rights and also to cut barriers to this access,” explains Rafaela Caporal, coordinator of the Gender Violence Confrontation Area at Themis.</p>\n<p>“It is intended to train women who are already leaders in their communities and to give them knowledge about rights from a feminist and popular education perspective. These leaders then go on to act in an organized way in their territories to face violence against women and to ensure that women are heard, oriented, and forwarded to seek their rights,” she adds.</p>\n<p>Basically, they rely on the notion that if people don’t <a href=\"https://www.gov.br/mdh/pt-br/navegue-por-temas/politicas-para-mulheres/arquivo/arquivos-diversos/sev/lei-maria-da-penha/9-2-promotoras-legais-populares\">know their rights</a> and how to ensure their fulfillment, then the system, laws, and public policies are not serving their purpose.</p>\n<p>According to Themis&#x27;s website, the inspiration came from the Peruvian feminist organization <a href=\"https://www.flora.org.pe/\">Flora Tristán</a>, founded in 1979 and named after the <a href=\"https://en.wikipedia.org/wiki/Flora_Tristan\">historical socialist activist</a>, Flora Tristán, and other experiences in the region. It was adapted to the Brazilian context, which had by then a <a href=\"https://en.wikipedia.org/wiki/Constitution_of_Brazil\">brand-new constitution (1988)</a> that advanced civil rights in the wake of the redemocratization process.</p>\n<p>The current training program led by Themis lasts between three and four months — it used to be up to nine — during which women learn from actors working within the justice system, such as public defenders, prosecutors, attorneys, judges, and so on. Students learn about how the state works, public power accountability, legislation such as the <a href=\"https://globalvoices.org/2025/06/03/the-story-of-maria-da-penha-the-woman-whose-name-was-given-to-brazils-domestic-violence-law/\">Maria da Penha Law</a>, the legal framework for domestic gender violence cases in Brazil, services that victims can access, and other issues.</p>\n<p>Once they are more informed about how the system operates, the community paralegals can approach other women to pass the information along in supermarkets, pharmacy lines, and other everyday life spaces in their communities.</p>\n<p>“We believe that it is important to have these women occupying spaces and participating in the elaboration of public policies, monitoring them and what the public power has been doing, always with an intersectional perspective, able to encompass women’s multiple needs in different social markers,” says Caporal.</p>\n<p>“I got here by the hands of many women,” <a href=\"https://themis.org.br/themis-forma-novas-promotoras-legais-populares-na-restinga/\">said Fernanda Luisa Silva dos Santos</a>, a recently graduated <em>promotora popular</em>, who lives in the Restinga neighborhood in Porto Alegre, during the graduation speech of her class in September 2026.</p>\n<h3>The climate crisis as a gender issue</h3>\n<p>After the <a href=\"https://globalvoices.org/2024/05/09/rains-destruction-and-deaths-in-the-south-of-brazil-demand-a-new-term-to-define-a-climate-catastrophe/\">historic floods</a> that hit Rio Grande do Sul state in May 2024, the program inserted a <a href=\"https://themis.org.br/roda-de-conversa-destaca-atuacao-das-promotoras-legais-populares-na-defesa-de-direitos-durante-as-enchentes-de-2024/\">new module focused on the climate crisis</a>. Caporal explains that the need to discuss this perspective came after noticing many women led the response to the disaster in their territories and learning about situations where women and girls were more vulnerable than other people affected by the disaster.</p>\n<p>She remembers, for example, sexual harassment testimonies in some public shelters and women who ended up in the same place as their aggressors, even with protective measures in place.</p>\n<p>“Our idea was to prepare these women for a more organized and safe act, orienting a protocol for community action, so they know what they can do and also what to demand from governments,” says Caporal. “We do know that the climate crisis doesn’t create new violence, but it deepens the ones already existing in our society. If women are overloaded as caretakers, this will increase. They are also more susceptible to sexual violence during forced relocation. Women and girls are affected disproportionately, so we need to establish protocols and orientations to these situations.”</p>\n<h3>New roads, new communities</h3>\n<p>The training also aims for women to organically occupy spaces such as social services and health councils, where they can apply their knowledge actively, enhancing their political role as community leaders.</p>\n<p>Some women who participated in the first classes, in the 1990s, still work as <em>promotoras populares</em>, according to Themis. Others decided to pursue a college degree to advance their knowledge. A national network of community paralegals was formed, connecting projects and organizations that replicated the idea in different regions of Brazil. Recently, classes focused on training <a href=\"https://www.socioambiental.org/noticias-socioambientais/iniciativa-de-formacao-de-promotoras-legais-populares-indigenas-do-rio\">Indigenous community paralegals</a> in Amazonas state.  In 2023, they <a href=\"https://themis.org.br/curso-mulheres-multiplicadoras-de-cidadania-em-cabo-verde-tem-lancamento-internacional/\">launched a project in Cabo Verde</a> along with the organization Associação Cabo-Verdiana de Luta Contra Violência Baseada no Género (Cape-verdian Association for the Fight Against Gender Violence).</p>\n<p>A<a href=\"https://reachalliance.org/reports/access-to-justice-for-women-in-brazil/\"> University of Toronto</a> report on Themis’s work explains: “The PLP model is relevant to stakeholders seeking reforms that can outlast political shifts, maintain institutional accountability, and strengthen protection systems in communities where state legitimacy is limited.”</p>\n<p>“We have <em>promotoras legais populares</em> (community paralegals) that are a reference in their region, and from them can articulate the services network, promoting and pushing it, as part of this social space. It gives you a perspective of how effective this work is and how it makes a difference in women’s lives,” says Caporal.</p>\n<p>Even with advances in the past few decades, she stresses the importance of having the justice system infrastructure closer to citizens to face issues such as gender violence, racism, and others, having the law and the state infrastructure by their side.</p>\n<p>“It’s important that the justice system itself is aware of its importance to ensure people’s rights. The more we take a stand, demand that its operators position themselves this way, the more we can advance and impact women’s lives,” she says.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/fernanda-canofre/\">Fernanda Canofre</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1118
-        },
-        {
-          "id": "bf895e4f045a",
-          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-19T19:12:38+00:00",
-          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+          "author": "Stephan Bisaha",
+          "published": "2026-12-20T10:00:00+00:00",
+          "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
+        },
+        {
+          "id": "caced050b46e",
+          "title": "4 million Americans have no vote in Congress. Who represents them?",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Eric McDaniel",
+          "published": "2026-12-20T10:00:00+00:00",
+          "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "334380b7d76d",
+          "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Rebecca Ratcliffe",
+          "published": "2026-12-20T06:00:59+00:00",
+          "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "8659a81a810e",
+          "title": "Ecuador led Latin America on food labels; now it's time for the next step",
+          "url": "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Carlos E. Flores",
+          "published": "2026-12-20T04:45:53+00:00",
+          "summary": "In an interview with Global Voices, PAHO adviser Fabio da Silva Gomes explains why food warnings need to evolve, and how political and economic decisions shape what we eat.",
+          "full_html": "<p><em>A PAHO expert explains how industry pressure and government policies shape Latin America&#x27;s food systems</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step/\">Global Voices</a></p><p>Fabio da Silva Gomes at the 21st Latin American Congress of Nutrition. Photo by Rodolfo Pereira for Colansa. Used with permission.</p>\n<p>In an Ecuadorian supermarket, red, yellow, and green bars printed on many food packages indicate whether a product contains high, medium, or low levels of sugar, fat, and salt. <a href=\"https://www.elcomercio.com/actualidad/negocios/etiquetado-negocios-comercio-consumo-ventas/\">Introduced in 2014</a>, this traffic-light nutrition labeling system made Ecuador the <a href=\"https://youtopiaecuador.com/etiquetado-semaforo-nutricion-ecuador-obesidad/\">first country in Latin America</a> to implement a simplified nutrition information system for processed foods, according to the Pan American Health Organization (PAHO).</p>\n<p>Twelve years later, the question is no longer simply how to inform consumers about the food they buy, but what other measures are needed to ensure that these warnings help promote healthier diets.</p>\n<p>The issue was at the center of the <a href=\"https://www.ifpri.org/event/ifpri-xxi-latin-american-congress-of-nutrition-slan-2026/\">21st Latin American Congress of Nutrition</a> (SLAN 2026), held in Santiago, Chile, from October 25 to 29. During the event, civil society organizations, researchers, and health professionals issued a call to strengthen front-of-package nutrition labeling. They warned that, while intended to facilitate trade, efforts to harmonize regulations within <a href=\"https://en.wikipedia.org/wiki/Mercosur\">Mercosur</a> and the <a href=\"https://en.wikipedia.org/wiki/Central_American_Integration_System\">Central American Integration System</a> (SICA) could weaken existing consumer protections, and called for transparent negotiations and standards that do not represent a step backward.</p>\n<p>In Santiago, Global Voices spoke with <a href=\"https://www.paho.org/en/documents/lets-talk-about-health-ep-11-front-package-warning-labels\">Fabio da Silva Gomes</a>, PAHO’s regional adviser on nutrition and physical activity, about Ecuador&#x27;s experience, the competing interests that shape regulations, and the measures that can complement front-of-package warnings.</p>\n<h3>From traffic light to warning labels</h3>\n<p>Gomes acknowledges that Ecuador improved on the <a href=\"https://www.theguardian.com/society/2013/jun/19/traffic-light-health-labels-food\">British food packaging model</a> by adding the words “high,” “medium,” and “low” alongside the colors. However, Gomes argues that subsequent research has revealed limitations. A package can display bars in several different colors, making it difficult for consumers to compare products quickly. The color scheme can also compete for attention with the eye-catching designs used on food packaging.</p>\n<p>Another criticism concerns label placement. According to Gomes, Ecuador’s regulations allow the <a href=\"https://www.instagram.com/p/DBjO9K1i9IC/?utm_source=ig_embed&amp;ig_rid=A_DhETR56oyMc8pZXLOG7h5\">traffic-light label</a> to appear outside the front of the package, including on the back. He argues that this reduces its effectiveness: everyday grocery purchases are often made in seconds, unlike decisions about buying a house or a car, which allow people more time to research their options.</p>\n<p>Chile, Uruguay, Argentina, Mexico, and Colombia <a href=\"https://www.paho.org/sites/default/files/2022-12/policy-study-front-pack-nutrition-labeling-americas.pdf\">have adopted black octagonal warning labels</a> to identify products containing excessive amounts of certain nutrients. Gomes points to research conducted across the region, including comparative studies in Bolivia, which found that these symbols — far more than traffic-light systems — <a href=\"https://www.paho.org/en/news/9-3-2021-octagonal-warning-labels-perform-best-helping-consumers-choose-healthier-food-major\">help consumers</a> easily identify products high in sugar, sodium, or saturated fats. He also cites better results in studies measuring purchase intentions, although this alone does not comprehensively demonstrate changes in actual purchasing behavior.</p>\n<p>Implementing these warnings requires more than deciding what shape they should take. Governments must also establish the thresholds at which a product must carry a warning for its sugar, sodium, or fat content. These thresholds, together with the size and placement of the labels, are all part of the regulatory design.</p>\n<h3>Who makes the rules?</h3>\n<p>For Gomes, the challenge goes beyond scientific evidence, as sectors of the ultra-processed food industry seek to influence regulations designed to reduce consumption of their products.</p>\n<p>According to his analysis, when governments begin discussing new regulations, some companies question whether they are necessary or effective. If an initiative moves forward, companies may advocate voluntary measures instead of legally binding requirements, a strategy Gomes calls “policy substitution.” They may also attempt to loosen the criteria, so that fewer products are required to display warning labels.</p>\n<p>Implementation deadlines can also become a battleground. Among the strategies Gomes describes are requests for delays lasting several years and, after regulations are approved, legal challenges aimed at preventing them from taking effect.</p>\n<p>A statement released during the SLAN conference raised a related concern: that <a href=\"https://saludablesaberlo.org/2026/11/13/carta-abierta-a-ministros-de-salud-del-mercosur-en-defensa-del-etiquetado-frontal-de-productos-ultraprocesados/\">efforts to harmonize regulations</a> within Mercosur and SICA could lower already established labeling requirements in some countries. The organizations behind the statement called for negotiations that preserve existing public health protections.</p>\n<p>Yet, even a clearly understandable label leaves another question unanswered: what happens when a family recognizes that a product contains excessive amounts of sugar but cannot afford a healthier alternative?</p>\n<p>Gomes believes labeling should support policies that do not rely solely on individual purchasing decisions. One example is school food policy, where warning labels can help restrict certain products in schools and guide public food programs that provide meals to children and adolescents.</p>\n<p>Another tool is tax policy. Gomes points to taxes on sugar-sweetened beverages and the debate over extending such measures to other products. He also warns that, in some countries, tax policies can make foods recommended as part of a healthy diet more expensive, while keeping ultra-processed products relatively cheap. In his view, governments have the power to change these economic incentives and make healthier options more affordable.</p>\n<p>The impact could extend to food production. If policies encourage the consumption of healthier foods, Gomes argues, they could also create opportunities for family farms and small-scale producers competing in food systems where large corporations have a substantial presence: “Although it may seem like a policy aimed at consumers, it can affect the entire food system.”</p>\n<p>His recommendations include another proposal: introducing a specific warning to identify ultra-processed products, in addition to the octagonal labels that flag excessive amounts of sugar, sodium, or saturated fats. He also proposes removing persuasive elements from packaging, such as cartoon characters and claims about vitamins or fiber, that might distract consumers from warning labels.</p>\n<p>For Gomes, identifying ultra-processed foods would mean more than simply adding another piece of information to a package. Such a classification could serve as a basis for restricting these products’ advertising, excluding them from schools and public food programs, and incorporating them into tax policy.</p>\n<p>The conversation leaves Ecuador and the rest of the region with a concrete question: warning labels can help consumers make informed choices, but their effectiveness also depends on who sets the rules, how those rules are enforced, and which foods families can actually afford.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/carlos-e-flores/\">Carlos E. Flores</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1024
         },
         {
           "id": "1cb18d0a228e",
@@ -214,34 +256,6 @@
           "author": "Associated Press in Quito",
           "published": "2026-12-19T18:33:08+00:00",
           "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño, Ecuador’s president, Daniel Noboa…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "441bd2091eb0",
-          "title": "As in-laws take their property, these widows have no time to mourn",
-          "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Sophie Neiman",
-          "published": "2026-12-19T11:58:09+00:00",
-          "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
-        },
-        {
-          "id": "784ec660dcc5",
-          "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-          "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Tiago Rogero in Rio de Janeiro",
-          "published": "2026-12-19T11:00:36+00:00",
-          "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach…",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -260,20 +274,6 @@
           "license": "",
           "license_url": "",
           "words": 20
-        },
-        {
-          "id": "305b2e19b480",
-          "title": "India mine blast toll rises to 42 as search for missing workers continues",
-          "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-18T06:13:25+00:00",
-          "summary": "The disaster has also raised questions about how many workers were inside the mine when the explosion occurred.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
         }
       ]
     },
@@ -283,46 +283,46 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "2278d5f4c8cf",
-          "title": "A measure honoring the WNBA champs has too much ‘DEI’ for Ted Cruz | Arwa Madhawi",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/wnba-ted-cruz-dei",
+          "id": "9250b39fb1a6",
+          "title": "It’s time for Americans to adopt Boxing Day | Dave Schilling",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/its-time-for-americans-to-adopt-boxing-day",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Arwa Mahdawi",
-          "published": "2026-12-19T13:00:38+00:00",
-          "summary": "The senator blocked a resolution that mentioned ‘the advancement of women’s sports’ and celebrated diverse fans There’s nothing Republicans love more than guns, God, and women’s sports. They talk about the latter every single opportunity they can get.",
+          "author": "Dave Schilling",
+          "published": "2026-12-20T12:00:10+00:00",
+          "summary": "My country is missing out on a chance to do nothing – and brand it. What could be more American? Every day feels like a holiday right now. Just getting out of bed to write this column was a chore.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 38
+          "words": 40
         },
         {
-          "id": "72e27fa2545a",
-          "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/angry-bird-wounded-bear-trump-putin-world-war",
+          "id": "4791c7e800c3",
+          "title": "Will Burnham’s 10-year plan really change Britain? This family’s story shows the scale of the challenge | John Harris",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/andy-burnham-10-year-plan-britain-family-challenge",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Gaby Hinsliff",
-          "published": "2026-12-19T08:00:32+00:00",
-          "summary": "Two thin-skinned autocrats, both increasingly unpredictable. It’s a recipe for a chaotic world where any misstep could mean global war Not so much a lame duck as an angry bird.",
+          "author": "John Harris",
+          "published": "2026-12-20T12:00:09+00:00",
+          "summary": "Derya has been on the social housing waiting list for years.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 30
+          "words": 11
         },
         {
-          "id": "f6d0765b0409",
-          "title": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? | Steve Bloomfield",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff",
+          "id": "79b2fe95e7a3",
+          "title": "Christmas is a time when loneliness and loss are magnified. But I find solace in the quiet of the Welsh valleys | Kiran Sidhu",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/christmas-loneliness-loss-solace-welsh-valleys",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Steve Bloomfield",
-          "published": "2026-12-19T06:00:31+00:00",
-          "summary": "Georgia’s Jon Ossoff has potential, but the sooner a strong candidate emerges, the better. Just because the Democrats should win doesn’t mean they will This should be a great time for the Democrats.",
+          "author": "Kiran Sidhu",
+          "published": "2026-12-20T07:00:02+00:00",
+          "summary": "Since swapping city life for rural peace, I have learned that seasonal magic seldom exists amid the brash lights and bustle There is light above the valley where I live, the kind that turns a December sky into an amber hue.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 33
+          "words": 41
         },
         {
           "id": "e2d2b89e571e",
@@ -689,6 +689,62 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
+          "id": "717f0c7e87dd",
+          "title": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
+          "url": "https://www.fastcompany.com/91659475/the-great-ai-divide-is-only-getting-wider",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Chris Stokel-Walker",
+          "published": "2026-12-20T11:00:00+00:00",
+          "summary": "OpenAI’s Skydive, its voice-activated control system for computers, garnered a mixed reaction when it was unveiled last week. Some immediately saw its utility, calling it a new paradigm for how we interact with our devices and saying it could change computing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "8b1eb790ab59",
+          "title": "You’ve got snail mail: Analog newsletters are booming",
+          "url": "https://www.fastcompany.com/91660050/analog-newsletters-are-booming",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Patrick Sisson",
+          "published": "2026-12-20T11:00:00+00:00",
+          "summary": "EJ Hill, an Albuquerque-based business strategist, wanted to create something that resonated with small business owners, something that spoke to the challenges and loneliness of trying to bring an idea into the world.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "4c839b131579",
+          "title": "Iran bans sale of GTA 6 over violence and nudity",
+          "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-20T09:37:08+00:00",
+          "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "75b354342bd1",
+          "title": "I asked an AI bot to make my phone calls. Here's what happened",
+          "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-20T00:40:33+00:00",
+          "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
           "id": "bf7e826993dd",
           "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
           "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
@@ -717,6 +773,20 @@
           "words": 28
         },
         {
+          "id": "a064e7997338",
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-19T20:05:57+00:00",
+          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 9
+        },
+        {
           "id": "2c0deb85597d",
           "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
           "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
@@ -725,76 +795,6 @@
           "author": "Gene Marks",
           "published": "2026-12-19T12:00:38+00:00",
           "summary": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on a city street, and it wasn’t the first…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "e301d1c8d74a",
-          "title": "Private equity’s next target is your 401(k). How to keep risky ‘alternative assets’ out of your retirement nest egg",
-          "url": "https://www.fastcompany.com/91660238/private-equitys-next-target-is-your-401k-how-to-keep-risky-alternative-assets-out-of-your-retirement-nest-egg",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Emily Guy Birken",
-          "published": "2026-12-19T11:00:00+00:00",
-          "summary": "Over the past 15 years, I’ve become suspicious of any claim that a new innovation will “democratize” an industry. Elizabeth Holmes claimed Theranos would democratize healthcare. Robinhood declared that its investing app would democratize Wall Street.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "2b23c31d4276",
-          "title": "This free grammar checker is like Grammarly without AI",
-          "url": "https://www.fastcompany.com/91653482/free-grammarly-alternative-no-ai",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Jared Newman",
-          "published": "2026-12-19T10:00:00+00:00",
-          "summary": "Remember when grammar checkers like Grammarly didn’t do anything besides check your grammar? With every tech company seemingly under holy decree to insert AI everywhere, it’s not enough to merely ensure that your prose has no run-on sentences.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
-        },
-        {
-          "id": "03c63dd3fbdc",
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-18T16:25:48+00:00",
-          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "3ab3fd568d94",
-          "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-          "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-18T12:20:42+00:00",
-          "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "719796927500",
-          "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Heather Timmons",
-          "published": "2026-12-18T11:00:05+00:00",
-          "summary": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US Ever since the midterm elections, Lina Khan has been fielding calls from newly elected officials around the US who are asking…",
           "full_html": null,
           "license": "",
           "license_url": "",
