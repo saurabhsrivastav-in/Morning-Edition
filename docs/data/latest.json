@@ -5,53 +5,53 @@
     "date": "2026-12-21",
     "date_long": "Monday, 21 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-21T03:22+05:30",
+    "generated_at": "2026-12-21T21:30+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 44,
-    "reading_minutes": 10,
-    "source_count": 23,
+    "total_articles": 43,
+    "reading_minutes": 11,
+    "source_count": 24,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
-      "editorials-opinion": 6,
-      "fintech-taxtech": 6,
-      "tax-policy": 6,
-      "product-analysis": 8,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 5,
+      "tax-policy": 8,
+      "product-analysis": 4,
       "business-trends": 8
     },
     "keywords": [
       {
-        "term": "product",
-        "count": 6
-      },
-      {
-        "term": "people",
+        "term": "three",
         "count": 4
       },
       {
-        "term": "political",
-        "count": 3
-      },
-      {
-        "term": "work",
-        "count": 3
-      },
-      {
-        "term": "published",
-        "count": 3
-      },
-      {
-        "term": "time",
-        "count": 3
+        "term": "product",
+        "count": 4
       },
       {
         "term": "need",
+        "count": 4
+      },
+      {
+        "term": "chips",
         "count": 3
       },
       {
-        "term": "write",
+        "term": "christmas",
+        "count": 3
+      },
+      {
+        "term": "government",
+        "count": 3
+      },
+      {
+        "term": "world",
+        "count": 3
+      },
+      {
+        "term": "weekend",
         "count": 3
       },
       {
@@ -59,11 +59,11 @@
         "count": 2
       },
       {
-        "term": "federal register",
+        "term": "register wednesday",
         "count": 2
       },
       {
-        "term": "register wednesday",
+        "term": "federal register",
         "count": 2
       },
       {
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "46,370.00",
-        "change_pct": -1.86,
+        "display": "45,136.00",
+        "change_pct": -2.64,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,537.92",
-        "change_pct": -1.6,
+        "display": "1,478.85",
+        "change_pct": -3.49,
         "source": "CoinGecko"
       }
     ]
@@ -122,9 +122,9 @@
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 20",
-    "definition": "edit · refresh · view Word of the day for December 20 palfrey n (equestrianism, historical) A small horse with a smooth, ambling gait, popular in the Middle Ages with nobles and (especially) women for riding (as contrasted with a…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261220000000/en",
+    "word": "Word of the day for December 21",
+    "definition": "edit · refresh · view Word of the day for December 21 incessant adj Not ceasing or ending; without pause or stop, especially to the point of annoyance; ceaseless, unceasing. (obsolete) Lasting indefinitely; endless, everlasting, unending. incessant adv (dated) Synonym…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261221000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,140 +136,140 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "de89c6f608fb",
-          "title": "What will the end of the UN mission in Lebanon mean?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-          "source": "Al Jazeera",
+          "id": "28a1b3b04d77",
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-20T21:16:55+00:00",
-          "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+          "published": "2026-12-21T15:54:41+00:00",
+          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 20
         },
         {
-          "id": "757914606eff",
-          "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-          "source": "Al Jazeera",
+          "id": "828445e2f9c2",
+          "title": "Jamui molestation case: Prime accused gets 10 years, four others sentenced to five",
+          "url": "https://indianexpress.com/article/india/jamui-pocso-court-sentences-five-accused-viral-assault-case-bihar-11015484/",
+          "source": "The Indian Express – India",
           "section": "national-international",
-          "author": "",
-          "published": "2026-12-20T20:47:08+00:00",
-          "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+          "author": "Himanshu Harsh",
+          "published": "2026-12-21T15:53:35+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 9
+          "words": 0
         },
         {
-          "id": "0f99f101285d",
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "id": "36ad2babf583",
+          "title": "Thousands without power in northwest US as winter storm snarls travel before Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-20T17:57:08+00:00",
-          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+          "published": "2026-12-21T15:50:04+00:00",
+          "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 20
         },
         {
-          "id": "633d774ffe07",
-          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
+          "id": "4938e3976aab",
+          "title": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
+          "url": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss",
+          "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-20T17:12:28+00:00",
-          "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+          "published": "2026-12-21T15:49:22+00:00",
+          "summary": "Government faces uphill struggle to fulfil PM's pledge to get rough sleepers off the streets in time for Christmas.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 16
+          "words": 19
         },
         {
-          "id": "bb6c2e59008d",
-          "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
-          "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+          "id": "9566b8252962",
+          "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Life Kit",
-          "published": "2026-12-20T17:02:00+00:00",
-          "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+          "author": "Casey Morell",
+          "published": "2026-12-21T14:02:39+00:00",
+          "summary": "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 38
+          "words": 33
         },
         {
-          "id": "0d1d6059bb87",
-          "title": "Senate burns the midnight oil in last gasp of 119th Congress",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+          "id": "26d86da96323",
+          "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+          "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Barbara Sprunt",
-          "published": "2026-12-20T15:23:20+00:00",
-          "summary": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+          "author": "Suzanne Nuyen",
+          "published": "2026-12-21T12:10:21+00:00",
+          "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 31
+          "words": 28
         },
         {
-          "id": "bc60099d7ea5",
-          "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+          "id": "9a910e48c615",
+          "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Melody Schreiber",
-          "published": "2026-12-20T14:09:17+00:00",
-          "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta.",
+          "author": "Associated Press in Cairo",
+          "published": "2026-12-21T11:31:55+00:00",
+          "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 40
+          "words": 44
         },
         {
-          "id": "334380b7d76d",
-          "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+          "id": "6050936d3d3c",
+          "title": "Escalating US threats against Cuba raise fears of surprise attack",
+          "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Rebecca Ratcliffe",
-          "published": "2026-12-20T06:00:59+00:00",
-          "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective…",
+          "author": "Andrew Roth in Washington",
+          "published": "2026-12-21T10:00:31+00:00",
+          "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "8659a81a810e",
-          "title": "Ecuador led Latin America on food labels; now it's time for the next step",
-          "url": "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step/",
+          "id": "a416820ededa",
+          "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
+          "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
           "source": "Global Voices",
           "section": "national-international",
-          "author": "Carlos E. Flores",
-          "published": "2026-12-20T04:45:53+00:00",
-          "summary": "In an interview with Global Voices, PAHO adviser Fabio da Silva Gomes explains why food warnings need to evolve, and how political and economic decisions shape what we eat.",
-          "full_html": "<p><em>A PAHO expert explains how industry pressure and government policies shape Latin America&#x27;s food systems</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step/\">Global Voices</a></p><p>Fabio da Silva Gomes at the 21st Latin American Congress of Nutrition. Photo by Rodolfo Pereira for Colansa. Used with permission.</p>\n<p>In an Ecuadorian supermarket, red, yellow, and green bars printed on many food packages indicate whether a product contains high, medium, or low levels of sugar, fat, and salt. <a href=\"https://www.elcomercio.com/actualidad/negocios/etiquetado-negocios-comercio-consumo-ventas/\">Introduced in 2014</a>, this traffic-light nutrition labeling system made Ecuador the <a href=\"https://youtopiaecuador.com/etiquetado-semaforo-nutricion-ecuador-obesidad/\">first country in Latin America</a> to implement a simplified nutrition information system for processed foods, according to the Pan American Health Organization (PAHO).</p>\n<p>Twelve years later, the question is no longer simply how to inform consumers about the food they buy, but what other measures are needed to ensure that these warnings help promote healthier diets.</p>\n<p>The issue was at the center of the <a href=\"https://www.ifpri.org/event/ifpri-xxi-latin-american-congress-of-nutrition-slan-2026/\">21st Latin American Congress of Nutrition</a> (SLAN 2026), held in Santiago, Chile, from October 25 to 29. During the event, civil society organizations, researchers, and health professionals issued a call to strengthen front-of-package nutrition labeling. They warned that, while intended to facilitate trade, efforts to harmonize regulations within <a href=\"https://en.wikipedia.org/wiki/Mercosur\">Mercosur</a> and the <a href=\"https://en.wikipedia.org/wiki/Central_American_Integration_System\">Central American Integration System</a> (SICA) could weaken existing consumer protections, and called for transparent negotiations and standards that do not represent a step backward.</p>\n<p>In Santiago, Global Voices spoke with <a href=\"https://www.paho.org/en/documents/lets-talk-about-health-ep-11-front-package-warning-labels\">Fabio da Silva Gomes</a>, PAHO’s regional adviser on nutrition and physical activity, about Ecuador&#x27;s experience, the competing interests that shape regulations, and the measures that can complement front-of-package warnings.</p>\n<h3>From traffic light to warning labels</h3>\n<p>Gomes acknowledges that Ecuador improved on the <a href=\"https://www.theguardian.com/society/2013/jun/19/traffic-light-health-labels-food\">British food packaging model</a> by adding the words “high,” “medium,” and “low” alongside the colors. However, Gomes argues that subsequent research has revealed limitations. A package can display bars in several different colors, making it difficult for consumers to compare products quickly. The color scheme can also compete for attention with the eye-catching designs used on food packaging.</p>\n<p>Another criticism concerns label placement. According to Gomes, Ecuador’s regulations allow the <a href=\"https://www.instagram.com/p/DBjO9K1i9IC/?utm_source=ig_embed&amp;ig_rid=A_DhETR56oyMc8pZXLOG7h5\">traffic-light label</a> to appear outside the front of the package, including on the back. He argues that this reduces its effectiveness: everyday grocery purchases are often made in seconds, unlike decisions about buying a house or a car, which allow people more time to research their options.</p>\n<p>Chile, Uruguay, Argentina, Mexico, and Colombia <a href=\"https://www.paho.org/sites/default/files/2022-12/policy-study-front-pack-nutrition-labeling-americas.pdf\">have adopted black octagonal warning labels</a> to identify products containing excessive amounts of certain nutrients. Gomes points to research conducted across the region, including comparative studies in Bolivia, which found that these symbols — far more than traffic-light systems — <a href=\"https://www.paho.org/en/news/9-3-2021-octagonal-warning-labels-perform-best-helping-consumers-choose-healthier-food-major\">help consumers</a> easily identify products high in sugar, sodium, or saturated fats. He also cites better results in studies measuring purchase intentions, although this alone does not comprehensively demonstrate changes in actual purchasing behavior.</p>\n<p>Implementing these warnings requires more than deciding what shape they should take. Governments must also establish the thresholds at which a product must carry a warning for its sugar, sodium, or fat content. These thresholds, together with the size and placement of the labels, are all part of the regulatory design.</p>\n<h3>Who makes the rules?</h3>\n<p>For Gomes, the challenge goes beyond scientific evidence, as sectors of the ultra-processed food industry seek to influence regulations designed to reduce consumption of their products.</p>\n<p>According to his analysis, when governments begin discussing new regulations, some companies question whether they are necessary or effective. If an initiative moves forward, companies may advocate voluntary measures instead of legally binding requirements, a strategy Gomes calls “policy substitution.” They may also attempt to loosen the criteria, so that fewer products are required to display warning labels.</p>\n<p>Implementation deadlines can also become a battleground. Among the strategies Gomes describes are requests for delays lasting several years and, after regulations are approved, legal challenges aimed at preventing them from taking effect.</p>\n<p>A statement released during the SLAN conference raised a related concern: that <a href=\"https://saludablesaberlo.org/2026/11/13/carta-abierta-a-ministros-de-salud-del-mercosur-en-defensa-del-etiquetado-frontal-de-productos-ultraprocesados/\">efforts to harmonize regulations</a> within Mercosur and SICA could lower already established labeling requirements in some countries. The organizations behind the statement called for negotiations that preserve existing public health protections.</p>\n<p>Yet, even a clearly understandable label leaves another question unanswered: what happens when a family recognizes that a product contains excessive amounts of sugar but cannot afford a healthier alternative?</p>\n<p>Gomes believes labeling should support policies that do not rely solely on individual purchasing decisions. One example is school food policy, where warning labels can help restrict certain products in schools and guide public food programs that provide meals to children and adolescents.</p>\n<p>Another tool is tax policy. Gomes points to taxes on sugar-sweetened beverages and the debate over extending such measures to other products. He also warns that, in some countries, tax policies can make foods recommended as part of a healthy diet more expensive, while keeping ultra-processed products relatively cheap. In his view, governments have the power to change these economic incentives and make healthier options more affordable.</p>\n<p>The impact could extend to food production. If policies encourage the consumption of healthier foods, Gomes argues, they could also create opportunities for family farms and small-scale producers competing in food systems where large corporations have a substantial presence: “Although it may seem like a policy aimed at consumers, it can affect the entire food system.”</p>\n<p>His recommendations include another proposal: introducing a specific warning to identify ultra-processed products, in addition to the octagonal labels that flag excessive amounts of sugar, sodium, or saturated fats. He also proposes removing persuasive elements from packaging, such as cartoon characters and claims about vitamins or fiber, that might distract consumers from warning labels.</p>\n<p>For Gomes, identifying ultra-processed foods would mean more than simply adding another piece of information to a package. Such a classification could serve as a basis for restricting these products’ advertising, excluding them from schools and public food programs, and incorporating them into tax policy.</p>\n<p>The conversation leaves Ecuador and the rest of the region with a concrete question: warning labels can help consumers make informed choices, but their effectiveness also depends on who sets the rules, how those rules are enforced, and which foods families can actually afford.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/carlos-e-flores/\">Carlos E. Flores</a></strong>",
+          "author": "O Joio E O Trigo",
+          "published": "2026-12-21T08:45:32+00:00",
+          "summary": "A transnational project identified 239 legal challenges in six countries. In Brazil, a regulation for health warnings on food advertising has been blocked for 16 years.",
+          "full_html": "<p><em>An investigation found that companies do not need to win their cases to achieve favorable outcomes</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/\">Global Voices</a></p><p>Image courtesy of O Joio e Joio and Lighthouse Reports. Used with permission.</p>\n<p><i>This article was published on October 8, 2026, in </i><a href=\"https://ojoioeotrigo.com.br/2026/08/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-international-investigation-reveals/\"><i>O Joio e O Trigo</i></a><i>. It was written and reported through a joint investigation by Thalita Pires Rodrigo Oliveira João Peres (O Joio e O Trigo), Andrea Rincón e Edier Buitrago (Cuestión Pública), Armando Talamantes e Kennia Velazquez (Quinto ElementoLAB), Ed Wanderley e Guilherme Cavalcanti (Agência Pública) with Lighthouse Reports. It is republished by Global Voices as part of a content partnership agreement, with minor edits to fit our style guide and length limits.</i></p>\n<p>The world’s largest food and beverage manufacturers, along with the trade associations that represent them, have turned to the courts to delay, weaken, or prevent policies aimed at promoting healthier eating. A joint international investigation involving Global Voices partner O Joio e O Trigo identified 239 legal challenges against public health measures in six countries between 2010 and 2025.<br>\n<br>\nThe lawsuits were filed in Brazil, Colombia, the United States, India, Mexico, and the United Kingdom. They involved policies such as front-of-package nutrition labeling, restrictions on advertising unhealthy products to children, and taxes on sugary drinks and ultra-processed foods. Combined, the cases add up to 595 years of litigation.</p>\n<p>More than a third of the lawsuits filed by private companies whose identity could be determined were tied to just nine corporate groups. Among those with the largest number of cases are Coca-Cola, PepsiCo, and Mondelez.</p>\n<p>The investigation found that companies do not necessarily need to win their cases to achieve favorable outcomes. In many instances, the time disputes take is enough to suspend a policy’s rollout, raise public-sector costs, and discourage governments from adopting new measures.</p>\n<p>Even though most of the concluded cases ended with rulings against corporate interests, this delay produces what experts call regulatory chill: governments with limited staff and resources may avoid new policies out of fear of facing long, costly legal battles.</p>\n<h3><b>Brazil: a regulation blocked for an entire generation</b></h3>\n<p>The most emblematic Brazilian case identified by the investigation involves <a href=\"https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&amp;tipo=RDC&amp;numeroAto=00000024&amp;seqAto=000&amp;valorAno=2010&amp;orgao=RDC/DC/ANVISA/MS&amp;codTipo=&amp;desItem=&amp;desItemFim=&amp;cod_menu=9434&amp;cod_modulo=310&amp;pesquisa=true\">RDC 24</a>, a resolution approved in 2010 by Brazil’s <a href=\"https://en.wikipedia.org/wiki/Brazilian_Health_Regulatory_Agency\">National Health Surveillance Agency (Anvisa)</a>, a regulatory agency for the sector.</p>\n<p>The regulation required that advertisements for foods and beverages high in sugar, sodium, and fat had to carry warnings about the risks of excessive consumption. The original proposal also included broader measures to protect children from <a href=\"https://www12.senado.leg.br/noticias/materias/2009/11/19/criancas-sao-mais-vulneraveis-a-publicidade-de-alimentos-nao-saudaveis-dizem-especialistas\">advertising of unhealthy foods</a>, but it was <a href=\"https://idec.org.br/em-acao/em-foco/conanda-aprova-resoluco-que-proibe-a-publicidade-direcionada-a-criancas\">progressively weakened</a> during the regulatory process.</p>\n<p>Even in its more limited version, focused mainly on the consumer’s right to information, the resolution was challenged by organizations representing the food industry, the advertising sector, and media companies. Sixteen years later, it has never taken effect.</p>\n<p>Children born the year the resolution was approved grew up without the protection Brazil’s health authority intended to create. Since Brazil’s <a href=\"https://www.gov.br/mre/pt-br/embaixada-helsinque/consular-services/electoral-matters/elections\">minimum voting age</a> is 16 years old, it means some  of them would now be  old enough to vote.</p>\n<p>In total, the investigation identified 17 legal disputes related to food policy in Brazil. In 16 of them, the plaintiffs were trade associations rather than individually identified companies. Experts interviewed for the report said this model lets companies show a united front while shielding well-known brands from the public exposure that comes with litigation.</p>\n<p>Twelve of the Brazilian disputes were related to RDC 24. The case contributed to Brazil having the longest average time in the higher courts among the countries analyzed: approximately eight and a half years.</p>\n<p>The dispute reached Brazil’s <a href=\"https://en.wikipedia.org/wiki/Supreme_Federal_Court\">Supreme Federal Court (STF)</a>, the country’s highest court, without a definitive answer to the central question: whether Anvisa has the <a href=\"https://noticias.stf.jus.br/postsnoticias/especialistas-apresentam-ao-stf-pontos-de-vista-sobre-regulacao-de-publicidade-de-medicamentos-e-alimentos-nocivos-a-saude/\">authority to require health warnings</a> on advertising for products high in sugar, fat, and sodium.</p>\n<p>The absence of a ruling created a regulatory vacuum. Different courts issued contradictory decisions, and while the dispute dragged on, RDC 24 remained suspended in practice. Food advertising continued to be regulated mainly through a private self-regulation system run by the industry itself.</p>\n<p>Throughout this period, the controversy also appears to have had an effect inside Anvisa. Former agency officials and experts interviewed for this report said the risk of further lawsuits heightened institutional insecurity and contributed to the health authority avoiding more ambitious proposals on food advertising.</p>\n<h3>“Sowing doubt and obstructing regulation”</h3>\n<p>After the investigation was published, World Health Organization (WHO) Director-General Tedros Adhanom Ghebreyesus <a href=\"https://www.theguardian.com/society/2026/aug/01/ultra-processed-food-companies-hindering-health-drives-by-suing-countries-says-who\">said</a> the findings were met with a “grim recognition.”</p>\n<p>“When harm and profit are tied to the same product, a familiar pattern of industry interference emerges: sowing doubt and obstructing regulation,” Tedros said, in comments <a href=\"https://www.theguardian.com/society/2026/aug/01/ultra-processed-food-companies-hindering-health-drives-by-suing-countries-says-who\">sent to The Guardian</a>.</p>\n<p>According to him, the nearly 600 years of accumulated litigation documented by the investigation represent costly battles that drain countries’ legal and health resources. Tedros noted, however, that the outcomes of the lawsuits offer an encouraging conclusion: when governments hold firm on their policies, they win far more often than they lose, and public health measures tend to remain in force.</p>\n<p>The WHO Director-General remembered that nearly one billion people — one out of seven people worldwide — were <a href=\"https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight\">living with obesity in 2024</a>. Unhealthy diets are also among the leading preventable drivers of chronic noncommunicable diseases, such as cardiovascular problems, diabetes, and cancer. These diseases caused at least 43 million deaths in 2021, more than 70 percent of them in low- and middle-income countries.</p>\n<p>Among the measures recommended by the WHO are front-of-package nutrition warnings, restrictions on marketing unhealthy products, and taxes on sugary drinks. According to Tedros, these policies have already produced measurable results in different countries, but remain concentrated mainly in high- and upper-middle-income nations.</p>\n<p>“This reflects a broader inequity, not only in the growing burden of disease but also in governments’ capacity to respond, an inequity that litigation compounds by delaying action where the need is greatest,” he <a href=\"https://www.theguardian.com/society/2026/aug/01/ultra-processed-food-companies-hindering-health-drives-by-suing-countries-says-who\">said to The Guardian</a></p>\n<p>Tedros acknowledged the progress announced by some major companies in eliminating industrially produced trans fats, but noted these initiatives are not enough given the scale of the global health crisis.</p>\n<h3><b>A global strategy </b></h3>\n<p>Although judicialization takes different forms in each country, the investigation identified a transnational pattern. Mexico accounted for 193 of the 239 mapped lawsuits, many of them against the country’s nutrition warning label system. Companies argued, among other things, that the rules violated constitutional rights or “demonized” their products. Many of these arguments were rejected by the courts.</p>\n<p>In the United States, beverage manufacturers’ associations went to court against municipal soda taxes. In Europe, legal threats often emerge even before laws are passed, creating uncertainty about whether taxes and restrictions are compatible with European Union rules. In the United Kingdom, Kellogg’s tried to overturn rules limiting the promotion of certain products in supermarkets, but <a href=\"https://www.bbc.com/news/business-62034220\">lost the case</a>.</p>\n<p>In India, the investigation tracked the delay in adopting a <a href=\"https://www.reuters.com/world/india-tightens-proposal-roll-out-food-warning-labels-packaged-products-2026-09-23/\">front-of-package nutrition labeling system</a> and lawsuits filed by companies against influencers who publicly reviewed the listed ingredients in products such as instant noodles and children’s foods.</p>\n<h3><b>How the investigation was conducted</b></h3>\n<p>The coalition built a database of legal challenges to laws and regulations aimed at improving the population’s diet between 2010 and 2025. Only cases that could be verified through official legal databases, court documents, or reliable secondary sources were included. The research excluded lawsuits related solely to fines or to rulings with no direct connection to public health policy.</p>\n<p>The work was carried out in collaboration with researchers from the University of Caldas (Colombia); the Robert F. Kennedy Human Rights Center (USA); the University of São Paulo–USP (Brazil); and the University of Sydney (Australia).</p>\n<p>Brazil’s contribution combined analysis of the legal disputes with an in-depth investigation into RDC 24. The reporting reconstructed the process behind the regulation’s drafting, the pressure exerted by companies and trade associations, the contradictions within government, and the effects of 16 years of paralysis on Brazil’s capacity to regulate food advertising.</p>\n<p>The case shows that disputes over public health policy don’t happen only when a law is debated or passed. They can continue for decades inside the courts and produce effects even when companies never win a definitive victory.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/ojoioeotrigo/\">O Joio E O Trigo</a></strong>",
           "license": "CC BY 3.0",
           "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1024
+          "words": 1365
         },
         {
-          "id": "4d8d4994bfcd",
-          "title": "A little boy's thank you letter takes this Indian film to Oscars",
-          "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+          "id": "c9413b14385b",
+          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – India",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-19T00:01:55+00:00",
-          "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+          "published": "2026-12-21T00:12:22+00:00",
+          "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -282,6 +282,90 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "a0ea4bb17641",
+          "title": "Too many young men view consent as a price to pay for sex. It’s only a starting point",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/21/men-consent-sex-cornell-seven",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Alice Lassman",
+          "published": "2026-12-21T15:00:38+00:00",
+          "summary": "A focus on basic affirmation has warped our understanding of intimacy. The real goal must be mutual pleasure In a widely shared Snapchat screenshot, one of the seven men accused of gang-raping a fellow Cornell student allegedly advertised “free pussy” to their 50-person group chat.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "dda43683ac46",
+          "title": "A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control",
+          "url": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Shirvin Zeinalzadeh, Graduate Teaching Associate, School of Politics and Global Studies, Arizona State University",
+          "published": "2026-12-21T14:53:48+00:00",
+          "summary": "On Dec. 28, 2025, market traders went on strike, sparking a mass movement against the government that was brutally suppressed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "7df8c22b9bde",
+          "title": "Trade ambitions call for policy predictability",
+          "url": "https://indianexpress.com/article/opinion/editorials/trade-ambitions-call-for-policy-predictability-11015448/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-21T14:33:34+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "27b7cdcd0a81",
+          "title": "Facing your first Christmas without a loved one? I’ve been through it, and have some advice | Poorna Bell",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/21/christmas-day-bereavement-husband-grief",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Poorna Bell",
+          "published": "2026-12-21T14:19:14+00:00",
+          "summary": "Since the loss of my husband I’ve learned to handle Christmas Day. It may feel impossible now, but eventually you’ll be able to hold both love and grief in your heart My twelfth Christmas Day without my husband, Rob, is approaching.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "5f12f2684cc0",
+          "title": "A blueprint for implementing Gram Swaraj",
+          "url": "https://indianexpress.com/article/opinion/columns/a-blueprint-for-implementing-gram-swaraj-11015264/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "S Mahendra Dev",
+          "published": "2026-12-21T12:53:09+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "794e42bf6e68",
+          "title": "Three decades after the end of civil war, peace and prosperity elude Guatemalans",
+          "url": "https://theconversation.com/three-decades-after-the-end-of-civil-war-peace-and-prosperity-elude-guatemalans-297936",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "W. George Lovell, Professor, Department of Geography and Planning, Queen's University, Ontario",
+          "published": "2026-12-21T12:38:26+00:00",
+          "summary": "Despite a UN accord meant to bring peace, security in Guatemala remains a major concern, as does widespread poverty and the havoc wrought by the illegal drug trade.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
         {
           "id": "fe9a63813b78",
           "title": "The Guardian view on healthcare in England: too urban for its own good | Editorial",
@@ -300,7 +384,7 @@
           "id": "bd20da19c6b9",
           "title": "The Guardian view on Gianni Infantino’s re-election campaign: football deserves better – but money is talking | Editorial",
           "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-gianni-infantinos-re-election-campaign-football-deserves-better-but-money-is-talking",
-          "source": "The Guardian – Opinion",
+          "source": "The Guardian – Editorials",
           "section": "editorials-opinion",
           "author": "Editorial",
           "published": "2026-12-20T17:25:11+00:00",
@@ -309,62 +393,6 @@
           "license": "",
           "license_url": "",
           "words": 18
-        },
-        {
-          "id": "aa66375ff547",
-          "title": "Are you emotionally hoarding? How to let go of what keeps you stuck in the past | Leanne Schubert",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/21/why-we-struggle-to-let-go-emotional-hoarding-relationships-modern-mind-mental-health",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Leanne Schubert",
-          "published": "2026-12-20T14:00:10+00:00",
-          "summary": "Old resentments and past betrayals can shape how we approach relationships and everyday life.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "9250b39fb1a6",
-          "title": "It’s time for Americans to adopt Boxing Day | Dave Schilling",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/its-time-for-americans-to-adopt-boxing-day",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Dave Schilling",
-          "published": "2026-12-20T12:00:10+00:00",
-          "summary": "My country is missing out on a chance to do nothing – and brand it. What could be more American? Every day feels like a holiday right now. Just getting out of bed to write this column was a chore.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 40
-        },
-        {
-          "id": "43edf183e2b1",
-          "title": "Kaliningrad: Russia’s plan for military buildup needs to be taken with a pinch of salt",
-          "url": "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Anna-Sophie Maass, Lecturer in International Relations and Diplomacy, Lancaster University",
-          "published": "2026-12-18T15:27:52+00:00",
-          "summary": "Sandwiched between Poland and Lithuania, Kaliningrad has undergone a series of economic and political changes over time.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "0c0039315659",
-          "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
-          "url": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Christopher Tounsel, Professor of History and Director of African Studies, University of Washington",
-          "published": "2026-12-17T19:55:25+00:00",
-          "summary": "Leading candidate to replace António Guterres as UN secretary-general has repeatedly denied that UAE was fueling one of the belligerents in Sudan’s civil war.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
         }
       ]
     },
@@ -373,6 +401,20 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "352994e5b85f",
+          "title": "News & Views Podcast: Emirates NBD on Building AI in Banking at Scale",
+          "url": "https://thefintechtimes.com/ai-ml/news-views-podcast-emirates-nbd-building-ai-banking-scale",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "abeer",
+          "published": "2026-12-21T08:41:44+00:00",
+          "summary": "News & Views Podcast: Emirates NBD on Building AI in Banking at Scale abeer Mon, 21 Dec 2026 - 08:41",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
         {
           "id": "0e5e97b1a13b",
           "title": "Bunq wins regulatory green light in Canada",
@@ -400,34 +442,6 @@
           "license": "",
           "license_url": "",
           "words": 21
-        },
-        {
-          "id": "f7af860c3761",
-          "title": "Beyond Payments: How Lulu Financial Connects Customers to Capital",
-          "url": "https://thefintechtimes.com/blockchain/beyond-payments-how-lulu-financial-connects-customers-capital",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "abeer",
-          "published": "2026-12-17T08:49:46+00:00",
-          "summary": "Beyond Payments: How Lulu Financial Connects Customers to Capital abeer Thu, 17 Dec 2026 - 08:49",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "aa7604353c00",
-          "title": "Starlight raises $5.3m seed to embed benefits access in banking apps",
-          "url": "https://thefintechtimes.com/banking/starlight-raises-53m-seed-embed-benefits-access-banking-apps",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-17T05:30:29+00:00",
-          "summary": "Starlight raises $5.3m seed to embed benefits access in banking apps ai_editor Thu, 17 Dec 2026 - 05:30",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
         },
         {
           "id": "ba6355a43ad8",
@@ -464,6 +478,34 @@
       "title": "Tax News & Policy Updates",
       "kicker": "The Tax Desk",
       "articles": [
+        {
+          "id": "d8ca585ef0e0",
+          "title": "Jetty Construction at Sikka Port Eligible for Exemption: CESTAT Sets Aside ₹7 Cr Service Tax Demand on Afcons [Read Order]",
+          "url": "https://www.taxscan.in/service-tax/jetty-construction-at-sikka-port-eligible-for-exemption-cestat-sets-aside-7-cr-service-tax-demand-on-afcons-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Gokul G S Nath",
+          "published": "2026-12-21T15:56:05+00:00",
+          "summary": "Constructing a jetty inside a port was connected to the port construction and qualified for service tax exemption under the 2005 and 2007 notifications",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "2de93d850b4d",
+          "title": "Customs Act: Supreme Court Grants Interim Relief, Directs Release of 15 Kg Seized Gold Against Bond",
+          "url": "https://www.taxscan.in/excise-customs/customs-act-supreme-court-grants-interim-relief-directs-release-of-15-kg-seized-gold-against-bond",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kavi Priya",
+          "published": "2026-12-21T15:55:59+00:00",
+          "summary": "Seized gold and silver were directed to be released against a bond and an undertaking restricting their sale or transfer during the pendency of the customs appeal and for four weeks thereafter.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
         {
           "id": "650c6422a5ae",
           "title": "Trump Accounts",
@@ -584,48 +626,6 @@
           "words": 41
         },
         {
-          "id": "a1cc06fede89",
-          "title": "Is Scrum Still Relevant for Product Managers?",
-          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
-          "source": "Roman Pichler",
-          "section": "product-analysis",
-          "author": "Roman Pichler",
-          "published": "2026-12-14T08:55:52+00:00",
-          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "2c0c968ff1c7",
-          "title": "Why Product Management is Still Hard",
-          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
-          "source": "Roman Pichler",
-          "section": "product-analysis",
-          "author": "Roman Pichler",
-          "published": "2026-11-24T11:53:39+00:00",
-          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "b9e63452c6bd",
-          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
-          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
-          "source": "BA Times",
-          "section": "product-analysis",
-          "author": "Michael Roy",
-          "published": "2026-11-09T14:38:54+00:00",
-          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
           "id": "21f59dea13c6",
           "title": "AI and the Future of the Product Role",
           "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
@@ -652,20 +652,6 @@
           "license": "",
           "license_url": "",
           "words": 34
-        },
-        {
-          "id": "95ac88e87dd6",
-          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
-          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
-          "source": "BA Times",
-          "section": "product-analysis",
-          "author": "Mohanaraman Namasivayam",
-          "published": "2026-07-29T19:43:39+00:00",
-          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
         }
       ]
     },
@@ -675,112 +661,112 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "a7de0e012d46",
-          "title": "‘Dune’ director says ‘there’s no AI in the film’",
-          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Anthony Ha",
-          "published": "2026-12-20T21:48:42+00:00",
-          "summary": "\"If it replaces human creativity, then there's a problem.\"",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 9
-        },
-        {
-          "id": "b58f6db9e047",
-          "title": "US Senate passes new chip export controls",
-          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Anthony Ha",
-          "published": "2026-12-20T21:05:06+00:00",
-          "summary": "The House could take up the bill on Monday.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 9
-        },
-        {
-          "id": "58dc13e8be4e",
-          "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Joe Marshall",
-          "published": "2026-12-20T14:00:07+00:00",
-          "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
-        },
-        {
-          "id": "717f0c7e87dd",
-          "title": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
-          "url": "https://www.fastcompany.com/91659475/the-great-ai-divide-is-only-getting-wider",
+          "id": "68e4a3d6a4b6",
+          "title": "Get your retirement portfolio ready for 2027 using the bucket strategy",
+          "url": "https://www.fastcompany.com/91661350/get-your-retirement-portfolio-ready-2027-using-bucket-strategy",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Chris Stokel-Walker",
-          "published": "2026-12-20T11:00:00+00:00",
-          "summary": "OpenAI’s Skydive, its voice-activated control system for computers, garnered a mixed reaction when it was unveiled last week. Some immediately saw its utility, calling it a new paradigm for how we interact with our devices and saying it could change computing.",
+          "author": "Associated Press",
+          "published": "2026-12-21T14:59:51+00:00",
+          "summary": "One of the best parts of employing a “bucket” approach to retirement portfolio management is that a once-a-year checkup is all you really need to keep your buckets running.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 41
+          "words": 29
         },
         {
-          "id": "8b1eb790ab59",
-          "title": "You’ve got snail mail: Analog newsletters are booming",
-          "url": "https://www.fastcompany.com/91660050/analog-newsletters-are-booming",
-          "source": "Fast Company",
+          "id": "c304cf275ca6",
+          "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+          "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+          "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Patrick Sisson",
-          "published": "2026-12-20T11:00:00+00:00",
-          "summary": "EJ Hill, an Albuquerque-based business strategist, wanted to create something that resonated with small business owners, something that spoke to the challenges and loneliness of trying to bring an idea into the world.",
+          "author": "Zack Whittaker",
+          "published": "2026-12-21T14:56:40+00:00",
+          "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 33
+          "words": 21
         },
         {
-          "id": "4c839b131579",
-          "title": "Iran bans sale of GTA 6 over violence and nudity",
-          "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+          "id": "1d5a3701ea47",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-20T09:37:08+00:00",
-          "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+          "published": "2026-12-21T14:53:39+00:00",
+          "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 13
+          "words": 19
         },
         {
-          "id": "75b354342bd1",
-          "title": "I asked an AI bot to make my phone calls. Here's what happened",
-          "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
+          "id": "9d5c7c324c85",
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+          "source": "TechCrunch",
           "section": "business-trends",
-          "author": "",
-          "published": "2026-12-20T00:40:33+00:00",
-          "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+          "author": "Sarah Perez",
+          "published": "2026-12-21T14:52:36+00:00",
+          "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 18
+          "words": 16
         },
         {
-          "id": "2c0deb85597d",
-          "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-          "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+          "id": "e83611b2fea1",
+          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Aditya Mehta",
+          "published": "2026-12-21T14:34:10+00:00",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "83442267894d",
+          "title": "‘Avengers: Doomsday’ just eclipsed ‘Spider-Man’ for the highest-grossing box office opening, ever",
+          "url": "https://www.fastcompany.com/91661345/avengers-doomsday-just-eclipsed-spider-man-highest-grossing-box-office-opening-ever",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Associated Press",
+          "published": "2026-12-21T14:01:27+00:00",
+          "summary": "Marvel’s Avengers: Doomsday shrugged off poor reviews to notch the highest-grossing opening of all time, collecting $365 million in U.S. and Canadian theaters, and combining with Dune: Part Three to set a record for weekend moviegoing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "fd20a2699107",
+          "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+          "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
           "source": "The Guardian – Business",
           "section": "business-trends",
-          "author": "Gene Marks",
-          "published": "2026-12-19T12:00:38+00:00",
-          "summary": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on a city street, and it wasn’t the first…",
+          "author": "Andrew Pulver",
+          "published": "2026-12-21T11:28:45+00:00",
+          "summary": "Marvel blockbuster overtakes Spider-Man: Brand New Day in first few days as Dune: Part Three helps drive the biggest weekend in North American box office history Early box office results suggest that hotly anticipated superhero movie Avengers: Doomsday has broken Spider-Man: Brand New Day’s record…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "fcedd58368ca",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Reuters",
+          "published": "2026-12-21T00:19:42+00:00",
+          "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal…",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -793,13 +779,6 @@
     {
       "name": "Al Jazeera",
       "site": "https://www.aljazeera.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "BA Times",
-      "site": "https://www.batimes.com",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -868,13 +847,6 @@
       "full_text": false
     },
     {
-      "name": "Roman Pichler",
-      "site": "https://www.romanpichler.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
       "name": "Silicon Valley Product Group",
       "site": "https://www.svpg.com",
       "license": "",
@@ -891,6 +863,13 @@
     {
       "name": "Tax Justice Network",
       "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Taxscan (India)",
+      "site": "https://www.taxscan.in",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -950,17 +929,30 @@
       "license": "",
       "license_url": "",
       "full_text": false
+    },
+    {
+      "name": "The Indian Express – India",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – Opinion",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
     }
   ],
   "errors": [
-    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
-    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
-    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
-    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
-    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+    "Roman Pichler: HTTPSConnectionPool(host='www.romanpichler.com', port=443): Read timed out. (read timeout=20)",
+    "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
+    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2768386780>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
   ]
 }
