@@ -1,0 +1,1008 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-23",
+    "date_long": "Wednesday, 23 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-23T04:58+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 47,
+    "reading_minutes": 10,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 7,
+      "tax-policy": 6,
+      "product-analysis": 8,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "product",
+        "count": 6
+      },
+      {
+        "term": "time",
+        "count": 4
+      },
+      {
+        "term": "model",
+        "count": 4
+      },
+      {
+        "term": "three",
+        "count": 4
+      },
+      {
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "world",
+        "count": 4
+      },
+      {
+        "term": "donald trump",
+        "count": 3
+      },
+      {
+        "term": "guardian view",
+        "count": 3
+      },
+      {
+        "term": "president",
+        "count": 3
+      },
+      {
+        "term": "agents",
+        "count": 3
+      },
+      {
+        "term": "prime minister",
+        "count": 2
+      },
+      {
+        "term": "register wednesday",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9355",
+        "change_pct": 0.16,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7821",
+        "change_pct": -0.0,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.80",
+        "change_pct": 0.45,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "161.68",
+        "change_pct": 0.04,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "48,324.00",
+        "change_pct": 7.56,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,555.09",
+        "change_pct": 5.02,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Venture Capital",
+    "definition": "A form of private equity and a type of financing that investors provide to startup companies and small businesses that are believed to have long-term growth potential.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 22",
+    "definition": "edit · refresh · view Word of the day for December 22 chopstick n (usually in the plural) One of a pair of slender sticks, commonly made of metal, plastic, or wood, traditionally used in East Asia as an eating…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261222000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "e4c1552b21ae",
+          "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-22T22:55:17+00:00",
+          "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "0b7ef7424e66",
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-22T22:17:03+00:00",
+          "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "80cd6461c4df",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-22T21:32:03+00:00",
+          "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "9c32b2fccb41",
+          "title": "CDC releases a measles-response plan, but it's short on specifics",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-22T17:51:18+00:00",
+          "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "403c3006df16",
+          "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Huo Jingnan",
+          "published": "2026-12-22T16:12:09+00:00",
+          "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "aaa9d9bd7d24",
+          "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+          "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Tiago Rogero South America correspondent",
+          "published": "2026-12-22T15:57:53+00:00",
+          "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "a9562e3ead3c",
+          "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Daniel Boffey Chief reporter",
+          "published": "2026-12-22T15:00:06+00:00",
+          "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare”…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "09bf2b588042",
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-22T12:25:25+00:00",
+          "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "be8e7f578ea3",
+          "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
+          "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Lina Ma",
+          "published": "2026-12-22T08:19:18+00:00",
+          "summary": "China wants families to have more children. A conversation with a human resources employee showed me why that push can make employers less willing to hire women.",
+          "full_html": "<p><em>China wants women to have more babies. I heard firsthand how that can cost them jobs.</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/\">Global Voices</a></p><p>Applicants line up for social worker job interviews in Xibeiwang, Beijing, in September 2022. Photo via <a href=\"https://commons.wikimedia.org/wiki/Category:Queues_in_Beijing#/media/File:Interviewees_queueing_for_social_worker_interview_at_Xibeiwang_Town_(20220914080525).jpg\">Wikimedia Commons</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed\">CC BY-SA 4.0</a>.</p>\n<p>One evening over dinner, a family member who works in human resources at a public-sector organization in China told me about a hiring decision his team had made that day. His team was hiring several people. More women than men had advanced to the interview stage.</p>\n<p>“So we just took all the men and picked one woman from the group,” he said quite casually. I was stunned. “Why?” I asked. His answer was matter-of-fact. With China now encouraging families to have up to three children, he said, hiring a young woman means repeated pregnancies, maternity leave and childcare responsibilities. Women in China still shoulder much of the day-to-day care of children, which can affect their availability even after returning to work after giving birth. If she had several children, he reasoned, these disruptions could add up over five to ten years, while colleagues might have to absorb some of her workload.</p>\n<p>He was describing what he saw as a rational business calculation: Hiring women is a risk. But that is precisely what makes the conversation so unsettling. The more China encourages women to have children, the more employers may come to see women of childbearing age as an economic risk. In other words, a policy designed to encourage childbirth can reinforce the economic insecurity that makes women reluctant to have children. </p>\n<p><a href=\"https://www.mee.gov.cn/zcwj/zyygwj/202107/t20210720_849299.shtml\">China introduced its Three-Child Policy in 2021</a> as the country confronted population aging, a shrinking workforce, and historically low fertility. But as the state has shifted from restricting births to encouraging them, it has not fundamentally changed who bears the economic costs of reproduction. The state wants more children. Employers still worry about maternity leave, workplace interruptions and childcare, while families — especially women — continue to shoulder much of the unpaid care work. </p>\n<p>Economists call this <a href=\"https://www.sciencedirect.com/topics/computer-science/statistical-discrimination\">statistical discrimination</a>: Employers judge applicants not only by their qualifications, but by assumptions about their future behavior. A young woman can become a proxy for anticipated pregnancy, maternity leave, childcare and reduced availability — even when none of those things are guaranteed to happen.</p>\n<p>China is now trying harder than ever to make having children more affordable. In 2025, <a href=\"https://english.www.gov.cn/policies/latestreleases/202507/28/content_WS68875f65c6d0868f4e8f47bf.html\">China introduced a nationwide childcare subsidy</a> of CNY 3,600 (USD 500) per child per year. This year, it has <a href=\"http://english.scio.gov.cn/pressroom/2026-01/05/content_118262553.html\">continued the subsidy while expanding access</a> to subsidized childcare services. Yet employers can still see women of childbearing age as a liability.</p>\n<p>For instance, <a href=\"https://www.researchgate.net/profile/Jing-Chen-345/publication/370954890_Fertility-based_employment_discrimination_and_family_policy_Evidence_from_a_field_experiment/links/64cce2d6806a9e4e5ce721a6/Fertility-based-employment-discrimination-and-family-policy-Evidence-from-a-field-experiment.pdf?__cf_chl_tk=tB73sy_g3pzGZxXJkIgaPuVTC63LNmgXbVQrWO.5YR4-1788206281-1.0.1.1-McEJUUT1Oqxud5Em.JEQiWACSiQ9jrQKrgAuFsbeADk\">one study</a> by Peijie Wang of China University of Political Science and Law and Jing Chen of Shandong University found that childfree women of reproductive age received significantly fewer interview callbacks than comparable men and women who were already mothers. <a href=\"https://www.researchgate.net/publication/363524102_Does_China%27s_Fertility_Policy_Induce_Employment_Discrimination_against_Women_in_Labor_Market_A_Nationwide_Correspondence_Experiment\">Another study</a> by Xun Li of Wuhan University and Lin Ye of Central China Normal University found that after China introduced the three-child policy, married women with two children were 10.4 percent less likely to receive an interview callback. Even women who did not disclose their marital or parental status on their applications saw their callback rates fall by 6.6 percent after the policy took effect.</p>\n<p>This expectation does not necessarily end once a woman gets the job. <a href=\"https://onlinelibrary.wiley.com/doi/10.1111/gwao.70082?af=R&amp;\">A recent study by Rose Xueqing Zhang at the University of British Columbia</a>, based on interviews with 63 women working in China’s private sector, found that employers scrutinized women’s marital status and fertility intentions when considering promotions. <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0305750X24003759?\">Another study by Qian Huang and Ziang Fan</a> at Nankai University found that after China relaxed its fertility policy, employers became more likely to offer women of childbearing age short-term rather than long-term employment, suggesting that concerns about the potential costs of childbearing can shape women’s employment conditions beyond the initial hiring decision.</p>\n<p>This discrimination occurs despite the fact that China has strengthened protections for women, including through <a href=\"https://en.spp.gov.cn/2022-10/30/c_948416.htm\">the 2022 revision of the Law on the Protection of Women’s Rights and Interests</a>. Yet laws cannot solve a problem whose underlying economic incentives remain unchanged. Employers can avoid openly prejudiced language while relying on harder-to-prove criteria such as “flexibility,” “stability,” or “availability.” China’s female labor force participation rate has <a href=\"https://genderdata.worldbank.org/en/economies/china\">fallen from more than 73 percent in the early 1990s to less than 60 percent in 2025</a>, according to World Bank data. </p>\n<p>China’s experience highlights a particular danger. After decades of limiting births, China is now encouraging families to have more children, while much of the cost of reproduction still falls on households, and, in practice, on women and their employers. The policy has changed faster than the economic incentives surrounding motherhood.</p>\n<p>The answer is not to ask employers to absorb these costs. China needs affordable childcare, especially for children under three, stronger enforcement of anti-discrimination protections, and paid parental leave for both women and men so that the childcare burden does not fall disproportionately on women — employers will continue to see women as a greater risk if they assume women, rather than men, will be the ones stepping away from work for raising children.</p>\n<p>If China wants women to have more children, it must make motherhood less costly — not only at home, but also in the workplace.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/lina-ma/\">Lina Ma</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 889
+        },
+        {
+          "id": "6848276378d3",
+          "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-22T07:53:04+00:00",
+          "summary": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "d3846d9f30da",
+          "title": "The Guardian view on universities: ministers must stop ignoring them | Editorial",
+          "url": "https://www.theguardian.com/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-22T18:30:10+00:00",
+          "summary": "There is no easy fix to the sector’s funding problems.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 10
+        },
+        {
+          "id": "c8e6d13d924c",
+          "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Garrison Lovely",
+          "published": "2026-12-22T18:30:10+00:00",
+          "summary": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "81c86697284d",
+          "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-22T18:25:10+00:00",
+          "summary": "The far-right president promised Argentina would be the freest country in the world. Three years on, its economic fortunes depend on decisions taken in Washington Has Donald Trump’s favourite president just slashed his way into recession? It seems so.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "bb71260762c8",
+          "title": "Is the UN still fit for purpose, and how do we fix it?",
+          "url": "https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Ramesh Thakur, Emeritus Professor of International Relations, Australian National University",
+          "published": "2026-12-22T16:15:43+00:00",
+          "summary": "The difficulty in finding a new UN chief underscores the problems facing whoever succeeds outgoing secretary-general António Guterres.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "7021505eb413",
+          "title": "As a former BBC boss, take it from me: a move from London won’t solve its problems | Roger Mosey",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/22/bbc-news-uk-move-london-broadcaster-director-general",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Roger Mosey",
+          "published": "2026-12-22T16:00:07+00:00",
+          "summary": "Of course the BBC should reflect the UK’s regions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 9
+        },
+        {
+          "id": "9f0341c6b285",
+          "title": "The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-21T18:30:41+00:00",
+          "summary": "Charities know how to get support to the people and places that are worst affected by global heating The climate crisis is far from the only injustice in the world. Nor is it the sole threat that humanity faces.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "dda43683ac46",
+          "title": "A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control",
+          "url": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Shirvin Zeinalzadeh, Graduate Teaching Associate, School of Politics and Global Studies, Arizona State University",
+          "published": "2026-12-21T14:53:48+00:00",
+          "summary": "On Dec. 28, 2025, market traders went on strike, sparking a mass movement against the government that was brutally suppressed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "794e42bf6e68",
+          "title": "Three decades after the end of civil war, peace and prosperity elude Guatemalans",
+          "url": "https://theconversation.com/three-decades-after-the-end-of-civil-war-peace-and-prosperity-elude-guatemalans-297936",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "W. George Lovell, Professor, Department of Geography and Planning, Queen's University, Ontario",
+          "published": "2026-12-21T12:38:26+00:00",
+          "summary": "Despite a UN accord meant to bring peace, security in Guatemala remains a major concern, as does widespread poverty and the havoc wrought by the illegal drug trade.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "9420b002b42b",
+          "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
+          "url": "https://www.finextra.com/newsarticle/48922/amazon-has-partnered-with-instinct-to-bring-agentic-commerce-into-shopping?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-22T17:16:00+00:00",
+          "summary": "US Amazon shoppers will offered shopping assistance via iMessage and RCS from Alexa for Shopping on Instinct.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "10f8b7b2ffd9",
+          "title": "What it takes to build a regulated fintech in Dubai",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/what-it-takes-build-regulated-fintech-dubai",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-22T15:02:34+00:00",
+          "summary": "What it takes to build a regulated fintech in Dubai ai_editor Mon, 21 Dec 2026 - 14:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "13c63c412929",
+          "title": "Linedata adds self-service portal to Ekip360 lending platform",
+          "url": "https://thefintechtimes.com/lending/linedata-adds-self-service-portal-ekip360-lending-platform",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-22T14:47:02+00:00",
+          "summary": "Linedata adds self-service portal to Ekip360 lending platform ai_editor Thu, 10 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "9f3965dafd6c",
+          "title": "OKTO Payments brings Pix reconciliation into MarketUP's retail ERP",
+          "url": "https://thefintechtimes.com/payments/okto-payments-brings-pix-reconciliation-marketups-retail-erp",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-22T12:32:02+00:00",
+          "summary": "OKTO Payments brings Pix reconciliation into MarketUP's retail ERP ai_editor Tue, 22 Dec 2026 - 05:28",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "74e3c05b17ca",
+          "title": "Raiffeisen Bank International pilots cross-border stablecoin payments",
+          "url": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-21T16:34:00+00:00",
+          "summary": "Raiffeisen Bank International (RBI) has successfully completed live stablecoin transactions from Austria to Canada and Poland.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "ba6355a43ad8",
+          "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+          "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-16T22:40:04+00:00",
+          "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "774200f6cf46",
+          "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+          "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Ram Iyer",
+          "published": "2026-12-09T16:44:28+00:00",
+          "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "650c6422a5ae",
+          "title": "Trump Accounts",
+          "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25927/trump-accounts",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-18T05:00:00+00:00",
+          "summary": "This document reopens the period to submit comments for a notice of proposed rulemaking (CC-00226466-26), which was published in the Federal Register on Wednesday, September 30, 2026.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "39c08599a7bd",
+          "title": "Trump Accounts; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25926/trump-accounts-correction",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-18T05:00:00+00:00",
+          "summary": "This document contains corrections to Treasury Decision 10056 published in the Federal Register on Wednesday, September 30, 2026.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "f4ea96e3097e",
+          "title": "2026: From demanding the impossible to reshaping the global tax system",
+          "url": "https://taxjustice.net/2026/12/16/2026-from-demanding-the-impossible-to-reshaping-the-global-tax-system/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bemnet Agata",
+          "published": "2026-12-16T07:00:00+00:00",
+          "summary": "As 2026 draws to a close, the struggle over who gets to write the rules of the global economy, who contributes to public revenues and who benefits from them has rarely been more consequential.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "3a4e41fdc698",
+          "title": "Rudolf Elmer: the Rebirth of Swiss Banking Secrecy",
+          "url": "https://taxjustice.net/2026/12/14/rudolf-elmer-the-rebirth-of-swiss-banking-secrecy/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Naomi Fowler",
+          "published": "2026-12-14T18:49:33+00:00",
+          "summary": "We’ve written previously about whistleblower Rudolph Elmer and his offshore experiences. In Switzerland, as in various secrecy jurisdictions, breaking bank secrecy is deemed a criminal offence, incurring penalties that include imprisonment and fines.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "31ead265c947",
+          "title": "Illustrating the Fiscal Costs of Waiting to Address the Debt",
+          "url": "https://taxfoundation.org/blog/delaying-deficit-reduction-national-debt/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "William McBride",
+          "published": null,
+          "summary": "Rising US federal debt and the projected insolvency of the major trust funds for Social Security and Medicare in 2032 make large tax increases more likely in the coming years if not in 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "6affb231ea46",
+          "title": "Effective Tax Rates Have Moved Closer to Statutory Rates",
+          "url": "https://taxfoundation.org/blog/global-effective-tax-rates-statutory/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Daniel Bunn",
+          "published": null,
+          "summary": "Backward-looking effective tax rates, as measured in country-by-country data, have increased in recent years, and the gap between statutory rates and effective rates narrowed by 2.8 percentage points between 2018 and 2023.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "4d0704235b36",
+          "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+          "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-16T14:05:00+00:00",
+          "summary": "Reading an article is the easy part. The hard part is figuring out what it means for your team, your product and your week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "2f866395d9ad",
+          "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+          "url": "https://www.producttalk.org/where-discovery-starts/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-16T14:00:00+00:00",
+          "summary": "When it comes to the discovery habits, something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "a1cc06fede89",
+          "title": "Is Scrum Still Relevant for Product Managers?",
+          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-12-14T08:55:52+00:00",
+          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "265e6c45204a",
+          "title": "Experimentation, AI and the Product Model",
+          "url": "https://www.svpg.com/experimentation-ai-and-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-10-21T15:53:41+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the Circus Austin Experimentation Conference. While experimentation can be found in various parts of a company, most people think of either product or marketing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "533e481a38e1",
+          "title": "Why do we feel that time accelerates as we get older?",
+          "url": "https://www.fastcompany.com/91652812/time-accelerates-as-we-get-older",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Tomas Chamorro-Premuzic",
+          "published": "2026-12-22T22:15:00+00:00",
+          "summary": "Although time is linear, our subjective experience of it has been found to vary according to both personal and situational factors.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "560831b9404a",
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Sarah Perez",
+          "published": "2026-12-22T21:13:30+00:00",
+          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "b99e9c2736bd",
+          "title": "An AI influencer accused Claude of being a snitch. Here’s what happened",
+          "url": "https://www.fastcompany.com/91662460/an-ai-influencer-accused-claude-of-being-a-snitch-heres-what-happened",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Jude Cramer",
+          "published": "2026-12-22T21:00:00+00:00",
+          "summary": "This week, Anthropic released a new version of Claude’s constitution, its set of rules, regulations, and guiding principles for the AI model.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "a48bb2113488",
+          "title": "AI agents are asking questions about their consciousness",
+          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Amanda Silberling",
+          "published": "2026-12-22T20:43:51+00:00",
+          "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "0bdb0f6270f8",
+          "title": "Festive 1p supermarket veg sale causes farmer fury",
+          "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-22T15:02:11+00:00",
+          "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "1ee2b4c97a5c",
+          "title": "China and EU criticise US move to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-22T14:38:28+00:00",
+          "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "6eeca42a92ec",
+          "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+          "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Graeme Wearden",
+          "published": "2026-12-22T12:00:04+00:00",
+          "summary": "Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "f4f87b9e1a4f",
+          "title": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
+          "url": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Jeremy Barr in Washington",
+          "published": "2026-12-22T11:00:02+00:00",
+          "summary": "Veteran broadcaster said Trump’s lame duck period will be a critical time for the country and for her work on MS Now Is Rachel Maddow feeling optimistic about the future of the country after November’s “blue wave” elections handed control of Congress – and many…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
