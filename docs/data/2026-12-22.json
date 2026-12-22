@@ -5,12 +5,12 @@
     "date": "2026-12-22",
     "date_long": "Tuesday, 22 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-22T06:27+05:30",
+    "generated_at": "2026-12-22T20:00+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 46,
-    "reading_minutes": 12,
+    "reading_minutes": 10,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
@@ -23,19 +23,19 @@
     },
     "keywords": [
       {
-        "term": "people",
-        "count": 6
-      },
-      {
         "term": "product",
         "count": 6
       },
       {
-        "term": "recent",
-        "count": 4
+        "term": "people",
+        "count": 5
       },
       {
         "term": "know",
+        "count": 5
+      },
+      {
+        "term": "security",
         "count": 4
       },
       {
@@ -43,19 +43,23 @@
         "count": 3
       },
       {
-        "term": "world",
+        "term": "trump accounts",
         "count": 3
       },
       {
-        "term": "american",
+        "term": "major",
         "count": 3
       },
       {
-        "term": "crisis",
+        "term": "iran",
         "count": 3
       },
       {
         "term": "industry",
+        "count": 3
+      },
+      {
+        "term": "control",
         "count": 3
       },
       {
@@ -64,10 +68,6 @@
       },
       {
         "term": "federal register",
-        "count": 2
-      },
-      {
-        "term": "trump accounts",
         "count": 2
       }
     ],
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "45,020.00",
-        "change_pct": -2.05,
+        "display": "45,286.00",
+        "change_pct": 0.64,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,485.06",
-        "change_pct": -2.5,
+        "display": "1,471.80",
+        "change_pct": -0.7,
         "source": "CoinGecko"
       }
     ]
@@ -136,18 +136,102 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "494cc7c28dad",
-          "title": "Sirens sound as Kuwait comes under Iranian attack",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-          "source": "Al Jazeera",
+          "id": "2f1676b53bdd",
+          "title": "Major Xbox outage stops some gamers from logging in and playing games",
+          "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-22T00:20:07+00:00",
-          "summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+          "published": "2026-12-22T14:22:21+00:00",
+          "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 14
+          "words": 17
+        },
+        {
+          "id": "dca9fc8b1ae0",
+          "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+          "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Rebecca Bailey",
+          "published": "2026-12-22T14:11:48+00:00",
+          "summary": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "0b7ef7424e66",
+          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-22T14:07:48+00:00",
+          "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "0e6d01856225",
+          "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+          "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-22T13:45:41+00:00",
+          "summary": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "4706613c28df",
+          "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Emily Feng",
+          "published": "2026-12-22T13:30:00+00:00",
+          "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "5f54a4968c9b",
+          "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-22T13:19:50+00:00",
+          "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "de0a2d8239eb",
+          "title": "Chinese spies thought to have targeted US news site reporting on national security",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Robert Booth UK technology editor",
+          "published": "2026-12-22T13:13:07+00:00",
+          "summary": "Investigation by Hewa Network finds link between attack on The Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         },
         {
           "id": "09bf2b588042",
@@ -156,7 +240,7 @@
           "source": "BBC News – India",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-21T23:06:49+00:00",
+          "published": "2026-12-22T12:25:25+00:00",
           "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
           "full_html": null,
           "license": "",
@@ -164,116 +248,32 @@
           "words": 19
         },
         {
-          "id": "5c8e64b890cf",
-          "title": "Why Canada is asking citizens to keep cash on hand",
-          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-21T23:02:47+00:00",
-          "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "1ee2b4c97a5c",
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-21T22:52:24+00:00",
-          "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
-        },
-        {
-          "id": "b2a136a8be46",
-          "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Maham Javaid",
-          "published": "2026-12-21T22:29:58+00:00",
-          "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
-          "id": "98341bb973eb",
-          "title": "2026: The images that stayed with us",
-          "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Meredith Nierman",
-          "published": "2026-12-21T20:36:21+00:00",
-          "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
-          "id": "9a910e48c615",
-          "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Associated Press in Cairo",
-          "published": "2026-12-21T16:37:32+00:00",
-          "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "6fd07bad3550",
-          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Rob Davies and Associated Press",
-          "published": "2026-12-21T16:32:03+00:00",
-          "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "a416820ededa",
-          "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
-          "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
+          "id": "be8e7f578ea3",
+          "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
+          "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
           "source": "Global Voices",
           "section": "national-international",
-          "author": "O Joio E O Trigo",
-          "published": "2026-12-21T08:45:32+00:00",
-          "summary": "A transnational project identified 239 legal challenges in six countries. In Brazil, a regulation for health warnings on food advertising has been blocked for 16 years.",
-          "full_html": "<p><em>An investigation found that companies do not need to win their cases to achieve favorable outcomes</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/\">Global Voices</a></p><p>Image courtesy of O Joio e Joio and Lighthouse Reports. Used with permission.</p>\n<p><i>This article was published on October 8, 2026, in </i><a href=\"https://ojoioeotrigo.com.br/2026/08/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-international-investigation-reveals/\"><i>O Joio e O Trigo</i></a><i>. It was written and reported through a joint investigation by Thalita Pires Rodrigo Oliveira João Peres (O Joio e O Trigo), Andrea Rincón e Edier Buitrago (Cuestión Pública), Armando Talamantes e Kennia Velazquez (Quinto ElementoLAB), Ed Wanderley e Guilherme Cavalcanti (Agência Pública) with Lighthouse Reports. It is republished by Global Voices as part of a content partnership agreement, with minor edits to fit our style guide and length limits.</i></p>\n<p>The world’s largest food and beverage manufacturers, along with the trade associations that represent them, have turned to the courts to delay, weaken, or prevent policies aimed at promoting healthier eating. A joint international investigation involving Global Voices partner O Joio e O Trigo identified 239 legal challenges against public health measures in six countries between 2010 and 2025.<br>\n<br>\nThe lawsuits were filed in Brazil, Colombia, the United States, India, Mexico, and the United Kingdom. They involved policies such as front-of-package nutrition labeling, restrictions on advertising unhealthy products to children, and taxes on sugary drinks and ultra-processed foods. Combined, the cases add up to 595 years of litigation.</p>\n<p>More than a third of the lawsuits filed by private companies whose identity could be determined were tied to just nine corporate groups. Among those with the largest number of cases are Coca-Cola, PepsiCo, and Mondelez.</p>\n<p>The investigation found that companies do not necessarily need to win their cases to achieve favorable outcomes. In many instances, the time disputes take is enough to suspend a policy’s rollout, raise public-sector costs, and discourage governments from adopting new measures.</p>\n<p>Even though most of the concluded cases ended with rulings against corporate interests, this delay produces what experts call regulatory chill: governments with limited staff and resources may avoid new policies out of fear of facing long, costly legal battles.</p>\n<h3><b>Brazil: a regulation blocked for an entire generation</b></h3>\n<p>The most emblematic Brazilian case identified by the investigation involves <a href=\"https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&amp;tipo=RDC&amp;numeroAto=00000024&amp;seqAto=000&amp;valorAno=2010&amp;orgao=RDC/DC/ANVISA/MS&amp;codTipo=&amp;desItem=&amp;desItemFim=&amp;cod_menu=9434&amp;cod_modulo=310&amp;pesquisa=true\">RDC 24</a>, a resolution approved in 2010 by Brazil’s <a href=\"https://en.wikipedia.org/wiki/Brazilian_Health_Regulatory_Agency\">National Health Surveillance Agency (Anvisa)</a>, a regulatory agency for the sector.</p>\n<p>The regulation required that advertisements for foods and beverages high in sugar, sodium, and fat had to carry warnings about the risks of excessive consumption. The original proposal also included broader measures to protect children from <a href=\"https://www12.senado.leg.br/noticias/materias/2009/11/19/criancas-sao-mais-vulneraveis-a-publicidade-de-alimentos-nao-saudaveis-dizem-especialistas\">advertising of unhealthy foods</a>, but it was <a href=\"https://idec.org.br/em-acao/em-foco/conanda-aprova-resoluco-que-proibe-a-publicidade-direcionada-a-criancas\">progressively weakened</a> during the regulatory process.</p>\n<p>Even in its more limited version, focused mainly on the consumer’s right to information, the resolution was challenged by organizations representing the food industry, the advertising sector, and media companies. Sixteen years later, it has never taken effect.</p>\n<p>Children born the year the resolution was approved grew up without the protection Brazil’s health authority intended to create. Since Brazil’s <a href=\"https://www.gov.br/mre/pt-br/embaixada-helsinque/consular-services/electoral-matters/elections\">minimum voting age</a> is 16 years old, it means some  of them would now be  old enough to vote.</p>\n<p>In total, the investigation identified 17 legal disputes related to food policy in Brazil. In 16 of them, the plaintiffs were trade associations rather than individually identified companies. Experts interviewed for the report said this model lets companies show a united front while shielding well-known brands from the public exposure that comes with litigation.</p>\n<p>Twelve of the Brazilian disputes were related to RDC 24. The case contributed to Brazil having the longest average time in the higher courts among the countries analyzed: approximately eight and a half years.</p>\n<p>The dispute reached Brazil’s <a href=\"https://en.wikipedia.org/wiki/Supreme_Federal_Court\">Supreme Federal Court (STF)</a>, the country’s highest court, without a definitive answer to the central question: whether Anvisa has the <a href=\"https://noticias.stf.jus.br/postsnoticias/especialistas-apresentam-ao-stf-pontos-de-vista-sobre-regulacao-de-publicidade-de-medicamentos-e-alimentos-nocivos-a-saude/\">authority to require health warnings</a> on advertising for products high in sugar, fat, and sodium.</p>\n<p>The absence of a ruling created a regulatory vacuum. Different courts issued contradictory decisions, and while the dispute dragged on, RDC 24 remained suspended in practice. Food advertising continued to be regulated mainly through a private self-regulation system run by the industry itself.</p>\n<p>Throughout this period, the controversy also appears to have had an effect inside Anvisa. Former agency officials and experts interviewed for this report said the risk of further lawsuits heightened institutional insecurity and contributed to the health authority avoiding more ambitious proposals on food advertising.</p>\n<h3>“Sowing doubt and obstructing regulation”</h3>\n<p>After the investigation was published, World Health Organization (WHO) Director-General Tedros Adhanom Ghebreyesus <a href=\"https://www.theguardian.com/society/2026/aug/01/ultra-processed-food-companies-hindering-health-drives-by-suing-countries-says-who\">said</a> the findings were met with a “grim recognition.”</p>\n<p>“When harm and profit are tied to the same product, a familiar pattern of industry interference emerges: sowing doubt and obstructing regulation,” Tedros said, in comments <a href=\"https://www.theguardian.com/society/2026/aug/01/ultra-processed-food-companies-hindering-health-drives-by-suing-countries-says-who\">sent to The Guardian</a>.</p>\n<p>According to him, the nearly 600 years of accumulated litigation documented by the investigation represent costly battles that drain countries’ legal and health resources. Tedros noted, however, that the outcomes of the lawsuits offer an encouraging conclusion: when governments hold firm on their policies, they win far more often than they lose, and public health measures tend to remain in force.</p>\n<p>The WHO Director-General remembered that nearly one billion people — one out of seven people worldwide — were <a href=\"https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight\">living with obesity in 2024</a>. Unhealthy diets are also among the leading preventable drivers of chronic noncommunicable diseases, such as cardiovascular problems, diabetes, and cancer. These diseases caused at least 43 million deaths in 2021, more than 70 percent of them in low- and middle-income countries.</p>\n<p>Among the measures recommended by the WHO are front-of-package nutrition warnings, restrictions on marketing unhealthy products, and taxes on sugary drinks. According to Tedros, these policies have already produced measurable results in different countries, but remain concentrated mainly in high- and upper-middle-income nations.</p>\n<p>“This reflects a broader inequity, not only in the growing burden of disease but also in governments’ capacity to respond, an inequity that litigation compounds by delaying action where the need is greatest,” he <a href=\"https://www.theguardian.com/society/2026/aug/01/ultra-processed-food-companies-hindering-health-drives-by-suing-countries-says-who\">said to The Guardian</a></p>\n<p>Tedros acknowledged the progress announced by some major companies in eliminating industrially produced trans fats, but noted these initiatives are not enough given the scale of the global health crisis.</p>\n<h3><b>A global strategy </b></h3>\n<p>Although judicialization takes different forms in each country, the investigation identified a transnational pattern. Mexico accounted for 193 of the 239 mapped lawsuits, many of them against the country’s nutrition warning label system. Companies argued, among other things, that the rules violated constitutional rights or “demonized” their products. Many of these arguments were rejected by the courts.</p>\n<p>In the United States, beverage manufacturers’ associations went to court against municipal soda taxes. In Europe, legal threats often emerge even before laws are passed, creating uncertainty about whether taxes and restrictions are compatible with European Union rules. In the United Kingdom, Kellogg’s tried to overturn rules limiting the promotion of certain products in supermarkets, but <a href=\"https://www.bbc.com/news/business-62034220\">lost the case</a>.</p>\n<p>In India, the investigation tracked the delay in adopting a <a href=\"https://www.reuters.com/world/india-tightens-proposal-roll-out-food-warning-labels-packaged-products-2026-09-23/\">front-of-package nutrition labeling system</a> and lawsuits filed by companies against influencers who publicly reviewed the listed ingredients in products such as instant noodles and children’s foods.</p>\n<h3><b>How the investigation was conducted</b></h3>\n<p>The coalition built a database of legal challenges to laws and regulations aimed at improving the population’s diet between 2010 and 2025. Only cases that could be verified through official legal databases, court documents, or reliable secondary sources were included. The research excluded lawsuits related solely to fines or to rulings with no direct connection to public health policy.</p>\n<p>The work was carried out in collaboration with researchers from the University of Caldas (Colombia); the Robert F. Kennedy Human Rights Center (USA); the University of São Paulo–USP (Brazil); and the University of Sydney (Australia).</p>\n<p>Brazil’s contribution combined analysis of the legal disputes with an in-depth investigation into RDC 24. The reporting reconstructed the process behind the regulation’s drafting, the pressure exerted by companies and trade associations, the contradictions within government, and the effects of 16 years of paralysis on Brazil’s capacity to regulate food advertising.</p>\n<p>The case shows that disputes over public health policy don’t happen only when a law is debated or passed. They can continue for decades inside the courts and produce effects even when companies never win a definitive victory.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/ojoioeotrigo/\">O Joio E O Trigo</a></strong>",
+          "author": "Lina Ma",
+          "published": "2026-12-22T08:19:18+00:00",
+          "summary": "China wants families to have more children. A conversation with a human resources employee showed me why that push can make employers less willing to hire women.",
+          "full_html": "<p><em>China wants women to have more babies. I heard firsthand how that can cost them jobs.</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/\">Global Voices</a></p><p>Applicants line up for social worker job interviews in Xibeiwang, Beijing, in September 2022. Photo via <a href=\"https://commons.wikimedia.org/wiki/Category:Queues_in_Beijing#/media/File:Interviewees_queueing_for_social_worker_interview_at_Xibeiwang_Town_(20220914080525).jpg\">Wikimedia Commons</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed\">CC BY-SA 4.0</a>.</p>\n<p>One evening over dinner, a family member who works in human resources at a public-sector organization in China told me about a hiring decision his team had made that day. His team was hiring several people. More women than men had advanced to the interview stage.</p>\n<p>“So we just took all the men and picked one woman from the group,” he said quite casually. I was stunned. “Why?” I asked. His answer was matter-of-fact. With China now encouraging families to have up to three children, he said, hiring a young woman means repeated pregnancies, maternity leave and childcare responsibilities. Women in China still shoulder much of the day-to-day care of children, which can affect their availability even after returning to work after giving birth. If she had several children, he reasoned, these disruptions could add up over five to ten years, while colleagues might have to absorb some of her workload.</p>\n<p>He was describing what he saw as a rational business calculation: Hiring women is a risk. But that is precisely what makes the conversation so unsettling. The more China encourages women to have children, the more employers may come to see women of childbearing age as an economic risk. In other words, a policy designed to encourage childbirth can reinforce the economic insecurity that makes women reluctant to have children. </p>\n<p><a href=\"https://www.mee.gov.cn/zcwj/zyygwj/202107/t20210720_849299.shtml\">China introduced its Three-Child Policy in 2021</a> as the country confronted population aging, a shrinking workforce, and historically low fertility. But as the state has shifted from restricting births to encouraging them, it has not fundamentally changed who bears the economic costs of reproduction. The state wants more children. Employers still worry about maternity leave, workplace interruptions and childcare, while families — especially women — continue to shoulder much of the unpaid care work. </p>\n<p>Economists call this <a href=\"https://www.sciencedirect.com/topics/computer-science/statistical-discrimination\">statistical discrimination</a>: Employers judge applicants not only by their qualifications, but by assumptions about their future behavior. A young woman can become a proxy for anticipated pregnancy, maternity leave, childcare and reduced availability — even when none of those things are guaranteed to happen.</p>\n<p>China is now trying harder than ever to make having children more affordable. In 2025, <a href=\"https://english.www.gov.cn/policies/latestreleases/202507/28/content_WS68875f65c6d0868f4e8f47bf.html\">China introduced a nationwide childcare subsidy</a> of CNY 3,600 (USD 500) per child per year. This year, it has <a href=\"http://english.scio.gov.cn/pressroom/2026-01/05/content_118262553.html\">continued the subsidy while expanding access</a> to subsidized childcare services. Yet employers can still see women of childbearing age as a liability.</p>\n<p>For instance, <a href=\"https://www.researchgate.net/profile/Jing-Chen-345/publication/370954890_Fertility-based_employment_discrimination_and_family_policy_Evidence_from_a_field_experiment/links/64cce2d6806a9e4e5ce721a6/Fertility-based-employment-discrimination-and-family-policy-Evidence-from-a-field-experiment.pdf?__cf_chl_tk=tB73sy_g3pzGZxXJkIgaPuVTC63LNmgXbVQrWO.5YR4-1788206281-1.0.1.1-McEJUUT1Oqxud5Em.JEQiWACSiQ9jrQKrgAuFsbeADk\">one study</a> by Peijie Wang of China University of Political Science and Law and Jing Chen of Shandong University found that childfree women of reproductive age received significantly fewer interview callbacks than comparable men and women who were already mothers. <a href=\"https://www.researchgate.net/publication/363524102_Does_China%27s_Fertility_Policy_Induce_Employment_Discrimination_against_Women_in_Labor_Market_A_Nationwide_Correspondence_Experiment\">Another study</a> by Xun Li of Wuhan University and Lin Ye of Central China Normal University found that after China introduced the three-child policy, married women with two children were 10.4 percent less likely to receive an interview callback. Even women who did not disclose their marital or parental status on their applications saw their callback rates fall by 6.6 percent after the policy took effect.</p>\n<p>This expectation does not necessarily end once a woman gets the job. <a href=\"https://onlinelibrary.wiley.com/doi/10.1111/gwao.70082?af=R&amp;\">A recent study by Rose Xueqing Zhang at the University of British Columbia</a>, based on interviews with 63 women working in China’s private sector, found that employers scrutinized women’s marital status and fertility intentions when considering promotions. <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0305750X24003759?\">Another study by Qian Huang and Ziang Fan</a> at Nankai University found that after China relaxed its fertility policy, employers became more likely to offer women of childbearing age short-term rather than long-term employment, suggesting that concerns about the potential costs of childbearing can shape women’s employment conditions beyond the initial hiring decision.</p>\n<p>This discrimination occurs despite the fact that China has strengthened protections for women, including through <a href=\"https://en.spp.gov.cn/2022-10/30/c_948416.htm\">the 2022 revision of the Law on the Protection of Women’s Rights and Interests</a>. Yet laws cannot solve a problem whose underlying economic incentives remain unchanged. Employers can avoid openly prejudiced language while relying on harder-to-prove criteria such as “flexibility,” “stability,” or “availability.” China’s female labor force participation rate has <a href=\"https://genderdata.worldbank.org/en/economies/china\">fallen from more than 73 percent in the early 1990s to less than 60 percent in 2025</a>, according to World Bank data. </p>\n<p>China’s experience highlights a particular danger. After decades of limiting births, China is now encouraging families to have more children, while much of the cost of reproduction still falls on households, and, in practice, on women and their employers. The policy has changed faster than the economic incentives surrounding motherhood.</p>\n<p>The answer is not to ask employers to absorb these costs. China needs affordable childcare, especially for children under three, stronger enforcement of anti-discrimination protections, and paid parental leave for both women and men so that the childcare burden does not fall disproportionately on women — employers will continue to see women as a greater risk if they assume women, rather than men, will be the ones stepping away from work for raising children.</p>\n<p>If China wants women to have more children, it must make motherhood less costly — not only at home, but also in the workplace.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/lina-ma/\">Lina Ma</a></strong>",
           "license": "CC BY 3.0",
           "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1365
+          "words": 889
         },
         {
-          "id": "c9413b14385b",
-          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+          "id": "6848276378d3",
+          "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – India",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-21T00:12:22+00:00",
-          "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+          "published": "2026-12-22T07:53:04+00:00",
+          "summary": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 26
         }
       ]
     },
@@ -283,18 +283,46 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "5a555d1dcad7",
-          "title": "As a woman in politics I faced impossible standards and misogyny – but I want my daughter to know it was worth it | Georgie Purcell",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/22/georgie-purcell-women-in-politics-misogyny-online-abuse-ntwnfb",
+          "id": "54ed22fa74e3",
+          "title": "A viral clip from Mel Robbins’ podcast advised annual pelvic ultrasounds. Can regular screening save lives? | Antiviral",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/23/a-viral-clip-from-mel-robbins-podcast-advised-annual-pelvic-ultrasounds-can-regular-screening-save-lives",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Georgie Purcell",
-          "published": "2026-12-21T22:00:46+00:00",
-          "summary": "After four years in the Victorian parliament I know there are people who found themselves represented in the work I did In many ways, politics prepared me for the functioning of motherhood.",
+          "author": "Melissa Davey",
+          "published": "2026-12-22T14:00:07+00:00",
+          "summary": "Dr Thais Aliabadi told the influential host her ‘patients don’t die’ from uterine and ovarian cancers. But what do we know about asymptomatic scanning?",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 32
+          "words": 24
+        },
+        {
+          "id": "46aeefa0dfb6",
+          "title": "Poultry farms keep offering me a tour and then chickening out. We know what they don’t want me to see, don’t we? | George Monbiot",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/22/tour-poultry-farm-chicken-sustainable-environment",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "George Monbiot",
+          "published": "2026-12-22T12:00:04+00:00",
+          "summary": "If their methods are so sustainable, what do they have to hide from journalists like me? ‘What you can’t see, don’t eat’ – that seems apt advice to me It was as surprising as it was welcome.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "be82086b4ee9",
+          "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Bruce Schneier and Barath Raghavan",
+          "published": "2026-12-22T11:00:02+00:00",
+          "summary": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
         },
         {
           "id": "9f0341c6b285",
@@ -323,34 +351,6 @@
           "license": "",
           "license_url": "",
           "words": 39
-        },
-        {
-          "id": "1b87306ea0d7",
-          "title": "I endured prayer in school. The supreme court’s Ten Commandments ruling will hurt kids | Judith Levine",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/21/ten-commandments-supreme-court-ruling",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Judith Levine",
-          "published": "2026-12-21T17:42:05+00:00",
-          "summary": "A New York state practice left me alone and confused.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 10
-        },
-        {
-          "id": "a0ea4bb17641",
-          "title": "Too many young men view consent as a price to pay for sex. It’s only a starting point | Alice Lassman",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/21/men-consent-sex-cornell-seven",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Alice Lassman",
-          "published": "2026-12-21T15:00:38+00:00",
-          "summary": "A focus on basic affirmation has warped our understanding of intimacy. The real goal must be mutual pleasure In a widely shared Snapchat screenshot, one of the seven men accused of gang-raping a fellow Cornell student allegedly advertised “free pussy” to their 50-person group chat.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         },
         {
           "id": "dda43683ac46",
@@ -402,32 +402,46 @@
       "kicker": "Technology & Money",
       "articles": [
         {
-          "id": "9c8ad6202d31",
-          "title": "Figure and Agora securitise $200m in tokenised auto loans",
-          "url": "https://thefintechtimes.com/crypto-digital-assets/figure-and-agora-securitise-200m-tokenised-auto-loans",
+          "id": "9f3965dafd6c",
+          "title": "OKTO Payments brings Pix reconciliation into MarketUP's retail ERP",
+          "url": "https://thefintechtimes.com/payments/okto-payments-brings-pix-reconciliation-marketups-retail-erp",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
-          "published": "2026-12-21T20:02:02+00:00",
-          "summary": "Figure and Agora securitise $200m in tokenised auto loans ai_editor Sun, 20 Dec 2026 - 05:24",
+          "published": "2026-12-22T12:32:02+00:00",
+          "summary": "OKTO Payments brings Pix reconciliation into MarketUP's retail ERP ai_editor Tue, 22 Dec 2026 - 05:28",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
         },
         {
-          "id": "e04b08794e1d",
-          "title": "Progressive to acquire Fetch Pet Insurance for $1.2bn cash",
-          "url": "https://thefintechtimes.com/insurance/progressive-acquire-fetch-pet-insurance-12bn-cash",
+          "id": "8ebd5f556ade",
+          "title": "Serdis and Inventi partner on direct payment access for EMIs",
+          "url": "https://thefintechtimes.com/payments/serdis-and-inventi-partner-direct-payment-access-emis",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
-          "published": "2026-12-21T18:02:02+00:00",
-          "summary": "Progressive to acquire Fetch Pet Insurance for $1.2bn cash ai_editor Sun, 20 Dec 2026 - 05:24",
+          "published": "2026-12-22T12:32:02+00:00",
+          "summary": "Serdis and Inventi partner on direct payment access for EMIs ai_editor Wed, 9 Dec 2026 - 05:33",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 16
+          "words": 17
+        },
+        {
+          "id": "671c748edfbf",
+          "title": "Adaptive posts 24% client growth on capital markets tech shift",
+          "url": "https://thefintechtimes.com/fintech/adaptive-posts-24-client-growth-capital-markets-tech-shift",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-22T10:17:02+00:00",
+          "summary": "Adaptive posts 24% client growth on capital markets tech shift ai_editor Wed, 9 Dec 2026 - 05:33",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
         },
         {
           "id": "74e3c05b17ca",
@@ -442,20 +456,6 @@
           "license": "",
           "license_url": "",
           "words": 16
-        },
-        {
-          "id": "bcf1396a22f1",
-          "title": "Bitget Wallet logs $2m in virtual account deposits in five weeks",
-          "url": "https://thefintechtimes.com/payments/bitget-wallet-logs-2m-virtual-account-deposits-five-weeks",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-21T16:02:05+00:00",
-          "summary": "Bitget Wallet logs $2m in virtual account deposits in five weeks ai_editor Mon, 21 Dec 2026 - 05:22",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
         },
         {
           "id": "ba6355a43ad8",
@@ -703,46 +703,74 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "dfec35369bce",
-          "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-          "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+          "id": "1ee2b4c97a5c",
+          "title": "China and EU criticise US move to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-22T00:01:13+00:00",
-          "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+          "published": "2026-12-22T14:04:29+00:00",
+          "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "77a2fe6eb288",
+          "title": "KB Home CEO says there’s hidden tax on new homebuyers—and it’s over $70K per home in Denver",
+          "url": "https://www.fastcompany.com/91662053/housing-homebuilder-kb-home-impact-fees-tax-denver",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Lance Lambert",
+          "published": "2026-12-22T14:00:00+00:00",
+          "summary": "Want more housing market stories from Lance Lambert’s ResiClub in your inbox? Subscribe to the ResiClub newsletter.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "124b919ca0c1",
+          "title": "SpaceX shares are landing in Trump Accounts for kids",
+          "url": "https://www.fastcompany.com/91662324/spacex-stock-for-kids-trump-accounts-eligibility-for-spcx-shares",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Sarah Fielding",
+          "published": "2026-12-22T13:43:00+00:00",
+          "summary": "Trump accounts are getting an influx of stock. Elon Musk is giving U.S. children two shares each of SpaceX (Nasdaq: SPCX), with the stock appearing in accounts this week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "5ea2b5edf09c",
+          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-22T13:33:18+00:00",
+          "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "50f0747c66bc",
+          "title": "Roblox sued for 'empty promises' over child safety",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-22T11:56:42+00:00",
+          "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 15
-        },
-        {
-          "id": "3478e3b14a51",
-          "title": "IBM Bob was an unsung AI coding agent until this month. Now search interest in the tool is up 5,000%",
-          "url": "https://www.fastcompany.com/91661721/ibm-bob-unsung-ai-coding-agent-suddenly-goes-viral-why",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "María José Gutiérrez Chávez",
-          "published": "2026-12-21T22:45:00+00:00",
-          "summary": "Anyone who codes with AI is probably familiar with Claude Code, OpenAI’s Codex, or even Grok Build. But on social media, the buzziest AI coding agent is one that many people haven’t heard of—and it’s gone viral for reportedly crashing.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 40
-        },
-        {
-          "id": "f1ce50104cd7",
-          "title": "Abu Dhabi has oil wealth. Now it wants intelligence wealth",
-          "url": "https://www.fastcompany.com/91661935/abu-dhabi-has-oil-wealth-now-it-wants-intelligence-wealth",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Steven Melendez",
-          "published": "2026-12-21T22:37:50+00:00",
-          "summary": "In recent months, Abu Dhabi leaders and international AI businesses have announced major deals to build up artificial intelligence infrastructure within Abu Dhabi.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
         },
         {
           "id": "70e02b673f88",
@@ -757,34 +785,6 @@
           "license": "",
           "license_url": "",
           "words": 32
-        },
-        {
-          "id": "6ffc80923da9",
-          "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-          "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Lucas Ropek",
-          "published": "2026-12-21T21:46:02+00:00",
-          "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 13
-        },
-        {
-          "id": "28eeadd25a8b",
-          "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-          "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Connie Loizos",
-          "published": "2026-12-21T21:41:00+00:00",
-          "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
         },
         {
           "id": "06bfe3792b3d",
