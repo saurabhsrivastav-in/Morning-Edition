@@ -2,28 +2,28 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-23",
-    "date_long": "Wednesday, 23 December 2026",
+    "date": "2026-12-24",
+    "date_long": "Thursday, 24 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-23T19:43+05:30",
+    "generated_at": "2026-12-24T04:55+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 47,
-    "reading_minutes": 12,
-    "source_count": 23,
+    "total_articles": 46,
+    "reading_minutes": 13,
+    "source_count": 22,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
       "fintech-taxtech": 7,
-      "tax-policy": 6,
-      "product-analysis": 8,
+      "tax-policy": 7,
+      "product-analysis": 6,
       "business-trends": 8
     },
     "keywords": [
       {
-        "term": "product",
+        "term": "federal",
         "count": 6
       },
       {
@@ -31,11 +31,7 @@
         "count": 4
       },
       {
-        "term": "people",
-        "count": 4
-      },
-      {
-        "term": "federal",
+        "term": "trump",
         "count": 4
       },
       {
@@ -43,31 +39,35 @@
         "count": 3
       },
       {
-        "term": "launched",
+        "term": "american",
         "count": 3
       },
       {
-        "term": "published",
+        "term": "scrutiny",
         "count": 3
       },
       {
-        "term": "president",
+        "term": "large",
         "count": 3
       },
       {
-        "term": "major",
+        "term": "future",
         "count": 3
       },
       {
-        "term": "donald trump",
+        "term": "editorial",
+        "count": 3
+      },
+      {
+        "term": "severe weather",
         "count": 2
       },
       {
-        "term": "banks editor",
+        "term": "product discovery",
         "count": 2
       },
       {
-        "term": "register wednesday",
+        "term": "need outcome",
         "count": 2
       }
     ],
@@ -75,50 +75,50 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9355",
-        "change_pct": 0.16,
+        "display": "0.9365",
+        "change_pct": 0.11,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7821",
-        "change_pct": -0.0,
+        "display": "0.7836",
+        "change_pct": 0.19,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.80",
-        "change_pct": 0.45,
+        "display": "92.85",
+        "change_pct": 0.05,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "161.68",
-        "change_pct": 0.04,
+        "display": "161.76",
+        "change_pct": 0.05,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "46,901.00",
-        "change_pct": 3.49,
+        "display": "47,048.00",
+        "change_pct": -2.68,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,509.78",
-        "change_pct": 2.51,
+        "display": "1,522.49",
+        "change_pct": -2.18,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Venture Capital",
-    "definition": "A form of private equity and a type of financing that investors provide to startup companies and small businesses that are believed to have long-term growth potential.",
+    "term": "Amortization",
+    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
@@ -136,27 +136,83 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "a92122444f93",
-          "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
-          "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
-          "source": "Al Jazeera",
+          "id": "42cf06b5c4d9",
+          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+          "source": "The Guardian – World",
           "section": "national-international",
-          "author": "",
-          "published": "2026-12-23T13:47:47+00:00",
-          "summary": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
+          "author": "Tiago Rogero South America correspondent",
+          "published": "2026-12-23T22:46:32+00:00",
+          "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 16
+          "words": 45
+        },
+        {
+          "id": "84f5a8151f88",
+          "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-23T22:32:54+00:00",
+          "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "36e1d42fb9e7",
+          "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-23T22:16:20+00:00",
+          "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "f8ed9ceaedef",
+          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Auzzy Byrdsell",
+          "published": "2026-12-23T20:55:41+00:00",
+          "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "b38d25701bec",
+          "title": "Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world",
+          "url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Liam Anderson",
+          "published": "2026-12-23T20:51:26+00:00",
+          "summary": "Raoni was on the front line of the Indigenous struggle for over 70 years, debating with Brazilian and foreign presidents, touring with Sting, and engaging with other Indigenous peoples",
+          "full_html": "<p><em>One of the greatest Indigenous leaders in the country died of a cancer at 94 </em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/\">Global Voices</a></p><p>Cacique Raoni during an interview at the People&#x27;s Summit at COP30, in 2025. Photo by <a href=\"https://agenciabrasil.ebc.com.br/foto/2025-11/cacique-raoni-concede-entrevista-1762967455\">Tânia Rêgo/Agência Brasil</a>. Used with permission.</p>\n<p><i>This article, written by Ana Magalhães, was originally published on </i><a href=\"https://apublica.org/2026/12/raoni-presente/\"><i>Agência Pública’s website </i></a><i>on December 14, 2026. It’s republished here under a partnership agreement with Global Voices and has been edited for length and clarity. </i></p>\n<p><a href=\"https://pt.wikipedia.org/wiki/Raoni_Metuktire\">Raoni Metuktire</a> was never afraid to die.</p>\n<p>He wasn’t afraid when a snake bit him, and he spent days with a fever, seeing spirits visit him. Or when he was thrown into the air by a bull, broke his leg, and dreamed of Jesus saying that he could heal himself. Not even when he told off the then-minister of the<a href=\"https://pt.wikipedia.org/wiki/Ditadura_militar_brasileira\"> military dictatorship</a> (1964–1985), <a href=\"https://pt.wikipedia.org/wiki/M%C3%A1rio_Andreazza\">Mario Andreazza</a>, telling him that “you have to listen to the Indigenous [people].”</p>\n<p>Nor was he afraid to die when putting his body and his life on the front line of Indigenous peoples’ struggle for over 70 years, against road developments, illegal miners, loggers, and environmental criminals that destroy the forest and threaten Indigenous peoples’ traditional way of life.</p>\n<p>The greatest Indigenous leader in Brazil and, possibly, the world, <a href=\"https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html\">left us on December 14, 2026.</a> Raoni had digestive system cancer and had been receiving palliative care for weeks at the Regional Hospital of Peixoto de Azevedo, in Mato Grosso state. </p>\n<h3><b>The cacique’s long battles</b></h3>\n<p>In the book <a href=\"https://www.companhiadasletras.com.br/9788535938821-memorias-do-cacique-532/p?srsltid=AY6E962m4-zSyPKIE4x2mcNOa59ERo7jj1yfdTJl4LCvvow4gjiLmy4h\">Memories of the Cacique</a> (2025) — cacique being an Indigenous term to define a chief or leader — based on interviews with three of Metuktire’s grandchildren and organized by the anthropologist Fernando Niemeyer, he recalled the day soldiers pointed guns at his chest, during the construction of the <a href=\"https://en.wikipedia.org/wiki/BR-080_(Brazil_highway)\">BR-080</a> highway in the north of <a href=\"https://pt.wikipedia.org/wiki/Parque_Ind%C3%ADgena_do_Xingu\">Xingu National Park</a>. The emblematic highway, planned by the military dictatorship, cut the territory of the Indigenous <a href=\"https://pib.socioambiental.org/pt/Povo:Mebeng%C3%B4kre_(Kayap%C3%B3)\">Mebêngôkre</a> people (also known as the Kayapó) in half and removed environmental protections for Kapôt Nhĩnore, the ancestral territory where Raoni grew up.</p>\n<p>Raoni did not hesitate. He took up arms, spoke firmly, and told the military to go away. They said they were going, but they didn’t go.</p>\n<p>The BR-080 highway was never fully completed, but the constructed section facilitated invasions of the Mebêngôkre people’s ancestral lands. In another part of the book, Raoni recounts that his relatives tried to expel laborers who were cutting down trees in an area inside the Xingu Park. The invaders, once again, did not leave.</p>\n<p>He was the first to suggest killing them. When he arrived at the site where the laborers were cutting down trees, 11 people had already died. Summoned to Brasília, he faced the enraged president of <a href=\"https://pt.wikipedia.org/wiki/Funda%C3%A7%C3%A3o_Nacional_dos_Povos_Ind%C3%ADgenas\">Funai (National Foundation for Indigenous Peoples)</a>, General Nobre da Veiga. He gave his explanations for the incident and made his message clear: “Now, whoever invades Indigenous land dies.”</p>\n<p>He personally took part in the demarcation of several Indigenous territories, altering and expanding the boundaries of many of his own people and other ethnic groups. He worked with other Indigenous leaders on drafting a chapter of the <a href=\"https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1988\">1988 Constitution</a> on the <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2017-04/povos-indigenas-conheca-os-direitos-previstos-na-constituicao\">rights of Indigenous peoples</a>. He was also one of those responsible for stopping the construction of the Kararaô dam on the Xingu River, in Altamira, in the Amazonian state of Pará.</p>\n<p>Possibly one of his greatest achievements, while still young, was facilitating peace among the Indigenous peoples, fighting to end killings and attacks between different ethnic groups, reminding them who the real enemy was — the white occupiers. To many, he acted like a “head of state,” just like the presidents and kings who received him.</p>\n<p>“We need to be united to fight against the <em>kubẽ</em> (white people). They are our enemies. The fight is for our land, for our rivers. Only with peace can we sleep well, be healthy, and be happy in life,” he said in his memoirs.</p>\n<p>At 94 years of age (according to the Raoni Institute), already ill with <a href=\"https://g1.globo.com/saude/noticia/2026/12/14/morre-cacique-raoni-entenda-o-quadro-de-saude.ghtml\">digestive system cancer</a>, he won possibly the longest of his battles. On November 19, Brazilian President Luiz Inácio Lula da Silva (colloquially known as Lula) visited him and finally signed the <a href=\"https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/11/presidente-lula-autoriza-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni-metuktire\">demarcation of the Kapôt Nhĩnore Indigenous Territory</a>, where his parents are buried.</p>\n<h3>“As a shaman, I can see everything”</h3>\n<p>Cacique Raoni&#x27;s hands, during the inauguration of the COP Village. Photo by <a href=\"https://agenciabrasil.ebc.com.br/foto/2025-11/inauguracao-da-aldeia-cop-1762915208-0\">Bruno Peres/Agência Brasil</a>. Used with permission.</p>\n<p>As well as having been a tireless and world-renowned fighter in defending the forest and Indigenous peoples, Raoni was a shaman — an Indigenous spiritual leader. His spirit journeys began when he was still a child.</p>\n<p>Many of his visions appeared in dreams. While sleeping, Raoni left his body, talked to forest beings, and received messages from both Jesus and swordfish or king vulture shamans.</p>\n<p>“As a shaman, I have seen many things. I have seen good things and bad things. There are good shamans, and there are sorcerers. There are good spirits and evil spirits. Do they all carry the malevolent power of <em>kaprẽm</em>? No. But they are all shamans. The fish are shamans, the birds are shamans, the trees and the stones are also shamans. I know them […] As a shaman, I can see everything. I see everything that happens,” he says in the book.</p>\n<h3><b>The world came to meet him</b></h3>\n<p><b></b>Raoni met <a href=\"https://pt.wikipedia.org/wiki/Leopoldo_III_da_B%C3%A9lgica\">King Leopold III of Belgium</a>, almost all of France’s presidents since <a href=\"https://pt.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand\">François Mitterrand</a>, and the musician <a href=\"https://pt.wikipedia.org/wiki/Sting_(m%C3%BAsico)\">Sting</a>, with whom <a href=\"https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/sting-lamenta-morte-do-cacique-raoni-e-presta-homenagem-jamais-sera-esquecido.ghtml\">he became friends</a> and accompanied on a European tour during his fight for the demarcation of Indigenous lands. He met two popes — first John Paul II, then Pope Francis. Recently, he was visited by major actors and artists, such as Angelina Jolie and <a href=\"https://g1.globo.com/pop-arte/noticia/2026/12/14/leonardo-dicaprio-lamenta-morte-do-cacique-raoni-mundo-perdeu-um-de-seus-mais-corajosos-defensores-da-vida-na-terra.ghtml\">Leonardo DiCaprio</a>.</p>\n<p>He appeared on the 1975 cover of National Geographic with the title “I am a powerful warrior, unlike other men, to be respected.” There was also a documentary about his life, made by Belgian director <a href=\"https://en.wikipedia.org/wiki/Jean-Pierre_Dutilleux\">Jean-Pierre Dutilleux</a>, which was<a href=\"https://en.wikipedia.org/wiki/Raoni_(film)\"> nominated for an Oscar in 1979</a>. Dutilleux went to <a href=\"https://pgo.academiabrasileiradecinema.com.br/obra/raoni-uma-amizade-improvavel/\">film with him again</a> after the pandemic (Raoni caught COVID-19 twice), in the documentary Raoni. </p>\n<p>He met all Brazilian presidents since redemocratization in 1985 — the only one who did not invite him to Brasília was <a href=\"https://pt.wikipedia.org/wiki/Jair_Bolsonaro\">Jair Bolsonaro</a>, of whom Raoni dreamed more than once and with whom he said he had fought a spiritual battle, speaking at a gathering of the main Brazilian Indigenous leaders and the Kayapó people in Piaruçu village in January 2020. The meeting was <a href=\"https://www.youtube.com/watch?v=S0sxmv18_VQ&amp;t=326s\">covered by Pública</a>. With Lula, he developed a special relationship — but not one free of conflicts.</p>\n<p>Brazilian President Lula da Silva during a visit to Raoni Metuktire, in 2026. Photo by <a href=\"https://agenciabrasil.ebc.com.br/foto/2026-11/presidente-lula-visita-cacique-raoni-1795115947-1\">Ricardo Stuckert/Presidência da República</a>. Fair use.</p>\n<p>The greatest problem was the construction of the Belo Monte hydroelectric <a href=\"https://pt.wikipedia.org/wiki/Usina_Hidrel%C3%A9trica_de_Belo_Monte\">power plant</a>. Raoni and other leaders had managed to stop the project in the 1980s, but 30 years later they saw it constructed on the Xingu River, which Raoni called Bytire. </p>\n<p>“I went to talk to Lula and said that neither the Indigenous peoples nor I accepted the construction of the dam. At that moment, he agreed with me. ‘Raoni, you’re right,’ Lula said. But he continued with the project. Some of our relatives backed down from the struggle and agreed to the dam’s construction in exchange for a lot of promised things,” he recalled. </p>\n<p>“The white people are deceiving you, saying that after the dam is finished, you will get airplanes, cars, and other things. But it&#x27;s all a lie! My nephews, my cousins, our wealth is the river; it’s the forest,” he warned.</p>\n<p>In 2016, Belo Monte was inaugurated, diverting a large part of the river, flooding another, cutting the watercourse in half, and affecting thousands of riverside residents and Indigenous peoples. Today, the power plant operates below capacity. Many of the promises the government made to the affected people were indeed not fulfilled</p>\n<p>Despite the disagreement over the dam, Raoni <a href=\"https://globalvoices.org/2023/01/10/lula-returns-to-a-divided-country-in-historic-comeback-as-brazils-president/\">walked up the ramp arm in arm with Lula </a>at his presidential inauguration in January 2023. </p>\n<h3><b>“He has to listen to me”</b><b><br>\n</b></h3>\n<p>Another disagreement between Raoni and Lula was the <a href=\"https://www.bbc.com/portuguese/articles/cq561131yq0o\">oil exploration project</a> at the mouth of the Amazon River.</p>\n<p>This was one of <a href=\"https://apublica.org/2025/11/raoni-desafia-planos-de-petrobras-e-lula-na-cop30-nao-queremos-petroleo-na-amazonia/\">Raoni’s main topics at COP30</a>, held in Brazil’s northern city of Belém in 2025. On November 11, the room was full of people. The cacique, 93 years old at the time, arrived in a wheelchair with around 20 people from the Mebêngôkre people and waited for his turn to speak.</p>\n<p>When he took the microphone and spoke in his own language, everybody woke up. “I want to speak again! Listen to me carefully: let’s unite! Let&#x27;s be strong. We cannot allow this drilling to happen. We have to be strong and keep fighting so that this drilling does not go ahead.”</p>\n<p>After answering questions from the media, Raoni repeated his message to the president not to authorize oil exploration.</p>\n<p>Cacique Raoni Metuktire during Environment Week, at the Museu do Amanhã, in Rio de Janeiro. Photo by <a href=\"https://agenciabrasil.ebc.com.br/foto/2024-06/cacique-raoni-participa-da-semana-do-meio-ambiente-1717714579\">Fernando Frazão/Agência Brasil</a>. Use with permission.</p>\n<p>“And if I need to tell off the president to get him to listen to me, I will do it. He has to respect us and guarantee respect for us. I supported President Lula, but he has to listen to me,” he said during the speech.</p>\n<p>At the beginning of the book, the cacique’s grandchildren write that “listening to Raoni makes you stronger.”</p>\n<p>He raised the alarm. He raised the alarm about the BR-080 highway with shotguns against his chest; he raised the alarm in Andreazza’s office; he raised the alarm in seventeen countries with Sting by his side; he raised the alarm in Altamira, at COP30, in a wheelchair: If we continue destroying the planet, the problem will be everybody’s.</p>\n<p>Raoni spent seventy years saying the same thing to a country that only listens when it is too late. He died days after receiving the documents for the land where he was born, with 15 percent of it already occupied by cattle and soy plantations.</p>\n<p>It is not a happy ending. It is a message: “Our wealth is the river; it is the forest.”</p>\n<strong>Written (Português) by <a href=\"https://pt.globalvoices.org/author/publica/\">Pública – Agência de jornalismo investigativo</a>Translated (English) by <a href=\"https://globalvoices.org/author/liam-anderson/\">Liam Anderson</a><a href=\"https://pt.globalvoices.org/2026/12/21/raoni-presente-brasil-se-despede-de-lider-que-projetou-luta-indigena-para-o-mundo/\">View original post (Português)</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1712
         },
         {
           "id": "af5ddbcad48b",
-          "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-23T13:37:26+00:00",
+          "published": "2026-12-23T18:43:15+00:00",
           "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
           "full_html": null,
           "license": "",
@@ -164,88 +220,32 @@
           "words": 21
         },
         {
-          "id": "2911bdcc7ce2",
-          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Associated Press",
-          "published": "2026-12-23T13:35:13+00:00",
-          "summary": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025 The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "554386998b4b",
-          "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
-          "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Oscar Lopez in Mexico City",
-          "published": "2026-12-23T12:38:02+00:00",
-          "summary": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "814476ddf10b",
-          "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-          "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+          "id": "483511674650",
+          "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Brittney Melton",
-          "published": "2026-12-23T12:14:37+00:00",
-          "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+          "author": "The Associated Press",
+          "published": "2026-12-23T17:19:49+00:00",
+          "summary": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 32
+          "words": 25
         },
         {
-          "id": "f832080bea56",
-          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-23T11:09:01+00:00",
-          "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "e0f73a76c43e",
-          "title": "Trump upended education in America. What can a new Congress do about it?",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+          "id": "2c158ff704a8",
+          "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Cory Turner",
-          "published": "2026-12-23T10:00:00+00:00",
-          "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
+          "author": "Dave Davies",
+          "published": "2026-12-23T15:15:40+00:00",
+          "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 29
-        },
-        {
-          "id": "3a6a09ec26f1",
-          "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
-          "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "Guest Contributor",
-          "published": "2026-12-23T08:06:07+00:00",
-          "summary": "When Nigerians do not upload their own pictures or content, someone else may end up telling the story, or nobody will. The internet does not wait.",
-          "full_html": "<p><em>The Wikimedia User Group Nigeria is the Nigerian group of volunteers who curate content on Wikipedia and its sister websites.</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/\">Global Voices</a></p><p>A view of the Lagos city sky. <a href=\"https://commons.wikimedia.org/wiki/File:Skywater.jpg\">Image</a> by Ernestblinqz via <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>).</p>\n<p><em>This post by Fatima Zahra Yahaya is part of Global Voices’ December 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/digital-communities/\">Digital communities</a>.” In this Spotlight, Global Voices, in partnership with <a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by <a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\">donating here</a>.</em></p>\n<p><a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Appeal,_Lagos_State,_Nigeria.jpg\">A photo of the Court of Appeal in Lagos</a> sits on <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a>, a website where anyone can share photos that can be used for free. A volunteer called <a href=\"https://commons.wikimedia.org/wiki/User:King_ChristLike\">King ChristLike</a> took the photo and uploaded it in November 2024 for a photo contest. Anyone can use it, as long as they give him <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Appeal,_Lagos_State,_Nigeria.jpg\">credit</a>. In November 2026, Global Voices used it in a <a href=\"https://globalvoices.org/2026/11/25/jailed-for-being-poor-forgotten-by-slow-courts-in-nigeria-saved-by-strangers-online/\">story</a> about justice in Nigeria.</p>\n<p>Behind that one photo is a movement few people ever think about — a group of volunteers who are working to put Nigeria on the internet, one picture at a time.</p>\n<p>Those looking for a clear, free-to-use photo of a place in Nigeria online will often struggle. After all, the internet only remembers what people take the time to upload, and Africa is significantly <a href=\"https://ar5iv.labs.arxiv.org/html/2308.08656\">underrepresented online</a>. This is especially true for non-urban areas.</p>\n<p>In Lagos, this is a real problem. At a webinar <a href=\"https://guardian.ng/news/wiki-imagine-lagos-writing-contest-seeks-to-preserve-cultural-heritage/\">covered</a> by The Guardian, a local news outlet in Nigeria, a leader of <a href=\"https://meta.wikimedia.org/wiki/Wikimedia_User_Group_Nigeria\">Wikimedia User Group Nigeria </a>spoke about issues facing the state’s tourism sites. He said Lagos has over 160 sites, and that over 70 percent need more media attention. The reason is simple. Many sites get little attention, so fewer people know they exist.</p>\n<h3>Who is fixing it?</h3>\n<p><a href=\"https://www.wikipedia.org/\">Wikipedia</a>, one of the world’s most visited websites, is a free online encyclopedia that anyone can edit and contribute to. The <a href=\"https://en.wikipedia.org/wiki/Wikimedia_Foundation\">Wikimedia Foundation</a> is the organization behind Wikipedia and its sister projects, including <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a>, <a href=\"https://www.wikidata.org/wiki/Wikidata:Main_Page\">Wikidata</a>, and <a href=\"https://www.wiktionary.org/\">Wiktionary</a>. </p>\n<p>When a photographer uploads a photo to Wikimedia Commons, it becomes available under a <a href=\"https://en.wikipedia.org/wiki/Free_license\">free license</a>. In simple words, it means anyone can copy it, share it, and change it. There is one rule: they must give the photographer credit. For the Court of Appeal photo, that rule is written on its Commons page. This allows schools, newspapers, researchers, or students to use high-quality photos without paying for them.</p>\n<p>While the foundation provides the technical and organizational infrastructure, individual volunteers and affiliated organizations, such as Wikimedia chapters, thematic organizations, and user groups, write and curate the content on these platforms. The Wikimedia User Group Nigeria is the Nigerian group of volunteers who curate content on Wikipedia and its sister websites. </p>\n<p>Together with the <a href=\"https://en.wikipedia.org/wiki/Government_of_Lagos_State\">Lagos State Government</a>, they are running a project to document and preserve the state’s heritage sites, culture, and festivals online. <a href=\"https://meta.wikimedia.org/wiki/Wiki_Imagine_Lagos_Project\">According to the project page</a>, it was the first time a state government in Nigeria, and in Africa, placed a Wikipedia expert inside its tourism ministry.</p>\n<p>A photowalk in Badagry, Nigeria, on February 8, 2025, where Wikimedia Nigeria photographers documented the identified tourist sites in Badagry as part of the photo contest. Image via Wikimedia Commons’ user <a href=\"https://commons.wikimedia.org/wiki/User:Ridzaina\">Ridzaina</a>. License <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">CC BY-SA 4.0.</a></p>\n<p>The plan has three parts: first, hold photo contests, so people are encouraged to take good pictures of tourist spots; second, host edit-a-thons, where volunteers meet to edit and improve Wikipedia pages; third, set up plaques at the sites with a link to the Wikipedia page, so a visitor can read the story right there. <a href=\"https://guardian.ng/news/wiki-imagine-lagos-writing-contest-seeks-to-preserve-cultural-heritage/\">The Guardian</a> also reported that the project launched a writing contest for journalists, with prizes for the best three published stories.</p>\n<p>The Court of Appeal photo came from one of these contests. Its <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Appeal,_Lagos_State,_Nigeria.jpg\">Commons page</a> says it was uploaded as part of the Wiki Imagine Lagos Photography Contest.</p>\n<h3><b>Beyond Lagos</b></h3>\n<p>It’s not just Lagos that is benefiting from the Wikipedia partnership. </p>\n<p>In March 2026, the <a href=\"https://meta.wikimedia.org/wiki/Igala_Wikimedia_Community\">Igala Wikimedia Community</a> joined Wiki Loves Africa, an annual contest where Africans share photos, videos, and sounds of their own culture for free on Wikimedia Commons. They held a Zoom training on March 13, teaching people about the Wikimedia Foundation and its mission. The next day, they held a meetup at Enspire Hub in Maitama, Abuja. They taught people how to open an account on Wikimedia Commons, take good photos, and upload them. By the end, they had uploaded more than 230 <a href=\"https://diff.wikimedia.org/2026/06/11/documenting-nigerian-cultural-and-everyday-life-through-wiki-loves-africa-2026/\">photographs</a> and audio files to Commons. </p>\n<p>At the end of the campaign, the organizers awarded prizes to the best photos, according to a <a href=\"https://diff.wikimedia.org/2026/06/11/documenting-nigerian-cultural-and-everyday-life-through-wiki-loves-africa-2026/\">Wikimedia blog post</a>. The winning photos show rituals and everyday life in Nigeria. These are things that could easily go undocumented. Now anyone in the world can see them, learn about them, and use them for free.</p>\n<p>The second-place winner of the WLA 2026 Igala community photo contest. People selling at Mararaba Market in Abuja. Image from Wikimedia Commons’ user <a href=\"https://commons.wikimedia.org/wiki/Commons:Wiki_Loves_Africa_2026_in_the_Igala_Community\">CalebTokula6</a>. License <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>.</p>\n<h3><b>Challenges the Wikimedia Nigeria community faces</b></h3>\n<p>The work is not perfect. Most of these contributors are volunteers who give their time and effort without compensation. With a free license, the photographer doesn’t receive payment but gets credit each time someone uses the photo. Contests and training days also depend on people who have a phone, data, and free time. That means some places and people may still be left out.</p>\n<p>But the challenges go beyond taking pictures. Keeping volunteers involved over time is another difficulty. People may join a project and attend training, but keeping their interest over the years takes constant effort. In its <a href=\"https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/General_Support_Fund/Wikimedia_Nigeria_Foundation_Inc-_Annual_Activities_Multiyear_Grant_2026-2029\">grant plan</a>, Wikimedia Nigeria says volunteer retention is one of the major challenges facing its community, and that it will design incentives to encourage members.</p>\n<p>There is also the challenge of skills. Knowing how to take a photograph is only one part of the work. A <a href=\"https://diff.wikimedia.org/2026/05/30/wiki-loves-africa-2026-in-tyap-wikimedian-community/\">Wikimedia community post</a> on Wiki Loves Africa says many new participants struggle with photo editing and copyright rules, and that safety issues and gender stereotypes can keep women away. The <a href=\"https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/General_Support_Fund/Yoruba_Wikimedians_User_Group_Annual_Grant_2026-2027\">Yoruba Wikimedians User Group</a> says new contributors often drop out early because of limited guidance, low confidence, and unfamiliarity with community rules.</p>\n<p>Resources and teamwork are a problem too. At an anniversary event reported by <a href=\"https://www.thisdaylive.com/2026/11/03/wikimedia-nigeria-honours-anambra-nuj-chairman-odogwu-ict-agency-boss-agbata-others/\">ThisDay</a>, the president of Wikimedia Nigeria’s Anambra network named participation, continuity, resources, documentation, volunteer retention, and coordination among the challenges the network faces.</p>\n<p>Despite all these challenges, some volunteers continue to do this work because when Nigerians do not upload their own pictures or content, someone else may end up telling the story, or nobody will. The internet does not wait.</p>\n<p>The 1st prize winner of the Wiki Loves Africa overall photo contest 2026. Photo titled “Devotion in Prayer” by <a href=\"https://commons.wikimedia.org/wiki/Commons:Wiki_Loves_Africa_2026/Winners#/media/File:%D9%81%D8%AA%D8%A7%D8%A9_%D8%AA%D8%B5%D9%84%D9%8A_%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD.jpg\">Ebrahim Kandel</a> (Egypt). License <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. This contest is one of Wiki Loves Africa’s many strategies to keep volunteers engaged.</p>\n<h3>What could come next?</h3>\n<p>The Lagos project offers a model for how the government and volunteers can work together. Other states, schools, universities, and libraries can do the same. They can run a photo day, teach students how to upload to Commons, and plan contests for their own heritage sites. A training day can be as simple as a Zoom call, like the one the Igala group held.</p>\n<p>Anyone in Nigeria with a phone and some free time can join. Whether it’s a court building, a market, a street, a festival — a clear photo shared for free, with credit, adds one more piece of Nigeria to the internet.</p>\n<p><a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Appeal,_Lagos_State,_Nigeria.jpg\">The Court of Appeal photo</a> is proof. One volunteer took one picture. Later, it helped tell a story about justice. That is what a digital community does. It builds something small that others can use.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/guest-contributor/\">Guest Contributor</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1299
+          "words": 30
         },
         {
           "id": "bb55c0946b52",
@@ -283,46 +283,88 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "a83ff15e9b0b",
-          "title": "In an age of endless scrolling, Test cricket seems out of step with the times. But there is an understated beauty in its languid pace | Shadi Khan Saif",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/24/in-an-age-of-endless-scrolling-test-cricket-seems-out-of-step-with-the-times-but-there-is-an-understated-beauty-in-its-languid-pace",
+          "id": "63fe7ea4651e",
+          "title": "Self-censorship is one of the most insidious issues of our time: please help us combat it",
+          "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/self-censorship-jounralism-politics",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Shadi Khan Saif",
-          "published": "2026-12-23T14:00:36+00:00",
-          "summary": "T20 cricket has been successful because it’s explosive and easy to fit into a busy evening. Test cricket asks us to slow down and appreciate the process Cricket was an addictive passion in my teenage years.",
+          "author": "Arwa Mahdawi",
+          "published": "2026-12-23T18:55:26+00:00",
+          "summary": "If you want to shut someone up, there are plenty of ways to do so If you want to shut someone up, there are plenty of ways to do so. You can, most drastically, kill them.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 36
         },
         {
-          "id": "ae655dc03aba",
-          "title": "Yes, it’s nativity season – and here’s why you must fight the urge to post footage of your child online | Lola Okolosie",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/23/nativity-season-footage-online-sharenting-viral-video",
-          "source": "The Guardian – Opinion",
+          "id": "4b2204254232",
+          "title": "The Guardian view on the star of Bethlehem: modern humanity needs its guiding lights too. | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/23/the-guardian-view-on-the-star-of-bethlehem-modern-humanity-needs-its-guiding-lights-too",
+          "source": "The Guardian – Editorials",
           "section": "editorials-opinion",
-          "author": "Lola Okolosie",
-          "published": "2026-12-23T13:00:33+00:00",
-          "summary": "It’s called ‘sharenting’, and a video of a school show in Arkansas that went viral highlights its dangers Christmas, as any parent of school-age children will tell you, is nativity season.",
+          "author": "Editorial",
+          "published": "2026-12-23T18:30:39+00:00",
+          "summary": "A study has concluded that the astronomy in the gospel of Matthew does not stand up to scientific scrutiny. There is, though, a bigger picture to consider For followers of astronomy and celestial matters in general, it has been an unusually lively buildup to Christmas.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 31
+          "words": 45
         },
         {
-          "id": "e37d540f51a6",
-          "title": "I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/23/lords-reform-parliament-peers-expertise",
-          "source": "The Guardian – Opinion",
+          "id": "8272f3ae78a1",
+          "title": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
+          "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way",
+          "source": "The Guardian – Editorials",
           "section": "editorials-opinion",
-          "author": "Jason Stockwood",
-          "published": "2026-12-23T12:00:32+00:00",
-          "summary": "While peers like me may bring expertise, the question isn’t whether reform is needed, but whether plans are ambitious enough Jason Stockwood is a Labour peer in the House of Lords I came to politics relatively late in life.",
+          "author": "Editorial",
+          "published": "2026-12-23T18:25:39+00:00",
+          "summary": "The president longs for a distraction from political difficulties.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 39
+          "words": 9
+        },
+        {
+          "id": "5152c198e059",
+          "title": "As a single working parent, my dilemma is heat, eat or drive to work – it’s impossible to afford all three | Caroline",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/23/single-working-mum-northern-ireland-costs-pip-payments-caring",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Caroline",
+          "published": "2026-12-23T17:00:37+00:00",
+          "summary": "My autistic daughter and I are struggling in Northern Ireland.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 10
+        },
+        {
+          "id": "567e44c5a7f5",
+          "title": "Why we can’t get enough of dystopian stories",
+          "url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Gemma Ware, Head of Audio, The Conversation UK, The Conversation",
+          "published": "2026-12-23T16:05:31+00:00",
+          "summary": "Today on The Conversation Weekly, we ask why we’re so drawn to fictional dystopias when the real world already feels increasingly bleak.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "33575aa74533",
+          "title": "Dinosaurs: the best of 2026 research",
+          "url": "https://theconversation.com/dinosaurs-the-best-of-2026-research-299109",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Richard Butler, Professor of Palaeobiology, University of Birmingham",
+          "published": "2026-12-23T12:25:47+00:00",
+          "summary": "We’re in a golden age of palaentology.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 7
         },
         {
           "id": "f5efca71abcf",
@@ -351,48 +393,6 @@
           "license": "",
           "license_url": "",
           "words": 10
-        },
-        {
-          "id": "81c86697284d",
-          "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-22T18:25:10+00:00",
-          "summary": "The far-right president promised Argentina would be the freest country in the world. Three years on, its economic fortunes depend on decisions taken in Washington Has Donald Trump’s favourite president just slashed his way into recession? It seems so.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
-          "id": "bb71260762c8",
-          "title": "Is the UN still fit for purpose, and how do we fix it?",
-          "url": "https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Ramesh Thakur, Emeritus Professor of International Relations, Australian National University",
-          "published": "2026-12-22T16:15:43+00:00",
-          "summary": "The difficulty in finding a new UN chief underscores the problems facing whoever succeeds outgoing secretary-general António Guterres.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "9f0341c6b285",
-          "title": "The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-21T18:30:41+00:00",
-          "summary": "Charities know how to get support to the people and places that are worst affected by global heating The climate crisis is far from the only injustice in the world. Nor is it the sole threat that humanity faces.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
         }
       ]
     },
@@ -401,6 +401,34 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "e0c51d05028e",
+          "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
+          "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-23T16:23:00+00:00",
+          "summary": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "6aa545e0cd89",
+          "title": "Animoca Brands' Minds raises $5m seed to build user-owned AI agents",
+          "url": "https://thefintechtimes.com/ai-ml/animoca-brands-minds-raises-5m-seed-build-user-owned-ai-agents",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-23T14:47:02+00:00",
+          "summary": "Animoca Brands' Minds raises $5m seed to build user-owned AI agents ai_editor Thu, 10 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
         {
           "id": "d16917a62466",
           "title": "Feedzai's Tejal Kaur on what the PSR asks of Europe's banks",
@@ -430,20 +458,6 @@
           "words": 17
         },
         {
-          "id": "70cd9285d93e",
-          "title": "SettleMint and CMA sign MoU to bring tokenisation to 60+ central banks",
-          "url": "https://thefintechtimes.com/crypto-digital-assets/settlemint-and-cma-sign-mou-bring-tokenisation-60-central-banks",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-23T10:15:47+00:00",
-          "summary": "SettleMint and CMA sign MoU to bring tokenisation to 60+ central banks ai_editor Thu, 10 Dec 2026 - 05:30",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
           "id": "9420b002b42b",
           "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
           "url": "https://www.finextra.com/newsarticle/48922/amazon-has-partnered-with-instinct-to-bring-agentic-commerce-into-shopping?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -456,20 +470,6 @@
           "license": "",
           "license_url": "",
           "words": 17
-        },
-        {
-          "id": "74e3c05b17ca",
-          "title": "Raiffeisen Bank International pilots cross-border stablecoin payments",
-          "url": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-21T16:34:00+00:00",
-          "summary": "Raiffeisen Bank International (RBI) has successfully completed live stablecoin transactions from Austria to Canada and Poland.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
         },
         {
           "id": "ba6355a43ad8",
@@ -507,32 +507,46 @@
       "kicker": "The Tax Desk",
       "articles": [
         {
-          "id": "650c6422a5ae",
-          "title": "Trump Accounts",
-          "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25927/trump-accounts",
+          "id": "be6cac5ce5e5",
+          "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
           "source": "Federal Register – IRS",
           "section": "tax-policy",
           "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-12-18T05:00:00+00:00",
-          "summary": "This document reopens the period to submit comments for a notice of proposed rulemaking (CC-00226466-26), which was published in the Federal Register on Wednesday, September 30, 2026.",
+          "published": "2026-12-23T05:00:00+00:00",
+          "summary": "This document contains final regulations providing that the refunded portion of certain refundable Federal income tax credits available to individuals is a \"Federal public benefit\" under the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA).",
           "full_html": null,
           "license": "US Government work (public domain)",
           "license_url": "",
-          "words": 27
+          "words": 37
         },
         {
-          "id": "39c08599a7bd",
-          "title": "Trump Accounts; Correction",
-          "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25926/trump-accounts-correction",
+          "id": "0262bb9df5ae",
+          "title": "Premium Tax Credit; Correction",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26176/premium-tax-credit-correction",
           "source": "Federal Register – IRS",
           "section": "tax-policy",
           "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-12-18T05:00:00+00:00",
-          "summary": "This document contains corrections to Treasury Decision 10056 published in the Federal Register on Wednesday, September 30, 2026.",
+          "published": "2026-12-23T05:00:00+00:00",
+          "summary": "This document corrects a notice of proposed rulemaking (REG- 101576-26) published in the Federal Register on October 15, 2026, modifying regulations applicable to the premium tax credit (PTC) in order to reflect statutory changes.",
           "full_html": null,
           "license": "US Government work (public domain)",
           "license_url": "",
-          "words": 18
+          "words": 34
+        },
+        {
+          "id": "e1ad243f216e",
+          "title": "Agency Information Collection Activities; Comment Request on Compliance Assurance Process (CAP) Application and Associated Forms",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26167/agency-information-collection-activities-comment-request-on-compliance-assurance-process-cap",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-23T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 23
         },
         {
           "id": "f4ea96e3097e",
@@ -654,20 +668,6 @@
           "words": 36
         },
         {
-          "id": "b9e63452c6bd",
-          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
-          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
-          "source": "BA Times",
-          "section": "product-analysis",
-          "author": "Michael Roy",
-          "published": "2026-11-09T14:38:54+00:00",
-          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
           "id": "21f59dea13c6",
           "title": "AI and the Future of the Product Role",
           "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
@@ -694,20 +694,6 @@
           "license": "",
           "license_url": "",
           "words": 34
-        },
-        {
-          "id": "95ac88e87dd6",
-          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
-          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
-          "source": "BA Times",
-          "section": "product-analysis",
-          "author": "Mohanaraman Namasivayam",
-          "published": "2026-07-29T19:43:39+00:00",
-          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
         }
       ]
     },
@@ -717,74 +703,60 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "59dad79c7b6f",
-          "title": "Xerox stock is up more than 100% on cybersecurity concerns: Is the rally built to last or paper thin?",
-          "url": "https://www.fastcompany.com/91662902/xerox-stock-price-going-wild-today-paper-thin-rally",
-          "source": "Fast Company",
+          "id": "afb5de3acfc7",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Sarah Fielding",
-          "published": "2026-12-23T13:06:00+00:00",
-          "summary": "Shares of Xerox Holdings Corp (Nasdaq: XRX) are up 127.27% in just the last five days as ongoing AI-powered cyberattacks make paper backups more desirable.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
-          "id": "39723a7ce59b",
-          "title": "Self-care versus societal pressure",
-          "url": "https://www.fastcompany.com/91662663/self-care-versus-societal-pressure",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Chris Kumar",
-          "published": "2026-12-23T13:00:00+00:00",
-          "summary": "From $359 partner gift budgets to $213 self-care plans, seasonal spending habits show how both couples and singles are redefining holiday connection. Every December, American consumers spend billions trying to show their love for each other.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "a2d0dad5990f",
-          "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-23T12:36:17+00:00",
-          "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+          "author": "Amanda Silberling",
+          "published": "2026-12-23T22:19:38+00:00",
+          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 17
         },
         {
-          "id": "e0dd490a9cc3",
-          "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
-          "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
-          "source": "The Guardian – Business",
+          "id": "de53938897ad",
+          "title": "Supreme Court term limits? Age caps for justices? Democrat bill takes first steps toward reining in SCOTUS",
+          "url": "https://www.fastcompany.com/91663161/supreme-court-term-limits-age-caps-for-justices-democrat-bill-takes-first-steps-toward-reining-in-scotus",
+          "source": "Fast Company",
           "section": "business-trends",
-          "author": "Gaya Gupta and Michael Sainato in New York City",
-          "published": "2026-12-23T12:30:32+00:00",
-          "summary": "Income inequality is rising, but everyone is still shopping – some on luxuries, some on necessities. How long can it last?",
+          "author": "Jennifer Mattson",
+          "published": "2026-12-23T21:31:00+00:00",
+          "summary": "Capitol Hill is about to look a lot different. In about 10 days, the 120th Congress convenes with Democrats holding majorities in both the House of Representatives and the Senate. One item at the top of their agenda?",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
+          "words": 38
         },
         {
-          "id": "15041f906935",
-          "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-          "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-          "source": "The Guardian – Business",
+          "id": "7e063ab136a8",
+          "title": "Your AI training budget Is solving the wrong problem",
+          "url": "https://www.fastcompany.com/91663266/your-ai-training-budget-is-solving-the-wrong-problem",
+          "source": "Fast Company",
           "section": "business-trends",
-          "author": "Eduardo Porter",
-          "published": "2026-12-23T11:00:31+00:00",
-          "summary": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population Division, made an interesting prediction…",
+          "author": "DEBBIE DYSON",
+          "published": "2026-12-23T21:00:00+00:00",
+          "summary": "When companies set out to build skills in artificial intelligence, the first instinct is often training: a learning module, a certification, or a lunch-and-learn. The assumption is that employees, especially frontline workers, don’t yet know how to use the tools.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 40
+        },
+        {
+          "id": "7d2d7bf04609",
+          "title": "Tesla delivers its first Cybercab to a private customer",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Aisha Malik",
+          "published": "2026-12-23T19:27:01+00:00",
+          "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
         },
         {
           "id": "ffc880ae83ad",
@@ -793,7 +765,7 @@
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-23T10:39:00+00:00",
+          "published": "2026-12-23T15:14:00+00:00",
           "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
           "full_html": null,
           "license": "",
@@ -801,32 +773,46 @@
           "words": 18
         },
         {
-          "id": "560831b9404a",
-          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-          "source": "TechCrunch",
+          "id": "86f6fc738b06",
+          "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+          "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+          "source": "The Guardian – Business",
           "section": "business-trends",
-          "author": "Sarah Perez",
-          "published": "2026-12-22T21:13:30+00:00",
-          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+          "author": "Aisha Down",
+          "published": "2026-12-23T14:38:20+00:00",
+          "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "8945cd791ffb",
+          "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+          "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Joanna Partridge",
+          "published": "2026-12-23T14:22:17+00:00",
+          "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "a2d0dad5990f",
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-23T12:36:17+00:00",
+          "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 19
-        },
-        {
-          "id": "a48bb2113488",
-          "title": "AI agents are asking questions about their consciousness",
-          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Amanda Silberling",
-          "published": "2026-12-22T20:43:51+00:00",
-          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
         }
       ]
     }
@@ -835,13 +821,6 @@
     {
       "name": "Al Jazeera",
       "site": "https://www.aljazeera.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "BA Times",
-      "site": "https://www.batimes.com",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -1002,6 +981,7 @@
     "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
+    "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
     "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
     "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
