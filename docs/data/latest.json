@@ -5,12 +5,12 @@
     "date": "2026-12-23",
     "date_long": "Wednesday, 23 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-23T04:58+05:30",
+    "generated_at": "2026-12-23T19:43+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 47,
-    "reading_minutes": 10,
+    "reading_minutes": 12,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
@@ -27,15 +27,7 @@
         "count": 6
       },
       {
-        "term": "time",
-        "count": 4
-      },
-      {
-        "term": "model",
-        "count": 4
-      },
-      {
-        "term": "three",
+        "term": "christmas",
         "count": 4
       },
       {
@@ -43,15 +35,19 @@
         "count": 4
       },
       {
-        "term": "world",
+        "term": "federal",
         "count": 4
       },
       {
-        "term": "donald trump",
+        "term": "guardian view",
         "count": 3
       },
       {
-        "term": "guardian view",
+        "term": "launched",
+        "count": 3
+      },
+      {
+        "term": "published",
         "count": 3
       },
       {
@@ -59,11 +55,15 @@
         "count": 3
       },
       {
-        "term": "agents",
+        "term": "major",
         "count": 3
       },
       {
-        "term": "prime minister",
+        "term": "donald trump",
+        "count": 2
+      },
+      {
+        "term": "banks editor",
         "count": 2
       },
       {
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,324.00",
-        "change_pct": 7.56,
+        "display": "46,901.00",
+        "change_pct": 3.49,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,555.09",
-        "change_pct": 5.02,
+        "display": "1,509.78",
+        "change_pct": 2.51,
         "source": "CoinGecko"
       }
     ]
@@ -122,9 +122,9 @@
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 22",
-    "definition": "edit · refresh · view Word of the day for December 22 chopstick n (usually in the plural) One of a pair of slender sticks, commonly made of metal, plastic, or wood, traditionally used in East Asia as an eating…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261222000000/en",
+    "word": "Word of the day for December 23",
+    "definition": "edit · refresh · view Word of the day for December 23 comfy adj (informal) Synonym of comfortable. ← yesterday | About Word of the Day Nominate a word Leave feedback | tomorrow →",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261223000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,102 +136,130 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "e4c1552b21ae",
-          "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+          "id": "a92122444f93",
+          "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
+          "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-22T22:55:17+00:00",
-          "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+          "published": "2026-12-23T13:47:47+00:00",
+          "summary": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 16
         },
         {
-          "id": "0b7ef7424e66",
-          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "id": "af5ddbcad48b",
+          "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-22T22:17:03+00:00",
-          "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+          "published": "2026-12-23T13:37:26+00:00",
+          "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 21
         },
         {
-          "id": "80cd6461c4df",
-          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "id": "2911bdcc7ce2",
+          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Associated Press",
+          "published": "2026-12-23T13:35:13+00:00",
+          "summary": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025 The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "554386998b4b",
+          "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+          "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Oscar Lopez in Mexico City",
+          "published": "2026-12-23T12:38:02+00:00",
+          "summary": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "814476ddf10b",
+          "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+          "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Brittney Melton",
+          "published": "2026-12-23T12:14:37+00:00",
+          "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "f832080bea56",
+          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-22T21:32:03+00:00",
-          "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+          "published": "2026-12-23T11:09:01+00:00",
+          "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 18
+          "words": 17
         },
         {
-          "id": "9c32b2fccb41",
-          "title": "CDC releases a measles-response plan, but it's short on specifics",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+          "id": "e0f73a76c43e",
+          "title": "Trump upended education in America. What can a new Congress do about it?",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
           "source": "NPR News",
           "section": "national-international",
-          "author": "The Associated Press",
-          "published": "2026-12-22T17:51:18+00:00",
-          "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
+          "author": "Cory Turner",
+          "published": "2026-12-23T10:00:00+00:00",
+          "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 30
+          "words": 29
         },
         {
-          "id": "403c3006df16",
-          "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-          "source": "NPR News",
+          "id": "3a6a09ec26f1",
+          "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
+          "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
+          "source": "Global Voices",
           "section": "national-international",
-          "author": "Huo Jingnan",
-          "published": "2026-12-22T16:12:09+00:00",
-          "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
+          "author": "Guest Contributor",
+          "published": "2026-12-23T08:06:07+00:00",
+          "summary": "When Nigerians do not upload their own pictures or content, someone else may end up telling the story, or nobody will. The internet does not wait.",
+          "full_html": "<p><em>The Wikimedia User Group Nigeria is the Nigerian group of volunteers who curate content on Wikipedia and its sister websites.</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/\">Global Voices</a></p><p>A view of the Lagos city sky. <a href=\"https://commons.wikimedia.org/wiki/File:Skywater.jpg\">Image</a> by Ernestblinqz via <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>).</p>\n<p><em>This post by Fatima Zahra Yahaya is part of Global Voices’ December 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/digital-communities/\">Digital communities</a>.” In this Spotlight, Global Voices, in partnership with <a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by <a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\">donating here</a>.</em></p>\n<p><a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Appeal,_Lagos_State,_Nigeria.jpg\">A photo of the Court of Appeal in Lagos</a> sits on <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a>, a website where anyone can share photos that can be used for free. A volunteer called <a href=\"https://commons.wikimedia.org/wiki/User:King_ChristLike\">King ChristLike</a> took the photo and uploaded it in November 2024 for a photo contest. Anyone can use it, as long as they give him <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Appeal,_Lagos_State,_Nigeria.jpg\">credit</a>. In November 2026, Global Voices used it in a <a href=\"https://globalvoices.org/2026/11/25/jailed-for-being-poor-forgotten-by-slow-courts-in-nigeria-saved-by-strangers-online/\">story</a> about justice in Nigeria.</p>\n<p>Behind that one photo is a movement few people ever think about — a group of volunteers who are working to put Nigeria on the internet, one picture at a time.</p>\n<p>Those looking for a clear, free-to-use photo of a place in Nigeria online will often struggle. After all, the internet only remembers what people take the time to upload, and Africa is significantly <a href=\"https://ar5iv.labs.arxiv.org/html/2308.08656\">underrepresented online</a>. This is especially true for non-urban areas.</p>\n<p>In Lagos, this is a real problem. At a webinar <a href=\"https://guardian.ng/news/wiki-imagine-lagos-writing-contest-seeks-to-preserve-cultural-heritage/\">covered</a> by The Guardian, a local news outlet in Nigeria, a leader of <a href=\"https://meta.wikimedia.org/wiki/Wikimedia_User_Group_Nigeria\">Wikimedia User Group Nigeria </a>spoke about issues facing the state’s tourism sites. He said Lagos has over 160 sites, and that over 70 percent need more media attention. The reason is simple. Many sites get little attention, so fewer people know they exist.</p>\n<h3>Who is fixing it?</h3>\n<p><a href=\"https://www.wikipedia.org/\">Wikipedia</a>, one of the world’s most visited websites, is a free online encyclopedia that anyone can edit and contribute to. The <a href=\"https://en.wikipedia.org/wiki/Wikimedia_Foundation\">Wikimedia Foundation</a> is the organization behind Wikipedia and its sister projects, including <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a>, <a href=\"https://www.wikidata.org/wiki/Wikidata:Main_Page\">Wikidata</a>, and <a href=\"https://www.wiktionary.org/\">Wiktionary</a>. </p>\n<p>When a photographer uploads a photo to Wikimedia Commons, it becomes available under a <a href=\"https://en.wikipedia.org/wiki/Free_license\">free license</a>. In simple words, it means anyone can copy it, share it, and change it. There is one rule: they must give the photographer credit. For the Court of Appeal photo, that rule is written on its Commons page. This allows schools, newspapers, researchers, or students to use high-quality photos without paying for them.</p>\n<p>While the foundation provides the technical and organizational infrastructure, individual volunteers and affiliated organizations, such as Wikimedia chapters, thematic organizations, and user groups, write and curate the content on these platforms. The Wikimedia User Group Nigeria is the Nigerian group of volunteers who curate content on Wikipedia and its sister websites. </p>\n<p>Together with the <a href=\"https://en.wikipedia.org/wiki/Government_of_Lagos_State\">Lagos State Government</a>, they are running a project to document and preserve the state’s heritage sites, culture, and festivals online. <a href=\"https://meta.wikimedia.org/wiki/Wiki_Imagine_Lagos_Project\">According to the project page</a>, it was the first time a state government in Nigeria, and in Africa, placed a Wikipedia expert inside its tourism ministry.</p>\n<p>A photowalk in Badagry, Nigeria, on February 8, 2025, where Wikimedia Nigeria photographers documented the identified tourist sites in Badagry as part of the photo contest. Image via Wikimedia Commons’ user <a href=\"https://commons.wikimedia.org/wiki/User:Ridzaina\">Ridzaina</a>. License <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">CC BY-SA 4.0.</a></p>\n<p>The plan has three parts: first, hold photo contests, so people are encouraged to take good pictures of tourist spots; second, host edit-a-thons, where volunteers meet to edit and improve Wikipedia pages; third, set up plaques at the sites with a link to the Wikipedia page, so a visitor can read the story right there. <a href=\"https://guardian.ng/news/wiki-imagine-lagos-writing-contest-seeks-to-preserve-cultural-heritage/\">The Guardian</a> also reported that the project launched a writing contest for journalists, with prizes for the best three published stories.</p>\n<p>The Court of Appeal photo came from one of these contests. Its <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Appeal,_Lagos_State,_Nigeria.jpg\">Commons page</a> says it was uploaded as part of the Wiki Imagine Lagos Photography Contest.</p>\n<h3><b>Beyond Lagos</b></h3>\n<p>It’s not just Lagos that is benefiting from the Wikipedia partnership. </p>\n<p>In March 2026, the <a href=\"https://meta.wikimedia.org/wiki/Igala_Wikimedia_Community\">Igala Wikimedia Community</a> joined Wiki Loves Africa, an annual contest where Africans share photos, videos, and sounds of their own culture for free on Wikimedia Commons. They held a Zoom training on March 13, teaching people about the Wikimedia Foundation and its mission. The next day, they held a meetup at Enspire Hub in Maitama, Abuja. They taught people how to open an account on Wikimedia Commons, take good photos, and upload them. By the end, they had uploaded more than 230 <a href=\"https://diff.wikimedia.org/2026/06/11/documenting-nigerian-cultural-and-everyday-life-through-wiki-loves-africa-2026/\">photographs</a> and audio files to Commons. </p>\n<p>At the end of the campaign, the organizers awarded prizes to the best photos, according to a <a href=\"https://diff.wikimedia.org/2026/06/11/documenting-nigerian-cultural-and-everyday-life-through-wiki-loves-africa-2026/\">Wikimedia blog post</a>. The winning photos show rituals and everyday life in Nigeria. These are things that could easily go undocumented. Now anyone in the world can see them, learn about them, and use them for free.</p>\n<p>The second-place winner of the WLA 2026 Igala community photo contest. People selling at Mararaba Market in Abuja. Image from Wikimedia Commons’ user <a href=\"https://commons.wikimedia.org/wiki/Commons:Wiki_Loves_Africa_2026_in_the_Igala_Community\">CalebTokula6</a>. License <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>.</p>\n<h3><b>Challenges the Wikimedia Nigeria community faces</b></h3>\n<p>The work is not perfect. Most of these contributors are volunteers who give their time and effort without compensation. With a free license, the photographer doesn’t receive payment but gets credit each time someone uses the photo. Contests and training days also depend on people who have a phone, data, and free time. That means some places and people may still be left out.</p>\n<p>But the challenges go beyond taking pictures. Keeping volunteers involved over time is another difficulty. People may join a project and attend training, but keeping their interest over the years takes constant effort. In its <a href=\"https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/General_Support_Fund/Wikimedia_Nigeria_Foundation_Inc-_Annual_Activities_Multiyear_Grant_2026-2029\">grant plan</a>, Wikimedia Nigeria says volunteer retention is one of the major challenges facing its community, and that it will design incentives to encourage members.</p>\n<p>There is also the challenge of skills. Knowing how to take a photograph is only one part of the work. A <a href=\"https://diff.wikimedia.org/2026/05/30/wiki-loves-africa-2026-in-tyap-wikimedian-community/\">Wikimedia community post</a> on Wiki Loves Africa says many new participants struggle with photo editing and copyright rules, and that safety issues and gender stereotypes can keep women away. The <a href=\"https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/General_Support_Fund/Yoruba_Wikimedians_User_Group_Annual_Grant_2026-2027\">Yoruba Wikimedians User Group</a> says new contributors often drop out early because of limited guidance, low confidence, and unfamiliarity with community rules.</p>\n<p>Resources and teamwork are a problem too. At an anniversary event reported by <a href=\"https://www.thisdaylive.com/2026/11/03/wikimedia-nigeria-honours-anambra-nuj-chairman-odogwu-ict-agency-boss-agbata-others/\">ThisDay</a>, the president of Wikimedia Nigeria’s Anambra network named participation, continuity, resources, documentation, volunteer retention, and coordination among the challenges the network faces.</p>\n<p>Despite all these challenges, some volunteers continue to do this work because when Nigerians do not upload their own pictures or content, someone else may end up telling the story, or nobody will. The internet does not wait.</p>\n<p>The 1st prize winner of the Wiki Loves Africa overall photo contest 2026. Photo titled “Devotion in Prayer” by <a href=\"https://commons.wikimedia.org/wiki/Commons:Wiki_Loves_Africa_2026/Winners#/media/File:%D9%81%D8%AA%D8%A7%D8%A9_%D8%AA%D8%B5%D9%84%D9%8A_%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD.jpg\">Ebrahim Kandel</a> (Egypt). License <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. This contest is one of Wiki Loves Africa’s many strategies to keep volunteers engaged.</p>\n<h3>What could come next?</h3>\n<p>The Lagos project offers a model for how the government and volunteers can work together. Other states, schools, universities, and libraries can do the same. They can run a photo day, teach students how to upload to Commons, and plan contests for their own heritage sites. A training day can be as simple as a Zoom call, like the one the Igala group held.</p>\n<p>Anyone in Nigeria with a phone and some free time can join. Whether it’s a court building, a market, a street, a festival — a clear photo shared for free, with credit, adds one more piece of Nigeria to the internet.</p>\n<p><a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Appeal,_Lagos_State,_Nigeria.jpg\">The Court of Appeal photo</a> is proof. One volunteer took one picture. Later, it helped tell a story about justice. That is what a digital community does. It builds something small that others can use.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/guest-contributor/\">Guest Contributor</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1299
         },
         {
-          "id": "aaa9d9bd7d24",
-          "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-          "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-          "source": "The Guardian – World",
+          "id": "bb55c0946b52",
+          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
           "section": "national-international",
-          "author": "Tiago Rogero South America correspondent",
-          "published": "2026-12-22T15:57:53+00:00",
-          "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in…",
+          "author": "",
+          "published": "2026-12-23T01:18:57+00:00",
+          "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "a9562e3ead3c",
-          "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Daniel Boffey Chief reporter",
-          "published": "2026-12-22T15:00:06+00:00",
-          "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare”…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
+          "words": 20
         },
         {
           "id": "09bf2b588042",
@@ -246,34 +274,6 @@
           "license": "",
           "license_url": "",
           "words": 19
-        },
-        {
-          "id": "be8e7f578ea3",
-          "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
-          "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "Lina Ma",
-          "published": "2026-12-22T08:19:18+00:00",
-          "summary": "China wants families to have more children. A conversation with a human resources employee showed me why that push can make employers less willing to hire women.",
-          "full_html": "<p><em>China wants women to have more babies. I heard firsthand how that can cost them jobs.</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/\">Global Voices</a></p><p>Applicants line up for social worker job interviews in Xibeiwang, Beijing, in September 2022. Photo via <a href=\"https://commons.wikimedia.org/wiki/Category:Queues_in_Beijing#/media/File:Interviewees_queueing_for_social_worker_interview_at_Xibeiwang_Town_(20220914080525).jpg\">Wikimedia Commons</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed\">CC BY-SA 4.0</a>.</p>\n<p>One evening over dinner, a family member who works in human resources at a public-sector organization in China told me about a hiring decision his team had made that day. His team was hiring several people. More women than men had advanced to the interview stage.</p>\n<p>“So we just took all the men and picked one woman from the group,” he said quite casually. I was stunned. “Why?” I asked. His answer was matter-of-fact. With China now encouraging families to have up to three children, he said, hiring a young woman means repeated pregnancies, maternity leave and childcare responsibilities. Women in China still shoulder much of the day-to-day care of children, which can affect their availability even after returning to work after giving birth. If she had several children, he reasoned, these disruptions could add up over five to ten years, while colleagues might have to absorb some of her workload.</p>\n<p>He was describing what he saw as a rational business calculation: Hiring women is a risk. But that is precisely what makes the conversation so unsettling. The more China encourages women to have children, the more employers may come to see women of childbearing age as an economic risk. In other words, a policy designed to encourage childbirth can reinforce the economic insecurity that makes women reluctant to have children. </p>\n<p><a href=\"https://www.mee.gov.cn/zcwj/zyygwj/202107/t20210720_849299.shtml\">China introduced its Three-Child Policy in 2021</a> as the country confronted population aging, a shrinking workforce, and historically low fertility. But as the state has shifted from restricting births to encouraging them, it has not fundamentally changed who bears the economic costs of reproduction. The state wants more children. Employers still worry about maternity leave, workplace interruptions and childcare, while families — especially women — continue to shoulder much of the unpaid care work. </p>\n<p>Economists call this <a href=\"https://www.sciencedirect.com/topics/computer-science/statistical-discrimination\">statistical discrimination</a>: Employers judge applicants not only by their qualifications, but by assumptions about their future behavior. A young woman can become a proxy for anticipated pregnancy, maternity leave, childcare and reduced availability — even when none of those things are guaranteed to happen.</p>\n<p>China is now trying harder than ever to make having children more affordable. In 2025, <a href=\"https://english.www.gov.cn/policies/latestreleases/202507/28/content_WS68875f65c6d0868f4e8f47bf.html\">China introduced a nationwide childcare subsidy</a> of CNY 3,600 (USD 500) per child per year. This year, it has <a href=\"http://english.scio.gov.cn/pressroom/2026-01/05/content_118262553.html\">continued the subsidy while expanding access</a> to subsidized childcare services. Yet employers can still see women of childbearing age as a liability.</p>\n<p>For instance, <a href=\"https://www.researchgate.net/profile/Jing-Chen-345/publication/370954890_Fertility-based_employment_discrimination_and_family_policy_Evidence_from_a_field_experiment/links/64cce2d6806a9e4e5ce721a6/Fertility-based-employment-discrimination-and-family-policy-Evidence-from-a-field-experiment.pdf?__cf_chl_tk=tB73sy_g3pzGZxXJkIgaPuVTC63LNmgXbVQrWO.5YR4-1788206281-1.0.1.1-McEJUUT1Oqxud5Em.JEQiWACSiQ9jrQKrgAuFsbeADk\">one study</a> by Peijie Wang of China University of Political Science and Law and Jing Chen of Shandong University found that childfree women of reproductive age received significantly fewer interview callbacks than comparable men and women who were already mothers. <a href=\"https://www.researchgate.net/publication/363524102_Does_China%27s_Fertility_Policy_Induce_Employment_Discrimination_against_Women_in_Labor_Market_A_Nationwide_Correspondence_Experiment\">Another study</a> by Xun Li of Wuhan University and Lin Ye of Central China Normal University found that after China introduced the three-child policy, married women with two children were 10.4 percent less likely to receive an interview callback. Even women who did not disclose their marital or parental status on their applications saw their callback rates fall by 6.6 percent after the policy took effect.</p>\n<p>This expectation does not necessarily end once a woman gets the job. <a href=\"https://onlinelibrary.wiley.com/doi/10.1111/gwao.70082?af=R&amp;\">A recent study by Rose Xueqing Zhang at the University of British Columbia</a>, based on interviews with 63 women working in China’s private sector, found that employers scrutinized women’s marital status and fertility intentions when considering promotions. <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0305750X24003759?\">Another study by Qian Huang and Ziang Fan</a> at Nankai University found that after China relaxed its fertility policy, employers became more likely to offer women of childbearing age short-term rather than long-term employment, suggesting that concerns about the potential costs of childbearing can shape women’s employment conditions beyond the initial hiring decision.</p>\n<p>This discrimination occurs despite the fact that China has strengthened protections for women, including through <a href=\"https://en.spp.gov.cn/2022-10/30/c_948416.htm\">the 2022 revision of the Law on the Protection of Women’s Rights and Interests</a>. Yet laws cannot solve a problem whose underlying economic incentives remain unchanged. Employers can avoid openly prejudiced language while relying on harder-to-prove criteria such as “flexibility,” “stability,” or “availability.” China’s female labor force participation rate has <a href=\"https://genderdata.worldbank.org/en/economies/china\">fallen from more than 73 percent in the early 1990s to less than 60 percent in 2025</a>, according to World Bank data. </p>\n<p>China’s experience highlights a particular danger. After decades of limiting births, China is now encouraging families to have more children, while much of the cost of reproduction still falls on households, and, in practice, on women and their employers. The policy has changed faster than the economic incentives surrounding motherhood.</p>\n<p>The answer is not to ask employers to absorb these costs. China needs affordable childcare, especially for children under three, stronger enforcement of anti-discrimination protections, and paid parental leave for both women and men so that the childcare burden does not fall disproportionately on women — employers will continue to see women as a greater risk if they assume women, rather than men, will be the ones stepping away from work for raising children.</p>\n<p>If China wants women to have more children, it must make motherhood less costly — not only at home, but also in the workplace.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/lina-ma/\">Lina Ma</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 889
-        },
-        {
-          "id": "6848276378d3",
-          "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-22T07:53:04+00:00",
-          "summary": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
         }
       ]
     },
@@ -282,6 +282,62 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "a83ff15e9b0b",
+          "title": "In an age of endless scrolling, Test cricket seems out of step with the times. But there is an understated beauty in its languid pace | Shadi Khan Saif",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/24/in-an-age-of-endless-scrolling-test-cricket-seems-out-of-step-with-the-times-but-there-is-an-understated-beauty-in-its-languid-pace",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Shadi Khan Saif",
+          "published": "2026-12-23T14:00:36+00:00",
+          "summary": "T20 cricket has been successful because it’s explosive and easy to fit into a busy evening. Test cricket asks us to slow down and appreciate the process Cricket was an addictive passion in my teenage years.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "ae655dc03aba",
+          "title": "Yes, it’s nativity season – and here’s why you must fight the urge to post footage of your child online | Lola Okolosie",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/23/nativity-season-footage-online-sharenting-viral-video",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Lola Okolosie",
+          "published": "2026-12-23T13:00:33+00:00",
+          "summary": "It’s called ‘sharenting’, and a video of a school show in Arkansas that went viral highlights its dangers Christmas, as any parent of school-age children will tell you, is nativity season.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "e37d540f51a6",
+          "title": "I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/23/lords-reform-parliament-peers-expertise",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Jason Stockwood",
+          "published": "2026-12-23T12:00:32+00:00",
+          "summary": "While peers like me may bring expertise, the question isn’t whether reform is needed, but whether plans are ambitious enough Jason Stockwood is a Labour peer in the House of Lords I came to politics relatively late in life.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "f5efca71abcf",
+          "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
+          "url": "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Peter C. Pugsley, Associate Professor, College of Creative Arts, Design and Humanities, Adelaide University",
+          "published": "2026-12-23T02:19:34+00:00",
+          "summary": "Eastwood, who died at 96, could have been content with simply being a movie star. Instead, he made a lifelong contribution to cinema.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
         {
           "id": "d3846d9f30da",
           "title": "The Guardian view on universities: ministers must stop ignoring them | Editorial",
@@ -295,20 +351,6 @@
           "license": "",
           "license_url": "",
           "words": 10
-        },
-        {
-          "id": "c8e6d13d924c",
-          "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Garrison Lovely",
-          "published": "2026-12-22T18:30:10+00:00",
-          "summary": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world?",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
         },
         {
           "id": "81c86697284d",
@@ -339,20 +381,6 @@
           "words": 18
         },
         {
-          "id": "7021505eb413",
-          "title": "As a former BBC boss, take it from me: a move from London won’t solve its problems | Roger Mosey",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/22/bbc-news-uk-move-london-broadcaster-director-general",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Roger Mosey",
-          "published": "2026-12-22T16:00:07+00:00",
-          "summary": "Of course the BBC should reflect the UK’s regions.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 9
-        },
-        {
           "id": "9f0341c6b285",
           "title": "The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
           "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
@@ -365,34 +393,6 @@
           "license": "",
           "license_url": "",
           "words": 39
-        },
-        {
-          "id": "dda43683ac46",
-          "title": "A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control",
-          "url": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Shirvin Zeinalzadeh, Graduate Teaching Associate, School of Politics and Global Studies, Arizona State University",
-          "published": "2026-12-21T14:53:48+00:00",
-          "summary": "On Dec. 28, 2025, market traders went on strike, sparking a mass movement against the government that was brutally suppressed.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "794e42bf6e68",
-          "title": "Three decades after the end of civil war, peace and prosperity elude Guatemalans",
-          "url": "https://theconversation.com/three-decades-after-the-end-of-civil-war-peace-and-prosperity-elude-guatemalans-297936",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "W. George Lovell, Professor, Department of Geography and Planning, Queen's University, Ontario",
-          "published": "2026-12-21T12:38:26+00:00",
-          "summary": "Despite a UN accord meant to bring peace, security in Guatemala remains a major concern, as does widespread poverty and the havoc wrought by the illegal drug trade.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
         }
       ]
     },
@@ -401,6 +401,48 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "d16917a62466",
+          "title": "Feedzai's Tejal Kaur on what the PSR asks of Europe's banks",
+          "url": "https://thefintechtimes.com/payments/feedzais-tejal-kaur-what-psr-asks-europes-banks",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-23T14:02:02+00:00",
+          "summary": "Feedzai's Tejal Kaur on what the PSR asks of Europe's banks ai_editor Mon, 21 Dec 2026 - 15:50",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "37cb1d4a12a8",
+          "title": "Everdawn Labs rebrands USDT0 network as TENET after $124bn transfers",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/everdawn-labs-rebrands-usdt0-network-tenet-after-124bn-transfers",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-23T12:32:02+00:00",
+          "summary": "Everdawn Labs rebrands USDT0 network as TENET after $124bn transfers ai_editor Thu, 10 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "70cd9285d93e",
+          "title": "SettleMint and CMA sign MoU to bring tokenisation to 60+ central banks",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/settlemint-and-cma-sign-mou-bring-tokenisation-60-central-banks",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-23T10:15:47+00:00",
+          "summary": "SettleMint and CMA sign MoU to bring tokenisation to 60+ central banks ai_editor Thu, 10 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
         {
           "id": "9420b002b42b",
           "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
@@ -414,48 +456,6 @@
           "license": "",
           "license_url": "",
           "words": 17
-        },
-        {
-          "id": "10f8b7b2ffd9",
-          "title": "What it takes to build a regulated fintech in Dubai",
-          "url": "https://thefintechtimes.com/crypto-digital-assets/what-it-takes-build-regulated-fintech-dubai",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-22T15:02:34+00:00",
-          "summary": "What it takes to build a regulated fintech in Dubai ai_editor Mon, 21 Dec 2026 - 14:30",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "13c63c412929",
-          "title": "Linedata adds self-service portal to Ekip360 lending platform",
-          "url": "https://thefintechtimes.com/lending/linedata-adds-self-service-portal-ekip360-lending-platform",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-22T14:47:02+00:00",
-          "summary": "Linedata adds self-service portal to Ekip360 lending platform ai_editor Thu, 10 Dec 2026 - 05:30",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "9f3965dafd6c",
-          "title": "OKTO Payments brings Pix reconciliation into MarketUP's retail ERP",
-          "url": "https://thefintechtimes.com/payments/okto-payments-brings-pix-reconciliation-marketups-retail-erp",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-22T12:32:02+00:00",
-          "summary": "OKTO Payments brings Pix reconciliation into MarketUP's retail ERP ai_editor Tue, 22 Dec 2026 - 05:28",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
         },
         {
           "id": "74e3c05b17ca",
@@ -717,18 +717,88 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "533e481a38e1",
-          "title": "Why do we feel that time accelerates as we get older?",
-          "url": "https://www.fastcompany.com/91652812/time-accelerates-as-we-get-older",
+          "id": "59dad79c7b6f",
+          "title": "Xerox stock is up more than 100% on cybersecurity concerns: Is the rally built to last or paper thin?",
+          "url": "https://www.fastcompany.com/91662902/xerox-stock-price-going-wild-today-paper-thin-rally",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Tomas Chamorro-Premuzic",
-          "published": "2026-12-22T22:15:00+00:00",
-          "summary": "Although time is linear, our subjective experience of it has been found to vary according to both personal and situational factors.",
+          "author": "Sarah Fielding",
+          "published": "2026-12-23T13:06:00+00:00",
+          "summary": "Shares of Xerox Holdings Corp (Nasdaq: XRX) are up 127.27% in just the last five days as ongoing AI-powered cyberattacks make paper backups more desirable.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "39723a7ce59b",
+          "title": "Self-care versus societal pressure",
+          "url": "https://www.fastcompany.com/91662663/self-care-versus-societal-pressure",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Chris Kumar",
+          "published": "2026-12-23T13:00:00+00:00",
+          "summary": "From $359 partner gift budgets to $213 self-care plans, seasonal spending habits show how both couples and singles are redefining holiday connection. Every December, American consumers spend billions trying to show their love for each other.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "a2d0dad5990f",
+          "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-23T12:36:17+00:00",
+          "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "e0dd490a9cc3",
+          "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+          "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Gaya Gupta and Michael Sainato in New York City",
+          "published": "2026-12-23T12:30:32+00:00",
+          "summary": "Income inequality is rising, but everyone is still shopping – some on luxuries, some on necessities. How long can it last?",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 21
+        },
+        {
+          "id": "15041f906935",
+          "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+          "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Eduardo Porter",
+          "published": "2026-12-23T11:00:31+00:00",
+          "summary": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population Division, made an interesting prediction…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "ffc880ae83ad",
+          "title": "Pet owners given more information on vet costs as reforms kick in",
+          "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-23T10:39:00+00:00",
+          "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
         },
         {
           "id": "560831b9404a",
@@ -745,20 +815,6 @@
           "words": 19
         },
         {
-          "id": "b99e9c2736bd",
-          "title": "An AI influencer accused Claude of being a snitch. Here’s what happened",
-          "url": "https://www.fastcompany.com/91662460/an-ai-influencer-accused-claude-of-being-a-snitch-heres-what-happened",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Jude Cramer",
-          "published": "2026-12-22T21:00:00+00:00",
-          "summary": "This week, Anthropic released a new version of Claude’s constitution, its set of rules, regulations, and guiding principles for the AI model.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
-        },
-        {
           "id": "a48bb2113488",
           "title": "AI agents are asking questions about their consciousness",
           "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
@@ -766,67 +822,11 @@
           "section": "business-trends",
           "author": "Amanda Silberling",
           "published": "2026-12-22T20:43:51+00:00",
-          "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 26
-        },
-        {
-          "id": "0bdb0f6270f8",
-          "title": "Festive 1p supermarket veg sale causes farmer fury",
-          "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-22T15:02:11+00:00",
-          "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "1ee2b4c97a5c",
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-22T14:38:28+00:00",
-          "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "6eeca42a92ec",
-          "title": "Gold poised for worst year since 2013 and first annual fall in four years",
-          "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Graeme Wearden",
-          "published": "2026-12-22T12:00:04+00:00",
-          "summary": "Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
-        },
-        {
-          "id": "f4f87b9e1a4f",
-          "title": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
-          "url": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Jeremy Barr in Washington",
-          "published": "2026-12-22T11:00:02+00:00",
-          "summary": "Veteran broadcaster said Trump’s lame duck period will be a critical time for the country and for her work on MS Now Is Rachel Maddow feeling optimistic about the future of the country after November’s “blue wave” elections handed control of Congress – and many…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     }
