@@ -2,52 +2,56 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-24",
-    "date_long": "Thursday, 24 December 2026",
+    "date": "2026-12-25",
+    "date_long": "Friday, 25 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-24T19:46+05:30",
+    "generated_at": "2026-12-25T04:41+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 46,
-    "reading_minutes": 13,
-    "source_count": 24,
+    "total_articles": 49,
+    "reading_minutes": 16,
+    "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
       "fintech-taxtech": 8,
-      "tax-policy": 8,
-      "product-analysis": 4,
+      "tax-policy": 7,
+      "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
       {
-        "term": "public",
-        "count": 5
+        "term": "christmas",
+        "count": 6
       },
       {
-        "term": "people",
-        "count": 5
-      },
-      {
-        "term": "federal",
+        "term": "spending",
         "count": 4
       },
       {
-        "term": "vehicles",
+        "term": "public",
+        "count": 4
+      },
+      {
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "work",
+        "count": 4
+      },
+      {
+        "term": "companies",
         "count": 3
       },
       {
-        "term": "editor",
+        "term": "economy",
         "count": 3
       },
       {
-        "term": "funds",
-        "count": 3
-      },
-      {
-        "term": "order",
+        "term": "likely",
         "count": 3
       },
       {
@@ -55,19 +59,15 @@
         "count": 2
       },
       {
-        "term": "product discovery",
-        "count": 2
-      },
-      {
         "term": "solution need",
         "count": 2
       },
       {
-        "term": "need outcome",
+        "term": "product discovery",
         "count": 2
       },
       {
-        "term": "iran",
+        "term": "need outcome",
         "count": 2
       }
     ],
@@ -75,50 +75,50 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9365",
-        "change_pct": 0.11,
+        "display": "0.9350",
+        "change_pct": -0.16,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7836",
-        "change_pct": 0.19,
+        "display": "0.7828",
+        "change_pct": -0.1,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.85",
-        "change_pct": 0.05,
+        "display": "92.89",
+        "change_pct": 0.04,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "161.76",
-        "change_pct": 0.05,
+        "display": "161.95",
+        "change_pct": 0.12,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,533.00",
-        "change_pct": 3.52,
+        "display": "49,119.00",
+        "change_pct": 4.47,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,569.52",
-        "change_pct": 4.03,
+        "display": "1,560.00",
+        "change_pct": 2.62,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Amortization",
-    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
+    "term": "EBITDA",
+    "definition": "Earnings Before Interest, Taxes, Depreciation, and Amortization—a measure of a company's overall financial performance.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
@@ -136,60 +136,74 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "10d1437a764a",
-          "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
-          "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+          "id": "df322f4efbe3",
+          "title": "What’s behind the record $1 trillion US holiday shopping spree?",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-24T13:54:46+00:00",
-          "summary": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
+          "published": "2026-12-24T22:08:21+00:00",
+          "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 19
+          "words": 15
         },
         {
-          "id": "66ac60b62caa",
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "id": "df4961c2ed4d",
+          "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Emmanuel Igunza",
+          "published": "2026-12-24T21:27:24+00:00",
+          "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "853ba80b35da",
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-24T13:27:00+00:00",
-          "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+          "published": "2026-12-24T21:22:33+00:00",
+          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 23
+          "words": 20
         },
         {
-          "id": "39e98bffdb92",
-          "title": "‘No villain greater than circumstances’: Akhilesh Yadav on Rahul Gandhi’s ‘gaddar’ remark",
-          "url": "https://indianexpress.com/article/india/rahul-gandhi-gaddar-remark-akhilesh-yadav-war-of-words-priyanka-gandhi-india-bloc-11019948/",
-          "source": "The Indian Express – India",
-          "section": "national-international",
-          "author": "Asad Rehman",
-          "published": "2026-12-24T13:24:49+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "a8aae0cb413c",
-          "title": "Peru landslide death toll jumps as rescue efforts continue",
-          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+          "id": "ce86bfbe4218",
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-24T13:07:54+00:00",
-          "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+          "published": "2026-12-24T20:56:02+00:00",
+          "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
+          "words": 20
+        },
+        {
+          "id": "4f23e5cb545e",
+          "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+          "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Steve Kastenbaum",
+          "published": "2026-12-24T19:39:49+00:00",
+          "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
         },
         {
           "id": "17b61290fdd9",
@@ -198,26 +212,12 @@
           "source": "The Guardian – World",
           "section": "national-international",
           "author": "Tiago Rogero South America correspondent",
-          "published": "2026-12-24T12:13:31+00:00",
+          "published": "2026-12-24T15:23:55+00:00",
           "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "32fc7d70982e",
-          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Brittney Melton",
-          "published": "2026-12-24T11:30:18+00:00",
-          "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
         },
         {
           "id": "735cd44718ab",
@@ -234,6 +234,20 @@
           "words": 45
         },
         {
+          "id": "526f8b0f6215",
+          "title": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
+          "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Jude Pierre Louis",
+          "published": "2026-12-24T00:00:00+00:00",
+          "summary": "Although the relationship between the two countries remains complicated, the day-to-day relationship between ordinary Dominican and Haitian people is built on tolerance, acceptance, cohabitation, and even personal bonds.",
+          "full_html": "<p><em>The two countries have a complicated relationship in which tensions intermittently come to the fore</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/\">Global Voices</a></p>\n<p>Image created using <a href=\"https://www.canva.com/pro/\">Canva Pro</a> elements. </p>\n<p>Haiti and the Dominican Republic (DR) may share an island, but these two countries have a very complicated relationship that intermittently comes to the fore. On October 1, for example, when the DR’s national soccer team hosted Haiti’s <a href=\"https://globalvoices.org/2026/06/27/haitis-grenadiers-bring-hope-and-joyful-moments-at-world-cup-2026/\">Grenadiers</a> as part of the 2026–27 <a href=\"https://en.wikipedia.org/wiki/2026–27_CONCACAF_Nations_League\">CONCACAF Nations League</a> and Gold Cup qualifiers, tensions arose.</p>\n<p>The match, which was heavily discussed in the Dominican media, took place at the <a href=\"https://en.wikipedia.org/wiki/Estadio_Olímpico_Félix_Sánchez\">Félix Sánchez Olympic Stadium</a> in Santo Domingo and attracted strong support from both the Haitian community living in the Dominican Republic, as well as members of the Haitian diaspora who travelled to the DR to attend. Haitian fans largely outnumbered Dominicans, as football — easily Haiti’s favourite sport — does not traditionally enjoy the same level of popularity in the DR.</p>\n<h3>A toppled gate leads to a ban</h3>\n<p>Several events spurred anger, including when fans forced open one of the stadium gates because the match was about to start, and the absence of sufficient security personnel to properly manage the situation once the gate gave way. The DR’s sports minister, Kelvin Cruz, accused Haitian supporters of causing the incident and — on behalf of his government — announced that Haiti’s national football team was <a href=\"https://haitiantimes.com/2026/10/03/dominican-republic-bans-haiti-national-team-sports-facilities/\">formally banned</a> from playing in any sporting facility in the country, a statement that was <a href=\"https://www.aljazeera.com/sports/2026/10/3/dominican-republic-bans-haiti-from-its-stadiums-after-football-fans-clash\">supported by</a> Dominican President Luis Abinader.</p>\n<p>A few days after the match, the president of the Dominican Football Federation, José Francisco Deschamps, <a href=\"https://www.diariolibre.com/deportes/futbol/2026/10/07/fedofutbol-se-responsabiliza-por-danos-al-estadio/3681103\">acknowledged</a> that there had been a problem with the event’s organization in terms of both logistics and crowd management.</p>\n<p>Haiti’s 4–1 victory against the DR’s team provoked reactions in the traditional press, digital media, far-right influencers, and ultranationalist politicians <a href=\"https://diarioeco.com.do/no-es-migracion-es-invasion-con-ocupacion-pelegrin-castillo-reacciona-a-incidentes-en-el-estadio-felix-sanchez/\">who began questioning</a> the government’s <a href=\"https://migracion.gob.do/en/migration-has-achieved-an-unprecedented-change-during-the-administration-of-president-luis-abinader/\">migration policy</a> in light of the <a href=\"https://sumundo.do/solo-falta-organizarse-y-tener-un-lider-para-un-rebu-afirma-vinicio-castillo-tras-partido-de-futbol-de-rd-haiti/?utm_source=chatgpt.com\">large Haitian turnout at the match</a>. The Dominican Republic is one of the countries with the largest Haitian expatriate population, <a href=\"https://www.acaps.org/fileadmin/Data_Product/Main_media/20241126_ACAPS_Haiti-_Humanitarian_impact_of_increased_deportations_from_the_Dominican_Republic_.pdf\">where the majority reside illegally</a>. Since assuming leadership on August 16, 2020, Abinader has made the move against illegal Haitian migration a fundamental part of the DR’s national security policy.</p>\n<h3>‘Hispaniola is Haiti’</h3>\n<p>The situation worsened when Haitian star striker <a href=\"https://en.wikipedia.org/wiki/Wilson_Isidor\">Wilson Isidor</a> scored a brace after missing a penalty. He ran toward the Haitian crowd <a href=\"https://www.diariolibre.com/amp/deportes/futbol/2026/10/02/la-hispaniola-es-haiti-esto-es-haiti-dijo-wilson-isidor/3677110\">shouting</a>, “Ici c’est Haïti, Hispaniola c’est Haïti” (“This is Haiti, Hispaniola is Haiti”). <a href=\"https://apnews.com/article/haiti-soccer-dominican-republic-isidor-concacaf-34ee8ca588f6e54b33f6f2723b3a510c\">His statement caused an uproar</a>, as it was considered an offensive provocation to the sovereignty of the Dominican people.</p>\n<p>The day after the match, Dominican senator Omar Fernandez <a href=\"https://www.instagram.com/reels/DeAM5E_pW0A/\">posted a video</a> on his social media accounts in which he calmly but firmly <a href=\"https://www.maximini.com/en/dominican-republic/omar-fernandez-responds-to-the-haitian-footballer-s-remarks-about-la-hispaniola\">emphasised</a> that the island of Hispaniola consists of two independent, sovereign states. Meanwhile, National District Mayor Carolina Mejía <a href=\"https://dominicantoday.com/carolina-mejia-calls-for-sanctions-against-wilson-isidor-over-remarks-about-dominican-republic/\">demanded sanctions</a> against Haiti’s star forward, requesting that Isidor be banned from re-entering the DR.</p>\n<p>Not long afterwards, on October 18, the Haiti-based <a href=\"https://en.wikipedia.org/wiki/Violette_AC\">Violette Athletic Club</a> was scheduled to play the second leg of the CONCACAF Caribbean Cup semi-final against Jamaica’s <a href=\"https://en.wikipedia.org/wiki/Portmore_United_F.C.\">Portmore United FC</a> in the DR. The match was supposed to be held at <a href=\"https://en.wikipedia.org/wiki/Estadio_Cibao_FC\">the Cibao Stadium</a> in Santiago Province, but just 48 hours before kickoff, the group Antigua Orden Dominicana (Ancient Dominican Order) <a href=\"https://hoy.com.do/deportes/futbol/antigua-orden-prohibicion-partido-haitiano-hemos-logrado-nueva-victoria_1105961.html\">launched a campaign</a> to block the game from taking place. The match was eventually played a few days later in Jamaica.</p>\n<h3>Controversy over a canal</h3>\n<p>The previous major source of tension between the two countries was in September 2023, when a group of agricultural entrepreneurs in the municipality of Ouanaminthe, a town in Haiti’s Nord-Est Department that borders the DR’s Dajabon municipality, decided to build a canal from the Massacre River — which Haiti shares with the DR — to irrigate the Maribahoux plain, which produces rice and other crops. The Dominican government strongly opposed the construction of this canal, citing various environmental reasons.</p>\n<p>The local committee, however, refused to stop the work. <a href=\"https://english.elpais.com/international/2023-09-14/dominican-republic-to-close-all-borders-with-haiti-in-a-dispute-over-a-canal.html\">In response</a>, the DR closed its borders, suspended the export of goods (including food products) into Haiti, and deployed armed units to the border. This show of force provoked a strong nationalist reaction from Haitians both at home and abroad, who viewed such actions as interference and an attempt at intimidation. The situation <a href=\"https://newlinesmag.com/spotlight/a-controversial-irrigation-canal-is-a-new-symbol-of-hope-for-haiti/\">created a Haitian solidarity movement</a> lasting several months that worked to complete the irrigation canal.</p>\n<p>The border closure had negative impacts on both sides. The DR experienced a sharp drop in the sales of agricultural products and other goods, while in Haiti there was a strong shortage of products like eggs and chicken. As the months went by, the situation progressively calmed down, and both economic activities and the movement of people eventually resumed.</p>\n<p>Yet, it was a stark reminder that any incident had the potential to reawaken historical tensions, whether in the Dominican Republic or in Haiti. During one of his livestreams, Stephane Pierre-Paul, linguist, teacher and news director at <a href=\"https://en.wikipedia.org/wiki/Radio_Kiskeya\">Radio Télé Kiskeya</a>, <a href=\"https://www.facebook.com/reel/1136521172366243\">set out different historical contexts</a> that have created friction and tension between the two states. His video described various painful moments in the history of both nations, but it also spoke of the ties that exist.</p>\n<h3>A fraught history</h3>\n<p>Before European colonization, the island was known by its Indigenous names: Haiti (Land of High Mountains), Quisqueya (Mother of all Lands), and Bohio (Home). Following <a href=\"https://haitiantimes.com/2026/12/05/christopher-columbus-arrives-hispaniola-december-5-1492/\">Christopher Columbus’s arrival in 1492</a>, the Spanish renamed it Hispaniola and forced the Indigenous population into hard labour, which led to their rapid decline and the subsequent introduction of enslaved Africans.</p>\n<p>By the 1600s, French settlers established control over the western third of the island, eventually naming their colony Saint-Domingue, while the Spanish retained the eastern portion as Santo Domingo. This brutal colonial division and reliance on slave labour set the stage for a massive uprising by enslaved Africans, ultimately paving the way for the struggle for freedom and independence.</p>\n<p>The final battle leading to the independence of the western part of the island <a href=\"https://en.wikipedia.org/wiki/Battle_of_Vertières\">took place</a> on November 18, 1803, in which the slave revolt movement defeated Napoleon’s French army. Haiti <a href=\"https://en.wikipedia.org/wiki/Haitian_Revolution\">proclaimed its independence</a> on January 1, 1804, making it the first independent Black nation and the first state created by a population primarily comprising former enslaved people and mulattoes.</p>\n<p>For Pierre-Paul, however, the unification of the island took place for the first time in 1801. Revisiting the geopolitical context of that era, which led to this unification, he explained, “Starting on January 6, 1801, Toussaint Louverture […] acted on the basis of the Treaty of Basel signed between France and Spain in 1795, in which Spain gave up its claims under the Treaty of Ryswick signed 100 years earlier in 1697.” The entire territory came under French control based on the <a href=\"https://en.wikipedia.org/wiki/Peace_of_Basel\">Treaty of Basel</a>, with a peaceful transfer of authority.</p>\n<p>When <a href=\"https://en.wikipedia.org/wiki/Toussaint_Louverture\">Louverture</a> came to rule the eastern part of the island during this first unification, he freed all Black people who were still enslaved there. His authority lasted until he was deported to France in 1802 following the arrival of the Leclerc expedition, at which point slavery was reinstated on that side of the island. <a href=\"https://en.wikipedia.org/wiki/Jean-Jacques_Dessalines\">Jean-Jacques Dessalines</a> made another attempt to unify the island in 1805, but <a href=\"https://en.wikipedia.org/wiki/First_Empire_of_Haiti\">failed</a> because of strong resistance, which resulted in massacres that helped lay the foundation for centuries of antipathy between the two countries.</p>\n<h3>A tenuous unification</h3>\n<p>The unification of the island was officially achieved in 1822 under the presidency of <a href=\"https://en.wikipedia.org/wiki/Jean-Pierre_Boyer\">Jean-Pierre Boyer</a>, during the pre-independence era, when the eastern part of the island was experiencing societal struggles and political turmoil. Boyer crossed the border with thousands of soldiers, and according to Pierre-Paul, four main factions emerged: “One group wanted to remain under the rule of Spain as their former colonial power; another group fought to join Gran Colombia under the leadership of Simón Bolívar; a third group favoured radical independence; and a fourth faction wanted to join forces with Haiti, even though the country was a brand-new republic.”</p>\n<p>On November 30, 1821, <a href=\"https://en.wikipedia.org/wiki/José_Núñez_de_Cáceres\">José Núñez de Cáceres</a>, one of the leaders of the fourth faction, proclaimed the existence of a republic called La República del Haití Español (the Independent State of Spanish Haiti). “Boyer took advantage of this opportunity to take control of the situation,” Pierre Paul says. “It was not an occupation because there was no recognised Dominican state in the world yet, nor was it an operation done without the consent of the Dominicans. Therefore, it was the unification of the island happening for a second time.”</p>\n<p>While Haitian governance of the entire island under Jean-Pierre Boyer is viewed in Haiti as the unification of the island, on the Dominican side, however, and particularly among the Dominican intellectual and political elite, this period is considered an invasion or a <a href=\"https://en.wikipedia.org/wiki/Haitian_occupation_of_Santo_Domingo\">Haitian military occupation of their territory</a>.</p>\n<p>Nevertheless, during Jean-Pierre Boyer’s rule, the eastern part of the island went through very hard times; his government was harsh and abusive, forcing many people to flee to Mexico and Cuba. Boyer’s rule, says Pierre Paul, “was so backward that he closed the University of Santo Domingo, which was the oldest university in the Americas. This was very serious. He closed schools and decided that only one Constitution would apply: the Haitian Constitution.”</p>\n<p>Despite the fact that this Constitution did not fit the new reality on the other side of the island, the Boyer regime forced it upon them anyway. It also turned a blind eye to theft, looting, and (sometimes fatal) violence against Spanish settlers and their children born on the island, as well as many sexual assaults against Spanish women.”</p>\n<p>In 1843, in an uprising known as the Mouvman Praslen (<a href=\"https://islandluminous.fiu.edu/part04-slide12.html\">Praslin Movement</a>), the western part of the island revolted against Boyer because of his poor governance, corruption, and brutality. The eastern side took advantage of the momentum against the weakening regime to organise in secret. Led by <a href=\"https://en.wikipedia.org/wiki/Juan_Pablo_Duarte\">Juan Pablo Duarte</a> and his secret society <a href=\"https://en.wikipedia.org/wiki/La_Trinitaria_(Dominican_Republic)\">La Trinitaria</a>, they rose against the Haitian administration, defeated the Haitian army, and declared Dominican independence on February 27, 1844. All subsequent Haitian military campaigns aimed at retaking the eastern part of the island failed.</p>\n<h3>The Trujillo years</h3>\n<p>These events created a deep fracture between the two nations, and another tragedy left an indelible stain in October 1937, when Dominican dictator <a href=\"https://en.wikipedia.org/wiki/Rafael_Trujillo\">Rafael Leónidas Trujillo</a> launched a massive killing campaign — known as <a href=\"https://en.wikipedia.org/wiki/Rafael_Trujillo#Parsley_massacre\">the Parsley Massacre</a> — against Haitians living in the border areas.</p>\n<p>According to historical estimates, Pierre Paul says, “between 20,000 and 30,000 Haitians lost their lives in a racially motivated massacre, which looked like an ethnic cleansing campaign.” Trujillo <a href=\"https://en.wikipedia.org/wiki/Rafael_Trujillo#Parsley_massacre\">claimed</a> that Haiti was harbouring his former Dominican political opponents.</p>\n<p>Trujillo <a href=\"https://en.wikipedia.org/wiki/Rafael_Trujillo#Early_life\">had Haitian roots</a> through his grandmother, Luisa Ercina Chevalier — and he was not the only Dominican leader with Haitian family ties. Former Dominican president <a href=\"https://en.wikipedia.org/wiki/Ulises_Heureaux\">Ulises Heureaux</a>, who governed the Dominican Republic from 1887 to 1899, also had Haitian origins, as did Professor <a href=\"https://en.wikipedia.org/wiki/José_Francisco_Peña_Gómez\">José Francisco Peña Gómez</a>, a prominent political leader in the DR, whose parents were Haitian.</p>\n<h3>The stress of statelessness</h3>\n<p>The history of these two peoples is marked by many deep wounds; another sad chapter occurred in 2013 when, under pressure from powerful ultranationalist groups in the DR, the Constitutional Court issued a retroactive ruling (<a href=\"https://kennedyhumanrights.org/litigation/dominicans-of-haitian-descent-in-dominican-face-statelessness/\">Ruling 168-13</a>) that stripped citizenship from tens of thousands of Dominicans of Haitian descent, dating back to their parents and grandparents.</p>\n<p>The move left people stateless simply because of their origins, which <a href=\"https://cmsny.org/dr-statelessness-problem-appleby-102323/\">sparked outrage</a> among international human rights organisations fighting against statelessness. One ripple effect is that Haitians sometimes become victims of violence — as in the tragic case of Stephora Anne-Mircie Joseph, an 11-year-old Haitian schoolgirl who <a href=\"https://esendom.com/opinin/2025/12/8/stephora-anne-mircie-joseph-when-a-childs-death-exposes-a-nations-failures\">died under troubling circumstances</a> involving anti-Haitian bullying and severe negligence during a school trip at a swimming pool in Santiago.</p>\n<h3>A fine balance</h3>\n<p>The majority of Haitians employed in construction and agriculture <a href=\"https://www.dol.gov/taxonomy/country/dominican-republic\">work under harsh conditions</a> without any social protection or labour safety guarantees.</p>\n<p>At the same time, some Haitians in the DR have been <a href=\"https://elnuevodiario.com.do/pn-investiga-tres-haitianos-acusados-de-robo-y-abuso-sexual-en-montecristi/\">involved in criminal acts</a> that include burglary, sexual violence and murder, sometimes in collaboration with Dominican accomplices.</p>\n<p>An October 2026 United Nations (UN) report on gang violence in Haiti <a href=\"https://haitiantimes.com/2026/10/12/u-n-report-links-dominican-republic-ammunition-to-haiti-gangs/\">documented</a> that nearly 900,000 rounds of ammunition originating from Dominican military and police stockpiles ended up in the hands of criminal gangs in Haiti.</p>\n<p>This is not the first time that investigative reports by the UN Security Council and other international institutions have <a href=\"https://www.unodc.org/unodc/en/frontpage/2023/March/firearms--drug-trafficking-feeding-haitis-cascading-security-crises_-new-unodc-assessment.html\">established</a> that heavy trafficking of weapons and ammunition takes place across the Haitian-Dominican border, with the DR often serving as a transit corridor for this type of illegal traffic.</p>\n<p>The relationship between the two countries remains complicated. In the Dominican media, ultranationalist groups have a strong presence, and they have been gaining even more influence through social media. Despite these realities, the day-to-day relationship between ordinary Dominican and Haitian people is built on tolerance, acceptance, cohabitation, and even personal bonds.</p>\n<p>Economic ties between the two countries are also very strong: Haiti remains one of the DR’s primary trade partners, the majority of the DR’s manual labour in construction and agriculture comes from Haitian workers, and a significant number of Haitian students are educated at private Dominican schools and universities.</p>\n<p>Since the widespread outbreak of <a href=\"https://globalvoices.org/2026/11/09/from-a-quiet-life-to-the-terror-of-armed-gangs-the-story-of-haitis-kenscoff-district/\">gang violence in Haiti</a>, tens of thousands of Haitians have been forced to move to the DR, even though Dominican immigration policies make it difficult. The majority live off remittances sent by their families in the diaspora, but a portion of these funds also comes from Haiti.</p>\n<p>While the relations between these two neighbouring states constantly shift between warm and cold, both history and geography have forced them to coexist, albeit in very different realities.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/jude-pierre-louis/\">Jude Pierre Louis</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 2268
+        },
+        {
           "id": "1cd44f4be2bc",
           "title": "The doctor taking on India's healthcare giants to save children",
           "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
@@ -246,20 +260,6 @@
           "license": "",
           "license_url": "",
           "words": 14
-        },
-        {
-          "id": "b38d25701bec",
-          "title": "Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world",
-          "url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "Liam Anderson",
-          "published": "2026-12-23T20:51:26+00:00",
-          "summary": "Raoni was on the front line of the Indigenous struggle for over 70 years, debating with Brazilian and foreign presidents, touring with Sting, and engaging with other Indigenous peoples",
-          "full_html": "<p><em>One of the greatest Indigenous leaders in the country died of a cancer at 94 </em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/\">Global Voices</a></p><p>Cacique Raoni during an interview at the People&#x27;s Summit at COP30, in 2025. Photo by <a href=\"https://agenciabrasil.ebc.com.br/foto/2025-11/cacique-raoni-concede-entrevista-1762967455\">Tânia Rêgo/Agência Brasil</a>. Used with permission.</p>\n<p><i>This article, written by Ana Magalhães, was originally published on </i><a href=\"https://apublica.org/2026/12/raoni-presente/\"><i>Agência Pública’s website </i></a><i>on December 14, 2026. It’s republished here under a partnership agreement with Global Voices and has been edited for length and clarity. </i></p>\n<p><a href=\"https://pt.wikipedia.org/wiki/Raoni_Metuktire\">Raoni Metuktire</a> was never afraid to die.</p>\n<p>He wasn’t afraid when a snake bit him, and he spent days with a fever, seeing spirits visit him. Or when he was thrown into the air by a bull, broke his leg, and dreamed of Jesus saying that he could heal himself. Not even when he told off the then-minister of the<a href=\"https://pt.wikipedia.org/wiki/Ditadura_militar_brasileira\"> military dictatorship</a> (1964–1985), <a href=\"https://pt.wikipedia.org/wiki/M%C3%A1rio_Andreazza\">Mario Andreazza</a>, telling him that “you have to listen to the Indigenous [people].”</p>\n<p>Nor was he afraid to die when putting his body and his life on the front line of Indigenous peoples’ struggle for over 70 years, against road developments, illegal miners, loggers, and environmental criminals that destroy the forest and threaten Indigenous peoples’ traditional way of life.</p>\n<p>The greatest Indigenous leader in Brazil and, possibly, the world, <a href=\"https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html\">left us on December 14, 2026.</a> Raoni had digestive system cancer and had been receiving palliative care for weeks at the Regional Hospital of Peixoto de Azevedo, in Mato Grosso state. </p>\n<h3><b>The cacique’s long battles</b></h3>\n<p>In the book <a href=\"https://www.companhiadasletras.com.br/9788535938821-memorias-do-cacique-532/p?srsltid=AY6E962m4-zSyPKIE4x2mcNOa59ERo7jj1yfdTJl4LCvvow4gjiLmy4h\">Memories of the Cacique</a> (2025) — cacique being an Indigenous term to define a chief or leader — based on interviews with three of Metuktire’s grandchildren and organized by the anthropologist Fernando Niemeyer, he recalled the day soldiers pointed guns at his chest, during the construction of the <a href=\"https://en.wikipedia.org/wiki/BR-080_(Brazil_highway)\">BR-080</a> highway in the north of <a href=\"https://pt.wikipedia.org/wiki/Parque_Ind%C3%ADgena_do_Xingu\">Xingu National Park</a>. The emblematic highway, planned by the military dictatorship, cut the territory of the Indigenous <a href=\"https://pib.socioambiental.org/pt/Povo:Mebeng%C3%B4kre_(Kayap%C3%B3)\">Mebêngôkre</a> people (also known as the Kayapó) in half and removed environmental protections for Kapôt Nhĩnore, the ancestral territory where Raoni grew up.</p>\n<p>Raoni did not hesitate. He took up arms, spoke firmly, and told the military to go away. They said they were going, but they didn’t go.</p>\n<p>The BR-080 highway was never fully completed, but the constructed section facilitated invasions of the Mebêngôkre people’s ancestral lands. In another part of the book, Raoni recounts that his relatives tried to expel laborers who were cutting down trees in an area inside the Xingu Park. The invaders, once again, did not leave.</p>\n<p>He was the first to suggest killing them. When he arrived at the site where the laborers were cutting down trees, 11 people had already died. Summoned to Brasília, he faced the enraged president of <a href=\"https://pt.wikipedia.org/wiki/Funda%C3%A7%C3%A3o_Nacional_dos_Povos_Ind%C3%ADgenas\">Funai (National Foundation for Indigenous Peoples)</a>, General Nobre da Veiga. He gave his explanations for the incident and made his message clear: “Now, whoever invades Indigenous land dies.”</p>\n<p>He personally took part in the demarcation of several Indigenous territories, altering and expanding the boundaries of many of his own people and other ethnic groups. He worked with other Indigenous leaders on drafting a chapter of the <a href=\"https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1988\">1988 Constitution</a> on the <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2017-04/povos-indigenas-conheca-os-direitos-previstos-na-constituicao\">rights of Indigenous peoples</a>. He was also one of those responsible for stopping the construction of the Kararaô dam on the Xingu River, in Altamira, in the Amazonian state of Pará.</p>\n<p>Possibly one of his greatest achievements, while still young, was facilitating peace among the Indigenous peoples, fighting to end killings and attacks between different ethnic groups, reminding them who the real enemy was — the white occupiers. To many, he acted like a “head of state,” just like the presidents and kings who received him.</p>\n<p>“We need to be united to fight against the <em>kubẽ</em> (white people). They are our enemies. The fight is for our land, for our rivers. Only with peace can we sleep well, be healthy, and be happy in life,” he said in his memoirs.</p>\n<p>At 94 years of age (according to the Raoni Institute), already ill with <a href=\"https://g1.globo.com/saude/noticia/2026/12/14/morre-cacique-raoni-entenda-o-quadro-de-saude.ghtml\">digestive system cancer</a>, he won possibly the longest of his battles. On November 19, Brazilian President Luiz Inácio Lula da Silva (colloquially known as Lula) visited him and finally signed the <a href=\"https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/11/presidente-lula-autoriza-portaria-declaratoria-da-terra-indigena-kapot-nhinore-territorio-do-cacique-raoni-metuktire\">demarcation of the Kapôt Nhĩnore Indigenous Territory</a>, where his parents are buried.</p>\n<h3>“As a shaman, I can see everything”</h3>\n<p>Cacique Raoni&#x27;s hands, during the inauguration of the COP Village. Photo by <a href=\"https://agenciabrasil.ebc.com.br/foto/2025-11/inauguracao-da-aldeia-cop-1762915208-0\">Bruno Peres/Agência Brasil</a>. Used with permission.</p>\n<p>As well as having been a tireless and world-renowned fighter in defending the forest and Indigenous peoples, Raoni was a shaman — an Indigenous spiritual leader. His spirit journeys began when he was still a child.</p>\n<p>Many of his visions appeared in dreams. While sleeping, Raoni left his body, talked to forest beings, and received messages from both Jesus and swordfish or king vulture shamans.</p>\n<p>“As a shaman, I have seen many things. I have seen good things and bad things. There are good shamans, and there are sorcerers. There are good spirits and evil spirits. Do they all carry the malevolent power of <em>kaprẽm</em>? No. But they are all shamans. The fish are shamans, the birds are shamans, the trees and the stones are also shamans. I know them […] As a shaman, I can see everything. I see everything that happens,” he says in the book.</p>\n<h3><b>The world came to meet him</b></h3>\n<p><b></b>Raoni met <a href=\"https://pt.wikipedia.org/wiki/Leopoldo_III_da_B%C3%A9lgica\">King Leopold III of Belgium</a>, almost all of France’s presidents since <a href=\"https://pt.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand\">François Mitterrand</a>, and the musician <a href=\"https://pt.wikipedia.org/wiki/Sting_(m%C3%BAsico)\">Sting</a>, with whom <a href=\"https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/sting-lamenta-morte-do-cacique-raoni-e-presta-homenagem-jamais-sera-esquecido.ghtml\">he became friends</a> and accompanied on a European tour during his fight for the demarcation of Indigenous lands. He met two popes — first John Paul II, then Pope Francis. Recently, he was visited by major actors and artists, such as Angelina Jolie and <a href=\"https://g1.globo.com/pop-arte/noticia/2026/12/14/leonardo-dicaprio-lamenta-morte-do-cacique-raoni-mundo-perdeu-um-de-seus-mais-corajosos-defensores-da-vida-na-terra.ghtml\">Leonardo DiCaprio</a>.</p>\n<p>He appeared on the 1975 cover of National Geographic with the title “I am a powerful warrior, unlike other men, to be respected.” There was also a documentary about his life, made by Belgian director <a href=\"https://en.wikipedia.org/wiki/Jean-Pierre_Dutilleux\">Jean-Pierre Dutilleux</a>, which was<a href=\"https://en.wikipedia.org/wiki/Raoni_(film)\"> nominated for an Oscar in 1979</a>. Dutilleux went to <a href=\"https://pgo.academiabrasileiradecinema.com.br/obra/raoni-uma-amizade-improvavel/\">film with him again</a> after the pandemic (Raoni caught COVID-19 twice), in the documentary Raoni. </p>\n<p>He met all Brazilian presidents since redemocratization in 1985 — the only one who did not invite him to Brasília was <a href=\"https://pt.wikipedia.org/wiki/Jair_Bolsonaro\">Jair Bolsonaro</a>, of whom Raoni dreamed more than once and with whom he said he had fought a spiritual battle, speaking at a gathering of the main Brazilian Indigenous leaders and the Kayapó people in Piaruçu village in January 2020. The meeting was <a href=\"https://www.youtube.com/watch?v=S0sxmv18_VQ&amp;t=326s\">covered by Pública</a>. With Lula, he developed a special relationship — but not one free of conflicts.</p>\n<p>Brazilian President Lula da Silva during a visit to Raoni Metuktire, in 2026. Photo by <a href=\"https://agenciabrasil.ebc.com.br/foto/2026-11/presidente-lula-visita-cacique-raoni-1795115947-1\">Ricardo Stuckert/Presidência da República</a>. Fair use.</p>\n<p>The greatest problem was the construction of the Belo Monte hydroelectric <a href=\"https://pt.wikipedia.org/wiki/Usina_Hidrel%C3%A9trica_de_Belo_Monte\">power plant</a>. Raoni and other leaders had managed to stop the project in the 1980s, but 30 years later they saw it constructed on the Xingu River, which Raoni called Bytire. </p>\n<p>“I went to talk to Lula and said that neither the Indigenous peoples nor I accepted the construction of the dam. At that moment, he agreed with me. ‘Raoni, you’re right,’ Lula said. But he continued with the project. Some of our relatives backed down from the struggle and agreed to the dam’s construction in exchange for a lot of promised things,” he recalled. </p>\n<p>“The white people are deceiving you, saying that after the dam is finished, you will get airplanes, cars, and other things. But it&#x27;s all a lie! My nephews, my cousins, our wealth is the river; it’s the forest,” he warned.</p>\n<p>In 2016, Belo Monte was inaugurated, diverting a large part of the river, flooding another, cutting the watercourse in half, and affecting thousands of riverside residents and Indigenous peoples. Today, the power plant operates below capacity. Many of the promises the government made to the affected people were indeed not fulfilled</p>\n<p>Despite the disagreement over the dam, Raoni <a href=\"https://globalvoices.org/2023/01/10/lula-returns-to-a-divided-country-in-historic-comeback-as-brazils-president/\">walked up the ramp arm in arm with Lula </a>at his presidential inauguration in January 2023. </p>\n<h3><b>“He has to listen to me”</b><b><br>\n</b></h3>\n<p>Another disagreement between Raoni and Lula was the <a href=\"https://www.bbc.com/portuguese/articles/cq561131yq0o\">oil exploration project</a> at the mouth of the Amazon River.</p>\n<p>This was one of <a href=\"https://apublica.org/2025/11/raoni-desafia-planos-de-petrobras-e-lula-na-cop30-nao-queremos-petroleo-na-amazonia/\">Raoni’s main topics at COP30</a>, held in Brazil’s northern city of Belém in 2025. On November 11, the room was full of people. The cacique, 93 years old at the time, arrived in a wheelchair with around 20 people from the Mebêngôkre people and waited for his turn to speak.</p>\n<p>When he took the microphone and spoke in his own language, everybody woke up. “I want to speak again! Listen to me carefully: let’s unite! Let&#x27;s be strong. We cannot allow this drilling to happen. We have to be strong and keep fighting so that this drilling does not go ahead.”</p>\n<p>After answering questions from the media, Raoni repeated his message to the president not to authorize oil exploration.</p>\n<p>Cacique Raoni Metuktire during Environment Week, at the Museu do Amanhã, in Rio de Janeiro. Photo by <a href=\"https://agenciabrasil.ebc.com.br/foto/2024-06/cacique-raoni-participa-da-semana-do-meio-ambiente-1717714579\">Fernando Frazão/Agência Brasil</a>. Use with permission.</p>\n<p>“And if I need to tell off the president to get him to listen to me, I will do it. He has to respect us and guarantee respect for us. I supported President Lula, but he has to listen to me,” he said during the speech.</p>\n<p>At the beginning of the book, the cacique’s grandchildren write that “listening to Raoni makes you stronger.”</p>\n<p>He raised the alarm. He raised the alarm about the BR-080 highway with shotguns against his chest; he raised the alarm in Andreazza’s office; he raised the alarm in seventeen countries with Sting by his side; he raised the alarm in Altamira, at COP30, in a wheelchair: If we continue destroying the planet, the problem will be everybody’s.</p>\n<p>Raoni spent seventy years saying the same thing to a country that only listens when it is too late. He died days after receiving the documents for the land where he was born, with 15 percent of it already occupied by cattle and soy plantations.</p>\n<p>It is not a happy ending. It is a message: “Our wealth is the river; it is the forest.”</p>\n<strong>Written (Português) by <a href=\"https://pt.globalvoices.org/author/publica/\">Pública – Agência de jornalismo investigativo</a>Translated (English) by <a href=\"https://globalvoices.org/author/liam-anderson/\">Liam Anderson</a><a href=\"https://pt.globalvoices.org/2026/12/21/raoni-presente-brasil-se-despede-de-lider-que-projetou-luta-indigena-para-o-mundo/\">View original post (Português)</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1712
         },
         {
           "id": "bb55c0946b52",
@@ -283,32 +283,32 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "0e97970df386",
-          "title": "I watched ‘King’, first day, first show. Shah Rukh Khan is the last real superstar",
-          "url": "https://indianexpress.com/article/opinion/columns/i-watched-king-shah-rukh-khan-is-the-last-real-superstar-11019984/",
-          "source": "The Indian Express – Opinion",
+          "id": "e2544f4062cb",
+          "title": "We need longer tables to counter hate crime in the UK – not higher walls | Aamna Mohdin",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/24/hate-crime-uk-community-sarah-mullally-archbishop-canterbury",
+          "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Pooja Pillai",
-          "published": "2026-12-24T13:56:09+00:00",
-          "summary": "",
+          "author": "Aamna Mohdin",
+          "published": "2026-12-24T14:00:28+00:00",
+          "summary": "Interfaith work, particularly around food, bears fruit. What if we invested as seriously in bringing communities together as we do in protecting them from attack?",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 0
+          "words": 25
         },
         {
-          "id": "fc955bafadd4",
-          "title": "Naseeruddin Shah: Sooner or later, propaganda in ‘Dhurandhar’ will be exposed for what it is",
-          "url": "https://indianexpress.com/article/opinion/columns/naseeruddin-shah-sooner-or-later-propaganda-dhurandhar-exposed-11019902/",
-          "source": "The Indian Express – Opinion",
+          "id": "fc55b6ded41c",
+          "title": "A healthy economy is one that improves the lives of all Australians. Or is that a Christmas wish too far? | Brad Chilcott",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/a-healthy-economy-is-one-that-improves-the-lives-of-all-australians",
+          "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Naseeruddin Shah",
-          "published": "2026-12-24T12:53:58+00:00",
-          "summary": "",
+          "author": "Brad Chilcott",
+          "published": "2026-12-24T14:00:25+00:00",
+          "summary": "Company profits and prices soar as the quality of services goes down. It’s clear who is paying most for the broken economy I spent $4 on a single avocado last week. Priced by item, rather than weight. It’s going to be an expensive Christmas.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 0
+          "words": 44
         },
         {
           "id": "bf6f29e14f48",
@@ -323,20 +323,6 @@
           "license": "",
           "license_url": "",
           "words": 41
-        },
-        {
-          "id": "76a73dbeb2da",
-          "title": "Who runs Britain? Andy Burnham assisted by Tigger, two chatterboxes and a suck-up | Emma Brockes",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/24/who-runs-britain-andy-burnham-lucy-powell-cabinet",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Emma Brockes",
-          "published": "2026-12-24T10:00:06+00:00",
-          "summary": "Lucy Powell reveals a UK cabinet exhibiting all the characters one might find in a lively school classroom – and I find I like them more Very occasionally, life gives us an opportunity to think of politicians as regular people and to preserve against cynicism…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         },
         {
           "id": "4b2204254232",
@@ -393,6 +379,20 @@
           "license": "",
           "license_url": "",
           "words": 7
+        },
+        {
+          "id": "f5efca71abcf",
+          "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
+          "url": "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Peter C. Pugsley, Associate Professor, College of Creative Arts, Design and Humanities, Adelaide University",
+          "published": "2026-12-23T02:19:34+00:00",
+          "summary": "Eastwood, who died at 96, could have been content with simply being a movie star. Instead, he made a lifelong contribution to cinema.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
         }
       ]
     },
@@ -401,6 +401,48 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "1eae64506790",
+          "title": "Majority of Cloudflare connections are now post-quantum encrypted",
+          "url": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-24T16:08:00+00:00",
+          "summary": "The cloud computing giant reported that since the first half of 2026, its post-quantum cryptography protected connections rose from roughly 50% to 73%.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "112c8218f8a6",
+          "title": "Blaaiz acquires Knit to bring stablecoin settlement in-house",
+          "url": "https://thefintechtimes.com/payments/blaaiz-acquires-knit-bring-stablecoin-settlement-house",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-24T16:02:02+00:00",
+          "summary": "Blaaiz acquires Knit to bring stablecoin settlement in-house ai_editor Wed, 23 Dec 2026 - 05:24",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "293cbe9af831",
+          "title": "myTU data: kids' game and app spending jumps 38% at Christmas",
+          "url": "https://thefintechtimes.com/banking/mytu-data-kids-game-and-app-spending-jumps-38-christmas",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-24T14:47:02+00:00",
+          "summary": "myTU data: kids' game and app spending jumps 38% at Christmas ai_editor Fri, 11 Dec 2026 - 05:37",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
         {
           "id": "22a0c7ad027e",
           "title": "Adaptive Insurance's Mike Gulla on parametric's honest test",
@@ -414,34 +456,6 @@
           "license": "",
           "license_url": "",
           "words": 15
-        },
-        {
-          "id": "207efa8bd71e",
-          "title": "Group-IB finds AI attacks on financial firms rose 30-fold since August",
-          "url": "https://thefintechtimes.com/cybersecurity/group-ib-finds-ai-attacks-financial-firms-rose-30-fold-august",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-24T12:32:02+00:00",
-          "summary": "Group-IB finds AI attacks on financial firms rose 30-fold since August ai_editor Fri, 11 Dec 2026 - 05:37",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "1b52ba81f30c",
-          "title": "Behind the Idea: EquiReason",
-          "url": "https://thefintechtimes.com/ai-ml/behind-idea-equireason",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-24T11:02:02+00:00",
-          "summary": "Behind the Idea: EquiReason ai_editor Tue, 15 Dec 2026 - 13:20",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 11
         },
         {
           "id": "6a4f3c89db4c",
@@ -470,20 +484,6 @@
           "license": "",
           "license_url": "",
           "words": 16
-        },
-        {
-          "id": "9420b002b42b",
-          "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
-          "url": "https://www.finextra.com/newsarticle/48922/amazon-has-partnered-with-instinct-to-bring-agentic-commerce-into-shopping?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-22T17:16:00+00:00",
-          "summary": "US Amazon shoppers will offered shopping assistance via iMessage and RCS from Alexa for Shopping on Instinct.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
         },
         {
           "id": "ba6355a43ad8",
@@ -521,32 +521,18 @@
       "kicker": "The Tax Desk",
       "articles": [
         {
-          "id": "e967a28fdec5",
-          "title": "Confidential SEBI Investigations Exempt from RTI Disclosure: Appellate Authority Rejects Plea Seeking DCW Limited Records [Read Order]",
-          "url": "https://www.taxscan.in/corporate-laws/confidential-sebi-investigations-exempt-from-rti-disclosure-appellate-authority-rejects-plea-seeking-dcw-limited-records-read-order",
-          "source": "Taxscan (India)",
+          "id": "75baa7c490fe",
+          "title": "Agency Information Collection Activities; Comment Request on Form 15737-Governor's Request for Administrative State Disaster Tax Relief",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26295/agency-information-collection-activities-comment-request-on-form-15737-governors-request-for",
+          "source": "Federal Register – IRS",
           "section": "tax-policy",
-          "author": "Solony Padhi",
-          "published": "2026-12-24T10:45:00+00:00",
-          "summary": "SEBI rejects RTI appeal as investigation details remain confidential and requested records are publicly available or unavailable.",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-28T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
           "full_html": null,
-          "license": "",
+          "license": "US Government work (public domain)",
           "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "668c51616a78",
-          "title": "Funds Utilised for Third Party Benefit Cannot Discharge Borrower Liability: NCLT Admits ₹3.41 Cr CIRP Plea [Read Order]",
-          "url": "https://www.taxscan.in/corporate-laws/funds-utilised-for-third-party-benefit-cannot-discharge-borrower-liability-nclt-admits-341-cr-cirp-plea-read-order",
-          "source": "Taxscan (India)",
-          "section": "tax-policy",
-          "author": "Solony Padhi",
-          "published": "2026-12-24T10:33:37+00:00",
-          "summary": "NCLT admits CIRP, holding third-party utilisation does not absolve borrower of established loan repayment liability.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
+          "words": 23
         },
         {
           "id": "be6cac5ce5e5",
@@ -668,6 +654,48 @@
           "words": 41
         },
         {
+          "id": "a1cc06fede89",
+          "title": "Is Scrum Still Relevant for Product Managers?",
+          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-12-14T08:55:52+00:00",
+          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
           "id": "21f59dea13c6",
           "title": "AI and the Future of the Product Role",
           "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
@@ -694,6 +722,20 @@
           "license": "",
           "license_url": "",
           "words": 34
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
         }
       ]
     },
@@ -703,60 +745,60 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "1c454096287d",
-          "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "id": "c556a47a1de8",
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
           "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Zack Whittaker",
-          "published": "2026-12-24T13:45:26+00:00",
-          "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+          "author": "Amanda Silberling",
+          "published": "2026-12-24T22:32:42+00:00",
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 18
+          "words": 35
         },
         {
-          "id": "d8ad0ec8dcf7",
-          "title": "Cat food recalled across 17 states over FDA Salmonella contamination fears: Avoid this impacted product",
-          "url": "https://www.fastcompany.com/91663595/cat-food-recall-2026-fda-salmonella-chicken-eats-product-list-states",
+          "id": "c5edae1fb0e0",
+          "title": "Pizza Hut has delivered its promise to close hundreds of stores this year: Here’s the updated grim tally",
+          "url": "https://www.fastcompany.com/91663743/pizza-hut-store-closures-list-updated-2026-franchise-disclosure",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Sarah Fielding",
-          "published": "2026-12-24T13:35:00+00:00",
-          "summary": "A cat food sold in over a dozen states has been recalled due to potential contamination with Salmonella, bacteria that can cause infections in animals and humans.",
+          "author": "Jennifer Mattson",
+          "published": "2026-12-24T20:17:00+00:00",
+          "summary": "It’s been a tough year for quick-service restaurants, dominated by franchisee bankruptcies, store closures, and declining foot traffic across many chains.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 27
+          "words": 21
         },
         {
-          "id": "588d3a29a508",
-          "title": "Giant airship company goes into administration",
-          "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+          "id": "54e53b7f875a",
+          "title": "The most underpriced infrastructure bet of the decade",
+          "url": "https://www.fastcompany.com/91663170/the-most-underpriced-infrastructure-bet-of-the-decade",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Kevin Gast",
+          "published": "2026-12-24T19:26:00+00:00",
+          "summary": "Infrastructure spending in the U.S. is entering a new supercycle. Trillions of dollars are being invested in the systems that keep the modern economy running, including power grids, chip fabs, data centers, and transmission lines.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        },
+        {
+          "id": "0906188ab5b1",
+          "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-24T13:34:28+00:00",
-          "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+          "published": "2026-12-24T19:16:27+00:00",
+          "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "1ec1586c3036",
-          "title": "New criticisms of Colossal’s de-extinction project haven’t shaken investor confidence",
-          "url": "https://www.fastcompany.com/91661710/new-criticisms-of-colossals-de-extinction-project-havent-shaken-investor-confidence",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Rebecca Heilweil",
-          "published": "2026-12-24T13:00:00+00:00",
-          "summary": "On December 18, The New York Times published a scathing report about the de-extinction firm Colossal Biosciences.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
+          "words": 26
         },
         {
           "id": "d915091996cb",
@@ -765,7 +807,7 @@
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-24T12:32:00+00:00",
+          "published": "2026-12-24T16:40:54+00:00",
           "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
           "full_html": null,
           "license": "",
@@ -773,18 +815,32 @@
           "words": 20
         },
         {
-          "id": "afb5de3acfc7",
-          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "id": "82d1d3a3f364",
+          "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+          "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
           "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Amanda Silberling",
-          "published": "2026-12-23T22:19:38+00:00",
-          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+          "author": "Ram Iyer",
+          "published": "2026-12-24T16:38:02+00:00",
+          "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 12
+        },
+        {
+          "id": "5371601402ce",
+          "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+          "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Jillian Ambrose Energy correspondent",
+          "published": "2026-12-24T07:00:55+00:00",
+          "summary": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of soaring prices triggered by Donald Trump’s…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         },
         {
           "id": "86f6fc738b06",
@@ -799,20 +855,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "8945cd791ffb",
-          "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-          "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Joanna Partridge",
-          "published": "2026-12-23T14:22:17+00:00",
-          "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     }
@@ -821,6 +863,13 @@
     {
       "name": "Al Jazeera",
       "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -889,6 +938,13 @@
       "full_text": false
     },
     {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
       "name": "Silicon Valley Product Group",
       "site": "https://www.svpg.com",
       "license": "",
@@ -905,13 +961,6 @@
     {
       "name": "Tax Justice Network",
       "site": "https://taxjustice.net",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "Taxscan (India)",
-      "site": "https://www.taxscan.in",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -971,30 +1020,17 @@
       "license": "",
       "license_url": "",
       "full_text": false
-    },
-    {
-      "name": "The Indian Express – India",
-      "site": "https://indianexpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "The Indian Express – Opinion",
-      "site": "https://indianexpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
     }
   ],
   "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
-    "Roman Pichler: HTTPSConnectionPool(host='www.romanpichler.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.romanpichler.com', port=443) at 0x7f6af95c2540>, 'Connection to www.romanpichler.com timed out. (connect timeout=20)'))",
-    "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
-    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
     "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
