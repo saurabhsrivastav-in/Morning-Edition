@@ -5,61 +5,53 @@
     "date": "2026-12-24",
     "date_long": "Thursday, 24 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-24T04:55+05:30",
+    "generated_at": "2026-12-24T19:46+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 46,
     "reading_minutes": 13,
-    "source_count": 22,
+    "source_count": 24,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
-      "fintech-taxtech": 7,
-      "tax-policy": 7,
-      "product-analysis": 6,
+      "fintech-taxtech": 8,
+      "tax-policy": 8,
+      "product-analysis": 4,
       "business-trends": 8
     },
     "keywords": [
       {
+        "term": "public",
+        "count": 5
+      },
+      {
+        "term": "people",
+        "count": 5
+      },
+      {
         "term": "federal",
-        "count": 6
-      },
-      {
-        "term": "christmas",
         "count": 4
       },
       {
-        "term": "trump",
-        "count": 4
+        "term": "vehicles",
+        "count": 3
+      },
+      {
+        "term": "editor",
+        "count": 3
+      },
+      {
+        "term": "funds",
+        "count": 3
+      },
+      {
+        "term": "order",
+        "count": 3
       },
       {
         "term": "guardian view",
-        "count": 3
-      },
-      {
-        "term": "american",
-        "count": 3
-      },
-      {
-        "term": "scrutiny",
-        "count": 3
-      },
-      {
-        "term": "large",
-        "count": 3
-      },
-      {
-        "term": "future",
-        "count": 3
-      },
-      {
-        "term": "editorial",
-        "count": 3
-      },
-      {
-        "term": "severe weather",
         "count": 2
       },
       {
@@ -67,7 +59,15 @@
         "count": 2
       },
       {
+        "term": "solution need",
+        "count": 2
+      },
+      {
         "term": "need outcome",
+        "count": 2
+      },
+      {
+        "term": "iran",
         "count": 2
       }
     ],
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "47,048.00",
-        "change_pct": -2.68,
+        "display": "48,533.00",
+        "change_pct": 3.52,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,522.49",
-        "change_pct": -2.18,
+        "display": "1,569.52",
+        "change_pct": 4.03,
         "source": "CoinGecko"
       }
     ]
@@ -122,9 +122,9 @@
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 23",
-    "definition": "edit · refresh · view Word of the day for December 23 comfy adj (informal) Synonym of comfortable. ← yesterday | About Word of the Day Nominate a word Leave feedback | tomorrow →",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261223000000/en",
+    "word": "Word of the day for December 24",
+    "definition": "edit · refresh · view Word of the day for December 24 convivial adj Of or relating to, or befitting, a banquet or feast; festive. Of an atmosphere, event, etc.: friendly and lively, and thus enjoyable.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261224000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,60 +136,116 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "42cf06b5c4d9",
-          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Tiago Rogero South America correspondent",
-          "published": "2026-12-23T22:46:32+00:00",
-          "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "84f5a8151f88",
-          "title": "Chile shuts down major copper mine amid environmental contamination crisis",
-          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+          "id": "10d1437a764a",
+          "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+          "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-23T22:32:54+00:00",
-          "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
+          "published": "2026-12-24T13:54:46+00:00",
+          "summary": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 12
+          "words": 19
         },
         {
-          "id": "36e1d42fb9e7",
-          "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+          "id": "66ac60b62caa",
+          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-23T22:16:20+00:00",
-          "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+          "published": "2026-12-24T13:27:00+00:00",
+          "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 23
         },
         {
-          "id": "f8ed9ceaedef",
-          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-          "source": "The Guardian – World",
+          "id": "39e98bffdb92",
+          "title": "‘No villain greater than circumstances’: Akhilesh Yadav on Rahul Gandhi’s ‘gaddar’ remark",
+          "url": "https://indianexpress.com/article/india/rahul-gandhi-gaddar-remark-akhilesh-yadav-war-of-words-priyanka-gandhi-india-bloc-11019948/",
+          "source": "The Indian Express – India",
           "section": "national-international",
-          "author": "Auzzy Byrdsell",
-          "published": "2026-12-23T20:55:41+00:00",
-          "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation.",
+          "author": "Asad Rehman",
+          "published": "2026-12-24T13:24:49+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 41
+          "words": 0
+        },
+        {
+          "id": "a8aae0cb413c",
+          "title": "Peru landslide death toll jumps as rescue efforts continue",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-24T13:07:54+00:00",
+          "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "17b61290fdd9",
+          "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+          "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Tiago Rogero South America correspondent",
+          "published": "2026-12-24T12:13:31+00:00",
+          "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "32fc7d70982e",
+          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Brittney Melton",
+          "published": "2026-12-24T11:30:18+00:00",
+          "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "735cd44718ab",
+          "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+          "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Agence France-Presse",
+          "published": "2026-12-24T04:17:18+00:00",
+          "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "1cd44f4be2bc",
+          "title": "The doctor taking on India's healthcare giants to save children",
+          "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-23T22:54:43+00:00",
+          "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
         },
         {
           "id": "b38d25701bec",
@@ -206,48 +262,6 @@
           "words": 1712
         },
         {
-          "id": "af5ddbcad48b",
-          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-23T18:43:15+00:00",
-          "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "483511674650",
-          "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "The Associated Press",
-          "published": "2026-12-23T17:19:49+00:00",
-          "summary": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
-          "id": "2c158ff704a8",
-          "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Dave Davies",
-          "published": "2026-12-23T15:15:40+00:00",
-          "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
           "id": "bb55c0946b52",
           "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
           "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
@@ -260,20 +274,6 @@
           "license": "",
           "license_url": "",
           "words": 20
-        },
-        {
-          "id": "09bf2b588042",
-          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-22T12:25:25+00:00",
-          "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
         }
       ]
     },
@@ -283,18 +283,60 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "63fe7ea4651e",
-          "title": "Self-censorship is one of the most insidious issues of our time: please help us combat it",
-          "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/self-censorship-jounralism-politics",
-          "source": "The Guardian – Opinion",
+          "id": "0e97970df386",
+          "title": "I watched ‘King’, first day, first show. Shah Rukh Khan is the last real superstar",
+          "url": "https://indianexpress.com/article/opinion/columns/i-watched-king-shah-rukh-khan-is-the-last-real-superstar-11019984/",
+          "source": "The Indian Express – Opinion",
           "section": "editorials-opinion",
-          "author": "Arwa Mahdawi",
-          "published": "2026-12-23T18:55:26+00:00",
-          "summary": "If you want to shut someone up, there are plenty of ways to do so If you want to shut someone up, there are plenty of ways to do so. You can, most drastically, kill them.",
+          "author": "Pooja Pillai",
+          "published": "2026-12-24T13:56:09+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 36
+          "words": 0
+        },
+        {
+          "id": "fc955bafadd4",
+          "title": "Naseeruddin Shah: Sooner or later, propaganda in ‘Dhurandhar’ will be exposed for what it is",
+          "url": "https://indianexpress.com/article/opinion/columns/naseeruddin-shah-sooner-or-later-propaganda-dhurandhar-exposed-11019902/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "Naseeruddin Shah",
+          "published": "2026-12-24T12:53:58+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "bf6f29e14f48",
+          "title": "A mystery in my apartment building offered a twist on the Christmas story | Yahia Lababidi",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/24/baby-jesus-christmas-nativity",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Yahia Lababidi",
+          "published": "2026-12-24T11:00:04+00:00",
+          "summary": "When the baby Jesus went missing from our nativity scene, the ensuing explanations inspired some spiritual reflection A Christmas past, a rather curious crime was committed in the lobby of our apartment building in Florida: the theft of the infant Jesus.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "76a73dbeb2da",
+          "title": "Who runs Britain? Andy Burnham assisted by Tigger, two chatterboxes and a suck-up | Emma Brockes",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/24/who-runs-britain-andy-burnham-lucy-powell-cabinet",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Emma Brockes",
+          "published": "2026-12-24T10:00:06+00:00",
+          "summary": "Lucy Powell reveals a UK cabinet exhibiting all the characters one might find in a lively school classroom – and I find I like them more Very occasionally, life gives us an opportunity to think of politicians as regular people and to preserve against cynicism…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         },
         {
           "id": "4b2204254232",
@@ -325,20 +367,6 @@
           "words": 9
         },
         {
-          "id": "5152c198e059",
-          "title": "As a single working parent, my dilemma is heat, eat or drive to work – it’s impossible to afford all three | Caroline",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/23/single-working-mum-northern-ireland-costs-pip-payments-caring",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Caroline",
-          "published": "2026-12-23T17:00:37+00:00",
-          "summary": "My autistic daughter and I are struggling in Northern Ireland.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 10
-        },
-        {
           "id": "567e44c5a7f5",
           "title": "Why we can’t get enough of dystopian stories",
           "url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
@@ -365,34 +393,6 @@
           "license": "",
           "license_url": "",
           "words": 7
-        },
-        {
-          "id": "f5efca71abcf",
-          "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
-          "url": "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Peter C. Pugsley, Associate Professor, College of Creative Arts, Design and Humanities, Adelaide University",
-          "published": "2026-12-23T02:19:34+00:00",
-          "summary": "Eastwood, who died at 96, could have been content with simply being a movie star. Instead, he made a lifelong contribution to cinema.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
-        },
-        {
-          "id": "d3846d9f30da",
-          "title": "The Guardian view on universities: ministers must stop ignoring them | Editorial",
-          "url": "https://www.theguardian.com/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-22T18:30:10+00:00",
-          "summary": "There is no easy fix to the sector’s funding problems.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 10
         }
       ]
     },
@@ -401,6 +401,62 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "22a0c7ad027e",
+          "title": "Adaptive Insurance's Mike Gulla on parametric's honest test",
+          "url": "https://thefintechtimes.com/insurance/adaptive-insurances-mike-gulla-parametrics-honest-test",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-24T13:20:38+00:00",
+          "summary": "Adaptive Insurance's Mike Gulla on parametric's honest test ai_editor Thu, 24 Dec 2026 - 13:15",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "207efa8bd71e",
+          "title": "Group-IB finds AI attacks on financial firms rose 30-fold since August",
+          "url": "https://thefintechtimes.com/cybersecurity/group-ib-finds-ai-attacks-financial-firms-rose-30-fold-august",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-24T12:32:02+00:00",
+          "summary": "Group-IB finds AI attacks on financial firms rose 30-fold since August ai_editor Fri, 11 Dec 2026 - 05:37",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "1b52ba81f30c",
+          "title": "Behind the Idea: EquiReason",
+          "url": "https://thefintechtimes.com/ai-ml/behind-idea-equireason",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-24T11:02:02+00:00",
+          "summary": "Behind the Idea: EquiReason ai_editor Tue, 15 Dec 2026 - 13:20",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 11
+        },
+        {
+          "id": "6a4f3c89db4c",
+          "title": "Finextra's year in review",
+          "url": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-24T00:01:00+00:00",
+          "summary": "With 2026 drawing to a close, we take a look back at our most popular news items, videos and community engagement activities over the course of the past year.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
         {
           "id": "e0c51d05028e",
           "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
@@ -414,48 +470,6 @@
           "license": "",
           "license_url": "",
           "words": 16
-        },
-        {
-          "id": "6aa545e0cd89",
-          "title": "Animoca Brands' Minds raises $5m seed to build user-owned AI agents",
-          "url": "https://thefintechtimes.com/ai-ml/animoca-brands-minds-raises-5m-seed-build-user-owned-ai-agents",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-23T14:47:02+00:00",
-          "summary": "Animoca Brands' Minds raises $5m seed to build user-owned AI agents ai_editor Thu, 10 Dec 2026 - 05:30",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "d16917a62466",
-          "title": "Feedzai's Tejal Kaur on what the PSR asks of Europe's banks",
-          "url": "https://thefintechtimes.com/payments/feedzais-tejal-kaur-what-psr-asks-europes-banks",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-23T14:02:02+00:00",
-          "summary": "Feedzai's Tejal Kaur on what the PSR asks of Europe's banks ai_editor Mon, 21 Dec 2026 - 15:50",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "37cb1d4a12a8",
-          "title": "Everdawn Labs rebrands USDT0 network as TENET after $124bn transfers",
-          "url": "https://thefintechtimes.com/crypto-digital-assets/everdawn-labs-rebrands-usdt0-network-tenet-after-124bn-transfers",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-23T12:32:02+00:00",
-          "summary": "Everdawn Labs rebrands USDT0 network as TENET after $124bn transfers ai_editor Thu, 10 Dec 2026 - 05:30",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
         },
         {
           "id": "9420b002b42b",
@@ -507,6 +521,34 @@
       "kicker": "The Tax Desk",
       "articles": [
         {
+          "id": "e967a28fdec5",
+          "title": "Confidential SEBI Investigations Exempt from RTI Disclosure: Appellate Authority Rejects Plea Seeking DCW Limited Records [Read Order]",
+          "url": "https://www.taxscan.in/corporate-laws/confidential-sebi-investigations-exempt-from-rti-disclosure-appellate-authority-rejects-plea-seeking-dcw-limited-records-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Solony Padhi",
+          "published": "2026-12-24T10:45:00+00:00",
+          "summary": "SEBI rejects RTI appeal as investigation details remain confidential and requested records are publicly available or unavailable.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "668c51616a78",
+          "title": "Funds Utilised for Third Party Benefit Cannot Discharge Borrower Liability: NCLT Admits ₹3.41 Cr CIRP Plea [Read Order]",
+          "url": "https://www.taxscan.in/corporate-laws/funds-utilised-for-third-party-benefit-cannot-discharge-borrower-liability-nclt-admits-341-cr-cirp-plea-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Solony Padhi",
+          "published": "2026-12-24T10:33:37+00:00",
+          "summary": "NCLT admits CIRP, holding third-party utilisation does not absolve borrower of established loan repayment liability.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
           "id": "be6cac5ce5e5",
           "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
           "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
@@ -533,20 +575,6 @@
           "license": "US Government work (public domain)",
           "license_url": "",
           "words": 34
-        },
-        {
-          "id": "e1ad243f216e",
-          "title": "Agency Information Collection Activities; Comment Request on Compliance Assurance Process (CAP) Application and Associated Forms",
-          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26167/agency-information-collection-activities-comment-request-on-compliance-assurance-process-cap",
-          "source": "Federal Register – IRS",
-          "section": "tax-policy",
-          "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-12-23T05:00:00+00:00",
-          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
-          "full_html": null,
-          "license": "US Government work (public domain)",
-          "license_url": "",
-          "words": 23
         },
         {
           "id": "f4ea96e3097e",
@@ -640,34 +668,6 @@
           "words": 41
         },
         {
-          "id": "a1cc06fede89",
-          "title": "Is Scrum Still Relevant for Product Managers?",
-          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
-          "source": "Roman Pichler",
-          "section": "product-analysis",
-          "author": "Roman Pichler",
-          "published": "2026-12-14T08:55:52+00:00",
-          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "2c0c968ff1c7",
-          "title": "Why Product Management is Still Hard",
-          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
-          "source": "Roman Pichler",
-          "section": "product-analysis",
-          "author": "Roman Pichler",
-          "published": "2026-11-24T11:53:39+00:00",
-          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
           "id": "21f59dea13c6",
           "title": "AI and the Future of the Product Role",
           "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
@@ -703,6 +703,76 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
+          "id": "1c454096287d",
+          "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Zack Whittaker",
+          "published": "2026-12-24T13:45:26+00:00",
+          "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "d8ad0ec8dcf7",
+          "title": "Cat food recalled across 17 states over FDA Salmonella contamination fears: Avoid this impacted product",
+          "url": "https://www.fastcompany.com/91663595/cat-food-recall-2026-fda-salmonella-chicken-eats-product-list-states",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Sarah Fielding",
+          "published": "2026-12-24T13:35:00+00:00",
+          "summary": "A cat food sold in over a dozen states has been recalled due to potential contamination with Salmonella, bacteria that can cause infections in animals and humans.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "588d3a29a508",
+          "title": "Giant airship company goes into administration",
+          "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-24T13:34:28+00:00",
+          "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "1ec1586c3036",
+          "title": "New criticisms of Colossal’s de-extinction project haven’t shaken investor confidence",
+          "url": "https://www.fastcompany.com/91661710/new-criticisms-of-colossals-de-extinction-project-havent-shaken-investor-confidence",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Rebecca Heilweil",
+          "published": "2026-12-24T13:00:00+00:00",
+          "summary": "On December 18, The New York Times published a scathing report about the de-extinction firm Colossal Biosciences.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "d915091996cb",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-24T12:32:00+00:00",
+          "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
           "id": "afb5de3acfc7",
           "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
           "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -715,62 +785,6 @@
           "license": "",
           "license_url": "",
           "words": 17
-        },
-        {
-          "id": "de53938897ad",
-          "title": "Supreme Court term limits? Age caps for justices? Democrat bill takes first steps toward reining in SCOTUS",
-          "url": "https://www.fastcompany.com/91663161/supreme-court-term-limits-age-caps-for-justices-democrat-bill-takes-first-steps-toward-reining-in-scotus",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Jennifer Mattson",
-          "published": "2026-12-23T21:31:00+00:00",
-          "summary": "Capitol Hill is about to look a lot different. In about 10 days, the 120th Congress convenes with Democrats holding majorities in both the House of Representatives and the Senate. One item at the top of their agenda?",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
-        },
-        {
-          "id": "7e063ab136a8",
-          "title": "Your AI training budget Is solving the wrong problem",
-          "url": "https://www.fastcompany.com/91663266/your-ai-training-budget-is-solving-the-wrong-problem",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "DEBBIE DYSON",
-          "published": "2026-12-23T21:00:00+00:00",
-          "summary": "When companies set out to build skills in artificial intelligence, the first instinct is often training: a learning module, a certification, or a lunch-and-learn. The assumption is that employees, especially frontline workers, don’t yet know how to use the tools.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 40
-        },
-        {
-          "id": "7d2d7bf04609",
-          "title": "Tesla delivers its first Cybercab to a private customer",
-          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Aisha Malik",
-          "published": "2026-12-23T19:27:01+00:00",
-          "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 34
-        },
-        {
-          "id": "ffc880ae83ad",
-          "title": "Pet owners given more information on vet costs as reforms kick in",
-          "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-23T15:14:00+00:00",
-          "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
         },
         {
           "id": "86f6fc738b06",
@@ -799,20 +813,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "a2d0dad5990f",
-          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-23T12:36:17+00:00",
-          "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
         }
       ]
     }
@@ -889,13 +889,6 @@
       "full_text": false
     },
     {
-      "name": "Roman Pichler",
-      "site": "https://www.romanpichler.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
       "name": "Silicon Valley Product Group",
       "site": "https://www.svpg.com",
       "license": "",
@@ -912,6 +905,13 @@
     {
       "name": "Tax Justice Network",
       "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Taxscan (India)",
+      "site": "https://www.taxscan.in",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -971,18 +971,30 @@
       "license": "",
       "license_url": "",
       "full_text": false
+    },
+    {
+      "name": "The Indian Express – India",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – Opinion",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
     }
   ],
   "errors": [
-    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
-    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
-    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
+    "Roman Pichler: HTTPSConnectionPool(host='www.romanpichler.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.romanpichler.com', port=443) at 0x7f6af95c2540>, 'Connection to www.romanpichler.com timed out. (connect timeout=20)'))",
     "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
-    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
     "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
