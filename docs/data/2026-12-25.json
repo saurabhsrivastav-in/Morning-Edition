@@ -5,54 +5,58 @@
     "date": "2026-12-25",
     "date_long": "Friday, 25 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-25T04:41+05:30",
+    "generated_at": "2026-12-25T19:43+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 49,
-    "reading_minutes": 16,
+    "total_articles": 45,
+    "reading_minutes": 11,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
-      "editorials-opinion": 8,
+      "editorials-opinion": 6,
       "fintech-taxtech": 8,
-      "tax-policy": 7,
+      "tax-policy": 5,
       "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
       {
         "term": "christmas",
-        "count": 6
+        "count": 7
       },
       {
-        "term": "spending",
+        "term": "likely",
         "count": 4
       },
       {
-        "term": "public",
-        "count": 4
-      },
-      {
-        "term": "people",
-        "count": 4
-      },
-      {
-        "term": "work",
+        "term": "trump",
         "count": 4
       },
       {
         "term": "companies",
+        "count": 4
+      },
+      {
+        "term": "people",
         "count": 3
       },
       {
-        "term": "economy",
+        "term": "research",
         "count": 3
       },
       {
-        "term": "likely",
+        "term": "editor",
         "count": 3
+      },
+      {
+        "term": "reported",
+        "count": 3
+      },
+      {
+        "term": "travel disrupted",
+        "count": 2
       },
       {
         "term": "guardian view",
@@ -64,10 +68,6 @@
       },
       {
         "term": "product discovery",
-        "count": 2
-      },
-      {
-        "term": "need outcome",
         "count": 2
       }
     ],
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,119.00",
-        "change_pct": 4.47,
+        "display": "49,812.00",
+        "change_pct": 2.76,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,560.00",
-        "change_pct": 2.62,
+        "display": "1,591.66",
+        "change_pct": 1.74,
         "source": "CoinGecko"
       }
     ]
@@ -122,9 +122,9 @@
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 24",
-    "definition": "edit · refresh · view Word of the day for December 24 convivial adj Of or relating to, or befitting, a banquet or feast; festive. Of an atmosphere, event, etc.: friendly and lively, and thus enjoyable.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261224000000/en",
+    "word": "Word of the day for December 25",
+    "definition": "edit · refresh · view Word of the day for December 25 Christmas beetle n (Australia, South Africa) Any of the scarab beetles of the genus Anoplognathus, which are abundant in December and January around Christmas time. (South Africa, regional)…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261225000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,74 +136,116 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "df322f4efbe3",
-          "title": "What’s behind the record $1 trillion US holiday shopping spree?",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-          "source": "Al Jazeera",
+          "id": "90aff02431b9",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-24T22:08:21+00:00",
-          "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+          "published": "2026-12-25T14:01:20+00:00",
+          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 15
         },
         {
-          "id": "df4961c2ed4d",
-          "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+          "id": "95a6ef938012",
+          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-25T13:26:26+00:00",
+          "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "eb95bf02432b",
+          "title": "Russia says ceasefire holding as both sides report thousands of violations",
+          "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-25T13:23:27+00:00",
+          "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "c69e6aa8fcf4",
+          "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-25T12:38:55+00:00",
+          "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "4802a2fc5fb0",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Emmanuel Igunza",
-          "published": "2026-12-24T21:27:24+00:00",
-          "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+          "author": "The Associated Press",
+          "published": "2026-12-25T12:21:37+00:00",
+          "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "23c24982b69a",
+          "title": "How AI companies can avoid paying their fair share",
+          "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Cooper Katz McKim",
+          "published": "2026-12-25T12:00:00+00:00",
+          "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 32
         },
         {
-          "id": "853ba80b35da",
-          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
+          "id": "ccf63a5ae11e",
+          "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+          "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+          "source": "The Guardian – World",
           "section": "national-international",
-          "author": "",
-          "published": "2026-12-24T21:22:33+00:00",
-          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+          "author": "Chris Baraniuk",
+          "published": "2026-12-25T05:00:46+00:00",
+          "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 32
         },
         {
-          "id": "ce86bfbe4218",
-          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
+          "id": "7359246019a6",
+          "title": "Tirudui ped: A bamboo voice that carries a community in India",
+          "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
+          "source": "Global Voices",
           "section": "national-international",
-          "author": "",
-          "published": "2026-12-24T20:56:02+00:00",
-          "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "4f23e5cb545e",
-          "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-          "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Steve Kastenbaum",
-          "published": "2026-12-24T19:39:49+00:00",
-          "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
+          "author": "Guest Contributor",
+          "published": "2026-12-25T00:00:00+00:00",
+          "summary": "The Tirudui ped is a small bamboo wind instrument of the Sora people in southern Odisha. It calls farmers to the fields besides playing music, as documented by Wikimedia Commons.",
+          "full_html": "<p><em>‘An instrument becomes meaningful when it is carried in the habits of a community’</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/\">Global Voices</a></p><a href=\"https://commons.wikimedia.org/wiki/File:Tirudui_Ped;_a_musical_instrument_of_Sora_Community.webm\"></a><p>Tirurdui ped, a traditional Sora musical instrument, Gunupur, Rayagada, Odisha, India. <a href=\"https://commons.wikimedia.org/wiki/File:Tirudui_Ped;_a_musical_instrument_of_Sora_Community.webm\">Screenshot</a> from a video hosted on <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">CC BY-SA 4.0</a>).</p>\n<p><strong>By Abhishek Kumar Dash</strong></p>\n<p>The <a href=\"https://commons.wikimedia.org/wiki/File:Tirudui_Ped-Wide_Angle.jpg\">Tirudui ped</a> is a traditional bamboo musical instrument, played by the <a href=\"https://en.wikipedia.org/wiki/Sora_people\">Sora</a>, an Indigenous people who primarily live in Rayagada and Gajapati districts in southern Odisha, in eastern India. It can be mistaken for a simple bamboo stick. Listeners often confuse it with the <a href=\"https://commons.wikimedia.org/wiki/File:Tarate.jpg\">Tarate</a>, another instrument made of bamboo and brass, and the <a href=\"https://commons.wikimedia.org/wiki/File:Sura_Compet-Close_up.jpg\">Sura Campet</a>, made of horn and brass. All three are wind instruments, usually made of hollow wood with small holes, and few outsiders know them well. The Tirudui ped differs from both.</p>\n<h3>Made from the forest</h3>\n<p>The <a href=\"https://commons.wikimedia.org/wiki/File:Tirudui_Ped-_Front_Look.jpg\">Tirudui Ped</a> is a wind instrument made from hollowed bamboo. It has five or more holes on one side and one on the other, and players direct air through them to produce different notes. The sound is silky and mellow, and has a lovely quality which seems to reflect that of the area in which the bamboo was sourced.</p>\n<p>Furthermore, the <a href=\"https://commons.wikimedia.org/wiki/File:Sal_(Shorea_robusta)-_old_leaf_at_Jayanti,_Duars_W_Picture_122.jpg\">sal leaf</a> is also a key component in the making of this instrument. Sal trees grow in forests across eastern and central India, and people have long put them to practical use. Sal leaves are used to help join the bamboo sections. Plant resin can additionally be used when they can get it. As Panuel Gamango, a Sora cultural activist, explains:</p>\n<blockquote><p>When an instrument is made from the forest, its music carries the memory of the forest.</p></blockquote>\n<p>When I first heard the Tirudui ped, I thought of a “voice.” It was soft and surprisingly vivid. Unlike a drum or a trumpet, it did not seek to dominate those around it. Rather, it drifted through the air as if the forest, the open spaces and the village were talking with one another.</p>\n<p>As a Wikimedian and cultural heritage researcher, I often find myself drawn to simple objects which are imbued with significant human importance. Tirudui ped is just such an item. Both its materials and the sounds it produces are sourced from, and then given back to, the local community.</p>\n<p>Tirudui ped is a traditional bamboo musical instrument used by the Sora community of southern Odisha State, India. The device is small and easy to carry, and is used by farmers out in the fields. <a href=\"https://commons.wikimedia.org/wiki/File:Tirudui_Ped-Close_up.jpg\">Photo</a> via <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a> by Abhishek Kumar Dash (<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">CC BY-SA 4.0</a>).</p>\n<h3>A small Instrument with a large presence</h3>\n<p>The Tirudui ped is small and easy to carry. Therefore, it can become integrated within someone’s life, for example, on walks in the mornings, to work and even on their journey home. Rather than being stored away and only brought out for festivals, the Tirudui ped is used in everyday life, and it becomes a companion as much as an instrument.</p>\n<p>When I watched the Tirudui ped being built and played, its simplicity impressed me most. It has no strings to tune, no metal to clean and no technical system to learn. A player only needs bamboo, air, fingers and memory.</p>\n<p>“An instrument becomes meaningful when it is carried not only in the hand, but in the habits of a community,” says Puraita Gamanga, a Sora cultural activist.</p>\n<h3>A sound that calls people together</h3>\n<p>Beyond its music, the Tirudui ped serves other roles in the Sora community. People play it for their own enjoyment and at social gatherings. It is also highly functional: people can utilise it to call others out to the fields to farm.</p>\n<p>People recognise that when a certain tune is played, it is a call for them to farm work. That makes the instrument both a notification device and a unifying factor.</p>\n<p>Farming depends on timing. Farmers must prepare the fields, plant the seeds, tend the crops and harvest at the right moments. The Tirudui ped helps the community keep to that schedule. People hear it from the hilltops and across the villages, and they gather for shared work.</p>\n<p><a href=\"https://commons.wikimedia.org/wiki/File:Tirudui_Ped;_a_musical_instrument_of_Sora_Community.webm\">In the video below</a> by <a href=\"https://commons.wikimedia.org/w/index.php?title=User:Abhishek_Kumar_Dash&amp;action=edit&amp;redlink=1\">Abhishek Kumar Dash</a>, the artist is demonstrating how to play the instrument. The sound is quiet and melodious to the ears.</p>\n<br>\n\n<h3></h3>\n<h3>Music as memory</h3>\n<p>The Sora has a strong culture that includes music, dancing, and art (such as rock art). Within that tradition, the Tirudui ped is easy to take up, since it needs no costly materials and no specialist training. Therefore, it has great potential to draw more people into music. Someone can listen to it and just decide to learn it. As Puraita Gamanga notes:</p>\n<blockquote><p>Heritage is not only what we preserve in museums; it is also what we continue to hear, play, and pass on.</p></blockquote>\n<p>Elders play it and recall songs from decades ago. Likewise, farmers can recognise its call to farm and react to it instinctively, without anyone speaking. Monali Gamango, a Sora cultural activist, explains, “The Tirudui ped teaches us that culture often survives not through grand monuments, but through small sounds repeated with love.”</p>\n<h3>Preserving the voice</h3>\n<p>Modern technology now meets most communication needs, yet the Tirudui ped still matters culturally. It holds regional knowledge, relies on eco-friendly materials and reflects a community’s empathy and its belief in music’s power to unite people.</p>\n<p>It is, thus, crucial to record information about the Tirudui ped and other similar instruments. Documentation of how people build them, how they sound and how people use them will allow future generations to recognise both how and why the instrument is significant. Video, audio and public repositories can contribute to their inclusion in shared cultural memory.</p>\n<p>As a citizen archivist in the <a href=\"https://diff.wikimedia.org/2026/07/06/documenting-oral-culture-on-wikimedia/\">“Documenting and Disseminating Indic Oral Culture” (IOC 2026)</a> project on Wikimedia projects, I went into the field, built relationships with community members and recorded videos with their permission. I then transcribed the videos and uploaded them to Wikimedia Commons. I wanted anyone to reach this material easily, without compromising the integrity of those whose expertise and ongoing maintenance were recognised.</p>\n<h3>The sound of belonging</h3>\n<p>When I think of the Tirudui ped, I see the hands that carved the bamboo, the leaves that bound it and the fields where its call gathered people to work. I think of the listeners who knew what the tune meant. Thus, we are reminded that music can be functional, personal and even very human. As Panuel Gamango says:</p>\n<blockquote><p>Sometimes, all a community needs to hear is a small bamboo voice — and suddenly, everyone knows it is time to move together.</p></blockquote>\nAbhishek Kumar Dash is a filmmaker, non-profit professional, writer and cultural heritage researcher. His work focuses on Indigenous music, traditional craftsmanship and community knowledge in India. He documents lesser-known practices of the Sora people of Odisha, including the Tirudui ped, a bamboo instrument used for music and for everyday communication. This article has been edited for clarity by <a href=\"https://globalvoices.org/author/amritsufi/\">Amrit Sufi</a>, the project lead of IOC 2026.\n<strong>Written by <a href=\"https://globalvoices.org/author/guest-contributor/\">Guest Contributor</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1166
         },
         {
           "id": "17b61290fdd9",
@@ -220,34 +262,6 @@
           "words": 45
         },
         {
-          "id": "735cd44718ab",
-          "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-          "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Agence France-Presse",
-          "published": "2026-12-24T04:17:18+00:00",
-          "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "526f8b0f6215",
-          "title": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
-          "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "Jude Pierre Louis",
-          "published": "2026-12-24T00:00:00+00:00",
-          "summary": "Although the relationship between the two countries remains complicated, the day-to-day relationship between ordinary Dominican and Haitian people is built on tolerance, acceptance, cohabitation, and even personal bonds.",
-          "full_html": "<p><em>The two countries have a complicated relationship in which tensions intermittently come to the fore</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/\">Global Voices</a></p>\n<p>Image created using <a href=\"https://www.canva.com/pro/\">Canva Pro</a> elements. </p>\n<p>Haiti and the Dominican Republic (DR) may share an island, but these two countries have a very complicated relationship that intermittently comes to the fore. On October 1, for example, when the DR’s national soccer team hosted Haiti’s <a href=\"https://globalvoices.org/2026/06/27/haitis-grenadiers-bring-hope-and-joyful-moments-at-world-cup-2026/\">Grenadiers</a> as part of the 2026–27 <a href=\"https://en.wikipedia.org/wiki/2026–27_CONCACAF_Nations_League\">CONCACAF Nations League</a> and Gold Cup qualifiers, tensions arose.</p>\n<p>The match, which was heavily discussed in the Dominican media, took place at the <a href=\"https://en.wikipedia.org/wiki/Estadio_Olímpico_Félix_Sánchez\">Félix Sánchez Olympic Stadium</a> in Santo Domingo and attracted strong support from both the Haitian community living in the Dominican Republic, as well as members of the Haitian diaspora who travelled to the DR to attend. Haitian fans largely outnumbered Dominicans, as football — easily Haiti’s favourite sport — does not traditionally enjoy the same level of popularity in the DR.</p>\n<h3>A toppled gate leads to a ban</h3>\n<p>Several events spurred anger, including when fans forced open one of the stadium gates because the match was about to start, and the absence of sufficient security personnel to properly manage the situation once the gate gave way. The DR’s sports minister, Kelvin Cruz, accused Haitian supporters of causing the incident and — on behalf of his government — announced that Haiti’s national football team was <a href=\"https://haitiantimes.com/2026/10/03/dominican-republic-bans-haiti-national-team-sports-facilities/\">formally banned</a> from playing in any sporting facility in the country, a statement that was <a href=\"https://www.aljazeera.com/sports/2026/10/3/dominican-republic-bans-haiti-from-its-stadiums-after-football-fans-clash\">supported by</a> Dominican President Luis Abinader.</p>\n<p>A few days after the match, the president of the Dominican Football Federation, José Francisco Deschamps, <a href=\"https://www.diariolibre.com/deportes/futbol/2026/10/07/fedofutbol-se-responsabiliza-por-danos-al-estadio/3681103\">acknowledged</a> that there had been a problem with the event’s organization in terms of both logistics and crowd management.</p>\n<p>Haiti’s 4–1 victory against the DR’s team provoked reactions in the traditional press, digital media, far-right influencers, and ultranationalist politicians <a href=\"https://diarioeco.com.do/no-es-migracion-es-invasion-con-ocupacion-pelegrin-castillo-reacciona-a-incidentes-en-el-estadio-felix-sanchez/\">who began questioning</a> the government’s <a href=\"https://migracion.gob.do/en/migration-has-achieved-an-unprecedented-change-during-the-administration-of-president-luis-abinader/\">migration policy</a> in light of the <a href=\"https://sumundo.do/solo-falta-organizarse-y-tener-un-lider-para-un-rebu-afirma-vinicio-castillo-tras-partido-de-futbol-de-rd-haiti/?utm_source=chatgpt.com\">large Haitian turnout at the match</a>. The Dominican Republic is one of the countries with the largest Haitian expatriate population, <a href=\"https://www.acaps.org/fileadmin/Data_Product/Main_media/20241126_ACAPS_Haiti-_Humanitarian_impact_of_increased_deportations_from_the_Dominican_Republic_.pdf\">where the majority reside illegally</a>. Since assuming leadership on August 16, 2020, Abinader has made the move against illegal Haitian migration a fundamental part of the DR’s national security policy.</p>\n<h3>‘Hispaniola is Haiti’</h3>\n<p>The situation worsened when Haitian star striker <a href=\"https://en.wikipedia.org/wiki/Wilson_Isidor\">Wilson Isidor</a> scored a brace after missing a penalty. He ran toward the Haitian crowd <a href=\"https://www.diariolibre.com/amp/deportes/futbol/2026/10/02/la-hispaniola-es-haiti-esto-es-haiti-dijo-wilson-isidor/3677110\">shouting</a>, “Ici c’est Haïti, Hispaniola c’est Haïti” (“This is Haiti, Hispaniola is Haiti”). <a href=\"https://apnews.com/article/haiti-soccer-dominican-republic-isidor-concacaf-34ee8ca588f6e54b33f6f2723b3a510c\">His statement caused an uproar</a>, as it was considered an offensive provocation to the sovereignty of the Dominican people.</p>\n<p>The day after the match, Dominican senator Omar Fernandez <a href=\"https://www.instagram.com/reels/DeAM5E_pW0A/\">posted a video</a> on his social media accounts in which he calmly but firmly <a href=\"https://www.maximini.com/en/dominican-republic/omar-fernandez-responds-to-the-haitian-footballer-s-remarks-about-la-hispaniola\">emphasised</a> that the island of Hispaniola consists of two independent, sovereign states. Meanwhile, National District Mayor Carolina Mejía <a href=\"https://dominicantoday.com/carolina-mejia-calls-for-sanctions-against-wilson-isidor-over-remarks-about-dominican-republic/\">demanded sanctions</a> against Haiti’s star forward, requesting that Isidor be banned from re-entering the DR.</p>\n<p>Not long afterwards, on October 18, the Haiti-based <a href=\"https://en.wikipedia.org/wiki/Violette_AC\">Violette Athletic Club</a> was scheduled to play the second leg of the CONCACAF Caribbean Cup semi-final against Jamaica’s <a href=\"https://en.wikipedia.org/wiki/Portmore_United_F.C.\">Portmore United FC</a> in the DR. The match was supposed to be held at <a href=\"https://en.wikipedia.org/wiki/Estadio_Cibao_FC\">the Cibao Stadium</a> in Santiago Province, but just 48 hours before kickoff, the group Antigua Orden Dominicana (Ancient Dominican Order) <a href=\"https://hoy.com.do/deportes/futbol/antigua-orden-prohibicion-partido-haitiano-hemos-logrado-nueva-victoria_1105961.html\">launched a campaign</a> to block the game from taking place. The match was eventually played a few days later in Jamaica.</p>\n<h3>Controversy over a canal</h3>\n<p>The previous major source of tension between the two countries was in September 2023, when a group of agricultural entrepreneurs in the municipality of Ouanaminthe, a town in Haiti’s Nord-Est Department that borders the DR’s Dajabon municipality, decided to build a canal from the Massacre River — which Haiti shares with the DR — to irrigate the Maribahoux plain, which produces rice and other crops. The Dominican government strongly opposed the construction of this canal, citing various environmental reasons.</p>\n<p>The local committee, however, refused to stop the work. <a href=\"https://english.elpais.com/international/2023-09-14/dominican-republic-to-close-all-borders-with-haiti-in-a-dispute-over-a-canal.html\">In response</a>, the DR closed its borders, suspended the export of goods (including food products) into Haiti, and deployed armed units to the border. This show of force provoked a strong nationalist reaction from Haitians both at home and abroad, who viewed such actions as interference and an attempt at intimidation. The situation <a href=\"https://newlinesmag.com/spotlight/a-controversial-irrigation-canal-is-a-new-symbol-of-hope-for-haiti/\">created a Haitian solidarity movement</a> lasting several months that worked to complete the irrigation canal.</p>\n<p>The border closure had negative impacts on both sides. The DR experienced a sharp drop in the sales of agricultural products and other goods, while in Haiti there was a strong shortage of products like eggs and chicken. As the months went by, the situation progressively calmed down, and both economic activities and the movement of people eventually resumed.</p>\n<p>Yet, it was a stark reminder that any incident had the potential to reawaken historical tensions, whether in the Dominican Republic or in Haiti. During one of his livestreams, Stephane Pierre-Paul, linguist, teacher and news director at <a href=\"https://en.wikipedia.org/wiki/Radio_Kiskeya\">Radio Télé Kiskeya</a>, <a href=\"https://www.facebook.com/reel/1136521172366243\">set out different historical contexts</a> that have created friction and tension between the two states. His video described various painful moments in the history of both nations, but it also spoke of the ties that exist.</p>\n<h3>A fraught history</h3>\n<p>Before European colonization, the island was known by its Indigenous names: Haiti (Land of High Mountains), Quisqueya (Mother of all Lands), and Bohio (Home). Following <a href=\"https://haitiantimes.com/2026/12/05/christopher-columbus-arrives-hispaniola-december-5-1492/\">Christopher Columbus’s arrival in 1492</a>, the Spanish renamed it Hispaniola and forced the Indigenous population into hard labour, which led to their rapid decline and the subsequent introduction of enslaved Africans.</p>\n<p>By the 1600s, French settlers established control over the western third of the island, eventually naming their colony Saint-Domingue, while the Spanish retained the eastern portion as Santo Domingo. This brutal colonial division and reliance on slave labour set the stage for a massive uprising by enslaved Africans, ultimately paving the way for the struggle for freedom and independence.</p>\n<p>The final battle leading to the independence of the western part of the island <a href=\"https://en.wikipedia.org/wiki/Battle_of_Vertières\">took place</a> on November 18, 1803, in which the slave revolt movement defeated Napoleon’s French army. Haiti <a href=\"https://en.wikipedia.org/wiki/Haitian_Revolution\">proclaimed its independence</a> on January 1, 1804, making it the first independent Black nation and the first state created by a population primarily comprising former enslaved people and mulattoes.</p>\n<p>For Pierre-Paul, however, the unification of the island took place for the first time in 1801. Revisiting the geopolitical context of that era, which led to this unification, he explained, “Starting on January 6, 1801, Toussaint Louverture […] acted on the basis of the Treaty of Basel signed between France and Spain in 1795, in which Spain gave up its claims under the Treaty of Ryswick signed 100 years earlier in 1697.” The entire territory came under French control based on the <a href=\"https://en.wikipedia.org/wiki/Peace_of_Basel\">Treaty of Basel</a>, with a peaceful transfer of authority.</p>\n<p>When <a href=\"https://en.wikipedia.org/wiki/Toussaint_Louverture\">Louverture</a> came to rule the eastern part of the island during this first unification, he freed all Black people who were still enslaved there. His authority lasted until he was deported to France in 1802 following the arrival of the Leclerc expedition, at which point slavery was reinstated on that side of the island. <a href=\"https://en.wikipedia.org/wiki/Jean-Jacques_Dessalines\">Jean-Jacques Dessalines</a> made another attempt to unify the island in 1805, but <a href=\"https://en.wikipedia.org/wiki/First_Empire_of_Haiti\">failed</a> because of strong resistance, which resulted in massacres that helped lay the foundation for centuries of antipathy between the two countries.</p>\n<h3>A tenuous unification</h3>\n<p>The unification of the island was officially achieved in 1822 under the presidency of <a href=\"https://en.wikipedia.org/wiki/Jean-Pierre_Boyer\">Jean-Pierre Boyer</a>, during the pre-independence era, when the eastern part of the island was experiencing societal struggles and political turmoil. Boyer crossed the border with thousands of soldiers, and according to Pierre-Paul, four main factions emerged: “One group wanted to remain under the rule of Spain as their former colonial power; another group fought to join Gran Colombia under the leadership of Simón Bolívar; a third group favoured radical independence; and a fourth faction wanted to join forces with Haiti, even though the country was a brand-new republic.”</p>\n<p>On November 30, 1821, <a href=\"https://en.wikipedia.org/wiki/José_Núñez_de_Cáceres\">José Núñez de Cáceres</a>, one of the leaders of the fourth faction, proclaimed the existence of a republic called La República del Haití Español (the Independent State of Spanish Haiti). “Boyer took advantage of this opportunity to take control of the situation,” Pierre Paul says. “It was not an occupation because there was no recognised Dominican state in the world yet, nor was it an operation done without the consent of the Dominicans. Therefore, it was the unification of the island happening for a second time.”</p>\n<p>While Haitian governance of the entire island under Jean-Pierre Boyer is viewed in Haiti as the unification of the island, on the Dominican side, however, and particularly among the Dominican intellectual and political elite, this period is considered an invasion or a <a href=\"https://en.wikipedia.org/wiki/Haitian_occupation_of_Santo_Domingo\">Haitian military occupation of their territory</a>.</p>\n<p>Nevertheless, during Jean-Pierre Boyer’s rule, the eastern part of the island went through very hard times; his government was harsh and abusive, forcing many people to flee to Mexico and Cuba. Boyer’s rule, says Pierre Paul, “was so backward that he closed the University of Santo Domingo, which was the oldest university in the Americas. This was very serious. He closed schools and decided that only one Constitution would apply: the Haitian Constitution.”</p>\n<p>Despite the fact that this Constitution did not fit the new reality on the other side of the island, the Boyer regime forced it upon them anyway. It also turned a blind eye to theft, looting, and (sometimes fatal) violence against Spanish settlers and their children born on the island, as well as many sexual assaults against Spanish women.”</p>\n<p>In 1843, in an uprising known as the Mouvman Praslen (<a href=\"https://islandluminous.fiu.edu/part04-slide12.html\">Praslin Movement</a>), the western part of the island revolted against Boyer because of his poor governance, corruption, and brutality. The eastern side took advantage of the momentum against the weakening regime to organise in secret. Led by <a href=\"https://en.wikipedia.org/wiki/Juan_Pablo_Duarte\">Juan Pablo Duarte</a> and his secret society <a href=\"https://en.wikipedia.org/wiki/La_Trinitaria_(Dominican_Republic)\">La Trinitaria</a>, they rose against the Haitian administration, defeated the Haitian army, and declared Dominican independence on February 27, 1844. All subsequent Haitian military campaigns aimed at retaking the eastern part of the island failed.</p>\n<h3>The Trujillo years</h3>\n<p>These events created a deep fracture between the two nations, and another tragedy left an indelible stain in October 1937, when Dominican dictator <a href=\"https://en.wikipedia.org/wiki/Rafael_Trujillo\">Rafael Leónidas Trujillo</a> launched a massive killing campaign — known as <a href=\"https://en.wikipedia.org/wiki/Rafael_Trujillo#Parsley_massacre\">the Parsley Massacre</a> — against Haitians living in the border areas.</p>\n<p>According to historical estimates, Pierre Paul says, “between 20,000 and 30,000 Haitians lost their lives in a racially motivated massacre, which looked like an ethnic cleansing campaign.” Trujillo <a href=\"https://en.wikipedia.org/wiki/Rafael_Trujillo#Parsley_massacre\">claimed</a> that Haiti was harbouring his former Dominican political opponents.</p>\n<p>Trujillo <a href=\"https://en.wikipedia.org/wiki/Rafael_Trujillo#Early_life\">had Haitian roots</a> through his grandmother, Luisa Ercina Chevalier — and he was not the only Dominican leader with Haitian family ties. Former Dominican president <a href=\"https://en.wikipedia.org/wiki/Ulises_Heureaux\">Ulises Heureaux</a>, who governed the Dominican Republic from 1887 to 1899, also had Haitian origins, as did Professor <a href=\"https://en.wikipedia.org/wiki/José_Francisco_Peña_Gómez\">José Francisco Peña Gómez</a>, a prominent political leader in the DR, whose parents were Haitian.</p>\n<h3>The stress of statelessness</h3>\n<p>The history of these two peoples is marked by many deep wounds; another sad chapter occurred in 2013 when, under pressure from powerful ultranationalist groups in the DR, the Constitutional Court issued a retroactive ruling (<a href=\"https://kennedyhumanrights.org/litigation/dominicans-of-haitian-descent-in-dominican-face-statelessness/\">Ruling 168-13</a>) that stripped citizenship from tens of thousands of Dominicans of Haitian descent, dating back to their parents and grandparents.</p>\n<p>The move left people stateless simply because of their origins, which <a href=\"https://cmsny.org/dr-statelessness-problem-appleby-102323/\">sparked outrage</a> among international human rights organisations fighting against statelessness. One ripple effect is that Haitians sometimes become victims of violence — as in the tragic case of Stephora Anne-Mircie Joseph, an 11-year-old Haitian schoolgirl who <a href=\"https://esendom.com/opinin/2025/12/8/stephora-anne-mircie-joseph-when-a-childs-death-exposes-a-nations-failures\">died under troubling circumstances</a> involving anti-Haitian bullying and severe negligence during a school trip at a swimming pool in Santiago.</p>\n<h3>A fine balance</h3>\n<p>The majority of Haitians employed in construction and agriculture <a href=\"https://www.dol.gov/taxonomy/country/dominican-republic\">work under harsh conditions</a> without any social protection or labour safety guarantees.</p>\n<p>At the same time, some Haitians in the DR have been <a href=\"https://elnuevodiario.com.do/pn-investiga-tres-haitianos-acusados-de-robo-y-abuso-sexual-en-montecristi/\">involved in criminal acts</a> that include burglary, sexual violence and murder, sometimes in collaboration with Dominican accomplices.</p>\n<p>An October 2026 United Nations (UN) report on gang violence in Haiti <a href=\"https://haitiantimes.com/2026/10/12/u-n-report-links-dominican-republic-ammunition-to-haiti-gangs/\">documented</a> that nearly 900,000 rounds of ammunition originating from Dominican military and police stockpiles ended up in the hands of criminal gangs in Haiti.</p>\n<p>This is not the first time that investigative reports by the UN Security Council and other international institutions have <a href=\"https://www.unodc.org/unodc/en/frontpage/2023/March/firearms--drug-trafficking-feeding-haitis-cascading-security-crises_-new-unodc-assessment.html\">established</a> that heavy trafficking of weapons and ammunition takes place across the Haitian-Dominican border, with the DR often serving as a transit corridor for this type of illegal traffic.</p>\n<p>The relationship between the two countries remains complicated. In the Dominican media, ultranationalist groups have a strong presence, and they have been gaining even more influence through social media. Despite these realities, the day-to-day relationship between ordinary Dominican and Haitian people is built on tolerance, acceptance, cohabitation, and even personal bonds.</p>\n<p>Economic ties between the two countries are also very strong: Haiti remains one of the DR’s primary trade partners, the majority of the DR’s manual labour in construction and agriculture comes from Haitian workers, and a significant number of Haitian students are educated at private Dominican schools and universities.</p>\n<p>Since the widespread outbreak of <a href=\"https://globalvoices.org/2026/11/09/from-a-quiet-life-to-the-terror-of-armed-gangs-the-story-of-haitis-kenscoff-district/\">gang violence in Haiti</a>, tens of thousands of Haitians have been forced to move to the DR, even though Dominican immigration policies make it difficult. The majority live off remittances sent by their families in the diaspora, but a portion of these funds also comes from Haiti.</p>\n<p>While the relations between these two neighbouring states constantly shift between warm and cold, both history and geography have forced them to coexist, albeit in very different realities.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/jude-pierre-louis/\">Jude Pierre Louis</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 2268
-        },
-        {
           "id": "1cd44f4be2bc",
           "title": "The doctor taking on India's healthcare giants to save children",
           "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
@@ -260,20 +274,6 @@
           "license": "",
           "license_url": "",
           "words": 14
-        },
-        {
-          "id": "bb55c0946b52",
-          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-23T01:18:57+00:00",
-          "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
         }
       ]
     },
@@ -283,46 +283,46 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "e2544f4062cb",
-          "title": "We need longer tables to counter hate crime in the UK – not higher walls | Aamna Mohdin",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/24/hate-crime-uk-community-sarah-mullally-archbishop-canterbury",
+          "id": "3d3234ba56c7",
+          "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Aamna Mohdin",
-          "published": "2026-12-24T14:00:28+00:00",
-          "summary": "Interfaith work, particularly around food, bears fruit. What if we invested as seriously in bringing communities together as we do in protecting them from attack?",
+          "author": "Helen Pilcher",
+          "published": "2026-12-25T12:00:52+00:00",
+          "summary": "A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected to crack a smile.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 25
+          "words": 40
         },
         {
-          "id": "fc55b6ded41c",
-          "title": "A healthy economy is one that improves the lives of all Australians. Or is that a Christmas wish too far? | Brad Chilcott",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/a-healthy-economy-is-one-that-improves-the-lives-of-all-australians",
+          "id": "0cd6c793585a",
+          "title": "2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-year-political-cartoons-nigel-farage-rise-ai",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Brad Chilcott",
-          "published": "2026-12-24T14:00:25+00:00",
-          "summary": "Company profits and prices soar as the quality of services goes down. It’s clear who is paying most for the broken economy I spent $4 on a single avocado last week. Priced by item, rather than weight. It’s going to be an expensive Christmas.",
+          "author": "Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
+          "published": "2026-12-25T07:00:47+00:00",
+          "summary": "Our cartoonists look back at a year of covering a new PM and emerging tech threats – along with old favourites Trump and Farage If it has been a tumultuous year for writers, Guardian cartoonists have also been obliged to draw on all their ingenuity…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 44
+          "words": 45
         },
         {
-          "id": "bf6f29e14f48",
-          "title": "A mystery in my apartment building offered a twist on the Christmas story | Yahia Lababidi",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/24/baby-jesus-christmas-nativity",
+          "id": "73ca723b2044",
+          "title": "The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Yahia Lababidi",
-          "published": "2026-12-24T11:00:04+00:00",
-          "summary": "When the baby Jesus went missing from our nativity scene, the ensuing explanations inspired some spiritual reflection A Christmas past, a rather curious crime was committed in the lobby of our apartment building in Florida: the theft of the infant Jesus.",
+          "author": "Paul Nurse",
+          "published": "2026-12-25T06:00:45+00:00",
+          "summary": "A moonshot experiment proved that human and yeast cells were controlled by similar genes – which are shared, therefore, by all life forms in between When the Guardian asked me to write something about my “best year” in scientific research, I thought back over the…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 41
+          "words": 45
         },
         {
           "id": "4b2204254232",
@@ -365,34 +365,6 @@
           "license": "",
           "license_url": "",
           "words": 22
-        },
-        {
-          "id": "33575aa74533",
-          "title": "Dinosaurs: the best of 2026 research",
-          "url": "https://theconversation.com/dinosaurs-the-best-of-2026-research-299109",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Richard Butler, Professor of Palaeobiology, University of Birmingham",
-          "published": "2026-12-23T12:25:47+00:00",
-          "summary": "We’re in a golden age of palaentology.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 7
-        },
-        {
-          "id": "f5efca71abcf",
-          "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
-          "url": "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Peter C. Pugsley, Associate Professor, College of Creative Arts, Design and Humanities, Adelaide University",
-          "published": "2026-12-23T02:19:34+00:00",
-          "summary": "Eastwood, who died at 96, could have been content with simply being a movie star. Instead, he made a lifelong contribution to cinema.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
         }
       ]
     },
@@ -401,6 +373,48 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "50be77c001dd",
+          "title": "Factorial acquires Kenjo and Agyn to deepen German AI push",
+          "url": "https://thefintechtimes.com/ai-ml/factorial-acquires-kenjo-and-agyn-deepen-german-ai-push",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-25T12:32:02+00:00",
+          "summary": "Factorial acquires Kenjo and Agyn to deepen German AI push ai_editor Fri, 11 Dec 2026 - 05:37",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "c71b0519eb19",
+          "title": "Extended and Circle agree $7.5m XTEN purchase over two years",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/extended-and-circle-agree-75m-xten-purchase-over-two-years",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-25T10:17:02+00:00",
+          "summary": "Extended and Circle agree $7.5m XTEN purchase over two years ai_editor Fri, 11 Dec 2026 - 05:37",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "9d61146e16ae",
+          "title": "Payit lets UAE-bound workers open accounts before they arrive",
+          "url": "https://thefintechtimes.com/banking/payit-lets-uae-bound-workers-open-accounts-they-arrive",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-25T09:02:02+00:00",
+          "summary": "Payit lets UAE-bound workers open accounts before they arrive ai_editor Tue, 22 Dec 2026 - 05:28",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
         {
           "id": "1eae64506790",
           "title": "Majority of Cloudflare connections are now post-quantum encrypted",
@@ -414,48 +428,6 @@
           "license": "",
           "license_url": "",
           "words": 23
-        },
-        {
-          "id": "112c8218f8a6",
-          "title": "Blaaiz acquires Knit to bring stablecoin settlement in-house",
-          "url": "https://thefintechtimes.com/payments/blaaiz-acquires-knit-bring-stablecoin-settlement-house",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-24T16:02:02+00:00",
-          "summary": "Blaaiz acquires Knit to bring stablecoin settlement in-house ai_editor Wed, 23 Dec 2026 - 05:24",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "293cbe9af831",
-          "title": "myTU data: kids' game and app spending jumps 38% at Christmas",
-          "url": "https://thefintechtimes.com/banking/mytu-data-kids-game-and-app-spending-jumps-38-christmas",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-24T14:47:02+00:00",
-          "summary": "myTU data: kids' game and app spending jumps 38% at Christmas ai_editor Fri, 11 Dec 2026 - 05:37",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "22a0c7ad027e",
-          "title": "Adaptive Insurance's Mike Gulla on parametric's honest test",
-          "url": "https://thefintechtimes.com/insurance/adaptive-insurances-mike-gulla-parametrics-honest-test",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-24T13:20:38+00:00",
-          "summary": "Adaptive Insurance's Mike Gulla on parametric's honest test ai_editor Thu, 24 Dec 2026 - 13:15",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
         },
         {
           "id": "6a4f3c89db4c",
@@ -533,34 +505,6 @@
           "license": "US Government work (public domain)",
           "license_url": "",
           "words": 23
-        },
-        {
-          "id": "be6cac5ce5e5",
-          "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
-          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
-          "source": "Federal Register – IRS",
-          "section": "tax-policy",
-          "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-12-23T05:00:00+00:00",
-          "summary": "This document contains final regulations providing that the refunded portion of certain refundable Federal income tax credits available to individuals is a \"Federal public benefit\" under the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA).",
-          "full_html": null,
-          "license": "US Government work (public domain)",
-          "license_url": "",
-          "words": 37
-        },
-        {
-          "id": "0262bb9df5ae",
-          "title": "Premium Tax Credit; Correction",
-          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26176/premium-tax-credit-correction",
-          "source": "Federal Register – IRS",
-          "section": "tax-policy",
-          "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-12-23T05:00:00+00:00",
-          "summary": "This document corrects a notice of proposed rulemaking (REG- 101576-26) published in the Federal Register on October 15, 2026, modifying regulations applicable to the premium tax credit (PTC) in order to reflect statutory changes.",
-          "full_html": null,
-          "license": "US Government work (public domain)",
-          "license_url": "",
-          "words": 34
         },
         {
           "id": "f4ea96e3097e",
@@ -745,6 +689,34 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
+          "id": "836f062e5b6f",
+          "title": "21 of our favorite Fast Company stories of 2026",
+          "url": "https://www.fastcompany.com/91650889/the-best-fast-company-stories-of-2026-best-of-lists-2026-journalism-magazines-innovation",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Jonathan Gluck",
+          "published": "2026-12-25T11:30:55+00:00",
+          "summary": "The holiday season is about joy, gratitude, and, of course, best-of lists. And so, as 2026 comes to a close, my colleagues and I would like to share our picks for some of our favorite Fast Company stories of the year. It’s an eclectic mix.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "739ed9f5f5d9",
+          "title": "What’s open and closed on Christmas Day 2026? Fast food, grocery stores, Walmart, Costco, Kroger, and more",
+          "url": "https://www.fastcompany.com/91662962/whats-open-and-closed-on-christmas-day-2026-fast-food-retail-stores-walmart-costco-and-more",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Shannon Cudd",
+          "published": "2026-12-25T11:21:00+00:00",
+          "summary": "After a busy month full of end-of-year meetings, budgets, respiratory illnesses, and parties, the big day is finally here. Today (Thursday, December 25, 2026) is Christmas Day.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
           "id": "c556a47a1de8",
           "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -759,36 +731,8 @@
           "words": 35
         },
         {
-          "id": "c5edae1fb0e0",
-          "title": "Pizza Hut has delivered its promise to close hundreds of stores this year: Here’s the updated grim tally",
-          "url": "https://www.fastcompany.com/91663743/pizza-hut-store-closures-list-updated-2026-franchise-disclosure",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Jennifer Mattson",
-          "published": "2026-12-24T20:17:00+00:00",
-          "summary": "It’s been a tough year for quick-service restaurants, dominated by franchisee bankruptcies, store closures, and declining foot traffic across many chains.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "54e53b7f875a",
-          "title": "The most underpriced infrastructure bet of the decade",
-          "url": "https://www.fastcompany.com/91663170/the-most-underpriced-infrastructure-bet-of-the-decade",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Kevin Gast",
-          "published": "2026-12-24T19:26:00+00:00",
-          "summary": "Infrastructure spending in the U.S. is entering a new supercycle. Trillions of dollars are being invested in the systems that keep the modern economy running, including power grids, chip fabs, data centers, and transmission lines.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 35
-        },
-        {
           "id": "0906188ab5b1",
-          "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
           "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
