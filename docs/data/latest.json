@@ -2,48 +2,36 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-25",
-    "date_long": "Friday, 25 December 2026",
+    "date": "2026-12-26",
+    "date_long": "Saturday, 26 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-25T19:43+05:30",
+    "generated_at": "2026-12-26T04:39+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 45,
-    "reading_minutes": 11,
-    "source_count": 23,
+    "reading_minutes": 10,
+    "source_count": 24,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
-      "editorials-opinion": 6,
-      "fintech-taxtech": 8,
-      "tax-policy": 5,
-      "product-analysis": 8,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 7,
+      "tax-policy": 8,
+      "product-analysis": 4,
       "business-trends": 8
     },
     "keywords": [
       {
         "term": "christmas",
-        "count": 7
+        "count": 5
       },
       {
-        "term": "likely",
-        "count": 4
-      },
-      {
-        "term": "trump",
+        "term": "people",
         "count": 4
       },
       {
         "term": "companies",
-        "count": 4
-      },
-      {
-        "term": "people",
-        "count": 3
-      },
-      {
-        "term": "research",
         "count": 3
       },
       {
@@ -51,15 +39,27 @@
         "count": 3
       },
       {
-        "term": "reported",
+        "term": "close",
         "count": 3
       },
       {
-        "term": "travel disrupted",
+        "term": "capital",
+        "count": 3
+      },
+      {
+        "term": "itat",
+        "count": 3
+      },
+      {
+        "term": "order",
+        "count": 3
+      },
+      {
+        "term": "need outcome",
         "count": 2
       },
       {
-        "term": "guardian view",
+        "term": "product discovery",
         "count": 2
       },
       {
@@ -67,7 +67,7 @@
         "count": 2
       },
       {
-        "term": "product discovery",
+        "term": "form keynote",
         "count": 2
       }
     ],
@@ -103,22 +103,22 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,812.00",
-        "change_pct": 2.76,
+        "display": "50,019.00",
+        "change_pct": 1.83,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,591.66",
-        "change_pct": 1.74,
+        "display": "1,592.91",
+        "change_pct": 2.11,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "EBITDA",
-    "definition": "Earnings Before Interest, Taxes, Depreciation, and Amortization—a measure of a company's overall financial performance.",
+    "term": "Liquidity",
+    "definition": "The ease with which an asset, security, or commodity can be converted into ready cash without affecting its market price.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
@@ -136,88 +136,74 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "90aff02431b9",
-          "title": "China warns of global economic chaos over US chip law",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
+          "id": "c35c4922ba4a",
+          "title": "‘No offence’: Delhi court dismisses plea seeking FIR against Nishikant Dubey for remarks on former CEC",
+          "url": "https://indianexpress.com/article/india/no-offence-delhi-court-dismisses-plea-seeking-fir-against-nishikant-dubey-for-remarks-on-former-cec-11021273/",
+          "source": "The Indian Express – India",
           "section": "national-international",
-          "author": "",
-          "published": "2026-12-25T14:01:20+00:00",
-          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "author": "Nirbhay Thakur",
+          "published": "2026-12-25T22:53:42+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 15
+          "words": 0
+        },
+        {
+          "id": "c89fbb4aa13f",
+          "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-25T22:23:34+00:00",
+          "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "2e0146ffa6c1",
+          "title": "Faith leaders warn AI personhood would harm society",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Jennifer Ludden",
+          "published": "2026-12-25T22:23:20+00:00",
+          "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "1796e4ad86c8",
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-25T22:13:39+00:00",
+          "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
         },
         {
           "id": "95a6ef938012",
-          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
           "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-25T13:26:26+00:00",
-          "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+          "published": "2026-12-25T21:15:05+00:00",
+          "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "eb95bf02432b",
-          "title": "Russia says ceasefire holding as both sides report thousands of violations",
-          "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-          "source": "Al Jazeera",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-25T13:23:27+00:00",
-          "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "c69e6aa8fcf4",
-          "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-          "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-          "source": "Al Jazeera",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-25T12:38:55+00:00",
-          "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "4802a2fc5fb0",
-          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "The Associated Press",
-          "published": "2026-12-25T12:21:37+00:00",
-          "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
-          "id": "23c24982b69a",
-          "title": "How AI companies can avoid paying their fair share",
-          "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Cooper Katz McKim",
-          "published": "2026-12-25T12:00:00+00:00",
-          "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
+          "words": 19
         },
         {
           "id": "ccf63a5ae11e",
@@ -274,6 +260,20 @@
           "license": "",
           "license_url": "",
           "words": 14
+        },
+        {
+          "id": "bb55c0946b52",
+          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-23T01:18:57+00:00",
+          "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
         }
       ]
     },
@@ -282,6 +282,48 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "928704e82a21",
+          "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-25T17:30:01+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "1ee4e1b072fe",
+          "title": "This year I spoke out about predatory behaviour – and discovered an army of people who care | Lucy Beaumont",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/lucy-beaumont-channel-4-christmas-message-predatory-behaviour",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Lucy Beaumont",
+          "published": "2026-12-25T15:05:55+00:00",
+          "summary": "I want to see workplaces where you can raise a concern – and be listened to.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "009a976cb39b",
+          "title": "What other tests can you do on Boxing Day? | Jess Harwood",
+          "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/26/what-other-tests-can-you-do-on-boxing-day",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Jess Harwood",
+          "published": "2026-12-25T14:00:55+00:00",
+          "summary": "Did anything get hacked during Christmas lunch? Continue reading...",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 9
+        },
         {
           "id": "3d3234ba56c7",
           "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
@@ -297,60 +339,32 @@
           "words": 40
         },
         {
-          "id": "0cd6c793585a",
-          "title": "2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-year-political-cartoons-nigel-farage-rise-ai",
-          "source": "The Guardian – Opinion",
+          "id": "91b8b911a4e7",
+          "title": "For Viksit Bharat, a new Arthashastra",
+          "url": "https://indianexpress.com/article/opinion/columns/for-viksit-bharat-a-new-arthashastra-11020898/",
+          "source": "The Indian Express – Opinion",
           "section": "editorials-opinion",
-          "author": "Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
-          "published": "2026-12-25T07:00:47+00:00",
-          "summary": "Our cartoonists look back at a year of covering a new PM and emerging tech threats – along with old favourites Trump and Farage If it has been a tumultuous year for writers, Guardian cartoonists have also been obliged to draw on all their ingenuity…",
+          "author": "Shashank R Joshi, Priyam Gandhi Mody",
+          "published": "2026-12-25T10:42:37+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 0
         },
         {
-          "id": "73ca723b2044",
-          "title": "The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes",
-          "source": "The Guardian – Opinion",
+          "id": "5a62ec5db807",
+          "title": "For Opposition, lessons in political civility from Atal Bihari Vajpayee",
+          "url": "https://indianexpress.com/article/opinion/columns/for-opposition-lessons-from-atal-bihari-vajpayee-11020896/",
+          "source": "The Indian Express – Opinion",
           "section": "editorials-opinion",
-          "author": "Paul Nurse",
-          "published": "2026-12-25T06:00:45+00:00",
-          "summary": "A moonshot experiment proved that human and yeast cells were controlled by similar genes – which are shared, therefore, by all life forms in between When the Guardian asked me to write something about my “best year” in scientific research, I thought back over the…",
+          "author": "Ram Madhav",
+          "published": "2026-12-25T10:35:55+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "4b2204254232",
-          "title": "The Guardian view on the star of Bethlehem: modern humanity needs its guiding lights too. | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/23/the-guardian-view-on-the-star-of-bethlehem-modern-humanity-needs-its-guiding-lights-too",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-23T18:30:39+00:00",
-          "summary": "A study has concluded that the astronomy in the gospel of Matthew does not stand up to scientific scrutiny. There is, though, a bigger picture to consider For followers of astronomy and celestial matters in general, it has been an unusually lively buildup to Christmas.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "8272f3ae78a1",
-          "title": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
-          "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-23T18:25:39+00:00",
-          "summary": "The president longs for a distraction from political difficulties.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 9
+          "words": 0
         },
         {
           "id": "567e44c5a7f5",
@@ -365,6 +379,20 @@
           "license": "",
           "license_url": "",
           "words": 22
+        },
+        {
+          "id": "33575aa74533",
+          "title": "Dinosaurs: the best of 2026 research",
+          "url": "https://theconversation.com/dinosaurs-the-best-of-2026-research-299109",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Richard Butler, Professor of Palaeobiology, University of Birmingham",
+          "published": "2026-12-23T12:25:47+00:00",
+          "summary": "We’re in a golden age of palaentology.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 7
         }
       ]
     },
@@ -373,6 +401,20 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "fd55efd69ee1",
+          "title": "Optima Legal rolls out QES remortgage signing with four lenders",
+          "url": "https://thefintechtimes.com/banking/optima-legal-rolls-out-qes-remortgage-signing-four-lenders",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-25T14:47:02+00:00",
+          "summary": "Optima Legal rolls out QES remortgage signing with four lenders ai_editor Fri, 11 Dec 2026 - 05:37",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
         {
           "id": "50be77c001dd",
           "title": "Factorial acquires Kenjo and Agyn to deepen German AI push",
@@ -402,20 +444,6 @@
           "words": 17
         },
         {
-          "id": "9d61146e16ae",
-          "title": "Payit lets UAE-bound workers open accounts before they arrive",
-          "url": "https://thefintechtimes.com/banking/payit-lets-uae-bound-workers-open-accounts-they-arrive",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-25T09:02:02+00:00",
-          "summary": "Payit lets UAE-bound workers open accounts before they arrive ai_editor Tue, 22 Dec 2026 - 05:28",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
           "id": "1eae64506790",
           "title": "Majority of Cloudflare connections are now post-quantum encrypted",
           "url": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -442,20 +470,6 @@
           "license": "",
           "license_url": "",
           "words": 29
-        },
-        {
-          "id": "e0c51d05028e",
-          "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
-          "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-23T16:23:00+00:00",
-          "summary": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
         },
         {
           "id": "ba6355a43ad8",
@@ -505,6 +519,48 @@
           "license": "US Government work (public domain)",
           "license_url": "",
           "words": 23
+        },
+        {
+          "id": "e968e45f35f8",
+          "title": "Clerical Error in Form 10BB Rectifiable u/s 154 of Income Tax Act: ITAT Allows S. 11 Exemption to Charitable Trust [Read Order]",
+          "url": "https://www.taxscan.in/income-tax/clerical-error-in-form-10bb-rectifiable-us-154-of-income-tax-act-itat-allows-s-11-exemption-to-charitable-trust-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kalyani B. Nair",
+          "published": "2026-12-24T15:42:01+00:00",
+          "summary": "Rectification u/s 154 of the Income Tax Act is permissible for a clerical error in Form 10BB",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "3402e661061d",
+          "title": "ITAT Directs Consistent Fair Market Valuation of Jointly Owned Property While Computing Long-Term Capital Gains [Read Order]",
+          "url": "https://www.taxscan.in/income-tax/itat-directs-consistent-fair-market-valuation-of-jointly-owned-property-while-computing-long-term-capital-gains-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kalyani B. Nair",
+          "published": "2026-12-24T14:34:03+00:00",
+          "summary": "FMV of a jointly owned property, once finalised for one co-owner, must be consistently adopted for other co-owners while computing LTCG",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "0523c60344cb",
+          "title": "PCIT Approval Insufficient for Reopening Beyond 3 Years u/s 151(ii) of Income Tax Act: ITAT Quashes Reassessment [Read Order]",
+          "url": "https://www.taxscan.in/income-tax/pcit-approval-insufficient-for-reopening-beyond-3-years-us-151ii-of-income-tax-act-itat-quashes-reassessment-read-order",
+          "source": "Taxscan (India)",
+          "section": "tax-policy",
+          "author": "Kalyani B. Nair",
+          "published": "2026-12-24T14:33:56+00:00",
+          "summary": "Absence of sanction from the competent authority rendered the reassessment proceedings invalid",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
         },
         {
           "id": "f4ea96e3097e",
@@ -598,48 +654,6 @@
           "words": 41
         },
         {
-          "id": "a1cc06fede89",
-          "title": "Is Scrum Still Relevant for Product Managers?",
-          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
-          "source": "Roman Pichler",
-          "section": "product-analysis",
-          "author": "Roman Pichler",
-          "published": "2026-12-14T08:55:52+00:00",
-          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "2c0c968ff1c7",
-          "title": "Why Product Management is Still Hard",
-          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
-          "source": "Roman Pichler",
-          "section": "product-analysis",
-          "author": "Roman Pichler",
-          "published": "2026-11-24T11:53:39+00:00",
-          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "b9e63452c6bd",
-          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
-          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
-          "source": "BA Times",
-          "section": "product-analysis",
-          "author": "Michael Roy",
-          "published": "2026-11-09T14:38:54+00:00",
-          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
           "id": "21f59dea13c6",
           "title": "AI and the Future of the Product Role",
           "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
@@ -666,20 +680,6 @@
           "license": "",
           "license_url": "",
           "words": 34
-        },
-        {
-          "id": "95ac88e87dd6",
-          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
-          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
-          "source": "BA Times",
-          "section": "product-analysis",
-          "author": "Mohanaraman Namasivayam",
-          "published": "2026-07-29T19:43:39+00:00",
-          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
         }
       ]
     },
@@ -688,6 +688,20 @@
       "title": "Emerging Business Trends & New Vocabulary",
       "kicker": "Ideas & Idioms",
       "articles": [
+        {
+          "id": "90aff02431b9",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-25T14:01:20+00:00",
+          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
         {
           "id": "836f062e5b6f",
           "title": "21 of our favorite Fast Company stories of 2026",
@@ -745,20 +759,6 @@
           "words": 26
         },
         {
-          "id": "d915091996cb",
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-24T16:40:54+00:00",
-          "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
           "id": "82d1d3a3f364",
           "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
           "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
@@ -773,6 +773,20 @@
           "words": 12
         },
         {
+          "id": "221d5fba85d4",
+          "title": "Why tech made us feel insane this year",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Amanda Silberling",
+          "published": "2026-12-24T16:01:28+00:00",
+          "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
           "id": "5371601402ce",
           "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
           "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
@@ -785,20 +799,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "86f6fc738b06",
-          "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-          "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Aisha Down",
-          "published": "2026-12-23T14:38:20+00:00",
-          "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     }
@@ -807,13 +807,6 @@
     {
       "name": "Al Jazeera",
       "site": "https://www.aljazeera.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "BA Times",
-      "site": "https://www.batimes.com",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -882,13 +875,6 @@
       "full_text": false
     },
     {
-      "name": "Roman Pichler",
-      "site": "https://www.romanpichler.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
       "name": "Silicon Valley Product Group",
       "site": "https://www.svpg.com",
       "license": "",
@@ -905,6 +891,13 @@
     {
       "name": "Tax Justice Network",
       "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Taxscan (India)",
+      "site": "https://www.taxscan.in",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -964,17 +957,30 @@
       "license": "",
       "license_url": "",
       "full_text": false
+    },
+    {
+      "name": "The Indian Express – India",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Indian Express – Opinion",
+      "site": "https://indianexpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
     }
   ],
   "errors": [
-    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
-    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
-    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
-    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Roman Pichler: HTTPSConnectionPool(host='www.romanpichler.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.romanpichler.com', port=443) at 0x7f63834ab590>, 'Connection to www.romanpichler.com timed out. (connect timeout=20)'))",
+    "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
+    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
     "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
