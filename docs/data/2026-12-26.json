@@ -5,61 +5,57 @@
     "date": "2026-12-26",
     "date_long": "Saturday, 26 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-26T04:39+05:30",
+    "generated_at": "2026-12-26T19:08+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 45,
-    "reading_minutes": 10,
-    "source_count": 24,
-    "full_text_count": 1,
+    "total_articles": 44,
+    "reading_minutes": 5,
+    "source_count": 23,
+    "full_text_count": 0,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
-      "fintech-taxtech": 7,
+      "fintech-taxtech": 6,
       "tax-policy": 8,
       "product-analysis": 4,
       "business-trends": 8
     },
     "keywords": [
       {
-        "term": "christmas",
-        "count": 5
-      },
-      {
         "term": "people",
         "count": 4
       },
       {
-        "term": "companies",
+        "term": "reported",
         "count": 3
       },
       {
-        "term": "editor",
+        "term": "home",
         "count": 3
       },
       {
-        "term": "close",
+        "term": "kerala",
         "count": 3
       },
       {
-        "term": "capital",
+        "term": "security",
         "count": 3
       },
       {
-        "term": "itat",
+        "term": "state",
         "count": 3
       },
       {
-        "term": "order",
+        "term": "something",
         "count": 3
       },
       {
-        "term": "need outcome",
-        "count": 2
+        "term": "better",
+        "count": 3
       },
       {
-        "term": "product discovery",
+        "term": "global economy",
         "count": 2
       },
       {
@@ -67,7 +63,11 @@
         "count": 2
       },
       {
-        "term": "form keynote",
+        "term": "need outcome",
+        "count": 2
+      },
+      {
+        "term": "product discovery",
         "count": 2
       }
     ],
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "50,019.00",
-        "change_pct": 1.83,
+        "display": "49,371.00",
+        "change_pct": -0.46,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,592.91",
-        "change_pct": 2.11,
+        "display": "1,576.51",
+        "change_pct": -0.6,
         "source": "CoinGecko"
       }
     ]
@@ -122,9 +122,9 @@
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 25",
-    "definition": "edit · refresh · view Word of the day for December 25 Christmas beetle n (Australia, South Africa) Any of the scarab beetles of the genus Anoplognathus, which are abundant in December and January around Christmas time. (South Africa, regional)…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261225000000/en",
+    "word": "Word of the day for December 26",
+    "definition": "edit · refresh · view Word of the day for December 26 Christmahanukwanzakah n (US, humorous) A fictional holiday in December combining aspects of Christmas, Hanukkah, and Kwanzaa into one festival.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261226000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,13 +136,55 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "c35c4922ba4a",
-          "title": "‘No offence’: Delhi court dismisses plea seeking FIR against Nishikant Dubey for remarks on former CEC",
-          "url": "https://indianexpress.com/article/india/no-offence-delhi-court-dismisses-plea-seeking-fir-against-nishikant-dubey-for-remarks-on-former-cec-11021273/",
+          "id": "c89fbb4aa13f",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-26T13:05:14+00:00",
+          "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "6b765e4417a6",
+          "title": "What to expect as Serbia heads to key presidential election?",
+          "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-26T13:00:57+00:00",
+          "summary": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "56340134cd82",
+          "title": "Perspective: Another year, another chat with the man in the big red suit",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Scott Simon",
+          "published": "2026-12-26T13:00:00+00:00",
+          "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "ead80c677337",
+          "title": "Husband of ‘Kumbh Mela viral girl’ arrested from Kerala as MP police swoop in on residence",
+          "url": "https://indianexpress.com/article/india/kumbh-mela-viral-girl-monalisa-husband-arrested-kerala-mp-police-pocso-case-11021978/",
           "source": "The Indian Express – India",
           "section": "national-international",
-          "author": "Nirbhay Thakur",
-          "published": "2026-12-25T22:53:42+00:00",
+          "author": "Shaju Philip",
+          "published": "2026-12-26T12:51:25+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -150,130 +192,88 @@
           "words": 0
         },
         {
-          "id": "c89fbb4aa13f",
-          "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-25T22:23:34+00:00",
-          "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
-        },
-        {
-          "id": "2e0146ffa6c1",
-          "title": "Faith leaders warn AI personhood would harm society",
-          "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Jennifer Ludden",
-          "published": "2026-12-25T22:23:20+00:00",
-          "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
-        },
-        {
-          "id": "1796e4ad86c8",
-          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+          "id": "cc452220385a",
+          "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-25T22:13:39+00:00",
-          "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+          "published": "2026-12-26T12:38:46+00:00",
+          "summary": "Interior minister orders security units to deploy after Iran-backed armed group warns residents to stay away from area.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "f8ff97e1807b",
+          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-26T12:10:29+00:00",
+          "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "dbf991f6e4b9",
+          "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+          "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Eromo Egbejule in Port Harcourt and Yenagoa",
+          "published": "2026-12-26T12:00:22+00:00",
+          "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "09670392f8ef",
+          "title": "Boko Haram attack kills dozens of Chadian soldiers",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-26T11:32:03+00:00",
+          "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "3ae279782a72",
+          "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Angélica Franganillo Diaz in Miami",
+          "published": "2026-12-26T11:00:21+00:00",
+          "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "dc430bd9f5f5",
+          "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-26T02:46:24+00:00",
+          "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
-        },
-        {
-          "id": "95a6ef938012",
-          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-25T21:15:05+00:00",
-          "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "ccf63a5ae11e",
-          "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-          "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Chris Baraniuk",
-          "published": "2026-12-25T05:00:46+00:00",
-          "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
-        },
-        {
-          "id": "7359246019a6",
-          "title": "Tirudui ped: A bamboo voice that carries a community in India",
-          "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "Guest Contributor",
-          "published": "2026-12-25T00:00:00+00:00",
-          "summary": "The Tirudui ped is a small bamboo wind instrument of the Sora people in southern Odisha. It calls farmers to the fields besides playing music, as documented by Wikimedia Commons.",
-          "full_html": "<p><em>‘An instrument becomes meaningful when it is carried in the habits of a community’</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/\">Global Voices</a></p><a href=\"https://commons.wikimedia.org/wiki/File:Tirudui_Ped;_a_musical_instrument_of_Sora_Community.webm\"></a><p>Tirurdui ped, a traditional Sora musical instrument, Gunupur, Rayagada, Odisha, India. <a href=\"https://commons.wikimedia.org/wiki/File:Tirudui_Ped;_a_musical_instrument_of_Sora_Community.webm\">Screenshot</a> from a video hosted on <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">CC BY-SA 4.0</a>).</p>\n<p><strong>By Abhishek Kumar Dash</strong></p>\n<p>The <a href=\"https://commons.wikimedia.org/wiki/File:Tirudui_Ped-Wide_Angle.jpg\">Tirudui ped</a> is a traditional bamboo musical instrument, played by the <a href=\"https://en.wikipedia.org/wiki/Sora_people\">Sora</a>, an Indigenous people who primarily live in Rayagada and Gajapati districts in southern Odisha, in eastern India. It can be mistaken for a simple bamboo stick. Listeners often confuse it with the <a href=\"https://commons.wikimedia.org/wiki/File:Tarate.jpg\">Tarate</a>, another instrument made of bamboo and brass, and the <a href=\"https://commons.wikimedia.org/wiki/File:Sura_Compet-Close_up.jpg\">Sura Campet</a>, made of horn and brass. All three are wind instruments, usually made of hollow wood with small holes, and few outsiders know them well. The Tirudui ped differs from both.</p>\n<h3>Made from the forest</h3>\n<p>The <a href=\"https://commons.wikimedia.org/wiki/File:Tirudui_Ped-_Front_Look.jpg\">Tirudui Ped</a> is a wind instrument made from hollowed bamboo. It has five or more holes on one side and one on the other, and players direct air through them to produce different notes. The sound is silky and mellow, and has a lovely quality which seems to reflect that of the area in which the bamboo was sourced.</p>\n<p>Furthermore, the <a href=\"https://commons.wikimedia.org/wiki/File:Sal_(Shorea_robusta)-_old_leaf_at_Jayanti,_Duars_W_Picture_122.jpg\">sal leaf</a> is also a key component in the making of this instrument. Sal trees grow in forests across eastern and central India, and people have long put them to practical use. Sal leaves are used to help join the bamboo sections. Plant resin can additionally be used when they can get it. As Panuel Gamango, a Sora cultural activist, explains:</p>\n<blockquote><p>When an instrument is made from the forest, its music carries the memory of the forest.</p></blockquote>\n<p>When I first heard the Tirudui ped, I thought of a “voice.” It was soft and surprisingly vivid. Unlike a drum or a trumpet, it did not seek to dominate those around it. Rather, it drifted through the air as if the forest, the open spaces and the village were talking with one another.</p>\n<p>As a Wikimedian and cultural heritage researcher, I often find myself drawn to simple objects which are imbued with significant human importance. Tirudui ped is just such an item. Both its materials and the sounds it produces are sourced from, and then given back to, the local community.</p>\n<p>Tirudui ped is a traditional bamboo musical instrument used by the Sora community of southern Odisha State, India. The device is small and easy to carry, and is used by farmers out in the fields. <a href=\"https://commons.wikimedia.org/wiki/File:Tirudui_Ped-Close_up.jpg\">Photo</a> via <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a> by Abhishek Kumar Dash (<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">CC BY-SA 4.0</a>).</p>\n<h3>A small Instrument with a large presence</h3>\n<p>The Tirudui ped is small and easy to carry. Therefore, it can become integrated within someone’s life, for example, on walks in the mornings, to work and even on their journey home. Rather than being stored away and only brought out for festivals, the Tirudui ped is used in everyday life, and it becomes a companion as much as an instrument.</p>\n<p>When I watched the Tirudui ped being built and played, its simplicity impressed me most. It has no strings to tune, no metal to clean and no technical system to learn. A player only needs bamboo, air, fingers and memory.</p>\n<p>“An instrument becomes meaningful when it is carried not only in the hand, but in the habits of a community,” says Puraita Gamanga, a Sora cultural activist.</p>\n<h3>A sound that calls people together</h3>\n<p>Beyond its music, the Tirudui ped serves other roles in the Sora community. People play it for their own enjoyment and at social gatherings. It is also highly functional: people can utilise it to call others out to the fields to farm.</p>\n<p>People recognise that when a certain tune is played, it is a call for them to farm work. That makes the instrument both a notification device and a unifying factor.</p>\n<p>Farming depends on timing. Farmers must prepare the fields, plant the seeds, tend the crops and harvest at the right moments. The Tirudui ped helps the community keep to that schedule. People hear it from the hilltops and across the villages, and they gather for shared work.</p>\n<p><a href=\"https://commons.wikimedia.org/wiki/File:Tirudui_Ped;_a_musical_instrument_of_Sora_Community.webm\">In the video below</a> by <a href=\"https://commons.wikimedia.org/w/index.php?title=User:Abhishek_Kumar_Dash&amp;action=edit&amp;redlink=1\">Abhishek Kumar Dash</a>, the artist is demonstrating how to play the instrument. The sound is quiet and melodious to the ears.</p>\n<br>\n\n<h3></h3>\n<h3>Music as memory</h3>\n<p>The Sora has a strong culture that includes music, dancing, and art (such as rock art). Within that tradition, the Tirudui ped is easy to take up, since it needs no costly materials and no specialist training. Therefore, it has great potential to draw more people into music. Someone can listen to it and just decide to learn it. As Puraita Gamanga notes:</p>\n<blockquote><p>Heritage is not only what we preserve in museums; it is also what we continue to hear, play, and pass on.</p></blockquote>\n<p>Elders play it and recall songs from decades ago. Likewise, farmers can recognise its call to farm and react to it instinctively, without anyone speaking. Monali Gamango, a Sora cultural activist, explains, “The Tirudui ped teaches us that culture often survives not through grand monuments, but through small sounds repeated with love.”</p>\n<h3>Preserving the voice</h3>\n<p>Modern technology now meets most communication needs, yet the Tirudui ped still matters culturally. It holds regional knowledge, relies on eco-friendly materials and reflects a community’s empathy and its belief in music’s power to unite people.</p>\n<p>It is, thus, crucial to record information about the Tirudui ped and other similar instruments. Documentation of how people build them, how they sound and how people use them will allow future generations to recognise both how and why the instrument is significant. Video, audio and public repositories can contribute to their inclusion in shared cultural memory.</p>\n<p>As a citizen archivist in the <a href=\"https://diff.wikimedia.org/2026/07/06/documenting-oral-culture-on-wikimedia/\">“Documenting and Disseminating Indic Oral Culture” (IOC 2026)</a> project on Wikimedia projects, I went into the field, built relationships with community members and recorded videos with their permission. I then transcribed the videos and uploaded them to Wikimedia Commons. I wanted anyone to reach this material easily, without compromising the integrity of those whose expertise and ongoing maintenance were recognised.</p>\n<h3>The sound of belonging</h3>\n<p>When I think of the Tirudui ped, I see the hands that carved the bamboo, the leaves that bound it and the fields where its call gathered people to work. I think of the listeners who knew what the tune meant. Thus, we are reminded that music can be functional, personal and even very human. As Panuel Gamango says:</p>\n<blockquote><p>Sometimes, all a community needs to hear is a small bamboo voice — and suddenly, everyone knows it is time to move together.</p></blockquote>\nAbhishek Kumar Dash is a filmmaker, non-profit professional, writer and cultural heritage researcher. His work focuses on Indigenous music, traditional craftsmanship and community knowledge in India. He documents lesser-known practices of the Sora people of Odisha, including the Tirudui ped, a bamboo instrument used for music and for everyday communication. This article has been edited for clarity by <a href=\"https://globalvoices.org/author/amritsufi/\">Amrit Sufi</a>, the project lead of IOC 2026.\n<strong>Written by <a href=\"https://globalvoices.org/author/guest-contributor/\">Guest Contributor</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1166
-        },
-        {
-          "id": "17b61290fdd9",
-          "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-          "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Tiago Rogero South America correspondent",
-          "published": "2026-12-24T15:23:55+00:00",
-          "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "1cd44f4be2bc",
-          "title": "The doctor taking on India's healthcare giants to save children",
-          "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-23T22:54:43+00:00",
-          "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "bb55c0946b52",
-          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-23T01:18:57+00:00",
-          "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
         }
       ]
     },
@@ -282,6 +282,76 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "b37c090199b0",
+          "title": "Madras High Court is right. Backwardness must be established on its own merits, not assumed",
+          "url": "https://indianexpress.com/article/opinion/columns/madras-high-court-backwardness-merit-reservation-11021950/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "Kumar Kartikeya",
+          "published": "2026-12-26T13:27:55+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "2cda88aed0f1",
+          "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
+          "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "John Crace",
+          "published": "2026-12-26T12:00:22+00:00",
+          "summary": "Gongs also go to Chris Philp for gallantry, Richard Tice for romance and The Donald for peacemaking We are already well into awards season. When celebs fall over one another to honour themselves. Soon we will get the new year honours list.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "1ff0e9fd42c6",
+          "title": "All the evidence says it's bad for me, so why can’t I get off social media? | Devi Sridhar",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/26/social-media-addiction-mental-health-evidence",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Devi Sridhar",
+          "published": "2026-12-26T12:00:21+00:00",
+          "summary": "The original idea is still meaningful: we want to feel part of something bigger than ourselves.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "d1dcc2424a43",
+          "title": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Arwa Mahdawi",
+          "published": "2026-12-26T11:00:20+00:00",
+          "summary": "Gloria Steinem said: ‘If you’re not hopeful, you’ve given up.’ Here’s hoping for a better 2027 I tried, OK? I tried very hard to come up with a cheerful way to kick off this 2026 recap. Something uplifting.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "1ce47daa6840",
+          "title": "From Amman to Delhi: 20 years in search of the middle path, within and between religions",
+          "url": "https://indianexpress.com/article/opinion/columns/amman-delhi-middle-path-religions-11021738/",
+          "source": "The Indian Express – Opinion",
+          "section": "editorials-opinion",
+          "author": "Syed Ata Hasnain",
+          "published": "2026-12-26T09:27:06+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
         {
           "id": "928704e82a21",
           "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
@@ -295,76 +365,6 @@
           "license": "",
           "license_url": "",
           "words": 16
-        },
-        {
-          "id": "1ee4e1b072fe",
-          "title": "This year I spoke out about predatory behaviour – and discovered an army of people who care | Lucy Beaumont",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/lucy-beaumont-channel-4-christmas-message-predatory-behaviour",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Lucy Beaumont",
-          "published": "2026-12-25T15:05:55+00:00",
-          "summary": "I want to see workplaces where you can raise a concern – and be listened to.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "009a976cb39b",
-          "title": "What other tests can you do on Boxing Day? | Jess Harwood",
-          "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/26/what-other-tests-can-you-do-on-boxing-day",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Jess Harwood",
-          "published": "2026-12-25T14:00:55+00:00",
-          "summary": "Did anything get hacked during Christmas lunch? Continue reading...",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 9
-        },
-        {
-          "id": "3d3234ba56c7",
-          "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Helen Pilcher",
-          "published": "2026-12-25T12:00:52+00:00",
-          "summary": "A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected to crack a smile.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 40
-        },
-        {
-          "id": "91b8b911a4e7",
-          "title": "For Viksit Bharat, a new Arthashastra",
-          "url": "https://indianexpress.com/article/opinion/columns/for-viksit-bharat-a-new-arthashastra-11020898/",
-          "source": "The Indian Express – Opinion",
-          "section": "editorials-opinion",
-          "author": "Shashank R Joshi, Priyam Gandhi Mody",
-          "published": "2026-12-25T10:42:37+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "5a62ec5db807",
-          "title": "For Opposition, lessons in political civility from Atal Bihari Vajpayee",
-          "url": "https://indianexpress.com/article/opinion/columns/for-opposition-lessons-from-atal-bihari-vajpayee-11020896/",
-          "source": "The Indian Express – Opinion",
-          "section": "editorials-opinion",
-          "author": "Ram Madhav",
-          "published": "2026-12-25T10:35:55+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "567e44c5a7f5",
@@ -402,46 +402,46 @@
       "kicker": "Technology & Money",
       "articles": [
         {
-          "id": "fd55efd69ee1",
-          "title": "Optima Legal rolls out QES remortgage signing with four lenders",
-          "url": "https://thefintechtimes.com/banking/optima-legal-rolls-out-qes-remortgage-signing-four-lenders",
+          "id": "87c7041a8720",
+          "title": "Creditspring lends record £486m in 2026, up 53% at tenth anniversary",
+          "url": "https://thefintechtimes.com/lending/creditspring-lends-record-ps486m-2026-53-tenth-anniversary",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
-          "published": "2026-12-25T14:47:02+00:00",
-          "summary": "Optima Legal rolls out QES remortgage signing with four lenders ai_editor Fri, 11 Dec 2026 - 05:37",
+          "published": "2026-12-26T12:32:02+00:00",
+          "summary": "Creditspring lends record £486m in 2026, up 53% at tenth anniversary ai_editor Sat, 12 Dec 2026 - 05:27",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 18
         },
         {
-          "id": "50be77c001dd",
-          "title": "Factorial acquires Kenjo and Agyn to deepen German AI push",
-          "url": "https://thefintechtimes.com/ai-ml/factorial-acquires-kenjo-and-agyn-deepen-german-ai-push",
+          "id": "849b09839245",
+          "title": "Tangem completes post-quantum-protected Ethereum transaction",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/tangem-completes-post-quantum-protected-ethereum-transaction",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
-          "published": "2026-12-25T12:32:02+00:00",
-          "summary": "Factorial acquires Kenjo and Agyn to deepen German AI push ai_editor Fri, 11 Dec 2026 - 05:37",
+          "published": "2026-12-26T10:17:02+00:00",
+          "summary": "Tangem completes post-quantum-protected Ethereum transaction ai_editor Sat, 12 Dec 2026 - 05:27",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 12
         },
         {
-          "id": "c71b0519eb19",
-          "title": "Extended and Circle agree $7.5m XTEN purchase over two years",
-          "url": "https://thefintechtimes.com/crypto-digital-assets/extended-and-circle-agree-75m-xten-purchase-over-two-years",
+          "id": "c09aee2cfd81",
+          "title": "DIFC enacts updated data protection rules for AI systems",
+          "url": "https://thefintechtimes.com/regulation/difc-enacts-updated-data-protection-rules-ai-systems",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
-          "published": "2026-12-25T10:17:02+00:00",
-          "summary": "Extended and Circle agree $7.5m XTEN purchase over two years ai_editor Fri, 11 Dec 2026 - 05:37",
+          "published": "2026-12-26T09:02:02+00:00",
+          "summary": "DIFC enacts updated data protection rules for AI systems ai_editor Wed, 23 Dec 2026 - 05:24",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 16
         },
         {
           "id": "1eae64506790",
@@ -456,20 +456,6 @@
           "license": "",
           "license_url": "",
           "words": 23
-        },
-        {
-          "id": "6a4f3c89db4c",
-          "title": "Finextra's year in review",
-          "url": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-24T00:01:00+00:00",
-          "summary": "With 2026 drawing to a close, we take a look back at our most popular news items, videos and community engagement activities over the course of the past year.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 29
         },
         {
           "id": "ba6355a43ad8",
@@ -521,46 +507,46 @@
           "words": 23
         },
         {
-          "id": "e968e45f35f8",
-          "title": "Clerical Error in Form 10BB Rectifiable u/s 154 of Income Tax Act: ITAT Allows S. 11 Exemption to Charitable Trust [Read Order]",
-          "url": "https://www.taxscan.in/income-tax/clerical-error-in-form-10bb-rectifiable-us-154-of-income-tax-act-itat-allows-s-11-exemption-to-charitable-trust-read-order",
+          "id": "02346c585b1b",
+          "title": "Uncertified Computer-Generated Power of Attorney Inadmissible to Prove Finance Manager’s Authority to File Cheque Bounce Complaint: Kerala HC [Read Order]",
+          "url": "https://www.taxscan.in/corporate-laws/uncertified-computer-generated-power-of-attorney-inadmissible-to-prove-finance-managers-authority-to-file-cheque-bounce-complaint-kerala-hc-read-order",
           "source": "Taxscan (India)",
           "section": "tax-policy",
           "author": "Kalyani B. Nair",
-          "published": "2026-12-24T15:42:01+00:00",
-          "summary": "Rectification u/s 154 of the Income Tax Act is permissible for a clerical error in Form 10BB",
+          "published": "2026-12-26T11:44:28+00:00",
+          "summary": "Acquittal upheld as chitty transaction not established through convincing evidence",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 10
         },
         {
-          "id": "3402e661061d",
-          "title": "ITAT Directs Consistent Fair Market Valuation of Jointly Owned Property While Computing Long-Term Capital Gains [Read Order]",
-          "url": "https://www.taxscan.in/income-tax/itat-directs-consistent-fair-market-valuation-of-jointly-owned-property-while-computing-long-term-capital-gains-read-order",
+          "id": "8d26233376ca",
+          "title": "Rectification of Bona Fide Errors in GST Returns cannot be Denied on Procedural Grounds When there is No Revenue Loss: Delhi HC [Read Order]",
+          "url": "https://www.taxscan.in/gst/rectification-of-bona-fide-errors-in-gst-returns-cannot-be-denied-on-procedural-grounds-when-there-is-no-revenue-loss-delhi-hc-read-order",
           "source": "Taxscan (India)",
           "section": "tax-policy",
-          "author": "Kalyani B. Nair",
-          "published": "2026-12-24T14:34:03+00:00",
-          "summary": "FMV of a jointly owned property, once finalised for one co-owner, must be consistently adopted for other co-owners while computing LTCG",
+          "author": "Kavi Priya",
+          "published": "2026-12-26T08:45:00+00:00",
+          "summary": "Rectification of genuine clerical errors under Section 39(9) of the CGST Act cannot be denied merely because of procedural or technical constraints when no revenue loss is caused.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
+          "words": 28
         },
         {
-          "id": "0523c60344cb",
-          "title": "PCIT Approval Insufficient for Reopening Beyond 3 Years u/s 151(ii) of Income Tax Act: ITAT Quashes Reassessment [Read Order]",
-          "url": "https://www.taxscan.in/income-tax/pcit-approval-insufficient-for-reopening-beyond-3-years-us-151ii-of-income-tax-act-itat-quashes-reassessment-read-order",
+          "id": "b606e0069784",
+          "title": "Kerala HC Grants Interim Stay on Rectification Notice Issued u/s 154 of Income Tax Act to Muthoot Finance [Read Order]",
+          "url": "https://www.taxscan.in/income-tax/kerala-hc-grants-interim-stay-on-rectification-notice-issued-us-154-of-income-tax-act-to-muthoot-finance-read-order",
           "source": "Taxscan (India)",
           "section": "tax-policy",
           "author": "Kalyani B. Nair",
-          "published": "2026-12-24T14:33:56+00:00",
-          "summary": "Absence of sanction from the competent authority rendered the reassessment proceedings invalid",
+          "published": "2026-12-26T08:34:07+00:00",
+          "summary": "Proceedings against Muthoot Finance pursuant to issuance of rectification notice",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 12
+          "words": 10
         },
         {
           "id": "f4ea96e3097e",
@@ -689,6 +675,90 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
+          "id": "47263d1b3822",
+          "title": "104 housing markets where home prices are falling heading into 2027",
+          "url": "https://www.fastcompany.com/91662577/housing-market-2027-markets-where-home-prices-are-falling",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Lance Lambert",
+          "published": "2026-12-26T11:00:00+00:00",
+          "summary": "Want more housing market stories from Lance Lambert’s ResiClub in your inbox? Subscribe to the ResiClub newsletter. Based on ResiClub’s analysis of the Zillow Home Value Index, nationally aggregated U.S. home prices rose +0.3% year-over-year from November 2025 to November 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "f5d5647a239c",
+          "title": "Got a new Apple Mac for Christmas? Try these 6 apps and games, which conjure cute cats, hungry zombies, ’90s rock, and freshly fallen snow",
+          "url": "https://www.fastcompany.com/91647278/got-a-new-apple-mac-for-christmas-try-these-6-apps-and-games-which-conjure-cute-cats-hungry-zombies-90s-rock-and-freshly-fallen-snow",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Michael Grothaus",
+          "published": "2026-12-26T10:00:00+00:00",
+          "summary": "If your Christmas involved receiving a Mac with a big shiny bow around it, congratulations! It will be the gift that keeps on giving, thanks to the thousands of apps and games available.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "6795f32abb82",
+          "title": "Western public opinion towards AI defined by distrust, survey finds",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Jon Henley",
+          "published": "2026-12-26T08:08:11+00:00",
+          "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "052a2f33638f",
+          "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+          "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Heather Stewart Economics editor",
+          "published": "2026-12-26T08:00:16+00:00",
+          "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        },
+        {
+          "id": "975a45bdb245",
+          "title": "A look back at the European unicorns of 2026",
+          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anna Heim",
+          "published": "2026-12-25T23:45:00+00:00",
+          "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "a8120882957d",
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Rebecca Bellan",
+          "published": "2026-12-25T23:25:29+00:00",
+          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
           "id": "90aff02431b9",
           "title": "China warns of global economic chaos over US chip law",
           "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -703,48 +773,6 @@
           "words": 15
         },
         {
-          "id": "836f062e5b6f",
-          "title": "21 of our favorite Fast Company stories of 2026",
-          "url": "https://www.fastcompany.com/91650889/the-best-fast-company-stories-of-2026-best-of-lists-2026-journalism-magazines-innovation",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Jonathan Gluck",
-          "published": "2026-12-25T11:30:55+00:00",
-          "summary": "The holiday season is about joy, gratitude, and, of course, best-of lists. And so, as 2026 comes to a close, my colleagues and I would like to share our picks for some of our favorite Fast Company stories of the year. It’s an eclectic mix.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "739ed9f5f5d9",
-          "title": "What’s open and closed on Christmas Day 2026? Fast food, grocery stores, Walmart, Costco, Kroger, and more",
-          "url": "https://www.fastcompany.com/91662962/whats-open-and-closed-on-christmas-day-2026-fast-food-retail-stores-walmart-costco-and-more",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Shannon Cudd",
-          "published": "2026-12-25T11:21:00+00:00",
-          "summary": "After a busy month full of end-of-year meetings, budgets, respiratory illnesses, and parties, the big day is finally here. Today (Thursday, December 25, 2026) is Christmas Day.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
-        },
-        {
-          "id": "c556a47a1de8",
-          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Amanda Silberling",
-          "published": "2026-12-24T22:32:42+00:00",
-          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 35
-        },
-        {
           "id": "0906188ab5b1",
           "title": "Demand for cash jumps in Canada after cyber-attack warning",
           "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
@@ -757,48 +785,6 @@
           "license": "",
           "license_url": "",
           "words": 26
-        },
-        {
-          "id": "82d1d3a3f364",
-          "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-          "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Ram Iyer",
-          "published": "2026-12-24T16:38:02+00:00",
-          "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 12
-        },
-        {
-          "id": "221d5fba85d4",
-          "title": "Why tech made us feel insane this year",
-          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Amanda Silberling",
-          "published": "2026-12-24T16:01:28+00:00",
-          "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "5371601402ce",
-          "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-          "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Jillian Ambrose Energy correspondent",
-          "published": "2026-12-24T07:00:55+00:00",
-          "summary": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of soaring prices triggered by Donald Trump’s…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     }
@@ -852,13 +838,6 @@
       "license": "",
       "license_url": "",
       "full_text": false
-    },
-    {
-      "name": "Global Voices",
-      "site": "https://globalvoices.org",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0/",
-      "full_text": true
     },
     {
       "name": "NPR News",
@@ -974,13 +953,14 @@
     }
   ],
   "errors": [
+    "Global Voices: HTTPSConnectionPool(host='globalvoices.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='globalvoices.org', port=443) at 0x7f92774d7200>, 'Connection to globalvoices.org timed out. (connect timeout=20)'))",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
-    "Roman Pichler: HTTPSConnectionPool(host='www.romanpichler.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.romanpichler.com', port=443) at 0x7f63834ab590>, 'Connection to www.romanpichler.com timed out. (connect timeout=20)'))",
+    "Roman Pichler: HTTPSConnectionPool(host='www.romanpichler.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.romanpichler.com', port=443) at 0x7f9277398920>, 'Connection to www.romanpichler.com timed out. (connect timeout=20)'))",
     "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
     "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
-    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f9277ad8d10>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
   ]
 }
