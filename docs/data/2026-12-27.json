@@ -1,0 +1,952 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-27",
+    "date_long": "Sunday, 27 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-27T03:48+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 43,
+    "reading_minutes": 9,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 6,
+      "fintech-taxtech": 7,
+      "tax-policy": 5,
+      "product-analysis": 7,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "online",
+        "count": 3
+      },
+      {
+        "term": "since",
+        "count": 3
+      },
+      {
+        "term": "christmas",
+        "count": 3
+      },
+      {
+        "term": "security",
+        "count": 3
+      },
+      {
+        "term": "recent",
+        "count": 3
+      },
+      {
+        "term": "time",
+        "count": 3
+      },
+      {
+        "term": "world",
+        "count": 3
+      },
+      {
+        "term": "editor",
+        "count": 3
+      },
+      {
+        "term": "least people",
+        "count": 2
+      },
+      {
+        "term": "solution need",
+        "count": 2
+      },
+      {
+        "term": "need outcome",
+        "count": 2
+      },
+      {
+        "term": "product discovery",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9350",
+        "change_pct": -0.16,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7828",
+        "change_pct": -0.1,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.89",
+        "change_pct": 0.04,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "161.95",
+        "change_pct": 0.12,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "49,271.00",
+        "change_pct": -1.69,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,574.13",
+        "change_pct": -1.57,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Arbitrage",
+    "definition": "The simultaneous purchase and sale of an asset in different markets to profit from a difference in the price.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 26",
+    "definition": "edit · refresh · view Word of the day for December 26 Christmahanukwanzakah n (US, humorous) A fictional holiday in December combining aspects of Christmas, Hanukkah, and Kwanzaa into one festival.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261226000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "27d5609df9a7",
+          "title": "Halal butchery in France faces online Islamophobic attacks",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-26T21:44:53+00:00",
+          "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "9f92ca6717ab",
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-26T21:38:10+00:00",
+          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "cc276c3a5525",
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-26T20:45:16+00:00",
+          "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "996780c19602",
+          "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-26T17:13:16+00:00",
+          "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "c01ece5839ee",
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-26T16:14:23+00:00",
+          "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "1963134254e9",
+          "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+          "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Marc Silver",
+          "published": "2026-12-26T15:10:21+00:00",
+          "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "dbf991f6e4b9",
+          "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+          "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Eromo Egbejule in Port Harcourt and Yenagoa",
+          "published": "2026-12-26T12:00:22+00:00",
+          "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "3ae279782a72",
+          "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Angélica Franganillo Diaz in Miami",
+          "published": "2026-12-26T11:00:21+00:00",
+          "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "05c62a9d27b7",
+          "title": "Q&A: Meet Onyekachi Ogbu, Igbo language activist",
+          "url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Franca Umasoye Igwe",
+          "published": "2026-12-26T08:23:49+00:00",
+          "summary": "Through online language classes, digital content, translation and AI-related projects, Onyekachi is promoting Igbo literacy while highlighting the technological barriers that make it difficult for African languages to thrive online.",
+          "full_html": "<p><em>African Languages Digital Activism: Onyekachi Ogbu on Making Igbo More Visible in the Digital World</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/\">Global Voices</a></p><p>Photo of Onyekachi Ogbu. Used with permission.</p>\n<p>This interview is part of the African Languages Digital Activism series by Rising Voices, highlighting the personal journeys of activists working to preserve, promote, and revitalise African languages. Through their stories, the series explores the role of digital platforms, community initiatives, and local knowledge in strengthening the presence of African languages both online and offline.</p>\n<p>In this edition, Umasoye speaks with Onyekachi Ogbu, an Igbo language advocate and digital entrepreneur from southeastern Nigeria. Through his work with <a href=\"https://linktr.ee/onyiigbo\">OnyiÌgbò</a>, a digital platform dedicated to Igbo language education, advocacy and development, he is helping more people learn, write and engage with the language. From online language classes and dialect-focused content to projects involving artificial intelligence and natural language processing, Onyekachi shares his journey into language activism, the diversity of Igbo, and the technological barriers that continue to limit its use in digital spaces.</p>\n<p>Ogbu is the founder of <a href=\"https://linktr.ee/onyiigbo\">OnyiÌgbò</a>, a digital platform dedicated to promoting Igbo language education, advocacy, digitisation and development. He currently serves as the chair of the organising committee for the <a href=\"https://www.nldstc.com/\">Nigerian Languages Data and Sci-Tech Conference</a> (NLDSTC) and heads the education and media department at Nkata Igbo Media and Editorials.</p>\n<p>Onyekachi has worked on various Igbo language projects involving natural language processing (NLP), neologism, AI training, translation and glossary development. Through his work, he seeks to improve Igbo literacy, expand access to language resources and create opportunities for the language to thrive in an increasingly digital world.</p>\n<strong>Rising Voices (RV): Tell us about yourself, your language and your connection to it.</strong>\n<blockquote>\n<strong>Onyekachi Ogbu (OO):</strong> My name is Onyekachi, and I am a native Igbo speaker. I developed a passion for preserving my language after working on my first translation project. Since then, I have dedicated most of my time to working as a language service provider.\n</blockquote>\n\n<strong>RV: How is your language seen and talked about within and outside your community, and what would you like to strengthen or change?</strong>\n<blockquote><p><strong>OO:</strong> Igbo is primarily spoken in Nigeria’s Southeast and among Igbo communities in other regions. Unfortunately, many Igbo speakers outside of these communities tend to suppress their voice and use more English or Pidgin, which leads to a decline in the number of young people who can confidently speak the language. I hope to promote Igbo language literacy beyond my region, especially among younger generations.</p></blockquote>\n<p><strong>RV: Was there a particular moment when you decided you wanted to do something for your language?</strong></p>\n<blockquote><p><strong>OO:</strong> Having observed that many Igbo speakers struggle to write Igbo proficiently, I decided to promote Igbo writing education to encourage better writing skills.</p></blockquote>\n<p><strong>RV: What are you currently creating, documenting, teaching or building for your language?</strong></p>\n<blockquote><p><strong>OO:</strong> I offer online classes for anyone interested in learning the Igbo language. Additionally, I create content around the Igbo language, including its dialectal variations. I am also building a website and a digital community where Igbo speakers can connect and learn together.</p></blockquote>\n<p><strong>RV: What has surprised you most about sharing your language in digital spaces?</strong></p>\n<blockquote><p><strong>OO:</strong> One surprising aspect for me is how often people request content in their specific dialects. There are far more dialectal variations of the Igbo language than most people realize.</p></blockquote>\n<p><strong>RV: What gives you hope about the future of your language?</strong></p>\n<blockquote><p><strong>OO:</strong> I believe that Igbo will not go extinct, as predicted by UNESCO. Many young people are actively involved in promoting the Igbo language.</p></blockquote>\n<p><strong>RV: Describe some of the challenges that prevent your language from being fully utilised online.</strong></p>\n<blockquote><p><strong>OO:</strong> The barriers in technology are way too many. Some devices still do not include Igbo language options in their systems or text fields. It&#x27;s disheartening to see my name underlined in red while typing or to be informed that diacritical letters in Igbo words are “not allowed.”</p></blockquote>\n<p>To explore more of Onyekachi Ogbu&#x27;s work in Igbo language education, advocacy and digital development, visit <a href=\"https://linktr.ee/onyiigbo\">OnyiÌgbò</a> and connect with his initiatives.</p>\n<p>Discover more stories from African language activists through the <a href=\"https://rising.globalvoices.org/\">African Languages Digital Activism series by Rising Voices</a>.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/francaigwe/\">Franca Umasoye Igwe</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 695
+        },
+        {
+          "id": "dc430bd9f5f5",
+          "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-26T02:46:24+00:00",
+          "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "a16ecd3e6f88",
+          "title": "We may live in a world of hatred and greed. But we must choose community and love – actually | Zoe Daniel",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/27/we-may-live-in-a-world-of-hatred-and-greed-but-we-must-choose-community-and-love-actually",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Zoe Daniel",
+          "published": "2026-12-26T19:00:31+00:00",
+          "summary": "Let’s make a new year’s resolution to not give in to the purveyors of gloom who fuel outrage and pessimism. It’s time to introduce some radical hope Sign up for our Change by Degrees newsletter What a dispiriting year it’s been.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "2f49cfaafc7a",
+          "title": "For our dog’s birthday, we considered a day trip to his ‘birth’ home. Would seeing his parents make him sad? | Ranjana Srivastava",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/27/dog-birthday-trip-to-birth-home-anthropomorphising-pets",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Ranjana Srivastava",
+          "published": "2026-12-26T19:00:29+00:00",
+          "summary": "Would the smells of his first home stir recognition? And if he recognised his mother, would he assign blame to us? When I come home, arms laden with bags, I am not expecting the dog to bolt through the tiny crack in the front door.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "2cda88aed0f1",
+          "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
+          "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "John Crace",
+          "published": "2026-12-26T12:00:22+00:00",
+          "summary": "Gongs also go to Chris Philp for gallantry, Richard Tice for romance and The Donald for peacemaking We are already well into awards season. When celebs fall over one another to honour themselves. Soon we will get the new year honours list.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "928704e82a21",
+          "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-25T17:30:01+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "567e44c5a7f5",
+          "title": "Why we can’t get enough of dystopian stories",
+          "url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Gemma Ware, Head of Audio, The Conversation UK, The Conversation",
+          "published": "2026-12-23T16:05:31+00:00",
+          "summary": "Today on The Conversation Weekly, we ask why we’re so drawn to fictional dystopias when the real world already feels increasingly bleak.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "33575aa74533",
+          "title": "Dinosaurs: the best of 2026 research",
+          "url": "https://theconversation.com/dinosaurs-the-best-of-2026-research-299109",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Richard Butler, Professor of Palaeobiology, University of Birmingham",
+          "published": "2026-12-23T12:25:47+00:00",
+          "summary": "We’re in a golden age of palaentology.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 7
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "4bd06bc630e7",
+          "title": "Dorsum Direct portal targets UK advice gap for smaller investors",
+          "url": "https://thefintechtimes.com/wealth-management/dorsum-direct-portal-targets-uk-advice-gap-smaller-investors",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-26T14:47:02+00:00",
+          "summary": "Dorsum Direct portal targets UK advice gap for smaller investors ai_editor Sat, 12 Dec 2026 - 05:27",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "87c7041a8720",
+          "title": "Creditspring lends record £486m in 2026, up 53% at tenth anniversary",
+          "url": "https://thefintechtimes.com/lending/creditspring-lends-record-ps486m-2026-53-tenth-anniversary",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-26T12:32:02+00:00",
+          "summary": "Creditspring lends record £486m in 2026, up 53% at tenth anniversary ai_editor Sat, 12 Dec 2026 - 05:27",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "849b09839245",
+          "title": "Tangem completes post-quantum-protected Ethereum transaction",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/tangem-completes-post-quantum-protected-ethereum-transaction",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-26T10:17:02+00:00",
+          "summary": "Tangem completes post-quantum-protected Ethereum transaction ai_editor Sat, 12 Dec 2026 - 05:27",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "1eae64506790",
+          "title": "Majority of Cloudflare connections are now post-quantum encrypted",
+          "url": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-24T16:08:00+00:00",
+          "summary": "The cloud computing giant reported that since the first half of 2026, its post-quantum cryptography protected connections rose from roughly 50% to 73%.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "6a4f3c89db4c",
+          "title": "Finextra's year in review",
+          "url": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-24T00:01:00+00:00",
+          "summary": "With 2026 drawing to a close, we take a look back at our most popular news items, videos and community engagement activities over the course of the past year.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "ba6355a43ad8",
+          "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+          "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-16T22:40:04+00:00",
+          "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "774200f6cf46",
+          "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+          "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Ram Iyer",
+          "published": "2026-12-09T16:44:28+00:00",
+          "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "75baa7c490fe",
+          "title": "Agency Information Collection Activities; Comment Request on Form 15737-Governor's Request for Administrative State Disaster Tax Relief",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26295/agency-information-collection-activities-comment-request-on-form-15737-governors-request-for",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-28T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "f4ea96e3097e",
+          "title": "2026: From demanding the impossible to reshaping the global tax system",
+          "url": "https://taxjustice.net/2026/12/16/2026-from-demanding-the-impossible-to-reshaping-the-global-tax-system/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bemnet Agata",
+          "published": "2026-12-16T07:00:00+00:00",
+          "summary": "As 2026 draws to a close, the struggle over who gets to write the rules of the global economy, who contributes to public revenues and who benefits from them has rarely been more consequential.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "3a4e41fdc698",
+          "title": "Rudolf Elmer: the Rebirth of Swiss Banking Secrecy",
+          "url": "https://taxjustice.net/2026/12/14/rudolf-elmer-the-rebirth-of-swiss-banking-secrecy/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Naomi Fowler",
+          "published": "2026-12-14T18:49:33+00:00",
+          "summary": "We’ve written previously about whistleblower Rudolph Elmer and his offshore experiences. In Switzerland, as in various secrecy jurisdictions, breaking bank secrecy is deemed a criminal offence, incurring penalties that include imprisonment and fines.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "31ead265c947",
+          "title": "Illustrating the Fiscal Costs of Waiting to Address the Debt",
+          "url": "https://taxfoundation.org/blog/delaying-deficit-reduction-national-debt/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "William McBride",
+          "published": null,
+          "summary": "Rising US federal debt and the projected insolvency of the major trust funds for Social Security and Medicare in 2032 make large tax increases more likely in the coming years if not in 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "6affb231ea46",
+          "title": "Effective Tax Rates Have Moved Closer to Statutory Rates",
+          "url": "https://taxfoundation.org/blog/global-effective-tax-rates-statutory/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Daniel Bunn",
+          "published": null,
+          "summary": "Backward-looking effective tax rates, as measured in country-by-country data, have increased in recent years, and the gap between statutory rates and effective rates narrowed by 2.8 percentage points between 2018 and 2023.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "18b73d79cb82",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-12-26T18:48:05+00:00",
+          "summary": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "4d0704235b36",
+          "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+          "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-16T14:05:00+00:00",
+          "summary": "Reading an article is the easy part. The hard part is figuring out what it means for your team, your product and your week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "2f866395d9ad",
+          "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+          "url": "https://www.producttalk.org/where-discovery-starts/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-16T14:00:00+00:00",
+          "summary": "When it comes to the discovery habits, something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "a1cc06fede89",
+          "title": "Is Scrum Still Relevant for Product Managers?",
+          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-12-14T08:55:52+00:00",
+          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "1088c21ad796",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-26T21:30:32+00:00",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "dd7a0d337166",
+          "title": "It’s a tough time for influencers",
+          "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-26T20:56:38+00:00",
+          "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "0c258764dd73",
+          "title": "Boxing Day sales footfall down 11% year on year",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-26T18:08:04+00:00",
+          "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "496dd7e42247",
+          "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Eduardo Porter",
+          "published": "2026-12-26T13:00:23+00:00",
+          "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "47263d1b3822",
+          "title": "104 housing markets where home prices are falling heading into 2027",
+          "url": "https://www.fastcompany.com/91662577/housing-market-2027-markets-where-home-prices-are-falling",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Lance Lambert",
+          "published": "2026-12-26T11:00:00+00:00",
+          "summary": "Want more housing market stories from Lance Lambert’s ResiClub in your inbox? Subscribe to the ResiClub newsletter. Based on ResiClub’s analysis of the Zillow Home Value Index, nationally aggregated U.S. home prices rose +0.3% year-over-year from November 2025 to November 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "f5d5647a239c",
+          "title": "Got a new Apple Mac for Christmas? Try these 6 apps and games, which conjure cute cats, hungry zombies, ’90s rock, and freshly fallen snow",
+          "url": "https://www.fastcompany.com/91647278/got-a-new-apple-mac-for-christmas-try-these-6-apps-and-games-which-conjure-cute-cats-hungry-zombies-90s-rock-and-freshly-fallen-snow",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Michael Grothaus",
+          "published": "2026-12-26T10:00:00+00:00",
+          "summary": "If your Christmas involved receiving a Mac with a big shiny bow around it, congratulations! It will be the gift that keeps on giving, thanks to the thousands of apps and games available.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "c177107cb5ec",
+          "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+          "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-26T09:50:53+00:00",
+          "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "6795f32abb82",
+          "title": "Western public opinion towards AI defined by distrust, survey finds",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Jon Henley",
+          "published": "2026-12-26T08:08:11+00:00",
+          "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
