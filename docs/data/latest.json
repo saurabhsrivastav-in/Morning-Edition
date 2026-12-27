@@ -2,10 +2,10 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-27",
-    "date_long": "Sunday, 27 December 2026",
+    "date": "2026-12-28",
+    "date_long": "Monday, 28 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-27T19:21+05:30",
+    "generated_at": "2026-12-28T04:06+05:30",
     "is_sample": false
   },
   "dashboard": {
@@ -23,31 +23,19 @@
     },
     "keywords": [
       {
+        "term": "world",
+        "count": 5
+      },
+      {
+        "term": "product",
+        "count": 5
+      },
+      {
         "term": "people",
         "count": 4
       },
       {
-        "term": "world",
-        "count": 4
-      },
-      {
-        "term": "time",
-        "count": 4
-      },
-      {
-        "term": "president",
-        "count": 3
-      },
-      {
-        "term": "since",
-        "count": 3
-      },
-      {
-        "term": "security",
-        "count": 3
-      },
-      {
-        "term": "recent",
+        "term": "donald trump",
         "count": 3
       },
       {
@@ -55,19 +43,31 @@
         "count": 3
       },
       {
-        "term": "solution need",
+        "term": "president",
+        "count": 3
+      },
+      {
+        "term": "election",
+        "count": 3
+      },
+      {
+        "term": "since",
+        "count": 3
+      },
+      {
+        "term": "start",
+        "count": 3
+      },
+      {
+        "term": "cameroon stadium",
         "count": 2
       },
       {
-        "term": "need outcome",
+        "term": "trump reportedly",
         "count": 2
       },
       {
-        "term": "product discovery",
-        "count": 2
-      },
-      {
-        "term": "product managers",
+        "term": "student-led movement",
         "count": 2
       }
     ],
@@ -103,22 +103,22 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,432.00",
-        "change_pct": 0.2,
+        "display": "49,446.00",
+        "change_pct": 0.78,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,578.00",
-        "change_pct": 0.16,
+        "display": "1,579.02",
+        "change_pct": 0.63,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Arbitrage",
-    "definition": "The simultaneous purchase and sale of an asset in different markets to profit from a difference in the price.",
+    "term": "Hedging",
+    "definition": "An investment position intended to offset potential losses or gains that may be incurred by a companion investment.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
@@ -136,88 +136,102 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "592a876d217e",
-          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+          "id": "77a411f00231",
+          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-27T13:34:38+00:00",
-          "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+          "published": "2026-12-27T21:55:31+00:00",
+          "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 14
+          "words": 19
         },
         {
-          "id": "30e08324d10d",
-          "title": "Israeli forces bombard several areas of southern Syria",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+          "id": "9fce2e3392d8",
+          "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Edward Helmore",
+          "published": "2026-12-27T21:47:29+00:00",
+          "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "f3660c7f3d11",
+          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-27T21:12:10+00:00",
+          "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "1829b34c4596",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-27T21:08:48+00:00",
+          "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "2b209582da42",
+          "title": "Serbia’s student-backed Saicic projected to win presidential election",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-27T13:09:16+00:00",
-          "summary": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
+          "published": "2026-12-27T20:50:19+00:00",
+          "summary": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 15
         },
         {
-          "id": "9f92ca6717ab",
-          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-27T12:53:59+00:00",
-          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "229195b05035",
-          "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+          "id": "5a3b93d83b4f",
+          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Aaron Bolton",
-          "published": "2026-12-27T12:00:00+00:00",
-          "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+          "author": "The Associated Press",
+          "published": "2026-12-27T19:07:38+00:00",
+          "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 26
+          "words": 21
         },
         {
-          "id": "dbf991f6e4b9",
-          "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-          "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+          "id": "328164314b7a",
+          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Eromo Egbejule in Port Harcourt and Yenagoa",
-          "published": "2026-12-27T11:27:19+00:00",
-          "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.",
+          "author": "Sam Jones and agencies",
+          "published": "2026-12-27T16:48:23+00:00",
+          "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 38
-        },
-        {
-          "id": "56e6bbd69a49",
-          "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-          "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Life Kit",
-          "published": "2026-12-27T10:01:00+00:00",
-          "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 35
+          "words": 41
         },
         {
           "id": "04015f7a819f",
@@ -248,20 +262,6 @@
           "words": 15
         },
         {
-          "id": "3ae279782a72",
-          "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Angélica Franganillo Diaz in Miami",
-          "published": "2026-12-26T11:00:21+00:00",
-          "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
-        },
-        {
           "id": "dc430bd9f5f5",
           "title": "Cockroaches, memes and cricket: What got India talking in 2026",
           "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
@@ -282,6 +282,34 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "be2b27ebfaf8",
+          "title": "The Guardian view on gerontocracy: no shortage of countries for old men",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/27/the-guardian-view-on-gerontocracy-no-shortage-of-countries-for-old-men",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-27T17:30:56+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "73b8de7257d6",
+          "title": "How to have an existential crisis and (kind of) enjoy it | Nadine Levy",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/how-to-have-an-existential-crisis-and-kind-of-enjoy-it",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Nadine Levy",
+          "published": "2026-12-27T14:00:53+00:00",
+          "summary": "There is a temptation to bypass a good crisis or squeeze a useful lesson out of it. Instead, I choose to follow the example of a good Buddhist Get our weekend culture and lifestyle email A friend of mine is a clown.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
         {
           "id": "d9ad3a84b9e6",
           "title": "How to stop New Year’s Eve from being the worst | Dave Schilling",
@@ -309,34 +337,6 @@
           "license": "",
           "license_url": "",
           "words": 40
-        },
-        {
-          "id": "7e999247bdab",
-          "title": "Think our prisons are bad? They’re worse than that. After six years as chief inspector, I need you to see what I’ve seen | Charlie Taylor",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/27/inspector-of-prisons-drugs-crime-gangs-england-wales",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Charlie Taylor",
-          "published": "2026-12-27T08:00:46+00:00",
-          "summary": "The drugs, the organised crime gangs that operate with impunity: I saw it all.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "928704e82a21",
-          "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-25T17:30:01+00:00",
-          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
         },
         {
           "id": "567e44c5a7f5",
@@ -374,6 +374,20 @@
       "kicker": "Technology & Money",
       "articles": [
         {
+          "id": "9ca304971851",
+          "title": "Amazon and Santander launch instalment finance in Ireland",
+          "url": "https://thefintechtimes.com/payments/amazon-and-santander-launch-instalment-finance-ireland",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-27T14:47:06+00:00",
+          "summary": "Amazon and Santander launch instalment finance in Ireland ai_editor Tue, 15 Dec 2026 - 05:27",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
           "id": "ccb4faa9dde5",
           "title": "Helios Consortium secures 65.6% of CAB Payments in final offer",
           "url": "https://thefintechtimes.com/payments/helios-consortium-secures-656-cab-payments-final-offer",
@@ -400,20 +414,6 @@
           "license": "",
           "license_url": "",
           "words": 16
-        },
-        {
-          "id": "b41c2ebb46d1",
-          "title": "Mosta and Reap take stablecoin business cards to 160 countries",
-          "url": "https://thefintechtimes.com/payments/mosta-and-reap-take-stablecoin-business-cards-160-countries",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-27T08:02:12+00:00",
-          "summary": "Mosta and Reap take stablecoin business cards to 160 countries ai_editor Sat, 12 Dec 2026 - 05:27",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
         },
         {
           "id": "1eae64506790",
@@ -661,88 +661,88 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
+          "id": "5fb0a309ed8f",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-27T22:34:25+00:00",
+          "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "9c96e181c491",
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Anthony Ha",
+          "published": "2026-12-27T22:15:00+00:00",
+          "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "a7b8f479dab7",
+          "title": "Tired of doomscrolling? Try these apps instead",
+          "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Aisha Malik",
+          "published": "2026-12-27T22:00:00+00:00",
+          "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
           "id": "16889f5f0d91",
-          "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
+          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
           "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-27T11:17:00+00:00",
-          "summary": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
+          "published": "2026-12-27T19:16:26+00:00",
+          "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 11
+          "words": 16
         },
         {
-          "id": "a82dcba563d9",
-          "title": "YouTube’s ambient music scene has a new selling point: ‘no AI’",
-          "url": "https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
+          "id": "be60c0a24f7a",
+          "title": "These are the best design books of 2026",
+          "url": "https://www.fastcompany.com/91659612/best-design-books",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Eve Upton-Clark",
-          "published": "2026-12-27T10:11:00+00:00",
-          "summary": "Hannah Cowley kept noticing the same kinds of videos playing in the background of people’s Instagram and YouTube vlogs: idyllic snow-covered scenes, softly lit libraries, rain-soaked coffee shops.",
+          "author": "Jarrett Fuller",
+          "published": "2026-12-27T16:15:03+00:00",
+          "summary": "The best design books of 2026 offer self-examination, like many of us tend to do at year’s end. The titles on this list, which range from design history and education to monographs and academic texts, all attempt to closely examine design’s position in the world.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 28
+          "words": 45
         },
         {
-          "id": "fef3a70957d5",
-          "title": "5 ways to solve hard problems like a neuroscientist",
-          "url": "https://www.fastcompany.com/91662769/5-ways-to-solve-hard-problems-like-a-neuroscientist",
+          "id": "1c0ab698bd2f",
+          "title": "12 trends that will rewrite the rules of business in 2027",
+          "url": "https://www.fastcompany.com/91657740/12-trends-that-will-rewrite-the-rules-of-business-in-2027-leadership-innovation-trends-leadership",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Next Big Idea Club",
-          "published": "2026-12-27T09:00:00+00:00",
-          "summary": "Below, Anna Chambers shares five key insights from her new book, Circuit Breakers: How Neuroscientists Get Inside Your Head. Anna is a neuroscientist at Harvard Medical School and the Eaton-Peabody Laboratories at Massachusetts Eye and Ear.",
+          "author": "Kaihan Krippendorff",
+          "published": "2026-12-27T14:13:29+00:00",
+          "summary": "The most revealing discussions about the future of business aren’t happening on conference stages or in earnings calls. They are taking palce in the conversations behind closed doors where executives are wrestling with strategic questions for which there are no established playbooks.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "1088c21ad796",
-          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Anthony Ha",
-          "published": "2026-12-26T21:30:32+00:00",
-          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
-        },
-        {
-          "id": "dd7a0d337166",
-          "title": "It’s a tough time for influencers",
-          "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Anthony Ha",
-          "published": "2026-12-26T20:56:38+00:00",
-          "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 12
-        },
-        {
-          "id": "0c258764dd73",
-          "title": "Boxing Day sales footfall down 11% year on year",
-          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-26T18:08:04+00:00",
-          "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
+          "words": 42
         },
         {
           "id": "496dd7e42247",
