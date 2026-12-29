@@ -2,15 +2,15 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-29",
-    "date_long": "Tuesday, 29 December 2026",
+    "date": "2026-12-30",
+    "date_long": "Wednesday, 30 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-29T20:51+05:30",
+    "generated_at": "2026-12-30T05:23+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 45,
-    "reading_minutes": 11,
+    "reading_minutes": 14,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
@@ -23,8 +23,8 @@
     },
     "keywords": [
       {
-        "term": "product",
-        "count": 6
+        "term": "cuba",
+        "count": 5
       },
       {
         "term": "international",
@@ -35,39 +35,39 @@
         "count": 4
       },
       {
-        "term": "technology",
-        "count": 4
-      },
-      {
-        "term": "attack cuba",
-        "count": 3
-      },
-      {
         "term": "guardian view",
         "count": 3
       },
       {
-        "term": "military",
+        "term": "four",
         "count": 3
       },
       {
-        "term": "nothing",
+        "term": "strikes",
         "count": 3
       },
       {
-        "term": "state",
+        "term": "world",
         "count": 3
       },
       {
-        "term": "need",
+        "term": "better",
         "count": 3
       },
       {
-        "term": "strikes cuba",
+        "term": "reading",
+        "count": 3
+      },
+      {
+        "term": "strike havana",
         "count": 2
       },
       {
-        "term": "donald trump",
+        "term": "global economy",
+        "count": 2
+      },
+      {
+        "term": "product discovery",
         "count": 2
       }
     ],
@@ -103,22 +103,22 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,257.00",
-        "change_pct": -0.67,
+        "display": "48,031.00",
+        "change_pct": -2.06,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,546.74",
-        "change_pct": 0.42,
+        "display": "1,536.24",
+        "change_pct": -2.43,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Venture Capital",
-    "definition": "A form of private equity and a type of financing that investors provide to startup companies and small businesses that are believed to have long-term growth potential.",
+    "term": "Amortization",
+    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
@@ -136,38 +136,122 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "3311ca189548",
-          "title": "Protests erupt across US against attack on Cuba",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-          "source": "Al Jazeera",
+          "id": "4bd7ddb8203d",
+          "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-29T15:07:20+00:00",
-          "summary": "",
+          "published": "2026-12-29T23:46:29+00:00",
+          "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 0
+          "words": 27
         },
         {
-          "id": "f7240dfc5e2e",
-          "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
-          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+          "id": "bf9daa73e89e",
+          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+          "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-29T23:24:49+00:00",
+          "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "f02bbaf44f97",
+          "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Scott Maucione",
+          "published": "2026-12-29T22:08:49+00:00",
+          "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "762137993d86",
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Rowena Mason Whitehall editor",
-          "published": "2026-12-29T14:57:07+00:00",
-          "summary": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a…",
+          "author": "Rory Carroll and Ariana Baio",
+          "published": "2026-12-29T21:44:29+00:00",
+          "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
+          "id": "43f274b4474a",
+          "title": "Life goes on in Havana the day after",
+          "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Eliana Aponte Tobar",
+          "published": "2026-12-29T21:41:24+00:00",
+          "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "457cd696cbf7",
+          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-29T21:34:32+00:00",
+          "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "40fb218e5fa9",
+          "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+          "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Keely Aouga",
+          "published": "2026-12-29T21:03:34+00:00",
+          "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station, completing work to restore full functionality to one…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "29bfb2b5d545",
+          "title": "How romance author Kit Rocha turned a fandom into a force for change",
+          "url": "https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Malka Older",
+          "published": "2026-12-29T20:21:35+00:00",
+          "summary": "“When I’m trying to assess how effective my activism is, I ask myself a simple question: What action can someone take after reading this post, and will those actions make things better or worse?”",
+          "full_html": "<p><em>I have long been aware of, impressed by, and grateful for the organizing work of romance authors</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change/\">Global Voices</a></p>\n<p>Kit Rocha helped organize the 3-D printing and distribution of these anti-ICE whistles as part of her organizing work.</p>\n\n\n<em>This post is part of Global Voices’ December 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/digital-communities/\">Digital communities</a>.” In this Spotlight, Global Voices, in partnership with <a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by <a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\">donating here</a>.</em>\n\n\n<p>As a romance reader who is also very online, I have long been aware of, impressed by, and grateful for the organizing work of romance authors. Romance author and organizer <a href=\"https://www.kitrocha.com/\">Kit Rocha</a> has created a digital community of readers, authors, and volunteers who show up for more than just the books, while also working to make a difference in their offline communities. From co-creating <a href=\"https://www.romancingthevote.com/about-us/\">Romancing the Vote</a>, an initiative that raises money for voting rights organizations (rather than elections or candidates), to helping coordinate <a href=\"https://linktr.ee/3Dwhistles\">anti-ICE whistle printing</a> and distribution, Rocha has made a tangible difference in communities across the US.</p>\n<p>I wanted to learn more about how this powerful digital community grew and how it functions, so I reached out to Rocha for an interview.</p>\n<p><b>Malka Older (MO): As an author, you had a community around your books for a while. Was that something you built up purposely, or did it evolve organically?</b></p>\n<p><b>Kit Rocha (KR): </b>One of the central themes of our books has always been community and the family you build for yourself. Because of that, I think we have always attracted readers who find the idea of forging strong friendships appealing. While I can’t say I specifically set out to build a community, when community-minded people started showing up, we made the explicit choice to create and enforce rules that would give our readers a nurturing and supportive place to discuss books. The first two rules were: 1) This is a respectful space for everyone. We tolerate no language or rhetoric that denigrates someone based on race, ethnicity, gender, sexuality, or ability. Be chill, be kind, and be thoughtful. 2) Everyone does not include bigotry. This is not a safe space for bigotry or intolerance. All of us have areas of ignorance and things we don’t understand, and that’s fine, as long as you’re willing to learn and apologize. Failure to do this will result in expulsion.</p>\n<p>One of the things that can make it hard to build relationships on social media is trying to figure out if strangers are hostile or if you’re having a misunderstanding. It can be vulnerable and exhausting to assume good faith when someone has said something that hurts you, and it took hard work on our part to create an atmosphere where people could try to bridge communication gaps so that we learn from our differences. That only happens when everyone trusts that those who prove to be operating in bad faith will be expelled. So we did that. We never allowed “I’m not technically touching them” rule skirting.</p>\n<p>The turning point was the pandemic in 2020. We had a small Discord mostly focused on talking about books, but we pivoted to open areas to share strategies for all sorts of things — cooking and baking, navigating safety precautions, finding scientifically trustworthy news, and most of all, support at a time when many were isolated. </p>\n<p><b>MO: How did that community shift into activism?</b></p>\n<p><b>KR:</b> It was less of a shift and more a coalescing of purpose. We write about dismantling and subverting corrupt and abusive power structures, which means discussion of our books was always political.</p>\n<p>During the 2020 election, we reached a point where the presidential race hadn’t been called, but it became clear that the two Senate races in Georgia were headed to a runoff that could flip control of the Senate. I texted my friend <a href=\"https://www.courtneymilan.com/\">Courtney Milan</a> and said I wanted to try to hold an auction to raise money for grassroots orgs in Georgia, and she agreed. </p>\n<p>I popped into our Discord and asked for volunteers to help, and within a half hour had almost 20 — which turned out to be a very good thing. The auction turned into a runaway train, and by the time the dust settled, we’d sent USD 500,000 to Fair Fight, The New Georgia Project, and Black Voters Matter.</p>\n<p>Every one of us walked away from that event with a new sense of agency. We’d learned that we didn’t have to wait. If we wanted to do something, we could just <i>do</i> it. Now we’re always on the lookout for needs that we can meet with our particular set of skills.</p>\n<p><b>MO: How does the link with fandom, and specifically romance as a literary genre, impact the way the activism is received, the way people interact with you about it?</b></p>\n<p>Kit Rocha’s 2020 novel “Deal with the Devil.” Used with permission.</p>\n<p><b>KR: </b>No matter how many times the broader romance community shows up, organized and ready to go, people act like a cat just walked into a law firm wearing a top hat. We’re a curiosity, something that seems discordant. Even the people who are complimentary tend to frame our successes as if a cute pet just did a trick no one expected they could pull off.</p>\n<p>The fact that we are a genre that is seen as entirely by women and for women (a reductive stereotype that erases the gender diversity of writers and readers) means that we face a baseline of misogynistic assumptions. But the fact that our books are seen as frivolous and vapid and inherently lacking intellectual rigor adds another layer to the general shock every time we reveal ourselves to be a roving gang of politically engaged and informed organizers who can assemble a mutual aid flash mob with a single text. <br>\n<br>\nThe truth is that romance is a genre about people who navigate hardship and heartache and almost inevitably face a point where all hope seems lost. The bleak moment in a romance novel is the point where relationships feel torn asunder and happiness seems impossible. And the books teach us that giving up is the wrong answer. When things seem most hopeless, you reach for the people you love and fight your way to the ending you deserve.</p>\n<p><b>MO: Can you tell us a little about the spectrum of online activism, and the difference between, say, posting individually and building a community that takes action? What are the advantages and disadvantages of digital communities, for activism as well as for socializing, fandom, building an audience, and so on?</b></p>\n<p><b>KR: </b>There is a lot of debate about whether or not posting is activism, and I think that people on both sides often miss asking the important question: What are you posting?</p>\n<p>When I’m trying to assess how effective my activism is, I ask myself a simple question: What action can someone take after reading this post, and will those actions make things better or worse?</p>\n<p>If I only post that something terrible has happened, then the only actions people can take are to feel terrible about it and maybe share it so more people feel terrible. But if I can find even a small action people can take — call your representatives, donate to this fund, volunteer with this organization — then instead of only passing along anxiety, I have passed along agency. </p>\n<p>It feels terrible to stew in helplessness all the time, and the internet has made it very easy to lose yourself in a never-ending string of nightmares. But the internet also makes it incredibly easy to reach out to connect and to turn a single cry for help into an avalanche of defiance.</p>\n<p>During some of the darkest parts of the winter this year, a contact in Minneapolis told us that people were being thrown out [of their homes] in the middle of the night in sub-zero temperatures and without their belongings, which is literally life-threatening. Instead of simply sharing this outrage (and it <i>was</i> an outrage), I was able to put together wish lists with vital supplies — hand warmers, jackets, medical supplies, temporary phones — and could say, “Here is something you can do about this outrageous thing.” </p>\n<p>Thousands of people flooded our contacts with supplies that made an immediate and concrete change, and every person who spent USD 25 on some hand warmers got to go to sleep that night knowing that, instead of just being angry, they had taken action.</p>\n<p>Our Discord community has one strong rule in our politics channel: we can come in and say that we’re scared. We can ask for hope. But we can’t just spread doom. We can’t just post terrible things to say “this is terrible, there’s no hope” and then all talk about how terrible a thing is. We need to find agency and take action, no matter how small that action is. And in the beginning, it was a learning curve! But now most of the community immediately thinks, “Okay, so what do we do about this?” </p>\n<p>And while I’m very happy that we have managed to do so much good because of that, I should point out: it’s also good for our own mental health. Action feels good.</p>\n<p><b>MO: You were active on Twitter, and have now moved to Bluesky, and you have a Discord. Can you talk about the impact on the community when Twitter was sold? What, if anything, can online communities do to protect themselves from platform capture?</b></p>\n<p><strong>KR:</strong> Twitter’s downfall devastated me. As a writer who is pithy and has a streak of ADHD chaos, short-form text based social media is where I thrive. I had built a real platform there, and that is where our first auction took off and raised all of that money. There were so many communities who had forged connections and networks who could respond rapidly, and Elon Musk decimated that. Much of the romance community fractured across Bluesky, Instagram, and Threads — and those are connections that we are never getting back.</p>\n<p>With tighter networks, I think the only thing we can do is have backup lines of communication. But the paradox of social media is that it often works best when it is connecting you to people who didn’t already know you existed, and I don’t know how we recapture that in something we build ourselves. At any point, a billionaire can buy a platform to destroy the energy we’ve generated, and until we manage to abolish billionaires, I think all we can do is always be aware it can happen and be ready to pivot to the next thing.  </p>\n<strong>Written by <a href=\"https://globalvoices.org/author/malka-older/\">Malka Older</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1791
+        },
+        {
           "id": "c72e6f27d754",
           "title": "One dead and five injured after California Sikh temple shooting",
           "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
+          "source": "BBC News – India",
           "section": "national-international",
           "author": "",
           "published": "2026-12-29T14:27:41+00:00",
@@ -176,76 +260,6 @@
           "license": "",
           "license_url": "",
           "words": 22
-        },
-        {
-          "id": "8904df593fad",
-          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-29T13:52:30+00:00",
-          "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 13
-        },
-        {
-          "id": "d46aa09ed2d0",
-          "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Patrick Wintour Diplomatic editor",
-          "published": "2026-12-29T13:28:39+00:00",
-          "summary": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates Faced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by the Trump…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "c0192e2f04c9",
-          "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-          "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Brittney Melton",
-          "published": "2026-12-29T12:28:58+00:00",
-          "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
-          "id": "604172a0e09d",
-          "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Kate Bartlett",
-          "published": "2026-12-29T11:20:54+00:00",
-          "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "351b27bc6ac4",
-          "title": "In Nigeria’s repressed civic space, online organizing offers both refuge and risk ahead of elections",
-          "url": "https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "Pamela Ephraim",
-          "published": "2026-12-29T08:46:36+00:00",
-          "summary": "“When laws are framed in such a broad way that individuals cannot determine where protected expression ends and cybercrime begins, they may choose to remain silent.”",
-          "full_html": "<p><em>According to CIVICUS monitor report, Nigeria has retained its “Repressed” civic space rating for eight consecutive years.</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/\">Global Voices</a></p><p>A photo of a group of people participating in a sit-in of the wider End Bad Governance protests in 2024.  <a href=\"https://commons.wikimedia.org/wiki/File:End_Bad_Governance_protests.jpg\">Image</a> by Stephanie Douglas via <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a>. License <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0 Universal</a>.</p>\n<p><i>This post is part of Global Voices’ December 2026 Spotlight series, “</i><a href=\"https://globalvoices.org/special/digital-communities/\"><i>Digital communities</i></a><i>.” In this Spotlight, Global Voices, in partnership with <em><a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a></em>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by </i><a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\"><i>donating here</i></a><i>.</i></p>\n<p>As Nigeria prepares for its <a href=\"https://en.wikipedia.org/wiki/2027_Nigerian_general_election\">2027 general elections</a> in January, the room for civic participation is shrinking amid growing state repression in digital spaces. According to the newly released <a href=\"https://civicusmonitor.contentfiles.net/media/documents/GlobalFindings2026.pdf\">CIVICUS Monitor</a> report, People Power Under Attack 2026, Nigeria has retained its “Repressed” civic space rating with a score of 40 out of 100.</p>\n<p>The Civicus Monitor scale categorizes countries as closed, repressed, obstructed, narrowed, or open. Screenshot from Civicus.com.</p>\n<p>The finding marks eight consecutive years that Africa’s most populous country has remained in the repressed category after being downgraded from obstructed in 2019. <a href=\"https://civicusmonitor.contentfiles.net/media/documents/GlobalFindings2026.pdf\">The 2026 report</a> covered 3,888 documented civic freedom violations across 194 countries and territories between November 2025 and October 2026, painting the bleakest picture in the platform’s nine-year history. Twelve countries were downgraded and, for the first time, none improved. Globally, 77.2 percent of the world’s population now lives in repressed or closed civic spaces. In <a href=\"https://en.wikipedia.org/wiki/West_Africa\">West Africa</a>, Nigeria lags behind neighbors such as Ghana and Liberia (both 60), Senegal (53), Côte d’Ivoire (50), The Gambia (48), Sierra Leone (47), and Benin (45), all of which are rated as obstructed.</p>\n<p>For young Nigerians organizing ahead of the general elections, these numbers reflect daily lived reality. Across platforms like X and WhatsApp, youth networks, activist collectives, and diaspora-linked groups increasingly treat the internet as a primary arena for civic mobilization because taking to the streets carries severe physical risk.</p>\n<p>“​​Nigerians have come to prefer digital platforms for a reason,” Sharon Imoukhuede, convener of Take Back Naija (TBN), a Nigerian youth-led civic movement, told Global Voices. “​​It’s not because we’re lazy, not because we don’t have the right skills to organize, but because of fear and that fear is rational. When the country we’re in answers a simple peaceful protest or march with bullets, arrests, prosecutions and all that stuff, the screen becomes the only refuge you have.”</p>\n<p>Online tools, Imoukhuede notes, sharply lower the cost of coordination and allow messages to travel across state lines in seconds, echoing the momentum of the 2020 <a href=\"https://globalvoices.org/special/endsars-protest-nigeria-2020/\">#EndSARS</a> protests. Yet she is candid about the limits of digital-only activism: “​​Yes, we can mobilize online, but it needs to translate to on-ground. When there’s no physical action, we may not necessarily be taken very seriously. Any movement that’s going to make a change needs to be on-ground.”</p>\n<h3><b>The chilling effect of law and surveillance </b></h3>\n<p>Even behind a screen, civic spaces are far from safe in Nigeria. Nigerian journalists and other online commentators have been arrested, detained and prosecuted under the <a href=\"https://thecjid.org/understanding-nigerias-cybercrimes-act-and-its-implementation-mechanism/\">Cybercrimes Act</a> over their online publications, including reports and commentary on matters of public interest.</p>\n<p>Adenike Akande, an international law and human rights practitioner, told Global Voices that the mere threat of prosecution drives widespread self-censorship. “When laws are framed in such a broad way that individuals cannot determine where protected expression ends and cybercrime begins, they may choose to remain silent,” she says. “They begin to self-regulate, limiting what they publish and how openly they express their views out of fear of being targeted by law enforcement.”</p>\n<p>That fear is amplified by <a href=\"https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo\">high-profile arrests</a> and the steep penalties under Section 24(1) of Nigeria’s <a href=\"https://thecjid.org/understanding-nigerias-cybercrimes-act-and-its-implementation-mechanism/\">Cybercrimes Act</a>: fines of up to 7 million naira (USD 5,034), imprisonment of up to three years, or both — which Akande describes as disproportionate to the alleged harm. With legal frameworks such as the <a href=\"https://www.ncc.gov.ng/node/179\">Lawful Interception of Communications Regulations</a> and the <a href=\"https://nctc.gov.ng/ova_doc/terrorism-prevention-publication-web/\">Terrorism Prevention and Prohibition Act</a>, which permit interception of communications under specified conditions, the state does not need to arrest everyone to quiet dissent. </p>\n<p>“The mere possibility of prosecution, coupled with the fear of being identified and subjected to the criminal justice system, is enough to make people withdraw from public discourse online,” she says.</p>\n<p>Nigeria’s surveillance apparatus has drawn increasing scrutiny. A recent <a href=\"https://veza.news/article/2026/10/19/part-1-big-brother-nigeria-how-public-money-funded-surveillance-of-government-critics/\">investigation</a> published by VEZA, the digital publication of the Center for Collaborative Investigative Journalism (CCIJ), detailed how public funds financed monitoring tools used against government critics and documented allegations that surveillance technologies were used to identify and locate participants in the 2024<a href=\"https://en.wikipedia.org/wiki/End_Bad_Governance_protests\"> #EndBadGovernance protests</a>. </p>\n<p>A February 2026 <a href=\"https://dataphyte.com/publications/download/3f569b63-c808-414a-bb37-30fa20551bba?entry=03f97929-6be3-407c-b204-541ebcc21b60&amp;expires=1798993515&amp;signature=28a594505b5fde16c8ddb4b2a2eae83502afda3d8c6173de39d6241fd60913cc\">Dataphyte</a> study examined gaps in citizens’ awareness of digital rights and relevant legal protections. It found that among 169 respondents across 36 states and the Federal Capital Territory, 75 percent were familiar with the concept of digital rights but only 55 per cent knew about specific digital rights laws. The findings point to a gap between digital participation and knowledge of the protections available to citizens.</p>\n<p>Civil society organizations are raising concerns over a <a href=\"https://billtracker.naltf.gov.ng/bill/3a4eb7f7-db74-43a3-b85d-57a439e4db6f\">proposed law</a> seeking to regulate all foreign aid, grants and donations received within Nigeria. While acknowledging the legitimacy of regulating foreign aid, the Policy and Legal Advocacy Center (PLAC), a Nigerian organization focused on legislative advocacy and institutional accountability, <a href=\"https://placng.org/Legist/regulating-foreign-aid-or-restricting-civic-space/\">argued</a> that the bill, as drafted, risks creating overlapping regulatory structures, imposing disproportionate compliance burdens and expanding government powers in ways that could constrain independent civil society activity.</p>\n<h3>Defending digital space ahead of elections</h3>\n<p>To make Nigeria’s digital sphere safe for democratic participation ahead of the elections and beyond, Akande stated that meaningful protection requires three pillars: narrowly defined cybercrime laws that cannot criminalize journalism or whistleblowing, strict legal safeguards and independent oversight over surveillance, and an independent judiciary willing to hold security agencies accountable. </p>\n<p>“Digital spaces must be recognized as extensions of the public sphere,” she insists, “not as spaces where the state can withdraw citizens’ rights once it becomes uncomfortable with criticisms.”</p>\n<p>In the meantime, civil society groups are adapting. Aminu Bako Abubakar, associate program officer at Internet for Rights, emphasizes two practical defenses: internationalizing local abuses and building legal literacy inside online communities.</p>\n<p>“One thing I have come to learn is that our government reacts and is overly sensitive to international pressure,” Abubakar told Global Voices. He explains that by documenting harassment, threats, and prosecutions and leveraging international human rights treaties to which Nigeria is a signatory, civic groups can raise the reputational cost of repression. Alongside that, he calls for deliberate digital literacy campaigns focused on current laws and policies, “so that we don’t just have digital rights activists, but ones with sophisticated knowledge on recent policies and laws.”</p>\n<p>As Nigeria approaches the 2027 elections, the question is not simply whether citizens can access digital platforms to participate in democratic life, but whether they can do so without fear of surveillance, intimidation or prosecution. The ability to organize online means little if exercising that freedom carries consequences.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/pamela-ephraim/\">Pamela Ephraim</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1169
         },
         {
           "id": "3070628baf5d",
@@ -260,20 +274,6 @@
           "license": "",
           "license_url": "",
           "words": 16
-        },
-        {
-          "id": "11fda0c2d361",
-          "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
-          "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-28T10:32:44+00:00",
-          "summary": "Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
         }
       ]
     },
@@ -282,6 +282,34 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "b94c7408ff05",
+          "title": "The Guardian view on Russia: an insecure Putin will rely more on provocation | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-guardian-view-on-russia-an-insecure-putin-will-rely-more-on-provocation",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-29T17:30:03+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "97bd7aa6a99a",
+          "title": "What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Gaby Hinsliff",
+          "published": "2026-12-29T16:00:04+00:00",
+          "summary": "As Britain edges towards a prewar footing, we may brace ourselves for hysteria and panic.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
         {
           "id": "686e7ad01e31",
           "title": "My dad wasn’t the father I’d have picked. Then dementia made him lovely – just before he died | Anonymous",
@@ -305,20 +333,6 @@
           "author": "Moira Donegan",
           "published": "2026-12-29T14:00:54+00:00",
           "summary": "It is with no small degree of pride that I can say that the reporters at the Guardian regularly make powerful people angry Reading the news can be such a calm, solitary activity – something I do between meetings or in waiting rooms, thumbing the…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "79f4060bb98b",
-          "title": "Ukraine has paid a heavy price to adapt to modern warfare. My message to other nations: learn from us | Valerii Zaluzhnyi",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/ukraine-modern-warfare-drones-technology-military-transform",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Valerii Zaluzhnyi",
-          "published": "2026-12-29T10:00:46+00:00",
-          "summary": "As drones and other technology changed the battlefield, we were forced to go through a complete military transformation while facing the enemy Valerii Zaluzhnyi was commander-in-chief of the armed forces of Ukraine from 2021 to 2024 On 6 December 2026, the armed forces of Ukraine…",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -379,20 +393,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "be2b27ebfaf8",
-          "title": "The Guardian view on gerontocracy: no shortage of countries for old men",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/27/the-guardian-view-on-gerontocracy-no-shortage-of-countries-for-old-men",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-27T17:30:56+00:00",
-          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
         }
       ]
     },
@@ -401,6 +401,34 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "14cbdbc21027",
+          "title": "How a digital twin could predict your card fees",
+          "url": "https://thefintechtimes.com/payments/how-digital-twin-could-predict-your-card-fees",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-29T19:02:02+00:00",
+          "summary": "How a digital twin could predict your card fees ai_editor Tue, 22 Dec 2026 - 16:21",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "b714919a15c8",
+          "title": "Oxane Partners tops $1.5trn AUM with TA Associates backing",
+          "url": "https://thefintechtimes.com/wealth-management/oxane-partners-tops-15trn-aum-ta-associates-backing",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-29T16:02:02+00:00",
+          "summary": "Oxane Partners tops $1.5trn AUM with TA Associates backing ai_editor Tue, 29 Dec 2026 - 05:17",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
         {
           "id": "346a787ad64f",
           "title": "Handwave goes live with palm payments ahead of Baltic pilots",
@@ -414,34 +442,6 @@
           "license": "",
           "license_url": "",
           "words": 17
-        },
-        {
-          "id": "368cdc58146b",
-          "title": "Cognizant acquires Ohpen to launch AI mortgage utility in Europe",
-          "url": "https://thefintechtimes.com/banking/cognizant-acquires-ohpen-launch-ai-mortgage-utility-europe",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-29T12:32:02+00:00",
-          "summary": "Cognizant acquires Ohpen to launch AI mortgage utility in Europe ai_editor Wed, 16 Dec 2026 - 05:30",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "457adf4671e5",
-          "title": "Go.AI and Microsoft partner to deploy private AI in Azure for banks",
-          "url": "https://thefintechtimes.com/banking/goai-and-microsoft-partner-deploy-private-ai-azure-banks",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-29T10:17:02+00:00",
-          "summary": "Go.AI and Microsoft partner to deploy private AI in Azure for banks ai_editor Wed, 16 Dec 2026 - 05:30",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
         },
         {
           "id": "db193ed45107",
@@ -689,46 +689,60 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "fde804898d22",
-          "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-          "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+          "id": "64ebc72ed8fe",
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
           "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Julie Bort",
-          "published": "2026-12-29T15:00:00+00:00",
-          "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+          "author": "Zack Whittaker",
+          "published": "2026-12-29T23:23:56+00:00",
+          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 42
+          "words": 24
         },
         {
-          "id": "8b19f9db7f65",
-          "title": "AI is creating a new generation of would-be philanthropists. Here’s how they can make the biggest impact",
-          "url": "https://www.fastcompany.com/91662425/ai-is-creating-a-new-generation-of-would-be-philanthropists-heres-how-they-can-make-the-biggest-impact-ai-technology-philanthropy",
+          "id": "dd22683fdf2a",
+          "title": "House sets AI hearing for Feb. 9 with Amodei, Altman, and more tech CEOs",
+          "url": "https://www.fastcompany.com/91664490/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrat",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Sheila Lirio Marcelo",
-          "published": "2026-12-29T14:47:15+00:00",
-          "summary": "This fall’s wave of AI IPOs is creating a new generation of philanthropists among technology founders and employees, with tens of billions of dollars in wealth poised to reshape the future of giving.",
+          "author": "Associated Press",
+          "published": "2026-12-29T20:23:33+00:00",
+          "summary": "The chief executives of the leading artificial intelligence companies will testify before a Democratic-led congressional panel in February, according to the incoming chairman of the House Energy and Commerce Committee. The witnesses scheduled to testify on Feb.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 33
+          "words": 37
         },
         {
-          "id": "e61744489597",
-          "title": "What’s in your Sweetgreen bowl? Now you can compare your hyperspecific tastes to those of famous celebrities",
-          "url": "https://www.fastcompany.com/91662605/sweetgreen-custom-salad-bowl-order-feature-law-roach-campaign",
-          "source": "Fast Company",
+          "id": "9228559bb965",
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "source": "TechCrunch",
           "section": "business-trends",
-          "author": "John Kell",
-          "published": "2026-12-29T13:30:00+00:00",
-          "summary": "Law Roach takes daring risks on the red carpet when styling stars like Zendaya and Ariana Grande, and he applies that same signature, individualized, subversive style to his Sweetgreen order.",
+          "author": "Kate Park",
+          "published": "2026-12-29T20:15:00+00:00",
+          "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 30
+          "words": 29
+        },
+        {
+          "id": "cc5f207512ea",
+          "title": "Own a home? This new housing market report contains a warning you shouldn’t ignore",
+          "url": "https://www.fastcompany.com/91664399/own-a-home-this-new-housing-market-report-contains-a-warning-you-shouldnt-ignore",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Taylor Hatmaker",
+          "published": "2026-12-29T20:00:00+00:00",
+          "summary": "Home prices are still rising in the U.S., but high mortgage rates are keeping that growth in check—at least for now. In the latest S&P Cotality Case-Shiller National Home Price Index, home prices ticked up by 1.9% between October 2025 and October 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
         },
         {
           "id": "af428ae3a004",
@@ -737,26 +751,12 @@
           "source": "BBC News – Business",
           "section": "business-trends",
           "author": "",
-          "published": "2026-12-29T13:21:02+00:00",
+          "published": "2026-12-29T16:18:28+00:00",
           "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 21
-        },
-        {
-          "id": "a5afb46d3620",
-          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Connie Loizos",
-          "published": "2026-12-28T22:30:28+00:00",
-          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
         },
         {
           "id": "de5ab5422150",

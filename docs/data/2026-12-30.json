@@ -1,0 +1,980 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-30",
+    "date_long": "Wednesday, 30 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-30T05:23+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 45,
+    "reading_minutes": 14,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 8,
+      "fintech-taxtech": 6,
+      "tax-policy": 5,
+      "product-analysis": 8,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "cuba",
+        "count": 5
+      },
+      {
+        "term": "international",
+        "count": 4
+      },
+      {
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "guardian view",
+        "count": 3
+      },
+      {
+        "term": "four",
+        "count": 3
+      },
+      {
+        "term": "strikes",
+        "count": 3
+      },
+      {
+        "term": "world",
+        "count": 3
+      },
+      {
+        "term": "better",
+        "count": 3
+      },
+      {
+        "term": "reading",
+        "count": 3
+      },
+      {
+        "term": "strike havana",
+        "count": 2
+      },
+      {
+        "term": "global economy",
+        "count": 2
+      },
+      {
+        "term": "product discovery",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9379",
+        "change_pct": 0.14,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7824",
+        "change_pct": -0.01,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "93.58",
+        "change_pct": 0.09,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "162.79",
+        "change_pct": 0.14,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "48,031.00",
+        "change_pct": -2.06,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,536.24",
+        "change_pct": -2.43,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Amortization",
+    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 29",
+    "definition": "edit · refresh · view Word of the day for December 29 firecracker n A small explosive device, typically containing a small amount of gunpowder in a tightly-wound roll of paper which is ignited to produce a loud bang, primarily…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261229000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "4bd7ddb8203d",
+          "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-29T23:46:29+00:00",
+          "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "bf9daa73e89e",
+          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+          "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-29T23:24:49+00:00",
+          "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "f02bbaf44f97",
+          "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Scott Maucione",
+          "published": "2026-12-29T22:08:49+00:00",
+          "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "762137993d86",
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Rory Carroll and Ariana Baio",
+          "published": "2026-12-29T21:44:29+00:00",
+          "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "43f274b4474a",
+          "title": "Life goes on in Havana the day after",
+          "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Eliana Aponte Tobar",
+          "published": "2026-12-29T21:41:24+00:00",
+          "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "457cd696cbf7",
+          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-29T21:34:32+00:00",
+          "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "40fb218e5fa9",
+          "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+          "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Keely Aouga",
+          "published": "2026-12-29T21:03:34+00:00",
+          "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station, completing work to restore full functionality to one…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "29bfb2b5d545",
+          "title": "How romance author Kit Rocha turned a fandom into a force for change",
+          "url": "https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Malka Older",
+          "published": "2026-12-29T20:21:35+00:00",
+          "summary": "“When I’m trying to assess how effective my activism is, I ask myself a simple question: What action can someone take after reading this post, and will those actions make things better or worse?”",
+          "full_html": "<p><em>I have long been aware of, impressed by, and grateful for the organizing work of romance authors</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change/\">Global Voices</a></p>\n<p>Kit Rocha helped organize the 3-D printing and distribution of these anti-ICE whistles as part of her organizing work.</p>\n\n\n<em>This post is part of Global Voices’ December 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/digital-communities/\">Digital communities</a>.” In this Spotlight, Global Voices, in partnership with <a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by <a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\">donating here</a>.</em>\n\n\n<p>As a romance reader who is also very online, I have long been aware of, impressed by, and grateful for the organizing work of romance authors. Romance author and organizer <a href=\"https://www.kitrocha.com/\">Kit Rocha</a> has created a digital community of readers, authors, and volunteers who show up for more than just the books, while also working to make a difference in their offline communities. From co-creating <a href=\"https://www.romancingthevote.com/about-us/\">Romancing the Vote</a>, an initiative that raises money for voting rights organizations (rather than elections or candidates), to helping coordinate <a href=\"https://linktr.ee/3Dwhistles\">anti-ICE whistle printing</a> and distribution, Rocha has made a tangible difference in communities across the US.</p>\n<p>I wanted to learn more about how this powerful digital community grew and how it functions, so I reached out to Rocha for an interview.</p>\n<p><b>Malka Older (MO): As an author, you had a community around your books for a while. Was that something you built up purposely, or did it evolve organically?</b></p>\n<p><b>Kit Rocha (KR): </b>One of the central themes of our books has always been community and the family you build for yourself. Because of that, I think we have always attracted readers who find the idea of forging strong friendships appealing. While I can’t say I specifically set out to build a community, when community-minded people started showing up, we made the explicit choice to create and enforce rules that would give our readers a nurturing and supportive place to discuss books. The first two rules were: 1) This is a respectful space for everyone. We tolerate no language or rhetoric that denigrates someone based on race, ethnicity, gender, sexuality, or ability. Be chill, be kind, and be thoughtful. 2) Everyone does not include bigotry. This is not a safe space for bigotry or intolerance. All of us have areas of ignorance and things we don’t understand, and that’s fine, as long as you’re willing to learn and apologize. Failure to do this will result in expulsion.</p>\n<p>One of the things that can make it hard to build relationships on social media is trying to figure out if strangers are hostile or if you’re having a misunderstanding. It can be vulnerable and exhausting to assume good faith when someone has said something that hurts you, and it took hard work on our part to create an atmosphere where people could try to bridge communication gaps so that we learn from our differences. That only happens when everyone trusts that those who prove to be operating in bad faith will be expelled. So we did that. We never allowed “I’m not technically touching them” rule skirting.</p>\n<p>The turning point was the pandemic in 2020. We had a small Discord mostly focused on talking about books, but we pivoted to open areas to share strategies for all sorts of things — cooking and baking, navigating safety precautions, finding scientifically trustworthy news, and most of all, support at a time when many were isolated. </p>\n<p><b>MO: How did that community shift into activism?</b></p>\n<p><b>KR:</b> It was less of a shift and more a coalescing of purpose. We write about dismantling and subverting corrupt and abusive power structures, which means discussion of our books was always political.</p>\n<p>During the 2020 election, we reached a point where the presidential race hadn’t been called, but it became clear that the two Senate races in Georgia were headed to a runoff that could flip control of the Senate. I texted my friend <a href=\"https://www.courtneymilan.com/\">Courtney Milan</a> and said I wanted to try to hold an auction to raise money for grassroots orgs in Georgia, and she agreed. </p>\n<p>I popped into our Discord and asked for volunteers to help, and within a half hour had almost 20 — which turned out to be a very good thing. The auction turned into a runaway train, and by the time the dust settled, we’d sent USD 500,000 to Fair Fight, The New Georgia Project, and Black Voters Matter.</p>\n<p>Every one of us walked away from that event with a new sense of agency. We’d learned that we didn’t have to wait. If we wanted to do something, we could just <i>do</i> it. Now we’re always on the lookout for needs that we can meet with our particular set of skills.</p>\n<p><b>MO: How does the link with fandom, and specifically romance as a literary genre, impact the way the activism is received, the way people interact with you about it?</b></p>\n<p>Kit Rocha’s 2020 novel “Deal with the Devil.” Used with permission.</p>\n<p><b>KR: </b>No matter how many times the broader romance community shows up, organized and ready to go, people act like a cat just walked into a law firm wearing a top hat. We’re a curiosity, something that seems discordant. Even the people who are complimentary tend to frame our successes as if a cute pet just did a trick no one expected they could pull off.</p>\n<p>The fact that we are a genre that is seen as entirely by women and for women (a reductive stereotype that erases the gender diversity of writers and readers) means that we face a baseline of misogynistic assumptions. But the fact that our books are seen as frivolous and vapid and inherently lacking intellectual rigor adds another layer to the general shock every time we reveal ourselves to be a roving gang of politically engaged and informed organizers who can assemble a mutual aid flash mob with a single text. <br>\n<br>\nThe truth is that romance is a genre about people who navigate hardship and heartache and almost inevitably face a point where all hope seems lost. The bleak moment in a romance novel is the point where relationships feel torn asunder and happiness seems impossible. And the books teach us that giving up is the wrong answer. When things seem most hopeless, you reach for the people you love and fight your way to the ending you deserve.</p>\n<p><b>MO: Can you tell us a little about the spectrum of online activism, and the difference between, say, posting individually and building a community that takes action? What are the advantages and disadvantages of digital communities, for activism as well as for socializing, fandom, building an audience, and so on?</b></p>\n<p><b>KR: </b>There is a lot of debate about whether or not posting is activism, and I think that people on both sides often miss asking the important question: What are you posting?</p>\n<p>When I’m trying to assess how effective my activism is, I ask myself a simple question: What action can someone take after reading this post, and will those actions make things better or worse?</p>\n<p>If I only post that something terrible has happened, then the only actions people can take are to feel terrible about it and maybe share it so more people feel terrible. But if I can find even a small action people can take — call your representatives, donate to this fund, volunteer with this organization — then instead of only passing along anxiety, I have passed along agency. </p>\n<p>It feels terrible to stew in helplessness all the time, and the internet has made it very easy to lose yourself in a never-ending string of nightmares. But the internet also makes it incredibly easy to reach out to connect and to turn a single cry for help into an avalanche of defiance.</p>\n<p>During some of the darkest parts of the winter this year, a contact in Minneapolis told us that people were being thrown out [of their homes] in the middle of the night in sub-zero temperatures and without their belongings, which is literally life-threatening. Instead of simply sharing this outrage (and it <i>was</i> an outrage), I was able to put together wish lists with vital supplies — hand warmers, jackets, medical supplies, temporary phones — and could say, “Here is something you can do about this outrageous thing.” </p>\n<p>Thousands of people flooded our contacts with supplies that made an immediate and concrete change, and every person who spent USD 25 on some hand warmers got to go to sleep that night knowing that, instead of just being angry, they had taken action.</p>\n<p>Our Discord community has one strong rule in our politics channel: we can come in and say that we’re scared. We can ask for hope. But we can’t just spread doom. We can’t just post terrible things to say “this is terrible, there’s no hope” and then all talk about how terrible a thing is. We need to find agency and take action, no matter how small that action is. And in the beginning, it was a learning curve! But now most of the community immediately thinks, “Okay, so what do we do about this?” </p>\n<p>And while I’m very happy that we have managed to do so much good because of that, I should point out: it’s also good for our own mental health. Action feels good.</p>\n<p><b>MO: You were active on Twitter, and have now moved to Bluesky, and you have a Discord. Can you talk about the impact on the community when Twitter was sold? What, if anything, can online communities do to protect themselves from platform capture?</b></p>\n<p><strong>KR:</strong> Twitter’s downfall devastated me. As a writer who is pithy and has a streak of ADHD chaos, short-form text based social media is where I thrive. I had built a real platform there, and that is where our first auction took off and raised all of that money. There were so many communities who had forged connections and networks who could respond rapidly, and Elon Musk decimated that. Much of the romance community fractured across Bluesky, Instagram, and Threads — and those are connections that we are never getting back.</p>\n<p>With tighter networks, I think the only thing we can do is have backup lines of communication. But the paradox of social media is that it often works best when it is connecting you to people who didn’t already know you existed, and I don’t know how we recapture that in something we build ourselves. At any point, a billionaire can buy a platform to destroy the energy we’ve generated, and until we manage to abolish billionaires, I think all we can do is always be aware it can happen and be ready to pivot to the next thing.  </p>\n<strong>Written by <a href=\"https://globalvoices.org/author/malka-older/\">Malka Older</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1791
+        },
+        {
+          "id": "c72e6f27d754",
+          "title": "One dead and five injured after California Sikh temple shooting",
+          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-29T14:27:41+00:00",
+          "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "3070628baf5d",
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-29T00:02:30+00:00",
+          "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "b94c7408ff05",
+          "title": "The Guardian view on Russia: an insecure Putin will rely more on provocation | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-guardian-view-on-russia-an-insecure-putin-will-rely-more-on-provocation",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-29T17:30:03+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "97bd7aa6a99a",
+          "title": "What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Gaby Hinsliff",
+          "published": "2026-12-29T16:00:04+00:00",
+          "summary": "As Britain edges towards a prewar footing, we may brace ourselves for hysteria and panic.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "686e7ad01e31",
+          "title": "My dad wasn’t the father I’d have picked. Then dementia made him lovely – just before he died | Anonymous",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/dementia-changed-my-dad-for-the-better",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Anonymous",
+          "published": "2026-12-29T14:00:56+00:00",
+          "summary": "When he was dying and I felt nothing, a friend said to me I might not grieve for my father as a person – but the father I didn’t have “My dad died.” Whenever I say this to people, their faces and tone of voice…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "22b42b7ec8d5",
+          "title": "Making powerful people angry | Moira Donegan",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/making-powerful-people-angry",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Moira Donegan",
+          "published": "2026-12-29T14:00:54+00:00",
+          "summary": "It is with no small degree of pride that I can say that the reporters at the Guardian regularly make powerful people angry Reading the news can be such a calm, solitary activity – something I do between meetings or in waiting rooms, thumbing the…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "70e48da1a5c1",
+          "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
+          "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Alan McPherson, Professor of History, Temple University",
+          "published": "2026-12-28T23:34:29+00:00",
+          "summary": "The animating logic behind Trump’s Cuba policy, as well as other forays into Latin America, appears to be some version of: ‘They will do as we say.’",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "628e37b40e60",
+          "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
+          "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Jason M. Blazakis, Professor of the Practice and Director of Center on Terrorism, Extremism and Counterterrorism, Middlebury College",
+          "published": "2026-12-28T21:12:17+00:00",
+          "summary": "When its alliance with the Soviet Union brought sophisticated weapons to the island, Cuba – 90 miles off the Florida coast – used to be a military threat to the US. But there’s no evidence it is now.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "e4585a6eecaa",
+          "title": "The Guardian view on Trump and Cuba: this president is normalising rogue state behaviour | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-28T18:29:42+00:00",
+          "summary": "The strike on Havana and threats to ‘go all the way’ are further proof of the danger posed by an administration that recklessly flouts international law “My proudest legacy will be that of a peacemaker and unifier,” Donald Trump declared at his second inauguration almost…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "6177e5cb30c0",
+          "title": "The Guardian view on 50 years of punk: never mind the bollocks – its influence still plays out | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-50-years-of-punk-never-mind-the-bollocks-its-influence-still-plays-out",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-28T18:28:53+00:00",
+          "summary": "Half a century after the Sex Pistols hit the headlines and shocked the nation, the movement’s power endures in unexpected ways “Late in 1976 a record called Anarchy in the UK was issued in London, and this event launched a transformation of pop music all…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "14cbdbc21027",
+          "title": "How a digital twin could predict your card fees",
+          "url": "https://thefintechtimes.com/payments/how-digital-twin-could-predict-your-card-fees",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-29T19:02:02+00:00",
+          "summary": "How a digital twin could predict your card fees ai_editor Tue, 22 Dec 2026 - 16:21",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "b714919a15c8",
+          "title": "Oxane Partners tops $1.5trn AUM with TA Associates backing",
+          "url": "https://thefintechtimes.com/wealth-management/oxane-partners-tops-15trn-aum-ta-associates-backing",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-29T16:02:02+00:00",
+          "summary": "Oxane Partners tops $1.5trn AUM with TA Associates backing ai_editor Tue, 29 Dec 2026 - 05:17",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "346a787ad64f",
+          "title": "Handwave goes live with palm payments ahead of Baltic pilots",
+          "url": "https://thefintechtimes.com/payments/handwave-goes-live-palm-payments-ahead-baltic-pilots",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-29T14:47:58+00:00",
+          "summary": "Handwave goes live with palm payments ahead of Baltic pilots ai_editor Wed, 16 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "db193ed45107",
+          "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
+          "url": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-29T09:00:00+00:00",
+          "summary": "Research from Imperial College London found that a third (34%) of financial services professionals fear their skillsets are falling short amid tech innovations.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "ba6355a43ad8",
+          "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+          "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-16T22:40:04+00:00",
+          "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "774200f6cf46",
+          "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+          "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Ram Iyer",
+          "published": "2026-12-09T16:44:28+00:00",
+          "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "75baa7c490fe",
+          "title": "Agency Information Collection Activities; Comment Request on Form 15737-Governor's Request for Administrative State Disaster Tax Relief",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26295/agency-information-collection-activities-comment-request-on-form-15737-governors-request-for",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-28T05:00:00+00:00",
+          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "f4ea96e3097e",
+          "title": "2026: From demanding the impossible to reshaping the global tax system",
+          "url": "https://taxjustice.net/2026/12/16/2026-from-demanding-the-impossible-to-reshaping-the-global-tax-system/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bemnet Agata",
+          "published": "2026-12-16T07:00:00+00:00",
+          "summary": "As 2026 draws to a close, the struggle over who gets to write the rules of the global economy, who contributes to public revenues and who benefits from them has rarely been more consequential.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "3a4e41fdc698",
+          "title": "Rudolf Elmer: the Rebirth of Swiss Banking Secrecy",
+          "url": "https://taxjustice.net/2026/12/14/rudolf-elmer-the-rebirth-of-swiss-banking-secrecy/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Naomi Fowler",
+          "published": "2026-12-14T18:49:33+00:00",
+          "summary": "We’ve written previously about whistleblower Rudolph Elmer and his offshore experiences. In Switzerland, as in various secrecy jurisdictions, breaking bank secrecy is deemed a criminal offence, incurring penalties that include imprisonment and fines.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "31ead265c947",
+          "title": "Illustrating the Fiscal Costs of Waiting to Address the Debt",
+          "url": "https://taxfoundation.org/blog/delaying-deficit-reduction-national-debt/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "William McBride",
+          "published": null,
+          "summary": "Rising US federal debt and the projected insolvency of the major trust funds for Social Security and Medicare in 2032 make large tax increases more likely in the coming years if not in 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "6affb231ea46",
+          "title": "Effective Tax Rates Have Moved Closer to Statutory Rates",
+          "url": "https://taxfoundation.org/blog/global-effective-tax-rates-statutory/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Daniel Bunn",
+          "published": null,
+          "summary": "Backward-looking effective tax rates, as measured in country-by-country data, have increased in recent years, and the gap between statutory rates and effective rates narrowed by 2.8 percentage points between 2018 and 2023.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "65db0159a29e",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/year-of-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-12-26T18:48:05+00:00",
+          "summary": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "4d0704235b36",
+          "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+          "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-16T14:05:00+00:00",
+          "summary": "Reading an article is the easy part. The hard part is figuring out what it means for your team, your product and your week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "2f866395d9ad",
+          "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+          "url": "https://www.producttalk.org/where-discovery-starts/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-16T14:00:00+00:00",
+          "summary": "When it comes to the discovery habits, something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "a1cc06fede89",
+          "title": "Is Scrum Still Relevant for Product Managers?",
+          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-12-14T08:55:52+00:00",
+          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "64ebc72ed8fe",
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Zack Whittaker",
+          "published": "2026-12-29T23:23:56+00:00",
+          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "dd22683fdf2a",
+          "title": "House sets AI hearing for Feb. 9 with Amodei, Altman, and more tech CEOs",
+          "url": "https://www.fastcompany.com/91664490/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrat",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Associated Press",
+          "published": "2026-12-29T20:23:33+00:00",
+          "summary": "The chief executives of the leading artificial intelligence companies will testify before a Democratic-led congressional panel in February, according to the incoming chairman of the House Energy and Commerce Committee. The witnesses scheduled to testify on Feb.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "9228559bb965",
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Kate Park",
+          "published": "2026-12-29T20:15:00+00:00",
+          "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "cc5f207512ea",
+          "title": "Own a home? This new housing market report contains a warning you shouldn’t ignore",
+          "url": "https://www.fastcompany.com/91664399/own-a-home-this-new-housing-market-report-contains-a-warning-you-shouldnt-ignore",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Taylor Hatmaker",
+          "published": "2026-12-29T20:00:00+00:00",
+          "summary": "Home prices are still rising in the U.S., but high mortgage rates are keeping that growth in check—at least for now. In the latest S&P Cotality Case-Shiller National Home Price Index, home prices ticked up by 1.9% between October 2025 and October 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "af428ae3a004",
+          "title": "Discount retailer Poundstretcher on brink of administration",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-29T16:18:28+00:00",
+          "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "de5ab5422150",
+          "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-28T09:25:52+00:00",
+          "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "6795f32abb82",
+          "title": "Western public opinion towards AI defined by distrust, survey finds",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Jon Henley",
+          "published": "2026-12-26T08:08:11+00:00",
+          "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "052a2f33638f",
+          "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+          "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Heather Stewart Economics editor",
+          "published": "2026-12-26T08:00:16+00:00",
+          "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
