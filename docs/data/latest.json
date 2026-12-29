@@ -2,73 +2,73 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-28",
-    "date_long": "Monday, 28 December 2026",
+    "date": "2026-12-29",
+    "date_long": "Tuesday, 29 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-28T22:39+05:30",
+    "generated_at": "2026-12-29T07:33+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 43,
-    "reading_minutes": 11,
-    "source_count": 23,
-    "full_text_count": 1,
+    "total_articles": 46,
+    "reading_minutes": 6,
+    "source_count": 22,
+    "full_text_count": 0,
     "per_section": {
       "national-international": 10,
-      "editorials-opinion": 6,
+      "editorials-opinion": 8,
       "fintech-taxtech": 7,
       "tax-policy": 5,
-      "product-analysis": 7,
+      "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
       {
         "term": "product",
-        "count": 5
-      },
-      {
-        "term": "havana",
-        "count": 4
-      },
-      {
-        "term": "president",
-        "count": 4
-      },
-      {
-        "term": "cuban",
-        "count": 4
-      },
-      {
-        "term": "launched precision",
-        "count": 3
+        "count": 6
       },
       {
         "term": "donald trump",
+        "count": 5
+      },
+      {
+        "term": "world",
+        "count": 5
+      },
+      {
+        "term": "president",
+        "count": 5
+      },
+      {
+        "term": "military",
+        "count": 4
+      },
+      {
+        "term": "strikes cuba",
         "count": 3
       },
       {
-        "term": "precision strike",
+        "term": "guardian view",
+        "count": 3
+      },
+      {
+        "term": "australia",
+        "count": 3
+      },
+      {
+        "term": "strike",
+        "count": 3
+      },
+      {
+        "term": "havana",
+        "count": 3
+      },
+      {
+        "term": "late",
         "count": 3
       },
       {
         "term": "attacked cuba",
-        "count": 3
-      },
-      {
-        "term": "attacks",
-        "count": 3
-      },
-      {
-        "term": "military",
-        "count": 3
-      },
-      {
-        "term": "strikes",
-        "count": 3
-      },
-      {
-        "term": "world",
-        "count": 3
+        "count": 2
       }
     ],
     "markets": [
@@ -103,28 +103,28 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,567.00",
-        "change_pct": -2.71,
+        "display": "48,825.00",
+        "change_pct": 0.14,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,544.66",
-        "change_pct": -3.22,
+        "display": "1,569.47",
+        "change_pct": 0.34,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Hedging",
-    "definition": "An investment position intended to offset potential losses or gains that may be incurred by a companion investment.",
+    "term": "Venture Capital",
+    "definition": "A form of private equity and a type of financing that investors provide to startup companies and small businesses that are believed to have long-term growth potential.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 28",
-    "definition": "edit · refresh · view Word of the day for December 28 overtop adv (now chiefly Canada, US) Over the top of; over; also, above the head; overhead. overtop v (transitive) To be higher than or rise over the top…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261228000000/en",
+    "word": "Word of the day for December 29",
+    "definition": "edit · refresh · view Word of the day for December 29 firecracker n A small explosive device, typically containing a small amount of gunpowder in a tightly-wound roll of paper which is ignited to produce a loud bang, primarily…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261229000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,88 +136,102 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "b19761b64766",
-          "title": "Why has the US attacked Cuba, and what might happen next?",
-          "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Jon Henley",
-          "published": "2026-12-28T16:58:45+00:00",
-          "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba, marking the most dramatic escalation between Washington and Havana in many…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "6f4156fdf12f",
-          "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Ariana Baio",
-          "published": "2026-12-28T16:52:09+00:00",
-          "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "f18e4e872874",
-          "title": "Cuba is forced to fight on two fronts",
-          "url": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
+          "id": "52e5775be283",
+          "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+          "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-28T16:47:59+00:00",
-          "summary": "A cruel dictatorship and a hostile superpower have devastated the lives of the Cuban people.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "ef04e21e902f",
-          "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
-          "source": "Al Jazeera",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-28T16:45:53+00:00",
-          "summary": "Al Jazeera’s Malik Traina visits a cafe where tourists are flocking for a front-row seat of the Strait of Hormuz.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "6124e22bbddd",
-          "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-          "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "NPR Staff",
-          "published": "2026-12-28T16:42:44+00:00",
-          "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard in the port of Havana.",
+          "published": "2026-12-29T00:56:13+00:00",
+          "summary": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 21
         },
         {
-          "id": "14f474f5c3e8",
-          "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-          "source": "NPR News",
+          "id": "351fff8460b7",
+          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+          "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Kate Bartlett",
-          "published": "2026-12-28T15:00:24+00:00",
-          "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+          "author": "Sam Jones, David Smith in Washington and Julian Borger in London",
+          "published": "2026-12-29T00:42:34+00:00",
+          "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba?",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 24
+          "words": 26
+        },
+        {
+          "id": "2ca7c1d84ad3",
+          "title": "Trump blames Cuba for funding Black Lives Matter protests",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-29T00:18:06+00:00",
+          "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "3070628baf5d",
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-29T00:02:30+00:00",
+          "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "d0cc51a5ca65",
+          "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Adriana Gomez Licon",
+          "published": "2026-12-28T23:12:47+00:00",
+          "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "221a1d99d0ed",
+          "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Tess Ikonomou",
+          "published": "2026-12-28T22:24:45+00:00",
+          "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email, free app or daily news podcast Australia has opposed Donald Trump’s…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "420a330e6713",
+          "title": "Cuba vows defiance after U.S. military strikes",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Carrie Kahn",
+          "published": "2026-12-28T21:59:07+00:00",
+          "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
         },
         {
           "id": "99a5ef835d02",
@@ -234,20 +248,6 @@
           "words": 20
         },
         {
-          "id": "3c442ee91374",
-          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-28T10:58:53+00:00",
-          "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
           "id": "11fda0c2d361",
           "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
           "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
@@ -262,18 +262,18 @@
           "words": 20
         },
         {
-          "id": "4fe5047dc234",
-          "title": "The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal",
-          "url": "https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal/",
-          "source": "Global Voices",
+          "id": "5fb0a309ed8f",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
           "section": "national-international",
-          "author": "Susmita Aryal",
-          "published": "2026-12-28T08:21:20+00:00",
-          "summary": "The article argues that Nepal should lift the lower sentencing caps on marital rape and give married survivors the same legal protection as other rape survivors.",
-          "full_html": "<p><em>“Marriage is not consent, and no relationship gives one person ownership of another person&#x27;s body”</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal/\">Global Voices</a></p><a href=\"https://www.pexels.com/photo/foot-of-groom-during-wedding-ceremony-12584893/\"></a><p>Close-up shot of a bride and groom&#x27;s feet during a traditional South Asian wedding ceremony. <a href=\"https://www.pexels.com/photo/foot-of-groom-during-wedding-ceremony-12584893/\">Photo</a> via Pexels by <a href=\"https://www.pexels.com/@banu-film-ads-2611460/\">Banu Film Ads</a>. Used under a <a href=\"https://www.pexels.com/license/\">Pexels License</a>.</p>\n<p>The legal status of marital rape still remains a glaring issue across Nepal and other South Asian countries, leaving <a href=\"https://www.facebook.com/iprobono/posts/95-of-married-women-in-south-asia-do-not-have-clear-equal-protection-against-mar/1793688439425742/\">95 percent of married women</a> in the region without clear and equal protection against marital rape.</p>\n<p>Nepal was a pioneer in South Asia in establishing protections for victims of marital rape with the Supreme Court’s landmark<a href=\"https://www.globalhealthrights.org/wp-content/uploads/2013/10/The-Forum-for-Women-Law-and-Development-Nepal-2002.pdf#:~:text=any%20man%20who%20commits%20heinous%20and%20inhuman%20crime%20of%20rape%20to%20a%20woman%20may%20be%20immune%20from%20criminal%20law%20simply%20because%20he%20is%20her%20husband\"> Meera Dhungana ruling</a> in 2002, which removed the exemption for marital rape from the country’s legal code, holding that no husband can claim immunity “simply because he is her husband.” It finally recognized marital rape as a crime.</p>\n<p>Another landmark ruling challenging unequal punishment for marital rape in Nepal was the <a href=\"https://www.law.cornell.edu/gender-justice/court/supreme_court_of_nepal_0\">Jit Kumar Pangeni vs Prime Minister and Council of Ministers and Others</a> case in 2008. The government’s argument that rape within marriage is less severe because its impacts remain within the family was rejected by the Supreme Court, which held that women’s rights and justice cannot be attached to marriage.</p>\n<p>However, despite these rulings, survivors still struggle to access justice and prosecute perpetrators.</p>\n<h3>What does unequal punishment mean for a survivor&#x27;s safety?</h3>\n<p>Just because marital rape is criminalized in Nepal doesn’t mean survivors are guaranteed justice. A criminal law means little if cases never enter the system. Police often fail to register complaints or refuse to investigate them at all, and many survivors withdraw or never report because of stigma, victim-blaming, dependence on their husbands, and pressure to preserve the marriage.</p>\n<p>Marital rape survivors are uniquely vulnerable because their lives are often deeply intertwined with the accused — they share everything from money and shelter to children and social connections. And many become trapped in a cycle of repeated violence because they live in the same house as the accused. Survivors can petition the court for protective orders against their husbands — but this only helps if they know the provision exists, and if courts act quickly enough to make a difference.</p>\n<h3>Disparities in sentences</h3>\n<p>Nepal’s <a href=\"https://bwcimplementation.org/sites/default/files/resource/NP_National%20Penal%20Code%20Act_EN.pdf\">2017 National Penal Code</a> criminalizes marital rape, but caps the punishment at five years in prison, with no minimum sentence. Meanwhile, the rape of an adult woman by anyone other than her husband carries seven to 10 years in prison. The lower cap no longer applies once a couple is legally treated as no longer married — when a divorce or property partition case has been filed, or when the wife lives separately after receiving her share of the property. In those cases, the husband can be prosecuted under the general rape provisions.</p>\n<p>Though Nepal recognizes sexual violence as a form of domestic violence under the <a href=\"https://share.google/EKJd9nwzNxbrSqkGT\">Crime and Punishment Act 2009</a>, it doesn’t equate the offenses, as <a href=\"https://equalitynow.org/staff-member/ranjeeta-silwal/\">Ranjeeta Silwal, a regional representative of South Asia in Equality Now</a>, explains: “Unequal sentencing tells society that sexual violence within marriage is less serious, and it reinforces the idea that marriage gives a husband an entitlement to his wife’s body.”</p>\n<p><a href=\"https://equalitynow.org/resource/reports/sexualviolencesouthasia/\">A 2021 report</a> by the South Asian Movement for Accessing Justice (<a href=\"https://equalitynow.org/about-us/coalitions/south-asian-movement-for-accessing-justice-samaj/\">SAMAJ</a>), a coalition dedicated to fighting against sexual violence, said that patterns of perpetrators quickly being granted bail and then resuming the same violence again are all too common. <a href=\"https://kathmandupost.com/national/2024/04/15/laws-on-marital-rape-still-murky-in-nepal\">Shorter sentences </a>could escalate this issue.</p>\n<p>These differences, wherein marital rape is legally treated as a less serious offense, contrast with norms in other countries. For instance, in the United States, marital rape is treated as an aggravating factor because of the breach of the trust involved. Additionally, the absence of a minimum sentence allows courts in Nepal to impose disproportionately lenient punishments according to <a href=\"https://equalitynow.org/news/press-releases/rape_laws_across_the_americas_sept_2021/\">Equality Now’s</a> findings.</p>\n<p>As of 2026, the Ministry of Law, Justice, and Parliamentary Affairs has drafted an amendment to the <a href=\"https://bwcimplementation.org/sites/default/files/resource/NP_National%20Penal%20Code%20Act_EN.pdf\">National Penal Code 2017</a>, but the proposed amendment seems to be repeating the old mistakes and is unequal in terms of its punishments because it suggests only <a href=\"https://kathmandupost.com/national/2026/11/17/advocates-seek-sweeping-changes-to-nepal-s-sexual-violence-laws\">three to five years of imprisonment</a> in cases of marital rape, which fails to guarantee equality in justice for the similar crime committed against the survivors.</p>\n<h3>Regional approaches to marital rape</h3>\n<p>India offers a similar picture. Section 63 of the <a href=\"https://devgan.in/bns/\">Bharatiya Nyaya Sanhita, 2023</a> — India’s new Justice Code — states that sexual acts by a man with his wife are not rape, so long as she is 18 or older. Section 67 does criminalize non-consensual sex with a wife who is living separately, but treats it as a lesser offense, punishable by two to seven years in prison. The Justice Verma Committee <a href=\"https://prsindia.org/policy/report-summaries/justice-verma-committee-report-summary\">recommended</a> removing the exception in 2013, but Parliament kept it, both in that year&#x27;s criminal law reforms and again in 2023.</p>\n<p>The consequences are stark. In February 2025, the Chhattisgarh High Court <a href=\"https://www.bbc.com/news/articles/cm29drxjlxmo\">acquitted</a> a man of raping his wife, who died after the assault, ruling that the marital exception meant her consent was not required. Months earlier, the Indian government told the Supreme Court that criminalizing marital rape would be “excessively harsh” and could destabilize marriages. The court has yet to rule. Nepal&#x27;s Supreme Court confronted the same question nearly two decades ago, when it ordered the government to punish marital rape on par with other rape — establishing the important principle of equal sentencing.</p>\n<p>The Maldives offers a model for reform. Its <a href=\"https://fpa.gov.mv/en/publications/first-amendment-act-to-law-number-172014-sexual-offences-act-252021\">2021 amendment to the Sexual Offenses Act</a> removed the lighter penalties for marital rape and extended rape laws to married couples without exception. The change followed public outrage over the death of Ziyadha Naeem, who was raped and beaten by her husband in 2015; he received just three years, the maximum the law then allowed. Sustained pressure from civil society led parliament to pass the amendment unanimously. They also required rape evidence kits and trauma-informed training at government health facilities.</p>\n<p>However, the reform is incomplete. Section 130(b) of the Maldivian Penal Code still continues to presume sexual consent within marriages unless proven otherwise, which contradicts the amended law. Nevertheless, the 2021 reform demonstrated that equalizing penalties is possible.</p>\n<h3>What is needed for change?</h3>\n<p>With this year’s proposed amendment to the National Penal Code, Nepal has the opportunity to address the inequalities in how gender-based violence and marital rape are tried. They should also implement <a href=\"https://digitallibrary.un.org/record/4079367\">CEDAW’s recommendations for the removal of the statute of limitations</a> on sexual violence so that survivors are not denied justice just due to reporting delays.</p>\n<p>Legal reforms should be consent-based, as per <a href=\"https://www.ohchr.org/en/documents/general-comments-and-recommendations/general-recommendation-no-35-2017-gender-based\">CEDAW recommendations</a>, which means sexual assault and marital rape should be defined by the absence of free consent, taking into account coercive circumstances.</p>\n<p>However, without changes in attitude and police approaches, the legal changes alone are not sufficient. Police must handle complaints sensitively, without interrogating survivors or pressuring them to reconcile, while prosecutors should be equipped with knowledge of trauma-informed support and handling measures. The National Human Rights Commission should be equipped to monitor complaints, ensure accountability, and facilitate access to legal aid.</p>\n<p>In line with the Maldivian reforms, Nepal needs to establish that marriage can never become a basis for reducing the penalty for rape. A woman’s right to bodily autonomy and mobility should not end with socially constructed marriages.</p>\n<p>As Silwal explains:</p>\n<p>“The test of reform is not whether marital rape appears in the law. It is whether a survivor can safely report the violence, receive support and obtain justice without prejudice, and whether the law treats her rape as seriously as any other. Marriage is not consent, and no relationship gives one person ownership of another person’s body.”</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/susmitaaryal/\">Susmita Aryal</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1275
+          "author": "",
+          "published": "2026-12-28T08:29:23+00:00",
+          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
         }
       ]
     },
@@ -283,60 +283,88 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "0fc68174a91d",
-          "title": "This festive season, log off the ‘pre-loved’ apps. It’ll be good for charity shops – and your sanity | Frances Ryan",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/pre-loved-apps-charity-shops-cost-of-living-crisis-vinted-ebay",
+          "id": "f2045a3b51bb",
+          "title": "Jetskis, like motor vehicles, can be deadly. Australia’s beaches must be free and safe for all | Paul Daley",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/jetski-altona-beach-melbourne-australia-ntwnfb",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Frances Ryan",
-          "published": "2026-12-28T16:00:23+00:00",
-          "summary": "Amid a cost of living crisis, it’s no surprise the online resale market is booming. But before you list an unwanted pair of gifted socks, think twice It started with marble tiles.",
+          "author": "Paul Daley",
+          "published": "2026-12-29T01:42:56+00:00",
+          "summary": "The tragedy involving a jetski at Altona beach in Melbourne this week shows that existing marine rules are not enough to protect swimmers Most of us have been there on a languorous, baking-hot Australian summer late afternoon by the bay, ocean, river or lake.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 32
+          "words": 44
         },
         {
-          "id": "1e12bf1171a6",
-          "title": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Brigid Delaney",
-          "published": "2026-12-28T14:00:23+00:00",
-          "summary": "The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam It’s not too early to call it: these are the turbulent 20s.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 43
-        },
-        {
-          "id": "1aee5ba2cf29",
-          "title": "Now Trump’s gangsters have come for Cuba. But this new shakedown is far riskier than he thinks | Simon Tisdall",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Simon Tisdall",
-          "published": "2026-12-28T13:05:23+00:00",
-          "summary": "The US president is pursuing another Venezuela-style takeover, ignoring the reality on the ground and his own weakened position In The Godfather Part II, the mafia boss Michael Corleone visits Havana in 1958 with a view to expanding his criminal empire.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 41
-        },
-        {
-          "id": "f252edc8b266",
-          "title": "Trump has attacked Cuba – what does this mean for the US and its neighbour?",
-          "url": "https://theconversation.com/trump-has-attacked-cuba-what-does-this-mean-for-the-us-and-its-neighbour-299639",
+          "id": "70e48da1a5c1",
+          "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
+          "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
           "source": "The Conversation",
           "section": "editorials-opinion",
-          "author": "James Trapani, Associate Lecturer of History and International Relations, Western Sydney University",
-          "published": "2026-12-28T12:47:10+00:00",
-          "summary": "Trump says it has launched strikes on a Cuban missiles program. This ramps up the US’ economic attacks on the Caribbean state.",
+          "author": "Alan McPherson, Professor of History, Temple University",
+          "published": "2026-12-28T23:34:29+00:00",
+          "summary": "The animating logic behind Trump’s Cuba policy, as well as other forays into Latin America, appears to be some version of: ‘They will do as we say.’",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
+          "words": 27
+        },
+        {
+          "id": "628e37b40e60",
+          "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
+          "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Jason M. Blazakis, Professor of the Practice and Director of Center on Terrorism, Extremism and Counterterrorism, Middlebury College",
+          "published": "2026-12-28T21:12:17+00:00",
+          "summary": "When its alliance with the Soviet Union brought sophisticated weapons to the island, Cuba – 90 miles off the Florida coast – used to be a military threat to the US. But there’s no evidence it is now.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "b6f4774e1cc3",
+          "title": "Trump’s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/trump-cuba-war",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Moira Donegan",
+          "published": "2026-12-28T19:21:55+00:00",
+          "summary": "This is a war of aggression and choice for which there is no justification and for which the administration has sought no congressional approval Who does Donald Trump think will run Cuba for him?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "e4585a6eecaa",
+          "title": "The Guardian view on Trump and Cuba: this president is normalising rogue state behaviour | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-28T18:29:42+00:00",
+          "summary": "The strike on Havana and threats to ‘go all the way’ are further proof of the danger posed by an administration that recklessly flouts international law “My proudest legacy will be that of a peacemaker and unifier,” Donald Trump declared at his second inauguration almost…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "6177e5cb30c0",
+          "title": "The Guardian view on 50 years of punk: never mind the bollocks – its influence still plays out | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-50-years-of-punk-never-mind-the-bollocks-its-influence-still-plays-out",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-28T18:28:53+00:00",
+          "summary": "Half a century after the Sex Pistols hit the headlines and shocked the nation, the movement’s power endures in unexpected ways “Late in 1976 a record called Anarchy in the UK was issued in London, and this event launched a transformation of pop music all…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         },
         {
           "id": "1b13375c06e7",
@@ -374,46 +402,46 @@
       "kicker": "Technology & Money",
       "articles": [
         {
-          "id": "a7a04d211203",
-          "title": "euNetworks' Carl Delaney on the data risk banks overlook",
-          "url": "https://thefintechtimes.com/cybersecurity/eunetworks-carl-delaney-data-risk-banks-overlook",
+          "id": "fb2f76fcb146",
+          "title": "Strands Group buys ML Tech to add systematic digital asset strategies",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/strands-group-buys-ml-tech-add-systematic-digital-asset-strategies",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
-          "published": "2026-12-28T16:02:02+00:00",
-          "summary": "euNetworks' Carl Delaney on the data risk banks overlook ai_editor Tue, 22 Dec 2026 - 16:26",
+          "published": "2026-12-28T22:02:02+00:00",
+          "summary": "Strands Group buys ML Tech to add systematic digital asset strategies ai_editor Fri, 25 Dec 2026 - 05:19",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 16
+          "words": 18
         },
         {
-          "id": "d537b7a945d0",
-          "title": "DoorID launches GhostID forecourt check to fight ghost-car finance fraud",
-          "url": "https://thefintechtimes.com/lending/doorid-launches-ghostid-forecourt-check-fight-ghost-car-finance-fraud",
+          "id": "569fa369310b",
+          "title": "People moves: new CEOs and CFOs across finance this week",
+          "url": "https://thefintechtimes.com/fintech/people-moves-new-ceos-and-cfos-across-finance-week",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
-          "published": "2026-12-28T14:47:02+00:00",
-          "summary": "DoorID launches GhostID forecourt check to fight ghost-car finance fraud ai_editor Tue, 15 Dec 2026 - 05:27",
+          "published": "2026-12-28T21:53:32+00:00",
+          "summary": "People moves: new CEOs and CFOs across finance this week ai_editor Fri, 25 Dec 2026 - 10:56",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 17
         },
         {
-          "id": "35f279d87b89",
-          "title": "Ravical research: accounting firms still hiring despite AI skills shift",
-          "url": "https://thefintechtimes.com/ai-ml/ravical-research-accounting-firms-still-hiring-despite-ai-skills-shift",
+          "id": "ee86c00e17e1",
+          "title": "Compliance has to happen before the money moves",
+          "url": "https://thefintechtimes.com/regulation/compliance-has-happen-money-moves",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
-          "published": "2026-12-28T12:32:02+00:00",
-          "summary": "Ravical research: accounting firms still hiring despite AI skills shift ai_editor Tue, 15 Dec 2026 - 05:27",
+          "published": "2026-12-28T19:02:02+00:00",
+          "summary": "Compliance has to happen before the money moves ai_editor Tue, 22 Dec 2026 - 16:20",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 15
         },
         {
           "id": "1eae64506790",
@@ -640,6 +668,20 @@
           "words": 39
         },
         {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
           "id": "95ac88e87dd6",
           "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
           "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
@@ -661,60 +703,74 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "00eef003903e",
-          "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-          "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+          "id": "a5afb46d3620",
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
           "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Julie Bort",
-          "published": "2026-12-28T16:00:00+00:00",
-          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "author": "Connie Loizos",
+          "published": "2026-12-28T22:30:28+00:00",
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 36
+          "words": 27
         },
         {
-          "id": "3e3b55e14676",
-          "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-          "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+          "id": "2a0c19f5879d",
+          "title": "2027 will be another banner year for space spectacles",
+          "url": "https://www.fastcompany.com/91664178/nasa-sun-moon-eclipse-space",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Associated Press",
+          "published": "2026-12-28T21:40:23+00:00",
+          "summary": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "89a3a6fec923",
+          "title": "Can a word-guessing game keep AI under control?",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
           "source": "TechCrunch",
           "section": "business-trends",
-          "author": "Julie Bort",
-          "published": "2026-12-28T15:00:00+00:00",
-          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "author": "Aditya Mehta",
+          "published": "2026-12-28T21:27:00+00:00",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 35
+          "words": 22
         },
         {
-          "id": "580663d4af41",
-          "title": "TikTok users are discovering their ‘2026 exit song.’ Here’s how to find yours",
-          "url": "https://www.fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours",
-          "source": "Fast Company",
+          "id": "4aeca8392534",
+          "title": "Megaspeed now faces criminal charges in Singapore",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+          "source": "TechCrunch",
           "section": "business-trends",
-          "author": "María José Gutiérrez Chávez",
-          "published": "2026-12-28T14:00:00+00:00",
-          "summary": "TikTok users are wrapping up their year by assigning a song to the last 12 months, but they are not the ones doing the choosing. Instead, they are letting the algorithm decide how to part with 2026 by way of a song.",
+          "author": "Connie Loizos",
+          "published": "2026-12-28T21:24:37+00:00",
+          "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 42
+          "words": 45
         },
         {
-          "id": "ad75f320935e",
-          "title": "The Modern CEOs of the year",
-          "url": "https://www.fastcompany.com/91659990/the-modern-ceos-of-the-year",
+          "id": "0387fc238c8c",
+          "title": "How new U.S. chip export curbs would impact China and the world",
+          "url": "https://www.fastcompany.com/91664170/trump-china-chips-ai-controls",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Stephanie Mehta",
-          "published": "2026-12-28T12:00:00+00:00",
-          "summary": "Hello and welcome to Modern CEO! I’m Stephanie Mehta, CEO and chief content officer of Mansueto Ventures. Each week this newsletter explores inclusive approaches to leadership drawn from conversations with executives and entrepreneurs, and from the pages of Inc. and Fast Company.",
+          "author": "Associated Press",
+          "published": "2026-12-28T21:24:07+00:00",
+          "summary": "Sweeping new controls on U.S. computer chip exports due to take effect soon are threatening to further strain ties between the U.S. and China and potentially disrupt semiconductor supply chains. The new measures are set to become law on Jan.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 42
+          "words": 40
         },
         {
           "id": "de5ab5422150",
@@ -729,20 +785,6 @@
           "license": "",
           "license_url": "",
           "words": 22
-        },
-        {
-          "id": "5fb0a309ed8f",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-28T08:29:23+00:00",
-          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
         },
         {
           "id": "6795f32abb82",
@@ -831,13 +873,6 @@
       "license": "",
       "license_url": "",
       "full_text": false
-    },
-    {
-      "name": "Global Voices",
-      "site": "https://globalvoices.org",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0/",
-      "full_text": true
     },
     {
       "name": "NPR News",
@@ -940,6 +975,7 @@
   ],
   "errors": [
     "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Global Voices: HTTPSConnectionPool(host='globalvoices.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='globalvoices.org', port=443) at 0x7fd3ddfb3440>, 'Connection to globalvoices.org timed out. (connect timeout=20)'))",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
     "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
