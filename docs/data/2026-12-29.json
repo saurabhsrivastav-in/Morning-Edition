@@ -5,18 +5,18 @@
     "date": "2026-12-29",
     "date_long": "Tuesday, 29 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-29T07:33+05:30",
+    "generated_at": "2026-12-29T20:51+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 46,
-    "reading_minutes": 6,
-    "source_count": 22,
-    "full_text_count": 0,
+    "total_articles": 45,
+    "reading_minutes": 11,
+    "source_count": 23,
+    "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
-      "fintech-taxtech": 7,
+      "fintech-taxtech": 6,
       "tax-policy": 5,
       "product-analysis": 8,
       "business-trends": 8
@@ -27,23 +27,19 @@
         "count": 6
       },
       {
-        "term": "donald trump",
-        "count": 5
-      },
-      {
-        "term": "world",
-        "count": 5
-      },
-      {
-        "term": "president",
-        "count": 5
-      },
-      {
-        "term": "military",
+        "term": "international",
         "count": 4
       },
       {
-        "term": "strikes cuba",
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "technology",
+        "count": 4
+      },
+      {
+        "term": "attack cuba",
         "count": 3
       },
       {
@@ -51,23 +47,27 @@
         "count": 3
       },
       {
-        "term": "australia",
+        "term": "military",
         "count": 3
       },
       {
-        "term": "strike",
+        "term": "nothing",
         "count": 3
       },
       {
-        "term": "havana",
+        "term": "state",
         "count": 3
       },
       {
-        "term": "late",
+        "term": "need",
         "count": 3
       },
       {
-        "term": "attacked cuba",
+        "term": "strikes cuba",
+        "count": 2
+      },
+      {
+        "term": "donald trump",
         "count": 2
       }
     ],
@@ -75,43 +75,43 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9366",
-        "change_pct": 0.17,
+        "display": "0.9379",
+        "change_pct": 0.14,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
         "display": "0.7824",
-        "change_pct": -0.05,
+        "change_pct": -0.01,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "93.50",
-        "change_pct": 0.66,
+        "display": "93.58",
+        "change_pct": 0.09,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "162.57",
-        "change_pct": 0.38,
+        "display": "162.79",
+        "change_pct": 0.14,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,825.00",
-        "change_pct": 0.14,
+        "display": "48,257.00",
+        "change_pct": -0.67,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,569.47",
-        "change_pct": 0.34,
+        "display": "1,546.74",
+        "change_pct": 0.42,
         "source": "CoinGecko"
       }
     ]
@@ -136,52 +136,122 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "52e5775be283",
-          "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
-          "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+          "id": "3311ca189548",
+          "title": "Protests erupt across US against attack on Cuba",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-29T00:56:13+00:00",
-          "summary": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
+          "published": "2026-12-29T15:07:20+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
+          "words": 0
         },
         {
-          "id": "351fff8460b7",
-          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+          "id": "f7240dfc5e2e",
+          "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
+          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Sam Jones, David Smith in Washington and Julian Borger in London",
-          "published": "2026-12-29T00:42:34+00:00",
-          "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba?",
+          "author": "Rowena Mason Whitehall editor",
+          "published": "2026-12-29T14:57:07+00:00",
+          "summary": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 26
+          "words": 45
         },
         {
-          "id": "2ca7c1d84ad3",
-          "title": "Trump blames Cuba for funding Black Lives Matter protests",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-          "source": "Al Jazeera",
+          "id": "c72e6f27d754",
+          "title": "One dead and five injured after California Sikh temple shooting",
+          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-29T00:18:06+00:00",
-          "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+          "published": "2026-12-29T14:27:41+00:00",
+          "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 22
+        },
+        {
+          "id": "8904df593fad",
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-29T13:52:30+00:00",
+          "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "d46aa09ed2d0",
+          "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Patrick Wintour Diplomatic editor",
+          "published": "2026-12-29T13:28:39+00:00",
+          "summary": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates Faced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by the Trump…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "c0192e2f04c9",
+          "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Brittney Melton",
+          "published": "2026-12-29T12:28:58+00:00",
+          "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "604172a0e09d",
+          "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Kate Bartlett",
+          "published": "2026-12-29T11:20:54+00:00",
+          "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "351b27bc6ac4",
+          "title": "In Nigeria’s repressed civic space, online organizing offers both refuge and risk ahead of elections",
+          "url": "https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Pamela Ephraim",
+          "published": "2026-12-29T08:46:36+00:00",
+          "summary": "“When laws are framed in such a broad way that individuals cannot determine where protected expression ends and cybercrime begins, they may choose to remain silent.”",
+          "full_html": "<p><em>According to CIVICUS monitor report, Nigeria has retained its “Repressed” civic space rating for eight consecutive years.</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/\">Global Voices</a></p><p>A photo of a group of people participating in a sit-in of the wider End Bad Governance protests in 2024.  <a href=\"https://commons.wikimedia.org/wiki/File:End_Bad_Governance_protests.jpg\">Image</a> by Stephanie Douglas via <a href=\"https://commons.wikimedia.org/wiki/Main_Page\">Wikimedia Commons</a>. License <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0 Universal</a>.</p>\n<p><i>This post is part of Global Voices’ December 2026 Spotlight series, “</i><a href=\"https://globalvoices.org/special/digital-communities/\"><i>Digital communities</i></a><i>.” In this Spotlight, Global Voices, in partnership with <em><a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a></em>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by </i><a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\"><i>donating here</i></a><i>.</i></p>\n<p>As Nigeria prepares for its <a href=\"https://en.wikipedia.org/wiki/2027_Nigerian_general_election\">2027 general elections</a> in January, the room for civic participation is shrinking amid growing state repression in digital spaces. According to the newly released <a href=\"https://civicusmonitor.contentfiles.net/media/documents/GlobalFindings2026.pdf\">CIVICUS Monitor</a> report, People Power Under Attack 2026, Nigeria has retained its “Repressed” civic space rating with a score of 40 out of 100.</p>\n<p>The Civicus Monitor scale categorizes countries as closed, repressed, obstructed, narrowed, or open. Screenshot from Civicus.com.</p>\n<p>The finding marks eight consecutive years that Africa’s most populous country has remained in the repressed category after being downgraded from obstructed in 2019. <a href=\"https://civicusmonitor.contentfiles.net/media/documents/GlobalFindings2026.pdf\">The 2026 report</a> covered 3,888 documented civic freedom violations across 194 countries and territories between November 2025 and October 2026, painting the bleakest picture in the platform’s nine-year history. Twelve countries were downgraded and, for the first time, none improved. Globally, 77.2 percent of the world’s population now lives in repressed or closed civic spaces. In <a href=\"https://en.wikipedia.org/wiki/West_Africa\">West Africa</a>, Nigeria lags behind neighbors such as Ghana and Liberia (both 60), Senegal (53), Côte d’Ivoire (50), The Gambia (48), Sierra Leone (47), and Benin (45), all of which are rated as obstructed.</p>\n<p>For young Nigerians organizing ahead of the general elections, these numbers reflect daily lived reality. Across platforms like X and WhatsApp, youth networks, activist collectives, and diaspora-linked groups increasingly treat the internet as a primary arena for civic mobilization because taking to the streets carries severe physical risk.</p>\n<p>“​​Nigerians have come to prefer digital platforms for a reason,” Sharon Imoukhuede, convener of Take Back Naija (TBN), a Nigerian youth-led civic movement, told Global Voices. “​​It’s not because we’re lazy, not because we don’t have the right skills to organize, but because of fear and that fear is rational. When the country we’re in answers a simple peaceful protest or march with bullets, arrests, prosecutions and all that stuff, the screen becomes the only refuge you have.”</p>\n<p>Online tools, Imoukhuede notes, sharply lower the cost of coordination and allow messages to travel across state lines in seconds, echoing the momentum of the 2020 <a href=\"https://globalvoices.org/special/endsars-protest-nigeria-2020/\">#EndSARS</a> protests. Yet she is candid about the limits of digital-only activism: “​​Yes, we can mobilize online, but it needs to translate to on-ground. When there’s no physical action, we may not necessarily be taken very seriously. Any movement that’s going to make a change needs to be on-ground.”</p>\n<h3><b>The chilling effect of law and surveillance </b></h3>\n<p>Even behind a screen, civic spaces are far from safe in Nigeria. Nigerian journalists and other online commentators have been arrested, detained and prosecuted under the <a href=\"https://thecjid.org/understanding-nigerias-cybercrimes-act-and-its-implementation-mechanism/\">Cybercrimes Act</a> over their online publications, including reports and commentary on matters of public interest.</p>\n<p>Adenike Akande, an international law and human rights practitioner, told Global Voices that the mere threat of prosecution drives widespread self-censorship. “When laws are framed in such a broad way that individuals cannot determine where protected expression ends and cybercrime begins, they may choose to remain silent,” she says. “They begin to self-regulate, limiting what they publish and how openly they express their views out of fear of being targeted by law enforcement.”</p>\n<p>That fear is amplified by <a href=\"https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo\">high-profile arrests</a> and the steep penalties under Section 24(1) of Nigeria’s <a href=\"https://thecjid.org/understanding-nigerias-cybercrimes-act-and-its-implementation-mechanism/\">Cybercrimes Act</a>: fines of up to 7 million naira (USD 5,034), imprisonment of up to three years, or both — which Akande describes as disproportionate to the alleged harm. With legal frameworks such as the <a href=\"https://www.ncc.gov.ng/node/179\">Lawful Interception of Communications Regulations</a> and the <a href=\"https://nctc.gov.ng/ova_doc/terrorism-prevention-publication-web/\">Terrorism Prevention and Prohibition Act</a>, which permit interception of communications under specified conditions, the state does not need to arrest everyone to quiet dissent. </p>\n<p>“The mere possibility of prosecution, coupled with the fear of being identified and subjected to the criminal justice system, is enough to make people withdraw from public discourse online,” she says.</p>\n<p>Nigeria’s surveillance apparatus has drawn increasing scrutiny. A recent <a href=\"https://veza.news/article/2026/10/19/part-1-big-brother-nigeria-how-public-money-funded-surveillance-of-government-critics/\">investigation</a> published by VEZA, the digital publication of the Center for Collaborative Investigative Journalism (CCIJ), detailed how public funds financed monitoring tools used against government critics and documented allegations that surveillance technologies were used to identify and locate participants in the 2024<a href=\"https://en.wikipedia.org/wiki/End_Bad_Governance_protests\"> #EndBadGovernance protests</a>. </p>\n<p>A February 2026 <a href=\"https://dataphyte.com/publications/download/3f569b63-c808-414a-bb37-30fa20551bba?entry=03f97929-6be3-407c-b204-541ebcc21b60&amp;expires=1798993515&amp;signature=28a594505b5fde16c8ddb4b2a2eae83502afda3d8c6173de39d6241fd60913cc\">Dataphyte</a> study examined gaps in citizens’ awareness of digital rights and relevant legal protections. It found that among 169 respondents across 36 states and the Federal Capital Territory, 75 percent were familiar with the concept of digital rights but only 55 per cent knew about specific digital rights laws. The findings point to a gap between digital participation and knowledge of the protections available to citizens.</p>\n<p>Civil society organizations are raising concerns over a <a href=\"https://billtracker.naltf.gov.ng/bill/3a4eb7f7-db74-43a3-b85d-57a439e4db6f\">proposed law</a> seeking to regulate all foreign aid, grants and donations received within Nigeria. While acknowledging the legitimacy of regulating foreign aid, the Policy and Legal Advocacy Center (PLAC), a Nigerian organization focused on legislative advocacy and institutional accountability, <a href=\"https://placng.org/Legist/regulating-foreign-aid-or-restricting-civic-space/\">argued</a> that the bill, as drafted, risks creating overlapping regulatory structures, imposing disproportionate compliance burdens and expanding government powers in ways that could constrain independent civil society activity.</p>\n<h3>Defending digital space ahead of elections</h3>\n<p>To make Nigeria’s digital sphere safe for democratic participation ahead of the elections and beyond, Akande stated that meaningful protection requires three pillars: narrowly defined cybercrime laws that cannot criminalize journalism or whistleblowing, strict legal safeguards and independent oversight over surveillance, and an independent judiciary willing to hold security agencies accountable. </p>\n<p>“Digital spaces must be recognized as extensions of the public sphere,” she insists, “not as spaces where the state can withdraw citizens’ rights once it becomes uncomfortable with criticisms.”</p>\n<p>In the meantime, civil society groups are adapting. Aminu Bako Abubakar, associate program officer at Internet for Rights, emphasizes two practical defenses: internationalizing local abuses and building legal literacy inside online communities.</p>\n<p>“One thing I have come to learn is that our government reacts and is overly sensitive to international pressure,” Abubakar told Global Voices. He explains that by documenting harassment, threats, and prosecutions and leveraging international human rights treaties to which Nigeria is a signatory, civic groups can raise the reputational cost of repression. Alongside that, he calls for deliberate digital literacy campaigns focused on current laws and policies, “so that we don’t just have digital rights activists, but ones with sophisticated knowledge on recent policies and laws.”</p>\n<p>As Nigeria approaches the 2027 elections, the question is not simply whether citizens can access digital platforms to participate in democratic life, but whether they can do so without fear of surveillance, intimidation or prosecution. The ability to organize online means little if exercising that freedom carries consequences.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/pamela-ephraim/\">Pamela Ephraim</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1169
         },
         {
           "id": "3070628baf5d",
           "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
           "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
+          "source": "BBC News – India",
           "section": "national-international",
           "author": "",
           "published": "2026-12-29T00:02:30+00:00",
@@ -190,62 +260,6 @@
           "license": "",
           "license_url": "",
           "words": 16
-        },
-        {
-          "id": "d0cc51a5ca65",
-          "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Adriana Gomez Licon",
-          "published": "2026-12-28T23:12:47+00:00",
-          "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 44
-        },
-        {
-          "id": "221a1d99d0ed",
-          "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Tess Ikonomou",
-          "published": "2026-12-28T22:24:45+00:00",
-          "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email, free app or daily news podcast Australia has opposed Donald Trump’s…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "420a330e6713",
-          "title": "Cuba vows defiance after U.S. military strikes",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Carrie Kahn",
-          "published": "2026-12-28T21:59:07+00:00",
-          "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
-          "id": "99a5ef835d02",
-          "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-          "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-28T14:47:15+00:00",
-          "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
         },
         {
           "id": "11fda0c2d361",
@@ -260,20 +274,6 @@
           "license": "",
           "license_url": "",
           "words": 20
-        },
-        {
-          "id": "5fb0a309ed8f",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-28T08:29:23+00:00",
-          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
         }
       ]
     },
@@ -283,18 +283,46 @@
       "kicker": "Opinion",
       "articles": [
         {
-          "id": "f2045a3b51bb",
-          "title": "Jetskis, like motor vehicles, can be deadly. Australia’s beaches must be free and safe for all | Paul Daley",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/jetski-altona-beach-melbourne-australia-ntwnfb",
+          "id": "686e7ad01e31",
+          "title": "My dad wasn’t the father I’d have picked. Then dementia made him lovely – just before he died | Anonymous",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/dementia-changed-my-dad-for-the-better",
           "source": "The Guardian – Opinion",
           "section": "editorials-opinion",
-          "author": "Paul Daley",
-          "published": "2026-12-29T01:42:56+00:00",
-          "summary": "The tragedy involving a jetski at Altona beach in Melbourne this week shows that existing marine rules are not enough to protect swimmers Most of us have been there on a languorous, baking-hot Australian summer late afternoon by the bay, ocean, river or lake.",
+          "author": "Anonymous",
+          "published": "2026-12-29T14:00:56+00:00",
+          "summary": "When he was dying and I felt nothing, a friend said to me I might not grieve for my father as a person – but the father I didn’t have “My dad died.” Whenever I say this to people, their faces and tone of voice…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 44
+          "words": 45
+        },
+        {
+          "id": "22b42b7ec8d5",
+          "title": "Making powerful people angry | Moira Donegan",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/making-powerful-people-angry",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Moira Donegan",
+          "published": "2026-12-29T14:00:54+00:00",
+          "summary": "It is with no small degree of pride that I can say that the reporters at the Guardian regularly make powerful people angry Reading the news can be such a calm, solitary activity – something I do between meetings or in waiting rooms, thumbing the…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "79f4060bb98b",
+          "title": "Ukraine has paid a heavy price to adapt to modern warfare. My message to other nations: learn from us | Valerii Zaluzhnyi",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/ukraine-modern-warfare-drones-technology-military-transform",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Valerii Zaluzhnyi",
+          "published": "2026-12-29T10:00:46+00:00",
+          "summary": "As drones and other technology changed the battlefield, we were forced to go through a complete military transformation while facing the enemy Valerii Zaluzhnyi was commander-in-chief of the armed forces of Ukraine from 2021 to 2024 On 6 December 2026, the armed forces of Ukraine…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         },
         {
           "id": "70e48da1a5c1",
@@ -325,20 +353,6 @@
           "words": 38
         },
         {
-          "id": "b6f4774e1cc3",
-          "title": "Trump’s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/trump-cuba-war",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Moira Donegan",
-          "published": "2026-12-28T19:21:55+00:00",
-          "summary": "This is a war of aggression and choice for which there is no justification and for which the administration has sought no congressional approval Who does Donald Trump think will run Cuba for him?",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 34
-        },
-        {
           "id": "e4585a6eecaa",
           "title": "The Guardian view on Trump and Cuba: this president is normalising rogue state behaviour | Editorial",
           "url": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour",
@@ -367,20 +381,6 @@
           "words": 45
         },
         {
-          "id": "1b13375c06e7",
-          "title": "Why has the US attacked Cuba and what could happen next?",
-          "url": "https://theconversation.com/why-has-the-us-attacked-cuba-and-what-could-happen-next-299638",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Andrew Gawthorpe, Lecturer in History and International Studies, Leiden University",
-          "published": "2026-12-28T10:39:48+00:00",
-          "summary": "The US has launched a ‘precision strike’ on Cuba, after months of heightened tensions.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
           "id": "be2b27ebfaf8",
           "title": "The Guardian view on gerontocracy: no shortage of countries for old men",
           "url": "https://www.theguardian.com/commentisfree/2026/dec/27/the-guardian-view-on-gerontocracy-no-shortage-of-countries-for-old-men",
@@ -402,74 +402,60 @@
       "kicker": "Technology & Money",
       "articles": [
         {
-          "id": "fb2f76fcb146",
-          "title": "Strands Group buys ML Tech to add systematic digital asset strategies",
-          "url": "https://thefintechtimes.com/crypto-digital-assets/strands-group-buys-ml-tech-add-systematic-digital-asset-strategies",
+          "id": "346a787ad64f",
+          "title": "Handwave goes live with palm payments ahead of Baltic pilots",
+          "url": "https://thefintechtimes.com/payments/handwave-goes-live-palm-payments-ahead-baltic-pilots",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
-          "published": "2026-12-28T22:02:02+00:00",
-          "summary": "Strands Group buys ML Tech to add systematic digital asset strategies ai_editor Fri, 25 Dec 2026 - 05:19",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "569fa369310b",
-          "title": "People moves: new CEOs and CFOs across finance this week",
-          "url": "https://thefintechtimes.com/fintech/people-moves-new-ceos-and-cfos-across-finance-week",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-28T21:53:32+00:00",
-          "summary": "People moves: new CEOs and CFOs across finance this week ai_editor Fri, 25 Dec 2026 - 10:56",
+          "published": "2026-12-29T14:47:58+00:00",
+          "summary": "Handwave goes live with palm payments ahead of Baltic pilots ai_editor Wed, 16 Dec 2026 - 05:30",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 17
         },
         {
-          "id": "ee86c00e17e1",
-          "title": "Compliance has to happen before the money moves",
-          "url": "https://thefintechtimes.com/regulation/compliance-has-happen-money-moves",
+          "id": "368cdc58146b",
+          "title": "Cognizant acquires Ohpen to launch AI mortgage utility in Europe",
+          "url": "https://thefintechtimes.com/banking/cognizant-acquires-ohpen-launch-ai-mortgage-utility-europe",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
-          "published": "2026-12-28T19:02:02+00:00",
-          "summary": "Compliance has to happen before the money moves ai_editor Tue, 22 Dec 2026 - 16:20",
+          "published": "2026-12-29T12:32:02+00:00",
+          "summary": "Cognizant acquires Ohpen to launch AI mortgage utility in Europe ai_editor Wed, 16 Dec 2026 - 05:30",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 15
+          "words": 17
         },
         {
-          "id": "1eae64506790",
-          "title": "Majority of Cloudflare connections are now post-quantum encrypted",
-          "url": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "id": "457adf4671e5",
+          "title": "Go.AI and Microsoft partner to deploy private AI in Azure for banks",
+          "url": "https://thefintechtimes.com/banking/goai-and-microsoft-partner-deploy-private-ai-azure-banks",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-29T10:17:02+00:00",
+          "summary": "Go.AI and Microsoft partner to deploy private AI in Azure for banks ai_editor Wed, 16 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "db193ed45107",
+          "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
+          "url": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed",
           "source": "Finextra",
           "section": "fintech-taxtech",
           "author": "",
-          "published": "2026-12-24T16:08:00+00:00",
-          "summary": "The cloud computing giant reported that since the first half of 2026, its post-quantum cryptography protected connections rose from roughly 50% to 73%.",
+          "published": "2026-12-29T09:00:00+00:00",
+          "summary": "Research from Imperial College London found that a third (34%) of financial services professionals fear their skillsets are falling short amid tech innovations.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 23
-        },
-        {
-          "id": "6a4f3c89db4c",
-          "title": "Finextra's year in review",
-          "url": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-24T00:01:00+00:00",
-          "summary": "With 2026 drawing to a close, we take a look back at our most popular news items, videos and community engagement activities over the course of the past year.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 29
         },
         {
           "id": "ba6355a43ad8",
@@ -703,6 +689,62 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
+          "id": "fde804898d22",
+          "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Julie Bort",
+          "published": "2026-12-29T15:00:00+00:00",
+          "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "8b19f9db7f65",
+          "title": "AI is creating a new generation of would-be philanthropists. Here’s how they can make the biggest impact",
+          "url": "https://www.fastcompany.com/91662425/ai-is-creating-a-new-generation-of-would-be-philanthropists-heres-how-they-can-make-the-biggest-impact-ai-technology-philanthropy",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Sheila Lirio Marcelo",
+          "published": "2026-12-29T14:47:15+00:00",
+          "summary": "This fall’s wave of AI IPOs is creating a new generation of philanthropists among technology founders and employees, with tens of billions of dollars in wealth poised to reshape the future of giving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "e61744489597",
+          "title": "What’s in your Sweetgreen bowl? Now you can compare your hyperspecific tastes to those of famous celebrities",
+          "url": "https://www.fastcompany.com/91662605/sweetgreen-custom-salad-bowl-order-feature-law-roach-campaign",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "John Kell",
+          "published": "2026-12-29T13:30:00+00:00",
+          "summary": "Law Roach takes daring risks on the red carpet when styling stars like Zendaya and Ariana Grande, and he applies that same signature, individualized, subversive style to his Sweetgreen order.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "af428ae3a004",
+          "title": "Discount retailer Poundstretcher on brink of administration",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-29T13:21:02+00:00",
+          "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
           "id": "a5afb46d3620",
           "title": "AI’s gift to workers in 2027 could be more security holes to patch",
           "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -715,62 +757,6 @@
           "license": "",
           "license_url": "",
           "words": 27
-        },
-        {
-          "id": "2a0c19f5879d",
-          "title": "2027 will be another banner year for space spectacles",
-          "url": "https://www.fastcompany.com/91664178/nasa-sun-moon-eclipse-space",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Associated Press",
-          "published": "2026-12-28T21:40:23+00:00",
-          "summary": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "89a3a6fec923",
-          "title": "Can a word-guessing game keep AI under control?",
-          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Aditya Mehta",
-          "published": "2026-12-28T21:27:00+00:00",
-          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
-        },
-        {
-          "id": "4aeca8392534",
-          "title": "Megaspeed now faces criminal charges in Singapore",
-          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Connie Loizos",
-          "published": "2026-12-28T21:24:37+00:00",
-          "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "0387fc238c8c",
-          "title": "How new U.S. chip export curbs would impact China and the world",
-          "url": "https://www.fastcompany.com/91664170/trump-china-chips-ai-controls",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Associated Press",
-          "published": "2026-12-28T21:24:07+00:00",
-          "summary": "Sweeping new controls on U.S. computer chip exports due to take effect soon are threatening to further strain ties between the U.S. and China and potentially disrupt semiconductor supply chains. The new measures are set to become law on Jan.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 40
         },
         {
           "id": "de5ab5422150",
@@ -875,6 +861,13 @@
       "full_text": false
     },
     {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
       "name": "NPR News",
       "site": "https://feeds.npr.org",
       "license": "",
@@ -975,7 +968,6 @@
   ],
   "errors": [
     "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
-    "Global Voices: HTTPSConnectionPool(host='globalvoices.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='globalvoices.org', port=443) at 0x7fd3ddfb3440>, 'Connection to globalvoices.org timed out. (connect timeout=20)'))",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
     "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
