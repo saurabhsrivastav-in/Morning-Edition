@@ -1,0 +1,994 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2026-12-31",
+    "date_long": "Thursday, 31 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-31T05:25+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 46,
+    "reading_minutes": 12,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 7,
+      "fintech-taxtech": 6,
+      "tax-policy": 7,
+      "product-analysis": 8,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "product",
+        "count": 6
+      },
+      {
+        "term": "public",
+        "count": 5
+      },
+      {
+        "term": "need",
+        "count": 5
+      },
+      {
+        "term": "cuba",
+        "count": 4
+      },
+      {
+        "term": "document contains",
+        "count": 3
+      },
+      {
+        "term": "president",
+        "count": 3
+      },
+      {
+        "term": "form",
+        "count": 3
+      },
+      {
+        "term": "foreign",
+        "count": 3
+      },
+      {
+        "term": "trump",
+        "count": 3
+      },
+      {
+        "term": "social media",
+        "count": 2
+      },
+      {
+        "term": "guardian leader",
+        "count": 2
+      },
+      {
+        "term": "column looking",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9437",
+        "change_pct": 0.61,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7875",
+        "change_pct": 0.65,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "93.68",
+        "change_pct": 0.11,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "162.53",
+        "change_pct": -0.16,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "49,861.00",
+        "change_pct": 3.81,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,591.10",
+        "change_pct": 3.57,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "EBITDA",
+    "definition": "Earnings Before Interest, Taxes, Depreciation, and Amortization—a measure of a company's overall financial performance.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 30",
+    "definition": "edit · refresh · view Word of the day for December 30 Macca's proper n (Australia, Fiji, New Zealand, slang) The McDonald's chain of fast food restaurants; also, one of these restaurants.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261230000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "0848bfa2700e",
+          "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-30T23:29:19+00:00",
+          "summary": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "2bc0c5a45cfd",
+          "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Ava Berger",
+          "published": "2026-12-30T22:44:09+00:00",
+          "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "b619b5f3669d",
+          "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Léonie Chao-Fong (now); Maya Yang, Taz Ali and Emily Mackay (earlier)",
+          "published": "2026-12-30T22:27:55+00:00",
+          "summary": "This live blog is now closed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 6
+        },
+        {
+          "id": "201de138a446",
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-30T21:03:27+00:00",
+          "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "9c9c35890f2c",
+          "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
+          "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Fernanda Canofre",
+          "published": "2026-12-30T20:13:00+00:00",
+          "summary": "Organized in a movement since 2018, the inhabitants of a small village in northern Portugal question the move to install a lithium mining project on their land",
+          "full_html": "<p><em>Covas do Barroso’s inhabitants found a way of raising awareness of their cause on social media</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/\">Global Voices</a></p><p>Poster from the campaign against mining in the Covas do Barroso region. Image courtesy of <a href=\"https://www.manifestacaobarroso.org/\">Manifestação Barroso</a>. Fair use.</p>\n<p><em>This post is part of Global Voices’ December 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/digital-communities/\">Digital communities</a>.” In this Spotlight, Global Voices, in partnership with <a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by <a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\">donating here</a>.</em></p>\n<p>The people in <a href=\"https://en.wikipedia.org/wiki/Covas_do_Barroso\">Covas do Barroso</a>, a small community with fewer than 200 inhabitants in northern Portugal, 134 kilometers from Oporto, first learned of a potential lithium mining project in their region from a fellow Portuguese living in England, where the news had already spread. In early 2018, they decided to push back against the project and created the association <a href=\"https://udcb.pt/\">Unidos em Defesa de Covas do Barroso</a>  (United in Defense of Covas do Barroso). Their mission was to preserve the environment and their way of life, which had been passed down through generations.</p>\n<p>Now, with the mining operations set to begin in 2027, their local struggle has received national attention thanks to social media. In December 2026, officials opened a <a href=\"https://participa.pt/pt/consulta/recape-3353-ampliacao-da-mina-do-barroso\">poll for public consultation</a> on expanding the potential mining area. The poll had record-breaking participation, with over <a href=\"https://www.dn.pt/sociedade/consulta-pblica-sobre-explorao-de-ltio-na-mina-do-barroso-fechou-com-recorde-mais-de-21-mil-participaes-e-uma-oposio-ampla#goog_rewarded\">21,400 respondents</a>. The results haven’t been revealed yet. And a <a href=\"https://www.manifestacaobarroso.org/\">national march</a> is already scheduled for February 6, 2027, in Lisbon, called “Barroso goes to the capital” (<em>O Barroso desce à capital</em>).</p>\n<p>“At the moment, we can say this is a fight at a national level, because we have people all over the country being part of it,” Nelson Gomes, the association’s president, told Global Voices over the phone. “And social media is really important because it helps to show people what we do, how our way of living is, why we fight, and we’re now having a great deal of interaction with other people showing solidarity and joining us.”</p>\n<p>Gomes says the organization mainly uses their <a href=\"https://www.instagram.com/udcovasdobarroso/\">Instagram page</a>, which has over 60,000 followers, to share announcements and information about their region, as well as WhatsApp groups to coordinate protest actions with other movements and organizations. In October, when the <a href=\"https://acampadaporto.eu/\">Acampada movement</a>, fighting against rising rents and promoting <a href=\"https://www.noticiasaominuto.com/pais/3087937/acampada-do-porto-conquistou-horizonte-de-esperanca-gigante\">housing rights</a>, occupied downtown Porto, a <a href=\"https://www.instagram.com/p/DfCnAP9MhqG/\">flag honoring Barroso’s cause</a> was also present.</p>\n<p>“It is a cause that touches all of us. Our own housing is also at risk, because we don’t know to what point people will be able to live here,” Gomes told Global Voices. “We all fight for the same thing, for a better life, for a better country, a country with democracy, where people have the right to a home and to give their opinions, being included in the processes.”</p>\n<blockquote>\n <a href=\"https://www.instagram.com/reel/DbyqJGLIA7J/?utm_source=ig_embed&amp;utm_campaign=loading\"> \n\n\n\n\n\n\n\n\n\n\nView this post on Instagram\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n</a>\n</blockquote>\n\n<p>According to the newspaper <a href=\"https://www.dn.pt/sociedade/consulta-pblica-sobre-explorao-de-ltio-na-mina-do-barroso-fechou-com-recorde-mais-de-21-mil-participaes-e-uma-oposio-ampla#goog_rewarded\">Diário de Notícias</a>, Savannah, the company that <a href=\"https://savannahresources.com/pt/projeto/projeto-barroso-lithium-portugal/\">owns the rights to mine lithium in the region</a> said it was “essential to distinguish the objective evaluation of environmental impacts from principle stances about mining” and lamented that organizations were pushing back against the enterprise based on “arguments partially or totally wrong and out of context.”</p>\n<p>On <a href=\"https://savannahresources.com/pt/projeto/projeto-barroso-lithium-portugal/\">the company’s official website</a>, the general project description stresses that it was classified by the European Union (EU) as a “strategic project” due to its potential to supply strategic raw materials to the bloc, “showing clear transborder benefits.” Lithium is an essential component for batteries, and continental Europe currently consumes around a quarter of the global lithium production and is the second-largest market for EVs (electric vehicles), only behind China.</p>\n<p>Earlier in 2026, organizations and community groups <a href=\"https://www.clientearth.org/latest/press-office/eu-commission-sued-by-ngos-and-communities-over-barroso-lithium-mine-decision/\">sued the European Commission in the European Court of Justice</a> because of this classification, claiming it set a “dangerous precedent for environmental protection, public participation and the rule of law in the EU.”</p>\n<h3>Barroso’s history</h3>\n<p>The region of Covas do Barroso is recognized as a <a href=\"https://www.fao.org/giahs/en\">Globally Important Agricultural Heritage Site (GIAHS)</a> by the United Nations — a place “inhabited by communities that maintain an intricate relationship with their territory (…) characterized by remarkable agrobiodiversity, traditional knowledge, invaluable cultures, and landscapes” and sustained by its people.</p>\n<p>Gomes says most people living there now are elderly, accustomed to traditions and ways of life learned from previous generations. They fear this way of living could be threatened for them and for future generations.</p>\n<p>In the <a href=\"https://www.manifestacaobarroso.org/\">call for their march to Lisbon</a>, the movement notes that there are 11 mining concessions in the Barroso region — 3,000 hectares in the concession area, 117 for open-pit mining. The three projects considered “strategic” by the EU could have an estimated daily water consumption of up to 6 million liters. “If they do advance, it is not only the opening of the three mines of huge proportions that is at stake. It will be at stake the transformation of an agricultural and pastoral region into a mining region,” reads their manifesto.</p>\n<p>This isn’t the first time, nor the first generation to see their landscape and way of life at risk. A website created to tell stories about how a community connects with their territory, called <a href=\"https://baldioscovas.org/baldios\">“Baldíos – Covas,”</a> shared several examples of governments that tried to interfere with how people used their land through the centuries.</p>\n<p>During Portugal’s <a href=\"https://en.wikipedia.org/wiki/Estado_Novo_(Portugal)\">New State regime (1933–1974)</a>, for instance, there were <a href=\"https://baldioscovas.org/baldios\">attempts</a> “to increase productivity, privileging a nuclear family and private property, instead of community and the wastelands, while regulating spiritual beliefs and local reproductive knowledge.” This process, however, led to decades of resistance in the Northern and Central regions of Portugal, with a guard placed to monitor activities in Barroso’s territory. When the <a href=\"https://globalvoices.org/2024/05/01/in-portugal-crowds-in-the-streets-celebrate-democracy-at-the-50th-anniversary-of-the-carnation-revolution/\">Carnation Revolution came in 1974</a>, it was followed by a move to return the land to the people, with a <a href=\"https://baldioscovas.org/baldios\">new Constitution stating</a> the so-called wastelands were “community means of production, owned and managed by local communities.”</p>\n<p>In a post on their <a href=\"https://www.instagram.com/p/DhD4woANnhX/\">Instagram page</a>, the local association notes that, while in urban areas the word “baldio” refers to empty, wasted lots, in their region, it refers to an area that belongs to all, managed by the local community and discussed in assemblies of up to 100 people. They note that for their village, “baldio was always important to their sustenance.” In the same post, they shared testimony from a local beekeeper named Libo, who worries about how the mining will affect his bees living in the <em>baldios</em>.</p>\n<h3>What comes next</h3>\n<p>Early on October 9, 2026, around 30 Barroso locals marched through the land and headed to a spot where Savannah’s employees were set to start their prospecting studies, as reported by the <a href=\"https://www.rtp.pt/noticias/economia/opositores-a-mina-repetem-bloqueio-aos-trabalhos-da-savannah-em-boticas_n1774615\">RTP news channel</a>. In May, the Environment Ministry authorized the company to enter community and private lots for geotechnical work, a decision contested by a local council, which delayed the activities for 20 days. RTP also reports that Savannah intends to open the mines in 2027, with first production set for the following year.</p>\n<p>The lithium found in the region is extracted from the rocks. Locals are concerned the extraction processes could irreversibly alter the landscape they know and love. Nelson Gomes wonders what will be left after the project comes to a close.</p>\n<p>“At the end of 15 years, what will happen? The mining goes away, jobs that they create will disappear, and the region will end up worse than it was,” he says.</p>\n<p>Being a preserved region has also helped local rural tourism, with people visiting for hiking and sightseeing. “It’s a region with biodiversity, great landscapes and good rivers; we want to keep preserving that, and we know mining exploration is a high-impact activity, socially and environmentally,” Gomes explains.</p>\n<p>While they wait for the government and EU’s next steps, the Barroso movement, along with two other communities from their region, will continue to fight for their homeland — insisting it is more than a place to be extracted from. In their <a href=\"https://www.manifestacaobarroso.org/\">call for action</a>, they note that their land is alive “with people, with patrimony, with memory and future.”</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/fernanda-canofre/\">Fernanda Canofre</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1334
+        },
+        {
+          "id": "8e0d62257519",
+          "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+          "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Ruaridh Nicoll in Havana",
+          "published": "2026-12-30T19:58:33+00:00",
+          "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "9010dae079dc",
+          "title": "California will ring in the New Year with heavy rain and snow",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Scott Neuman",
+          "published": "2026-12-30T19:57:31+00:00",
+          "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "4ef7716b79f4",
+          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-30T19:17:46+00:00",
+          "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "647d8b7b6d2a",
+          "title": "India's biggest corporate feuds that went public in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-30T01:40:10+00:00",
+          "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "c72e6f27d754",
+          "title": "One dead and five injured after California Sikh temple shooting",
+          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-29T14:27:41+00:00",
+          "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "e883392e0696",
+          "title": "The Guardian view on loneliness: we ignore the need for social connection at our peril | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-30T17:30:26+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at growing concerns about young people who lack friends When Zadie Smith published Swing Time a decade ago, it confirmed friendship’s place in the literary zeitgeist.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "495da5c6454a",
+          "title": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Zoe Williams",
+          "published": "2026-12-30T16:00:25+00:00",
+          "summary": "People’s answers to 14 questions about everything from the NHS to foreign wars were pessimistic – and mostly spot-on.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "3f7db6b6a6ed",
+          "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Clarke Gayford",
+          "published": "2026-12-30T14:00:25+00:00",
+          "summary": "The cool water triggers something ancient in all of us – and connects us with other creatures great and small Want to know the difference between an early morning ocean dip in Australia versus New Zealand?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "fae0b333aae4",
+          "title": "A year of turmoil has damaged trust, and viewership, at 60 Minutes | Margaret Sullivan",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/60-minutes-viewership-cbs",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Margaret Sullivan",
+          "published": "2026-12-30T14:00:22+00:00",
+          "summary": "For a true recovery to happen with 60 Minutes, and CBS News more broadly, the network brass would need to come to terms with what has happened You would think that anyone who buys a television network would like to see its ratings rise and…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "b94c7408ff05",
+          "title": "The Guardian view on Russia: an insecure Putin will rely more on provocation | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-guardian-view-on-russia-an-insecure-putin-will-rely-more-on-provocation",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-29T17:30:03+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "70e48da1a5c1",
+          "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
+          "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Alan McPherson, Professor of History, Temple University",
+          "published": "2026-12-28T23:34:29+00:00",
+          "summary": "The animating logic behind Trump’s Cuba policy, as well as other forays into Latin America, appears to be some version of: ‘They will do as we say.’",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "628e37b40e60",
+          "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
+          "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Jason M. Blazakis, Professor of the Practice and Director of Center on Terrorism, Extremism and Counterterrorism, Middlebury College",
+          "published": "2026-12-28T21:12:17+00:00",
+          "summary": "When its alliance with the Soviet Union brought sophisticated weapons to the island, Cuba – 90 miles off the Florida coast – used to be a military threat to the US. But there’s no evidence it is now.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "e4d62fd22638",
+          "title": "Is Kalshi stacked against the little guy?",
+          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Connie Loizos",
+          "published": "2026-12-30T18:49:46+00:00",
+          "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "6d98d7139e1e",
+          "title": "ONYZE wins MiCA authorisation to supply digital asset infrastructure",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/onyze-wins-mica-authorisation-supply-digital-asset-infrastructure",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-30T14:47:03+00:00",
+          "summary": "ONYZE wins MiCA authorisation to supply digital asset infrastructure ai_editor Thu, 17 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "cad59cc63cf3",
+          "title": "Churchill Downs sells two regional casinos to Clairvest for $940m",
+          "url": "https://thefintechtimes.com/fintech/churchill-downs-sells-two-regional-casinos-clairvest-940m",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-30T14:02:03+00:00",
+          "summary": "Churchill Downs sells two regional casinos to Clairvest for $940m ai_editor Wed, 30 Dec 2026 - 05:24",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "95baf896bc3e",
+          "title": "M4Markets reports 70.4% revenue rise as trading volume quadruples",
+          "url": "https://thefintechtimes.com/fintech/m4markets-reports-704-revenue-rise-trading-volume-quadruples",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-30T12:32:02+00:00",
+          "summary": "M4Markets reports 70.4% revenue rise as trading volume quadruples ai_editor Thu, 17 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "982883c6ad94",
+          "title": "The biggest fintech trends of 2026",
+          "url": "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-30T09:00:00+00:00",
+          "summary": "There were a plethora of developments in the fintech and banking landscape this year. However, looking back, the biggest standouts are the strive towards payments sovereignty, advancement of agentic AI, and rise in support of tokenised deposits and stablecoin.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "db193ed45107",
+          "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
+          "url": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-29T09:00:00+00:00",
+          "summary": "Research from Imperial College London found that a third (34%) of financial services professionals fear their skillsets are falling short amid tech innovations.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "9402a9958700",
+          "title": "Trump Accounts Contribution Pilot Program",
+          "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26575/trump-accounts-contribution-pilot-program",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-30T05:00:00+00:00",
+          "summary": "This document contains final regulations relating to the Trump accounts contribution pilot program under which the Trump accounts of eligible children can receive one-time $1,000 pilot program contributions upon election.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "6374565bf856",
+          "title": "Form 990 Fiscal Sponsorship Reporting",
+          "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26568/form-990-fiscal-sponsorship-reporting",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-30T05:00:00+00:00",
+          "summary": "This document contains proposed regulations that would revise existing information reporting regulations to require public charities that serve as a fiscal sponsor to one or more charitable projects to report their fiscal sponsorship activities on annual information returns required to be filed with the IRS.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "5615a71c0df0",
+          "title": "Source of Gross Income From Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation",
+          "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26556/source-of-gross-income-from-sales-of-certain-inventory-property-for-purposes-of-the-foreign-tax",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-30T05:00:00+00:00",
+          "summary": "This document contains proposed regulations regarding the source of gross income from the sale or exchange of certain inventory property attributable to a foreign office or fixed place of business for purposes of the foreign tax credit limitation.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "f4ea96e3097e",
+          "title": "2026: From demanding the impossible to reshaping the global tax system",
+          "url": "https://taxjustice.net/2026/12/16/2026-from-demanding-the-impossible-to-reshaping-the-global-tax-system/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bemnet Agata",
+          "published": "2026-12-16T07:00:00+00:00",
+          "summary": "As 2026 draws to a close, the struggle over who gets to write the rules of the global economy, who contributes to public revenues and who benefits from them has rarely been more consequential.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "3a4e41fdc698",
+          "title": "Rudolf Elmer: the Rebirth of Swiss Banking Secrecy",
+          "url": "https://taxjustice.net/2026/12/14/rudolf-elmer-the-rebirth-of-swiss-banking-secrecy/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Naomi Fowler",
+          "published": "2026-12-14T18:49:33+00:00",
+          "summary": "We’ve written previously about whistleblower Rudolph Elmer and his offshore experiences. In Switzerland, as in various secrecy jurisdictions, breaking bank secrecy is deemed a criminal offence, incurring penalties that include imprisonment and fines.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "31ead265c947",
+          "title": "Illustrating the Fiscal Costs of Waiting to Address the Debt",
+          "url": "https://taxfoundation.org/blog/delaying-deficit-reduction-national-debt/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "William McBride",
+          "published": null,
+          "summary": "Rising US federal debt and the projected insolvency of the major trust funds for Social Security and Medicare in 2032 make large tax increases more likely in the coming years if not in 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "6affb231ea46",
+          "title": "Effective Tax Rates Have Moved Closer to Statutory Rates",
+          "url": "https://taxfoundation.org/blog/global-effective-tax-rates-statutory/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Daniel Bunn",
+          "published": null,
+          "summary": "Backward-looking effective tax rates, as measured in country-by-country data, have increased in recent years, and the gap between statutory rates and effective rates narrowed by 2.8 percentage points between 2018 and 2023.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "65db0159a29e",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/year-of-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-12-26T18:48:05+00:00",
+          "summary": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "4d0704235b36",
+          "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+          "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-16T14:05:00+00:00",
+          "summary": "Reading an article is the easy part. The hard part is figuring out what it means for your team, your product and your week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "2f866395d9ad",
+          "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+          "url": "https://www.producttalk.org/where-discovery-starts/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-16T14:00:00+00:00",
+          "summary": "When it comes to the discovery habits, something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "a1cc06fede89",
+          "title": "Is Scrum Still Relevant for Product Managers?",
+          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-12-14T08:55:52+00:00",
+          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "45a257c2c95e",
+          "title": "A hacker stole Google’s Gemini 4 AI code on Christmas",
+          "url": "https://www.fastcompany.com/91664648/google-ai-hack-cyber",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Associated Press",
+          "published": "2026-12-30T22:29:01+00:00",
+          "summary": "Google said code for its Gemini 4 AI models was stolen in a cyber intrusion by a hacker on Christmas Eve and Christmas Day.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "bfc8b5eb04b7",
+          "title": "Snap to pay $350 million settlement with 39 states and change Snapchat’s features",
+          "url": "https://www.fastcompany.com/91664644/snapchat-children-safety-addictive-states-settlement",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Associated Press",
+          "published": "2026-12-30T22:23:10+00:00",
+          "summary": "Snap has agreed to pay about $350 million to settle claims by dozens of states that it uses addictive features that can harm children, becoming the latest social media company this year to face financial consequences over the safety of young users.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "5a7d83ea3b9c",
+          "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+          "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Reuters",
+          "published": "2026-12-30T21:20:02+00:00",
+          "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "c421cd7b17e4",
+          "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+          "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Joanna Partridge",
+          "published": "2026-12-30T17:57:32+00:00",
+          "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion house has chosen…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "b5201e0bef00",
+          "title": "The worst hacks, breaches, and cyberattacks of 2026",
+          "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Zack Whittaker",
+          "published": "2026-12-30T17:05:00+00:00",
+          "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "7da3bf2cda7f",
+          "title": "Geothermal promises to start reshaping the grid in 2027",
+          "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Tim De Chant",
+          "published": "2026-12-30T16:45:00+00:00",
+          "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "d05e1ab8c165",
+          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-30T16:27:31+00:00",
+          "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "b994a2d4b3c9",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-30T15:32:19+00:00",
+          "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}

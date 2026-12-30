@@ -2,72 +2,72 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-30",
-    "date_long": "Wednesday, 30 December 2026",
+    "date": "2026-12-31",
+    "date_long": "Thursday, 31 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-30T20:09+05:30",
+    "generated_at": "2026-12-31T05:25+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 48,
+    "total_articles": 46,
     "reading_minutes": 12,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
-      "editorials-opinion": 8,
-      "fintech-taxtech": 7,
+      "editorials-opinion": 7,
+      "fintech-taxtech": 6,
       "tax-policy": 7,
       "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
       {
-        "term": "trump",
-        "count": 6
-      },
-      {
         "term": "product",
         "count": 6
       },
       {
-        "term": "president",
-        "count": 4
-      },
-      {
         "term": "public",
+        "count": 5
+      },
+      {
+        "term": "need",
+        "count": 5
+      },
+      {
+        "term": "cuba",
         "count": 4
-      },
-      {
-        "term": "rise",
-        "count": 4
-      },
-      {
-        "term": "regulations",
-        "count": 4
-      },
-      {
-        "term": "business",
-        "count": 4
-      },
-      {
-        "term": "gucci owner",
-        "count": 3
-      },
-      {
-        "term": "guardian view",
-        "count": 3
       },
       {
         "term": "document contains",
         "count": 3
       },
       {
-        "term": "posed",
+        "term": "president",
         "count": 3
       },
       {
-        "term": "attack cuba",
+        "term": "form",
+        "count": 3
+      },
+      {
+        "term": "foreign",
+        "count": 3
+      },
+      {
+        "term": "trump",
+        "count": 3
+      },
+      {
+        "term": "social media",
+        "count": 2
+      },
+      {
+        "term": "guardian leader",
+        "count": 2
+      },
+      {
+        "term": "column looking",
         "count": 2
       }
     ],
@@ -75,50 +75,50 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9379",
-        "change_pct": 0.14,
+        "display": "0.9437",
+        "change_pct": 0.61,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7824",
-        "change_pct": -0.01,
+        "display": "0.7875",
+        "change_pct": 0.65,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "93.58",
-        "change_pct": 0.09,
+        "display": "93.68",
+        "change_pct": 0.11,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "162.79",
-        "change_pct": 0.14,
+        "display": "162.53",
+        "change_pct": -0.16,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,860.00",
-        "change_pct": 1.29,
+        "display": "49,861.00",
+        "change_pct": 3.81,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,585.35",
-        "change_pct": 2.3,
+        "display": "1,591.10",
+        "change_pct": 3.57,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Amortization",
-    "definition": "The practice of spreading an intangible asset's cost over a period of time.",
+    "term": "EBITDA",
+    "definition": "Earnings Before Interest, Taxes, Depreciation, and Amortization—a measure of a company's overall financial performance.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
@@ -136,116 +136,116 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "badec3de3b52",
-          "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-          "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+          "id": "0848bfa2700e",
+          "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-30T14:26:40+00:00",
-          "summary": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "b619b5f3669d",
-          "title": "Cuba’s drones never posed threat to US, says Cuban president – live updates",
-          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Léonie Chao-Fong (now); Taz Ali and Emily Mackay (earlier)",
-          "published": "2026-12-30T14:16:17+00:00",
-          "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US in Miami…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "d05e1ab8c165",
-          "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-30T13:27:36+00:00",
-          "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+          "published": "2026-12-30T23:29:19+00:00",
+          "summary": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
         },
         {
-          "id": "afc08a7ef38f",
-          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
+          "id": "2bc0c5a45cfd",
+          "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+          "source": "NPR News",
           "section": "national-international",
-          "author": "",
-          "published": "2026-12-30T13:14:06+00:00",
-          "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+          "author": "Ava Berger",
+          "published": "2026-12-30T22:44:09+00:00",
+          "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 19
+          "words": 37
         },
         {
-          "id": "c8ecf6b76343",
-          "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
-          "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+          "id": "b619b5f3669d",
+          "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Rory Carroll",
-          "published": "2026-12-30T13:02:45+00:00",
-          "summary": "First US pope says wellbeing of Cuban people should be prioritised, in first public response to strike on naval shipyard US attack on Cuba – latest updates Pope Leo has expressed concern over the welfare of Cuban people in the aftermath of the US attack…",
+          "author": "Léonie Chao-Fong (now); Maya Yang, Taz Ali and Emily Mackay (earlier)",
+          "published": "2026-12-30T22:27:55+00:00",
+          "summary": "This live blog is now closed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 6
+        },
+        {
+          "id": "201de138a446",
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-30T21:03:27+00:00",
+          "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "9c9c35890f2c",
+          "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
+          "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Fernanda Canofre",
+          "published": "2026-12-30T20:13:00+00:00",
+          "summary": "Organized in a movement since 2018, the inhabitants of a small village in northern Portugal question the move to install a lithium mining project on their land",
+          "full_html": "<p><em>Covas do Barroso’s inhabitants found a way of raising awareness of their cause on social media</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/\">Global Voices</a></p><p>Poster from the campaign against mining in the Covas do Barroso region. Image courtesy of <a href=\"https://www.manifestacaobarroso.org/\">Manifestação Barroso</a>. Fair use.</p>\n<p><em>This post is part of Global Voices’ December 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/digital-communities/\">Digital communities</a>.” In this Spotlight, Global Voices, in partnership with <a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by <a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\">donating here</a>.</em></p>\n<p>The people in <a href=\"https://en.wikipedia.org/wiki/Covas_do_Barroso\">Covas do Barroso</a>, a small community with fewer than 200 inhabitants in northern Portugal, 134 kilometers from Oporto, first learned of a potential lithium mining project in their region from a fellow Portuguese living in England, where the news had already spread. In early 2018, they decided to push back against the project and created the association <a href=\"https://udcb.pt/\">Unidos em Defesa de Covas do Barroso</a>  (United in Defense of Covas do Barroso). Their mission was to preserve the environment and their way of life, which had been passed down through generations.</p>\n<p>Now, with the mining operations set to begin in 2027, their local struggle has received national attention thanks to social media. In December 2026, officials opened a <a href=\"https://participa.pt/pt/consulta/recape-3353-ampliacao-da-mina-do-barroso\">poll for public consultation</a> on expanding the potential mining area. The poll had record-breaking participation, with over <a href=\"https://www.dn.pt/sociedade/consulta-pblica-sobre-explorao-de-ltio-na-mina-do-barroso-fechou-com-recorde-mais-de-21-mil-participaes-e-uma-oposio-ampla#goog_rewarded\">21,400 respondents</a>. The results haven’t been revealed yet. And a <a href=\"https://www.manifestacaobarroso.org/\">national march</a> is already scheduled for February 6, 2027, in Lisbon, called “Barroso goes to the capital” (<em>O Barroso desce à capital</em>).</p>\n<p>“At the moment, we can say this is a fight at a national level, because we have people all over the country being part of it,” Nelson Gomes, the association’s president, told Global Voices over the phone. “And social media is really important because it helps to show people what we do, how our way of living is, why we fight, and we’re now having a great deal of interaction with other people showing solidarity and joining us.”</p>\n<p>Gomes says the organization mainly uses their <a href=\"https://www.instagram.com/udcovasdobarroso/\">Instagram page</a>, which has over 60,000 followers, to share announcements and information about their region, as well as WhatsApp groups to coordinate protest actions with other movements and organizations. In October, when the <a href=\"https://acampadaporto.eu/\">Acampada movement</a>, fighting against rising rents and promoting <a href=\"https://www.noticiasaominuto.com/pais/3087937/acampada-do-porto-conquistou-horizonte-de-esperanca-gigante\">housing rights</a>, occupied downtown Porto, a <a href=\"https://www.instagram.com/p/DfCnAP9MhqG/\">flag honoring Barroso’s cause</a> was also present.</p>\n<p>“It is a cause that touches all of us. Our own housing is also at risk, because we don’t know to what point people will be able to live here,” Gomes told Global Voices. “We all fight for the same thing, for a better life, for a better country, a country with democracy, where people have the right to a home and to give their opinions, being included in the processes.”</p>\n<blockquote>\n <a href=\"https://www.instagram.com/reel/DbyqJGLIA7J/?utm_source=ig_embed&amp;utm_campaign=loading\"> \n\n\n\n\n\n\n\n\n\n\nView this post on Instagram\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n</a>\n</blockquote>\n\n<p>According to the newspaper <a href=\"https://www.dn.pt/sociedade/consulta-pblica-sobre-explorao-de-ltio-na-mina-do-barroso-fechou-com-recorde-mais-de-21-mil-participaes-e-uma-oposio-ampla#goog_rewarded\">Diário de Notícias</a>, Savannah, the company that <a href=\"https://savannahresources.com/pt/projeto/projeto-barroso-lithium-portugal/\">owns the rights to mine lithium in the region</a> said it was “essential to distinguish the objective evaluation of environmental impacts from principle stances about mining” and lamented that organizations were pushing back against the enterprise based on “arguments partially or totally wrong and out of context.”</p>\n<p>On <a href=\"https://savannahresources.com/pt/projeto/projeto-barroso-lithium-portugal/\">the company’s official website</a>, the general project description stresses that it was classified by the European Union (EU) as a “strategic project” due to its potential to supply strategic raw materials to the bloc, “showing clear transborder benefits.” Lithium is an essential component for batteries, and continental Europe currently consumes around a quarter of the global lithium production and is the second-largest market for EVs (electric vehicles), only behind China.</p>\n<p>Earlier in 2026, organizations and community groups <a href=\"https://www.clientearth.org/latest/press-office/eu-commission-sued-by-ngos-and-communities-over-barroso-lithium-mine-decision/\">sued the European Commission in the European Court of Justice</a> because of this classification, claiming it set a “dangerous precedent for environmental protection, public participation and the rule of law in the EU.”</p>\n<h3>Barroso’s history</h3>\n<p>The region of Covas do Barroso is recognized as a <a href=\"https://www.fao.org/giahs/en\">Globally Important Agricultural Heritage Site (GIAHS)</a> by the United Nations — a place “inhabited by communities that maintain an intricate relationship with their territory (…) characterized by remarkable agrobiodiversity, traditional knowledge, invaluable cultures, and landscapes” and sustained by its people.</p>\n<p>Gomes says most people living there now are elderly, accustomed to traditions and ways of life learned from previous generations. They fear this way of living could be threatened for them and for future generations.</p>\n<p>In the <a href=\"https://www.manifestacaobarroso.org/\">call for their march to Lisbon</a>, the movement notes that there are 11 mining concessions in the Barroso region — 3,000 hectares in the concession area, 117 for open-pit mining. The three projects considered “strategic” by the EU could have an estimated daily water consumption of up to 6 million liters. “If they do advance, it is not only the opening of the three mines of huge proportions that is at stake. It will be at stake the transformation of an agricultural and pastoral region into a mining region,” reads their manifesto.</p>\n<p>This isn’t the first time, nor the first generation to see their landscape and way of life at risk. A website created to tell stories about how a community connects with their territory, called <a href=\"https://baldioscovas.org/baldios\">“Baldíos – Covas,”</a> shared several examples of governments that tried to interfere with how people used their land through the centuries.</p>\n<p>During Portugal’s <a href=\"https://en.wikipedia.org/wiki/Estado_Novo_(Portugal)\">New State regime (1933–1974)</a>, for instance, there were <a href=\"https://baldioscovas.org/baldios\">attempts</a> “to increase productivity, privileging a nuclear family and private property, instead of community and the wastelands, while regulating spiritual beliefs and local reproductive knowledge.” This process, however, led to decades of resistance in the Northern and Central regions of Portugal, with a guard placed to monitor activities in Barroso’s territory. When the <a href=\"https://globalvoices.org/2024/05/01/in-portugal-crowds-in-the-streets-celebrate-democracy-at-the-50th-anniversary-of-the-carnation-revolution/\">Carnation Revolution came in 1974</a>, it was followed by a move to return the land to the people, with a <a href=\"https://baldioscovas.org/baldios\">new Constitution stating</a> the so-called wastelands were “community means of production, owned and managed by local communities.”</p>\n<p>In a post on their <a href=\"https://www.instagram.com/p/DhD4woANnhX/\">Instagram page</a>, the local association notes that, while in urban areas the word “baldio” refers to empty, wasted lots, in their region, it refers to an area that belongs to all, managed by the local community and discussed in assemblies of up to 100 people. They note that for their village, “baldio was always important to their sustenance.” In the same post, they shared testimony from a local beekeeper named Libo, who worries about how the mining will affect his bees living in the <em>baldios</em>.</p>\n<h3>What comes next</h3>\n<p>Early on October 9, 2026, around 30 Barroso locals marched through the land and headed to a spot where Savannah’s employees were set to start their prospecting studies, as reported by the <a href=\"https://www.rtp.pt/noticias/economia/opositores-a-mina-repetem-bloqueio-aos-trabalhos-da-savannah-em-boticas_n1774615\">RTP news channel</a>. In May, the Environment Ministry authorized the company to enter community and private lots for geotechnical work, a decision contested by a local council, which delayed the activities for 20 days. RTP also reports that Savannah intends to open the mines in 2027, with first production set for the following year.</p>\n<p>The lithium found in the region is extracted from the rocks. Locals are concerned the extraction processes could irreversibly alter the landscape they know and love. Nelson Gomes wonders what will be left after the project comes to a close.</p>\n<p>“At the end of 15 years, what will happen? The mining goes away, jobs that they create will disappear, and the region will end up worse than it was,” he says.</p>\n<p>Being a preserved region has also helped local rural tourism, with people visiting for hiking and sightseeing. “It’s a region with biodiversity, great landscapes and good rivers; we want to keep preserving that, and we know mining exploration is a high-impact activity, socially and environmentally,” Gomes explains.</p>\n<p>While they wait for the government and EU’s next steps, the Barroso movement, along with two other communities from their region, will continue to fight for their homeland — insisting it is more than a place to be extracted from. In their <a href=\"https://www.manifestacaobarroso.org/\">call for action</a>, they note that their land is alive “with people, with patrimony, with memory and future.”</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/fernanda-canofre/\">Fernanda Canofre</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1334
+        },
+        {
+          "id": "8e0d62257519",
+          "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+          "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Ruaridh Nicoll in Havana",
+          "published": "2026-12-30T19:58:33+00:00",
+          "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "d85ea1cce0c1",
-          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-          "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+          "id": "9010dae079dc",
+          "title": "California will ring in the New Year with heavy rain and snow",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Brittney Melton",
-          "published": "2026-12-30T12:46:19+00:00",
-          "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+          "author": "Scott Neuman",
+          "published": "2026-12-30T19:57:31+00:00",
+          "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 25
         },
         {
-          "id": "f66126236124",
-          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-          "source": "NPR News",
+          "id": "4ef7716b79f4",
+          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
           "section": "national-international",
-          "author": "Kate Bartlett",
-          "published": "2026-12-30T12:19:32+00:00",
-          "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+          "author": "",
+          "published": "2026-12-30T19:17:46+00:00",
+          "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 29
-        },
-        {
-          "id": "6f4307c9ee43",
-          "title": "Piecing Taiwan into the world, one puzzle at a time",
-          "url": "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "Yanne C.",
-          "published": "2026-12-30T08:27:05+00:00",
-          "summary": "Beyond politics and headlines, psychologist Hsiao-Wen Lo is introducing Taiwan to the world through jigsaw puzzles — sparking conversation, community, and agency.",
-          "full_html": "<p><em>Beyond politics and headlines, psychologist Hsiao-Wen Lo is introducing Taiwan to the world through jigsaw puzzles</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/\">Global Voices</a></p><a href=\"https://youtu.be/1QjLeN35oDU?si=SHt87A6lVHyUIP8T&amp;t=110\"></a><p>Home of Bubble Tea: Piecing Taiwan into the World. <a href=\"https://youtu.be/1QjLeN35oDU?si=SHt87A6lVHyUIP8T&amp;t=110\">Screenshot</a> via the intro video by Hsiao-Wen Lo. Used with permission.</p>\n<p>How would you introduce your homeland to the world, without starting from politics or headlines? </p>\n<p>For Hsiao-Wen Lo, a Taiwan-born psychologist based in the U.S., the answer begins with a jigsaw puzzle. Through the initiative Piecing Taiwan into the World, she brings Taiwan-themed puzzles into homes, public libraries, and communities across North America — turning everyday play into curiosity, conversation, and connection.</p>\n<p>Global Voices interviewed Lo over email to discuss her unusual approach to diplomacy.</p>\n<p><b>Global Voices (GV): Could you tell us a bit about yourself?</b></p>\n<p><b>Hsiao-Wen Lo (HL):</b> I am a psychologist born and raised in Taiwan. I moved to the U.S. in 1995 and am now based in Ann Arbor, Michigan.</p>\n<p>With a deep appreciation for life and an endless curiosity for the world, I see myself as an explorer on this planet. To me, life is a giant amusement park meant to be embraced in all its richness — wonderful, exciting, or downright awful, they are all part of the experience. What excited me most is knowing that I’m not just a passive visitor here, but an active participant who can shape and create my own adventures.</p>\n<p>This outlook also shapes the way I approach my daily practice. I’m drawn to projects that inspire people to learn, connect, and engage with the world in meaningful ways. What guides my work is positive peace — not simply the absence of violence, but the conditions that allow a community to thrive. And what brings me the greatest joy is fostering connection, sparking curiosity, and helping people recognize their own capacity to make a difference.</p>\n<p><b>GV: How did you come up with this idea of piecing Taiwan into the world? And why do you think it’s important?</b></p>\n<p><strong>HL:</strong> Since Russia’s invasion of Ukraine in 2022. I’ve become increasingly concerned about China’s aggression toward Taiwan, and I began asking myself: What can I do to help protect my homeland? </p>\n<p>As I learned more about <a href=\"https://www.mnd.gov.tw/File/32444\">Beijing’s psychological tactics</a>, I realized it is repeating this claim — that “Taiwan is part of China” — as a legal warfare strategy to shape global public opinion. I wanted to counter that false narrative and affirm something deeply important to me: “Taiwan is Taiwan’s Taiwan.” It belongs to Taiwanese people and nobody else.</p>\n<p>One day, while browsing puzzles at a local thrift store, an idea came to me. Puzzles are familiar and accessible — they invite people to slow down and spend time together; someone doesn’t need to know anything about Taiwan to engage with one. Curiosity can begin with an image, a conversation, or a child asking where Taiwan is.</p>\n<p>I began imagining Taiwan-themed puzzles finding their way into American homes and public libraries, where people could encounter Taiwan without looking for it. We bring Taiwan into their everyday lives, opening doors to greater understanding.</p>\n<p>That’s how Piecing Taiwan into the World began.</p>\n<p><b>GV: What are some of the challenges you encountered bringing this campaign to life?</b></p>\n<p><strong>HL:</strong> One of the biggest challenges was navigating uncertainty. In the beginning, I had no idea if the project would work or if anyone would be interested in it — even my friends weren’t particularly enthusiastic when I first shared the idea. I reached out to 18 puzzle companies and several artists, only to face silence or polite rejections. Naturally, doubts crept in and I almost gave up.</p>\n<p>Yet something about the idea kept pulling me forward. Eventually, I connected with a Taiwanese artist who was genuinely excited about the project and we began moving forward one step at a time.</p>\n<p>Once we had the artwork, a whole new set of challenges emerged. As a psychologist rather than a manufacturer or retailer, I had to learn from scratch how to produce, fund, and distribute the puzzles without taking on heavy financial risk.</p>\n<p>Looking back, the biggest lesson is that I don’t need to have everything figured out before I began. You can start with an idea, take the next step, learn as you go, and discover new possibilities along the way.</p>\n<p>The Island of Life puzzle: A photo taken at Waukesha Public Library, Wisconsin. Photo courtesy of Hsiao-Wen Lo. Used with permission.</p>\n<p><b>GV: What kind of impact do you hope to achieve with this campaign, on people based in the U.S., in Taiwan, and beyond?</b></p>\n<p><strong>HL:</strong> My first hope is that more people around the world will come to know Taiwan and understand its importance — not only culturally, but also medically, technologically, and economically. Taiwan contributes far more to the world than many people realize. According to <a href=\"https://www.taiwannews.com.tw/news/5075352\">Bloomberg Economics</a>, a war over Taiwan could cost the global economy roughly USD 10 trillion — nearly 10 percent of global GDP. What happens to Taiwan affects the entire world.</p>\n<p>On another level, I hope everyone who encounters this project — whether Taiwanese or not — discovers that each of us has the power to make a difference. As a psychologist, I’m particularly interested in how taking even a small action can help people move from helplessness toward a greater sense of agency and connection. When we look at what’s happening around the world, it’s easy to feel anxious, pessimistic, or helpless — caring deeply about an issue, yet having no idea where to begin.</p>\n<p>I hope this project offers an accessible first step. Whether someone sponsors a puzzle for a library, shares Taiwan’s story, or organizes a community event, they are contributing to something greater than themselves. And, perhaps, through that experience, they’ll begin imagining other possibilities and taking actions of their own.</p>\n<p><b>GV: How is the campaign taking shape so far and where do you see it going from here?</b></p>\n<p><strong>HL:</strong> I never imagined this small idea would grow as far as it has. Our first puzzle, The Island of Life, has reached hundreds of households and more than 300 public libraries across the U.S. It was heartwarming to receive photos and thank-you messages from many of these libraries. </p>\n<p>We recently completed a second successful Kickstarter campaign for Home of Bubble Tea [the cover image of this piece], which celebrates another beloved part of Taiwanese culture. This year, we also launched the first North American Taiwan Puzzle Challenge. What started with the modest goal of five events grew into 18 across the United States and Canada. It was amazing to see parents, grandparents, friends, and neighbors coming together to enjoy the puzzles and each other’s company.</p>\n<p>One of the most rewarding aspects has been watching volunteers take ownership of the project. They bring their own ideas, relationships, and creativity, transforming a simple puzzle challenge into opportunities for community connection.</p>\n<p>Looking ahead, I’d love to see more libraries, schools, community centers, and families discover Taiwan through these puzzles. Ultimately, I hope the project’s success will be measured not just by the number of puzzles distributed, but by the connections people create and their growing confidence to protect and care for what they love.</p>\n<p>Readers who would like to follow the project’s journey can find Piecing Taiwan into the World on <a href=\"https://www.facebook.com/p/Piecing-Taiwan-into-the-World-61591898131126/\">Facebook</a> and <a href=\"https://www.instagram.com/piecingtaiwanintotheworld/\">Instagram</a>.</p>\n<p>Participants working on a Taiwan-themed puzzle at the 1st North American Taiwan Puzzle Challenge, hosted by Houston Taiwanese Association in September 20, 2026. Photo courtesy of Hsiao-Wen Lo. Used with permission.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/yanne-times/\">Yanne C.</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1250
+          "words": 18
         },
         {
           "id": "647d8b7b6d2a",
@@ -283,6 +283,34 @@
       "kicker": "Opinion",
       "articles": [
         {
+          "id": "e883392e0696",
+          "title": "The Guardian view on loneliness: we ignore the need for social connection at our peril | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-30T17:30:26+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at growing concerns about young people who lack friends When Zadie Smith published Swing Time a decade ago, it confirmed friendship’s place in the literary zeitgeist.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "495da5c6454a",
+          "title": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Zoe Williams",
+          "published": "2026-12-30T16:00:25+00:00",
+          "summary": "People’s answers to 14 questions about everything from the NHS to foreign wars were pessimistic – and mostly spot-on.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
           "id": "3f7db6b6a6ed",
           "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
           "url": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
@@ -309,20 +337,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "aa4cffa738ae",
-          "title": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Stuart Ingham",
-          "published": "2026-12-30T13:00:21+00:00",
-          "summary": "Building a home now costs £76,000 more than it did in 2020. The government must work with developers, revive social housing and unpick fussy regulations Labour’s 10-year plan is intended to create hope for the future.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
         },
         {
           "id": "b94c7408ff05",
@@ -365,34 +379,6 @@
           "license": "",
           "license_url": "",
           "words": 38
-        },
-        {
-          "id": "e4585a6eecaa",
-          "title": "The Guardian view on Trump and Cuba: this president is normalising rogue state behaviour | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-28T18:29:42+00:00",
-          "summary": "The strike on Havana and threats to ‘go all the way’ are further proof of the danger posed by an administration that recklessly flouts international law “My proudest legacy will be that of a peacemaker and unifier,” Donald Trump declared at his second inauguration almost…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "6177e5cb30c0",
-          "title": "The Guardian view on 50 years of punk: never mind the bollocks – its influence still plays out | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-50-years-of-punk-never-mind-the-bollocks-its-influence-still-plays-out",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-28T18:28:53+00:00",
-          "summary": "Half a century after the Sex Pistols hit the headlines and shocked the nation, the movement’s power endures in unexpected ways “Late in 1976 a record called Anarchy in the UK was issued in London, and this event launched a transformation of pop music all…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     },
@@ -401,6 +387,34 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "e4d62fd22638",
+          "title": "Is Kalshi stacked against the little guy?",
+          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Connie Loizos",
+          "published": "2026-12-30T18:49:46+00:00",
+          "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "6d98d7139e1e",
+          "title": "ONYZE wins MiCA authorisation to supply digital asset infrastructure",
+          "url": "https://thefintechtimes.com/crypto-digital-assets/onyze-wins-mica-authorisation-supply-digital-asset-infrastructure",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-30T14:47:03+00:00",
+          "summary": "ONYZE wins MiCA authorisation to supply digital asset infrastructure ai_editor Thu, 17 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
         {
           "id": "cad59cc63cf3",
           "title": "Churchill Downs sells two regional casinos to Clairvest for $940m",
@@ -430,20 +444,6 @@
           "words": 16
         },
         {
-          "id": "1caea026135f",
-          "title": "The Newcomer Paradox: Financial Crime Innovates Fast, Banks Buy Slow",
-          "url": "https://thefintechtimes.com/regulation/newcomer-paradox-financial-crime-innovates-fast-banks-buy-slow",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-30T11:02:02+00:00",
-          "summary": "The Newcomer Paradox: Financial Crime Innovates Fast, Banks Buy Slow ai_editor Wed, 16 Dec 2026 - 08:40",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
           "id": "982883c6ad94",
           "title": "The biggest fintech trends of 2026",
           "url": "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -470,34 +470,6 @@
           "license": "",
           "license_url": "",
           "words": 23
-        },
-        {
-          "id": "ba6355a43ad8",
-          "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
-          "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
-          "source": "TechCrunch – Fintech",
-          "section": "fintech-taxtech",
-          "author": "Jagmeet Singh",
-          "published": "2026-12-16T22:40:04+00:00",
-          "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "774200f6cf46",
-          "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-          "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-          "source": "TechCrunch – Fintech",
-          "section": "fintech-taxtech",
-          "author": "Ram Iyer",
-          "published": "2026-12-09T16:44:28+00:00",
-          "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
         }
       ]
     },
@@ -731,116 +703,116 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "619555368d49",
-          "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
-          "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Graeme Wearden",
-          "published": "2026-12-30T13:52:53+00:00",
-          "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video In London, the stock market is ending the year on the front foot.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
-          "id": "deb070376d3f",
-          "title": "The year in DEI and workplace equity rollbacks",
-          "url": "https://www.fastcompany.com/91659343/the-year-in-dei-and-workplace-equity-rollbacks",
+          "id": "45a257c2c95e",
+          "title": "A hacker stole Google’s Gemini 4 AI code on Christmas",
+          "url": "https://www.fastcompany.com/91664648/google-ai-hack-cyber",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Pavithra Mohan",
-          "published": "2026-12-30T13:00:00+00:00",
-          "summary": "Coming into 2026, the mantle of diversity, equity, and inclusion already had deep cracks. The Trump administration had eliminated federal DEI programs and defanged the Equal Employment Opportunity Commission—the very agency that enforces anti-discrimination laws—with alarming efficiency.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
-        },
-        {
-          "id": "a79d84a598b2",
-          "title": "AI’s next frontier is the physical economy",
-          "url": "https://www.fastcompany.com/91664156/ais-next-frontier-is-the-physical-economy",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Salman Habib",
-          "published": "2026-12-30T13:00:00+00:00",
-          "summary": "Most of the conversation about AI still revolves around the digital world. When it does turn to the physical world, it tends to focus on robots, self-driving trucks, and drones. Those technologies will undoubtedly change how goods move.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
-        },
-        {
-          "id": "c421cd7b17e4",
-          "title": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
-          "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Joanna Partridge",
-          "published": "2026-12-30T12:51:34+00:00",
-          "summary": "CEO Luca de Meo describes high spenders as ‘crazies’ in comments to staff that send Kering shares sliding The boss of the Gucci owner, Kering, has described the luxury group’s top customers as “crazies” whom the fashion house has chosen to “milk like cows”, in…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "7b91e58084be",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-30T10:47:35+00:00",
-          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "fe00794231f4",
-          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Connie Loizos",
-          "published": "2026-12-30T00:02:26+00:00",
-          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "64ebc72ed8fe",
-          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Zack Whittaker",
-          "published": "2026-12-29T23:23:56+00:00",
-          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+          "author": "Associated Press",
+          "published": "2026-12-30T22:29:01+00:00",
+          "summary": "Google said code for its Gemini 4 AI models was stolen in a cyber intrusion by a hacker on Christmas Eve and Christmas Day.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 24
         },
         {
-          "id": "9228559bb965",
-          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-          "source": "TechCrunch",
+          "id": "bfc8b5eb04b7",
+          "title": "Snap to pay $350 million settlement with 39 states and change Snapchat’s features",
+          "url": "https://www.fastcompany.com/91664644/snapchat-children-safety-addictive-states-settlement",
+          "source": "Fast Company",
           "section": "business-trends",
-          "author": "Kate Park",
-          "published": "2026-12-29T20:15:00+00:00",
-          "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+          "author": "Associated Press",
+          "published": "2026-12-30T22:23:10+00:00",
+          "summary": "Snap has agreed to pay about $350 million to settle claims by dozens of states that it uses addictive features that can harm children, becoming the latest social media company this year to face financial consequences over the safety of young users.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 29
+          "words": 42
+        },
+        {
+          "id": "5a7d83ea3b9c",
+          "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+          "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Reuters",
+          "published": "2026-12-30T21:20:02+00:00",
+          "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "c421cd7b17e4",
+          "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+          "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Joanna Partridge",
+          "published": "2026-12-30T17:57:32+00:00",
+          "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion house has chosen…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "b5201e0bef00",
+          "title": "The worst hacks, breaches, and cyberattacks of 2026",
+          "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Zack Whittaker",
+          "published": "2026-12-30T17:05:00+00:00",
+          "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "7da3bf2cda7f",
+          "title": "Geothermal promises to start reshaping the grid in 2027",
+          "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Tim De Chant",
+          "published": "2026-12-30T16:45:00+00:00",
+          "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "d05e1ab8c165",
+          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-30T16:27:31+00:00",
+          "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "b994a2d4b3c9",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-30T15:32:19+00:00",
+          "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
         }
       ]
     }
