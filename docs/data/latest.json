@@ -5,69 +5,69 @@
     "date": "2026-12-30",
     "date_long": "Wednesday, 30 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-30T05:23+05:30",
+    "generated_at": "2026-12-30T20:09+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 45,
-    "reading_minutes": 14,
+    "total_articles": 48,
+    "reading_minutes": 12,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 8,
-      "fintech-taxtech": 6,
-      "tax-policy": 5,
+      "fintech-taxtech": 7,
+      "tax-policy": 7,
       "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
       {
-        "term": "cuba",
-        "count": 5
+        "term": "trump",
+        "count": 6
       },
       {
-        "term": "international",
+        "term": "product",
+        "count": 6
+      },
+      {
+        "term": "president",
         "count": 4
       },
       {
-        "term": "people",
+        "term": "public",
         "count": 4
+      },
+      {
+        "term": "rise",
+        "count": 4
+      },
+      {
+        "term": "regulations",
+        "count": 4
+      },
+      {
+        "term": "business",
+        "count": 4
+      },
+      {
+        "term": "gucci owner",
+        "count": 3
       },
       {
         "term": "guardian view",
         "count": 3
       },
       {
-        "term": "four",
+        "term": "document contains",
         "count": 3
       },
       {
-        "term": "strikes",
+        "term": "posed",
         "count": 3
       },
       {
-        "term": "world",
-        "count": 3
-      },
-      {
-        "term": "better",
-        "count": 3
-      },
-      {
-        "term": "reading",
-        "count": 3
-      },
-      {
-        "term": "strike havana",
-        "count": 2
-      },
-      {
-        "term": "global economy",
-        "count": 2
-      },
-      {
-        "term": "product discovery",
+        "term": "attack cuba",
         "count": 2
       }
     ],
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,031.00",
-        "change_pct": -2.06,
+        "display": "48,860.00",
+        "change_pct": 1.29,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,536.24",
-        "change_pct": -2.43,
+        "display": "1,585.35",
+        "change_pct": 2.3,
         "source": "CoinGecko"
       }
     ]
@@ -122,9 +122,9 @@
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 29",
-    "definition": "edit · refresh · view Word of the day for December 29 firecracker n A small explosive device, typically containing a small amount of gunpowder in a tightly-wound roll of paper which is ignited to produce a loud bang, primarily…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261229000000/en",
+    "word": "Word of the day for December 30",
+    "definition": "edit · refresh · view Word of the day for December 30 Macca's proper n (Australia, Fiji, New Zealand, slang) The McDonald's chain of fast food restaurants; also, one of these restaurants.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261230000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,116 +136,130 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "4bd7ddb8203d",
-          "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-29T23:46:29+00:00",
-          "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
-        },
-        {
-          "id": "bf9daa73e89e",
-          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-          "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+          "id": "badec3de3b52",
+          "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
           "source": "Al Jazeera",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-29T23:24:49+00:00",
-          "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+          "published": "2026-12-30T14:26:40+00:00",
+          "summary": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
+          "words": 21
         },
         {
-          "id": "f02bbaf44f97",
-          "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Scott Maucione",
-          "published": "2026-12-29T22:08:49+00:00",
-          "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
-        },
-        {
-          "id": "762137993d86",
-          "title": "US isolated as UN security council members condemn attack on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "id": "b619b5f3669d",
+          "title": "Cuba’s drones never posed threat to US, says Cuban president – live updates",
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Rory Carroll and Ariana Baio",
-          "published": "2026-12-29T21:44:29+00:00",
-          "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a…",
+          "author": "Léonie Chao-Fong (now); Taz Ali and Emily Mackay (earlier)",
+          "published": "2026-12-30T14:16:17+00:00",
+          "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US in Miami…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "43f274b4474a",
-          "title": "Life goes on in Havana the day after",
-          "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Eliana Aponte Tobar",
-          "published": "2026-12-29T21:41:24+00:00",
-          "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
-          "id": "457cd696cbf7",
-          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+          "id": "d05e1ab8c165",
+          "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-29T21:34:32+00:00",
-          "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+          "published": "2026-12-30T13:27:36+00:00",
+          "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 16
         },
         {
-          "id": "40fb218e5fa9",
-          "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-          "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+          "id": "afc08a7ef38f",
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-30T13:14:06+00:00",
+          "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "c8ecf6b76343",
+          "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+          "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Keely Aouga",
-          "published": "2026-12-29T21:03:34+00:00",
-          "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station, completing work to restore full functionality to one…",
+          "author": "Rory Carroll",
+          "published": "2026-12-30T13:02:45+00:00",
+          "summary": "First US pope says wellbeing of Cuban people should be prioritised, in first public response to strike on naval shipyard US attack on Cuba – latest updates Pope Leo has expressed concern over the welfare of Cuban people in the aftermath of the US attack…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "29bfb2b5d545",
-          "title": "How romance author Kit Rocha turned a fandom into a force for change",
-          "url": "https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change/",
+          "id": "d85ea1cce0c1",
+          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+          "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Brittney Melton",
+          "published": "2026-12-30T12:46:19+00:00",
+          "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "f66126236124",
+          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Kate Bartlett",
+          "published": "2026-12-30T12:19:32+00:00",
+          "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "6f4307c9ee43",
+          "title": "Piecing Taiwan into the world, one puzzle at a time",
+          "url": "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/",
           "source": "Global Voices",
           "section": "national-international",
-          "author": "Malka Older",
-          "published": "2026-12-29T20:21:35+00:00",
-          "summary": "“When I’m trying to assess how effective my activism is, I ask myself a simple question: What action can someone take after reading this post, and will those actions make things better or worse?”",
-          "full_html": "<p><em>I have long been aware of, impressed by, and grateful for the organizing work of romance authors</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change/\">Global Voices</a></p>\n<p>Kit Rocha helped organize the 3-D printing and distribution of these anti-ICE whistles as part of her organizing work.</p>\n\n\n<em>This post is part of Global Voices’ December 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/digital-communities/\">Digital communities</a>.” In this Spotlight, Global Voices, in partnership with <a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by <a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\">donating here</a>.</em>\n\n\n<p>As a romance reader who is also very online, I have long been aware of, impressed by, and grateful for the organizing work of romance authors. Romance author and organizer <a href=\"https://www.kitrocha.com/\">Kit Rocha</a> has created a digital community of readers, authors, and volunteers who show up for more than just the books, while also working to make a difference in their offline communities. From co-creating <a href=\"https://www.romancingthevote.com/about-us/\">Romancing the Vote</a>, an initiative that raises money for voting rights organizations (rather than elections or candidates), to helping coordinate <a href=\"https://linktr.ee/3Dwhistles\">anti-ICE whistle printing</a> and distribution, Rocha has made a tangible difference in communities across the US.</p>\n<p>I wanted to learn more about how this powerful digital community grew and how it functions, so I reached out to Rocha for an interview.</p>\n<p><b>Malka Older (MO): As an author, you had a community around your books for a while. Was that something you built up purposely, or did it evolve organically?</b></p>\n<p><b>Kit Rocha (KR): </b>One of the central themes of our books has always been community and the family you build for yourself. Because of that, I think we have always attracted readers who find the idea of forging strong friendships appealing. While I can’t say I specifically set out to build a community, when community-minded people started showing up, we made the explicit choice to create and enforce rules that would give our readers a nurturing and supportive place to discuss books. The first two rules were: 1) This is a respectful space for everyone. We tolerate no language or rhetoric that denigrates someone based on race, ethnicity, gender, sexuality, or ability. Be chill, be kind, and be thoughtful. 2) Everyone does not include bigotry. This is not a safe space for bigotry or intolerance. All of us have areas of ignorance and things we don’t understand, and that’s fine, as long as you’re willing to learn and apologize. Failure to do this will result in expulsion.</p>\n<p>One of the things that can make it hard to build relationships on social media is trying to figure out if strangers are hostile or if you’re having a misunderstanding. It can be vulnerable and exhausting to assume good faith when someone has said something that hurts you, and it took hard work on our part to create an atmosphere where people could try to bridge communication gaps so that we learn from our differences. That only happens when everyone trusts that those who prove to be operating in bad faith will be expelled. So we did that. We never allowed “I’m not technically touching them” rule skirting.</p>\n<p>The turning point was the pandemic in 2020. We had a small Discord mostly focused on talking about books, but we pivoted to open areas to share strategies for all sorts of things — cooking and baking, navigating safety precautions, finding scientifically trustworthy news, and most of all, support at a time when many were isolated. </p>\n<p><b>MO: How did that community shift into activism?</b></p>\n<p><b>KR:</b> It was less of a shift and more a coalescing of purpose. We write about dismantling and subverting corrupt and abusive power structures, which means discussion of our books was always political.</p>\n<p>During the 2020 election, we reached a point where the presidential race hadn’t been called, but it became clear that the two Senate races in Georgia were headed to a runoff that could flip control of the Senate. I texted my friend <a href=\"https://www.courtneymilan.com/\">Courtney Milan</a> and said I wanted to try to hold an auction to raise money for grassroots orgs in Georgia, and she agreed. </p>\n<p>I popped into our Discord and asked for volunteers to help, and within a half hour had almost 20 — which turned out to be a very good thing. The auction turned into a runaway train, and by the time the dust settled, we’d sent USD 500,000 to Fair Fight, The New Georgia Project, and Black Voters Matter.</p>\n<p>Every one of us walked away from that event with a new sense of agency. We’d learned that we didn’t have to wait. If we wanted to do something, we could just <i>do</i> it. Now we’re always on the lookout for needs that we can meet with our particular set of skills.</p>\n<p><b>MO: How does the link with fandom, and specifically romance as a literary genre, impact the way the activism is received, the way people interact with you about it?</b></p>\n<p>Kit Rocha’s 2020 novel “Deal with the Devil.” Used with permission.</p>\n<p><b>KR: </b>No matter how many times the broader romance community shows up, organized and ready to go, people act like a cat just walked into a law firm wearing a top hat. We’re a curiosity, something that seems discordant. Even the people who are complimentary tend to frame our successes as if a cute pet just did a trick no one expected they could pull off.</p>\n<p>The fact that we are a genre that is seen as entirely by women and for women (a reductive stereotype that erases the gender diversity of writers and readers) means that we face a baseline of misogynistic assumptions. But the fact that our books are seen as frivolous and vapid and inherently lacking intellectual rigor adds another layer to the general shock every time we reveal ourselves to be a roving gang of politically engaged and informed organizers who can assemble a mutual aid flash mob with a single text. <br>\n<br>\nThe truth is that romance is a genre about people who navigate hardship and heartache and almost inevitably face a point where all hope seems lost. The bleak moment in a romance novel is the point where relationships feel torn asunder and happiness seems impossible. And the books teach us that giving up is the wrong answer. When things seem most hopeless, you reach for the people you love and fight your way to the ending you deserve.</p>\n<p><b>MO: Can you tell us a little about the spectrum of online activism, and the difference between, say, posting individually and building a community that takes action? What are the advantages and disadvantages of digital communities, for activism as well as for socializing, fandom, building an audience, and so on?</b></p>\n<p><b>KR: </b>There is a lot of debate about whether or not posting is activism, and I think that people on both sides often miss asking the important question: What are you posting?</p>\n<p>When I’m trying to assess how effective my activism is, I ask myself a simple question: What action can someone take after reading this post, and will those actions make things better or worse?</p>\n<p>If I only post that something terrible has happened, then the only actions people can take are to feel terrible about it and maybe share it so more people feel terrible. But if I can find even a small action people can take — call your representatives, donate to this fund, volunteer with this organization — then instead of only passing along anxiety, I have passed along agency. </p>\n<p>It feels terrible to stew in helplessness all the time, and the internet has made it very easy to lose yourself in a never-ending string of nightmares. But the internet also makes it incredibly easy to reach out to connect and to turn a single cry for help into an avalanche of defiance.</p>\n<p>During some of the darkest parts of the winter this year, a contact in Minneapolis told us that people were being thrown out [of their homes] in the middle of the night in sub-zero temperatures and without their belongings, which is literally life-threatening. Instead of simply sharing this outrage (and it <i>was</i> an outrage), I was able to put together wish lists with vital supplies — hand warmers, jackets, medical supplies, temporary phones — and could say, “Here is something you can do about this outrageous thing.” </p>\n<p>Thousands of people flooded our contacts with supplies that made an immediate and concrete change, and every person who spent USD 25 on some hand warmers got to go to sleep that night knowing that, instead of just being angry, they had taken action.</p>\n<p>Our Discord community has one strong rule in our politics channel: we can come in and say that we’re scared. We can ask for hope. But we can’t just spread doom. We can’t just post terrible things to say “this is terrible, there’s no hope” and then all talk about how terrible a thing is. We need to find agency and take action, no matter how small that action is. And in the beginning, it was a learning curve! But now most of the community immediately thinks, “Okay, so what do we do about this?” </p>\n<p>And while I’m very happy that we have managed to do so much good because of that, I should point out: it’s also good for our own mental health. Action feels good.</p>\n<p><b>MO: You were active on Twitter, and have now moved to Bluesky, and you have a Discord. Can you talk about the impact on the community when Twitter was sold? What, if anything, can online communities do to protect themselves from platform capture?</b></p>\n<p><strong>KR:</strong> Twitter’s downfall devastated me. As a writer who is pithy and has a streak of ADHD chaos, short-form text based social media is where I thrive. I had built a real platform there, and that is where our first auction took off and raised all of that money. There were so many communities who had forged connections and networks who could respond rapidly, and Elon Musk decimated that. Much of the romance community fractured across Bluesky, Instagram, and Threads — and those are connections that we are never getting back.</p>\n<p>With tighter networks, I think the only thing we can do is have backup lines of communication. But the paradox of social media is that it often works best when it is connecting you to people who didn’t already know you existed, and I don’t know how we recapture that in something we build ourselves. At any point, a billionaire can buy a platform to destroy the energy we’ve generated, and until we manage to abolish billionaires, I think all we can do is always be aware it can happen and be ready to pivot to the next thing.  </p>\n<strong>Written by <a href=\"https://globalvoices.org/author/malka-older/\">Malka Older</a></strong>",
+          "author": "Yanne C.",
+          "published": "2026-12-30T08:27:05+00:00",
+          "summary": "Beyond politics and headlines, psychologist Hsiao-Wen Lo is introducing Taiwan to the world through jigsaw puzzles — sparking conversation, community, and agency.",
+          "full_html": "<p><em>Beyond politics and headlines, psychologist Hsiao-Wen Lo is introducing Taiwan to the world through jigsaw puzzles</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/\">Global Voices</a></p><a href=\"https://youtu.be/1QjLeN35oDU?si=SHt87A6lVHyUIP8T&amp;t=110\"></a><p>Home of Bubble Tea: Piecing Taiwan into the World. <a href=\"https://youtu.be/1QjLeN35oDU?si=SHt87A6lVHyUIP8T&amp;t=110\">Screenshot</a> via the intro video by Hsiao-Wen Lo. Used with permission.</p>\n<p>How would you introduce your homeland to the world, without starting from politics or headlines? </p>\n<p>For Hsiao-Wen Lo, a Taiwan-born psychologist based in the U.S., the answer begins with a jigsaw puzzle. Through the initiative Piecing Taiwan into the World, she brings Taiwan-themed puzzles into homes, public libraries, and communities across North America — turning everyday play into curiosity, conversation, and connection.</p>\n<p>Global Voices interviewed Lo over email to discuss her unusual approach to diplomacy.</p>\n<p><b>Global Voices (GV): Could you tell us a bit about yourself?</b></p>\n<p><b>Hsiao-Wen Lo (HL):</b> I am a psychologist born and raised in Taiwan. I moved to the U.S. in 1995 and am now based in Ann Arbor, Michigan.</p>\n<p>With a deep appreciation for life and an endless curiosity for the world, I see myself as an explorer on this planet. To me, life is a giant amusement park meant to be embraced in all its richness — wonderful, exciting, or downright awful, they are all part of the experience. What excited me most is knowing that I’m not just a passive visitor here, but an active participant who can shape and create my own adventures.</p>\n<p>This outlook also shapes the way I approach my daily practice. I’m drawn to projects that inspire people to learn, connect, and engage with the world in meaningful ways. What guides my work is positive peace — not simply the absence of violence, but the conditions that allow a community to thrive. And what brings me the greatest joy is fostering connection, sparking curiosity, and helping people recognize their own capacity to make a difference.</p>\n<p><b>GV: How did you come up with this idea of piecing Taiwan into the world? And why do you think it’s important?</b></p>\n<p><strong>HL:</strong> Since Russia’s invasion of Ukraine in 2022. I’ve become increasingly concerned about China’s aggression toward Taiwan, and I began asking myself: What can I do to help protect my homeland? </p>\n<p>As I learned more about <a href=\"https://www.mnd.gov.tw/File/32444\">Beijing’s psychological tactics</a>, I realized it is repeating this claim — that “Taiwan is part of China” — as a legal warfare strategy to shape global public opinion. I wanted to counter that false narrative and affirm something deeply important to me: “Taiwan is Taiwan’s Taiwan.” It belongs to Taiwanese people and nobody else.</p>\n<p>One day, while browsing puzzles at a local thrift store, an idea came to me. Puzzles are familiar and accessible — they invite people to slow down and spend time together; someone doesn’t need to know anything about Taiwan to engage with one. Curiosity can begin with an image, a conversation, or a child asking where Taiwan is.</p>\n<p>I began imagining Taiwan-themed puzzles finding their way into American homes and public libraries, where people could encounter Taiwan without looking for it. We bring Taiwan into their everyday lives, opening doors to greater understanding.</p>\n<p>That’s how Piecing Taiwan into the World began.</p>\n<p><b>GV: What are some of the challenges you encountered bringing this campaign to life?</b></p>\n<p><strong>HL:</strong> One of the biggest challenges was navigating uncertainty. In the beginning, I had no idea if the project would work or if anyone would be interested in it — even my friends weren’t particularly enthusiastic when I first shared the idea. I reached out to 18 puzzle companies and several artists, only to face silence or polite rejections. Naturally, doubts crept in and I almost gave up.</p>\n<p>Yet something about the idea kept pulling me forward. Eventually, I connected with a Taiwanese artist who was genuinely excited about the project and we began moving forward one step at a time.</p>\n<p>Once we had the artwork, a whole new set of challenges emerged. As a psychologist rather than a manufacturer or retailer, I had to learn from scratch how to produce, fund, and distribute the puzzles without taking on heavy financial risk.</p>\n<p>Looking back, the biggest lesson is that I don’t need to have everything figured out before I began. You can start with an idea, take the next step, learn as you go, and discover new possibilities along the way.</p>\n<p>The Island of Life puzzle: A photo taken at Waukesha Public Library, Wisconsin. Photo courtesy of Hsiao-Wen Lo. Used with permission.</p>\n<p><b>GV: What kind of impact do you hope to achieve with this campaign, on people based in the U.S., in Taiwan, and beyond?</b></p>\n<p><strong>HL:</strong> My first hope is that more people around the world will come to know Taiwan and understand its importance — not only culturally, but also medically, technologically, and economically. Taiwan contributes far more to the world than many people realize. According to <a href=\"https://www.taiwannews.com.tw/news/5075352\">Bloomberg Economics</a>, a war over Taiwan could cost the global economy roughly USD 10 trillion — nearly 10 percent of global GDP. What happens to Taiwan affects the entire world.</p>\n<p>On another level, I hope everyone who encounters this project — whether Taiwanese or not — discovers that each of us has the power to make a difference. As a psychologist, I’m particularly interested in how taking even a small action can help people move from helplessness toward a greater sense of agency and connection. When we look at what’s happening around the world, it’s easy to feel anxious, pessimistic, or helpless — caring deeply about an issue, yet having no idea where to begin.</p>\n<p>I hope this project offers an accessible first step. Whether someone sponsors a puzzle for a library, shares Taiwan’s story, or organizes a community event, they are contributing to something greater than themselves. And, perhaps, through that experience, they’ll begin imagining other possibilities and taking actions of their own.</p>\n<p><b>GV: How is the campaign taking shape so far and where do you see it going from here?</b></p>\n<p><strong>HL:</strong> I never imagined this small idea would grow as far as it has. Our first puzzle, The Island of Life, has reached hundreds of households and more than 300 public libraries across the U.S. It was heartwarming to receive photos and thank-you messages from many of these libraries. </p>\n<p>We recently completed a second successful Kickstarter campaign for Home of Bubble Tea [the cover image of this piece], which celebrates another beloved part of Taiwanese culture. This year, we also launched the first North American Taiwan Puzzle Challenge. What started with the modest goal of five events grew into 18 across the United States and Canada. It was amazing to see parents, grandparents, friends, and neighbors coming together to enjoy the puzzles and each other’s company.</p>\n<p>One of the most rewarding aspects has been watching volunteers take ownership of the project. They bring their own ideas, relationships, and creativity, transforming a simple puzzle challenge into opportunities for community connection.</p>\n<p>Looking ahead, I’d love to see more libraries, schools, community centers, and families discover Taiwan through these puzzles. Ultimately, I hope the project’s success will be measured not just by the number of puzzles distributed, but by the connections people create and their growing confidence to protect and care for what they love.</p>\n<p>Readers who would like to follow the project’s journey can find Piecing Taiwan into the World on <a href=\"https://www.facebook.com/p/Piecing-Taiwan-into-the-World-61591898131126/\">Facebook</a> and <a href=\"https://www.instagram.com/piecingtaiwanintotheworld/\">Instagram</a>.</p>\n<p>Participants working on a Taiwan-themed puzzle at the 1st North American Taiwan Puzzle Challenge, hosted by Houston Taiwanese Association in September 20, 2026. Photo courtesy of Hsiao-Wen Lo. Used with permission.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/yanne-times/\">Yanne C.</a></strong>",
           "license": "CC BY 3.0",
           "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1791
+          "words": 1250
+        },
+        {
+          "id": "647d8b7b6d2a",
+          "title": "India's biggest corporate feuds that went public in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-30T01:40:10+00:00",
+          "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
         },
         {
           "id": "c72e6f27d754",
@@ -260,20 +274,6 @@
           "license": "",
           "license_url": "",
           "words": 22
-        },
-        {
-          "id": "3070628baf5d",
-          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-29T00:02:30+00:00",
-          "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
         }
       ]
     },
@@ -282,6 +282,48 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "3f7db6b6a6ed",
+          "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Clarke Gayford",
+          "published": "2026-12-30T14:00:25+00:00",
+          "summary": "The cool water triggers something ancient in all of us – and connects us with other creatures great and small Want to know the difference between an early morning ocean dip in Australia versus New Zealand?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "fae0b333aae4",
+          "title": "A year of turmoil has damaged trust, and viewership, at 60 Minutes | Margaret Sullivan",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/60-minutes-viewership-cbs",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Margaret Sullivan",
+          "published": "2026-12-30T14:00:22+00:00",
+          "summary": "For a true recovery to happen with 60 Minutes, and CBS News more broadly, the network brass would need to come to terms with what has happened You would think that anyone who buys a television network would like to see its ratings rise and…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "aa4cffa738ae",
+          "title": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Stuart Ingham",
+          "published": "2026-12-30T13:00:21+00:00",
+          "summary": "Building a home now costs £76,000 more than it did in 2020. The government must work with developers, revive social housing and unpick fussy regulations Labour’s 10-year plan is intended to create hope for the future.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
         {
           "id": "b94c7408ff05",
           "title": "The Guardian view on Russia: an insecure Putin will rely more on provocation | Editorial",
@@ -295,48 +337,6 @@
           "license": "",
           "license_url": "",
           "words": 16
-        },
-        {
-          "id": "97bd7aa6a99a",
-          "title": "What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Gaby Hinsliff",
-          "published": "2026-12-29T16:00:04+00:00",
-          "summary": "As Britain edges towards a prewar footing, we may brace ourselves for hysteria and panic.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "686e7ad01e31",
-          "title": "My dad wasn’t the father I’d have picked. Then dementia made him lovely – just before he died | Anonymous",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/dementia-changed-my-dad-for-the-better",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Anonymous",
-          "published": "2026-12-29T14:00:56+00:00",
-          "summary": "When he was dying and I felt nothing, a friend said to me I might not grieve for my father as a person – but the father I didn’t have “My dad died.” Whenever I say this to people, their faces and tone of voice…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "22b42b7ec8d5",
-          "title": "Making powerful people angry | Moira Donegan",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/making-powerful-people-angry",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Moira Donegan",
-          "published": "2026-12-29T14:00:54+00:00",
-          "summary": "It is with no small degree of pride that I can say that the reporters at the Guardian regularly make powerful people angry Reading the news can be such a calm, solitary activity – something I do between meetings or in waiting rooms, thumbing the…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         },
         {
           "id": "70e48da1a5c1",
@@ -402,46 +402,60 @@
       "kicker": "Technology & Money",
       "articles": [
         {
-          "id": "14cbdbc21027",
-          "title": "How a digital twin could predict your card fees",
-          "url": "https://thefintechtimes.com/payments/how-digital-twin-could-predict-your-card-fees",
+          "id": "cad59cc63cf3",
+          "title": "Churchill Downs sells two regional casinos to Clairvest for $940m",
+          "url": "https://thefintechtimes.com/fintech/churchill-downs-sells-two-regional-casinos-clairvest-940m",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
-          "published": "2026-12-29T19:02:02+00:00",
-          "summary": "How a digital twin could predict your card fees ai_editor Tue, 22 Dec 2026 - 16:21",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "b714919a15c8",
-          "title": "Oxane Partners tops $1.5trn AUM with TA Associates backing",
-          "url": "https://thefintechtimes.com/wealth-management/oxane-partners-tops-15trn-aum-ta-associates-backing",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-29T16:02:02+00:00",
-          "summary": "Oxane Partners tops $1.5trn AUM with TA Associates backing ai_editor Tue, 29 Dec 2026 - 05:17",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "346a787ad64f",
-          "title": "Handwave goes live with palm payments ahead of Baltic pilots",
-          "url": "https://thefintechtimes.com/payments/handwave-goes-live-palm-payments-ahead-baltic-pilots",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-29T14:47:58+00:00",
-          "summary": "Handwave goes live with palm payments ahead of Baltic pilots ai_editor Wed, 16 Dec 2026 - 05:30",
+          "published": "2026-12-30T14:02:03+00:00",
+          "summary": "Churchill Downs sells two regional casinos to Clairvest for $940m ai_editor Wed, 30 Dec 2026 - 05:24",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 17
+        },
+        {
+          "id": "95baf896bc3e",
+          "title": "M4Markets reports 70.4% revenue rise as trading volume quadruples",
+          "url": "https://thefintechtimes.com/fintech/m4markets-reports-704-revenue-rise-trading-volume-quadruples",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-30T12:32:02+00:00",
+          "summary": "M4Markets reports 70.4% revenue rise as trading volume quadruples ai_editor Thu, 17 Dec 2026 - 05:30",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "1caea026135f",
+          "title": "The Newcomer Paradox: Financial Crime Innovates Fast, Banks Buy Slow",
+          "url": "https://thefintechtimes.com/regulation/newcomer-paradox-financial-crime-innovates-fast-banks-buy-slow",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-30T11:02:02+00:00",
+          "summary": "The Newcomer Paradox: Financial Crime Innovates Fast, Banks Buy Slow ai_editor Wed, 16 Dec 2026 - 08:40",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "982883c6ad94",
+          "title": "The biggest fintech trends of 2026",
+          "url": "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-30T09:00:00+00:00",
+          "summary": "There were a plethora of developments in the fintech and banking landscape this year. However, looking back, the biggest standouts are the strive towards payments sovereignty, advancement of agentic AI, and rise in support of tokenised deposits and stablecoin.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
         },
         {
           "id": "db193ed45107",
@@ -493,18 +507,46 @@
       "kicker": "The Tax Desk",
       "articles": [
         {
-          "id": "75baa7c490fe",
-          "title": "Agency Information Collection Activities; Comment Request on Form 15737-Governor's Request for Administrative State Disaster Tax Relief",
-          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26295/agency-information-collection-activities-comment-request-on-form-15737-governors-request-for",
+          "id": "9402a9958700",
+          "title": "Trump Accounts Contribution Pilot Program",
+          "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26575/trump-accounts-contribution-pilot-program",
           "source": "Federal Register – IRS",
           "section": "tax-policy",
           "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-12-28T05:00:00+00:00",
-          "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+          "published": "2026-12-30T05:00:00+00:00",
+          "summary": "This document contains final regulations relating to the Trump accounts contribution pilot program under which the Trump accounts of eligible children can receive one-time $1,000 pilot program contributions upon election.",
           "full_html": null,
           "license": "US Government work (public domain)",
           "license_url": "",
-          "words": 23
+          "words": 30
+        },
+        {
+          "id": "6374565bf856",
+          "title": "Form 990 Fiscal Sponsorship Reporting",
+          "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26568/form-990-fiscal-sponsorship-reporting",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-30T05:00:00+00:00",
+          "summary": "This document contains proposed regulations that would revise existing information reporting regulations to require public charities that serve as a fiscal sponsor to one or more charitable projects to report their fiscal sponsorship activities on annual information returns required to be filed with the IRS.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "5615a71c0df0",
+          "title": "Source of Gross Income From Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation",
+          "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26556/source-of-gross-income-from-sales-of-certain-inventory-property-for-purposes-of-the-foreign-tax",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-30T05:00:00+00:00",
+          "summary": "This document contains proposed regulations regarding the source of gross income from the sale or exchange of certain inventory property attributable to a foreign office or fixed place of business for purposes of the foreign tax credit limitation.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 38
         },
         {
           "id": "f4ea96e3097e",
@@ -689,6 +731,90 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
+          "id": "619555368d49",
+          "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
+          "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Graeme Wearden",
+          "published": "2026-12-30T13:52:53+00:00",
+          "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video In London, the stock market is ending the year on the front foot.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "deb070376d3f",
+          "title": "The year in DEI and workplace equity rollbacks",
+          "url": "https://www.fastcompany.com/91659343/the-year-in-dei-and-workplace-equity-rollbacks",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Pavithra Mohan",
+          "published": "2026-12-30T13:00:00+00:00",
+          "summary": "Coming into 2026, the mantle of diversity, equity, and inclusion already had deep cracks. The Trump administration had eliminated federal DEI programs and defanged the Equal Employment Opportunity Commission—the very agency that enforces anti-discrimination laws—with alarming efficiency.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "a79d84a598b2",
+          "title": "AI’s next frontier is the physical economy",
+          "url": "https://www.fastcompany.com/91664156/ais-next-frontier-is-the-physical-economy",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Salman Habib",
+          "published": "2026-12-30T13:00:00+00:00",
+          "summary": "Most of the conversation about AI still revolves around the digital world. When it does turn to the physical world, it tends to focus on robots, self-driving trucks, and drones. Those technologies will undoubtedly change how goods move.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "c421cd7b17e4",
+          "title": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
+          "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Joanna Partridge",
+          "published": "2026-12-30T12:51:34+00:00",
+          "summary": "CEO Luca de Meo describes high spenders as ‘crazies’ in comments to staff that send Kering shares sliding The boss of the Gucci owner, Kering, has described the luxury group’s top customers as “crazies” whom the fashion house has chosen to “milk like cows”, in…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "7b91e58084be",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-30T10:47:35+00:00",
+          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "fe00794231f4",
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Connie Loizos",
+          "published": "2026-12-30T00:02:26+00:00",
+          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
           "id": "64ebc72ed8fe",
           "title": "We dug, we pestered, we published: our favorite scoops of 2026",
           "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
@@ -703,20 +829,6 @@
           "words": 24
         },
         {
-          "id": "dd22683fdf2a",
-          "title": "House sets AI hearing for Feb. 9 with Amodei, Altman, and more tech CEOs",
-          "url": "https://www.fastcompany.com/91664490/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrat",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Associated Press",
-          "published": "2026-12-29T20:23:33+00:00",
-          "summary": "The chief executives of the leading artificial intelligence companies will testify before a Democratic-led congressional panel in February, according to the incoming chairman of the House Energy and Commerce Committee. The witnesses scheduled to testify on Feb.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
-        },
-        {
           "id": "9228559bb965",
           "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
           "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
@@ -729,76 +841,6 @@
           "license": "",
           "license_url": "",
           "words": 29
-        },
-        {
-          "id": "cc5f207512ea",
-          "title": "Own a home? This new housing market report contains a warning you shouldn’t ignore",
-          "url": "https://www.fastcompany.com/91664399/own-a-home-this-new-housing-market-report-contains-a-warning-you-shouldnt-ignore",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Taylor Hatmaker",
-          "published": "2026-12-29T20:00:00+00:00",
-          "summary": "Home prices are still rising in the U.S., but high mortgage rates are keeping that growth in check—at least for now. In the latest S&P Cotality Case-Shiller National Home Price Index, home prices ticked up by 1.9% between October 2025 and October 2026.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 43
-        },
-        {
-          "id": "af428ae3a004",
-          "title": "Discount retailer Poundstretcher on brink of administration",
-          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-29T16:18:28+00:00",
-          "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "de5ab5422150",
-          "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-28T09:25:52+00:00",
-          "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
-        },
-        {
-          "id": "6795f32abb82",
-          "title": "Western public opinion towards AI defined by distrust, survey finds",
-          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Jon Henley",
-          "published": "2026-12-26T08:08:11+00:00",
-          "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 44
-        },
-        {
-          "id": "052a2f33638f",
-          "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-          "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Heather Stewart Economics editor",
-          "published": "2026-12-26T08:00:16+00:00",
-          "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 35
         }
       ]
     }
