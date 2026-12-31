@@ -2,17 +2,17 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2026-12-31",
-    "date_long": "Thursday, 31 December 2026",
+    "date": "2027-01-01",
+    "date_long": "Friday, 1 January 2027",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-31T20:20+05:30",
+    "generated_at": "2027-01-01T05:20+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 45,
-    "reading_minutes": 6,
-    "source_count": 22,
-    "full_text_count": 0,
+    "reading_minutes": 10,
+    "source_count": 23,
+    "full_text_count": 1,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 7,
@@ -23,51 +23,51 @@
     },
     "keywords": [
       {
-        "term": "people",
-        "count": 6
-      },
-      {
         "term": "product",
         "count": 6
       },
       {
-        "term": "leaders",
-        "count": 4
-      },
-      {
         "term": "start",
+        "count": 5
+      },
+      {
+        "term": "president",
         "count": 4
       },
       {
-        "term": "business",
-        "count": 4
-      },
-      {
-        "term": "data",
+        "term": "white house",
         "count": 3
       },
       {
-        "term": "since",
+        "term": "imports",
         "count": 3
       },
       {
-        "term": "operations",
+        "term": "social",
         "count": 3
       },
       {
-        "term": "holiday period",
+        "term": "leader",
+        "count": 3
+      },
+      {
+        "term": "guardian",
+        "count": 3
+      },
+      {
+        "term": "looking",
+        "count": 3
+      },
+      {
+        "term": "trump raises",
         "count": 2
       },
       {
-        "term": "guardian view",
+        "term": "tariffs canadian",
         "count": 2
       },
       {
-        "term": "looking ahead",
-        "count": 2
-      },
-      {
-        "term": "column looking",
+        "term": "auto parts",
         "count": 2
       }
     ],
@@ -75,50 +75,50 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9437",
-        "change_pct": 0.61,
+        "display": "0.9447",
+        "change_pct": 0.11,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7875",
-        "change_pct": 0.65,
+        "display": "0.7870",
+        "change_pct": -0.06,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "93.68",
-        "change_pct": 0.11,
+        "display": "93.53",
+        "change_pct": -0.16,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "162.53",
-        "change_pct": -0.16,
+        "display": "162.60",
+        "change_pct": 0.04,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "50,900.00",
-        "change_pct": 4.17,
+        "display": "49,314.00",
+        "change_pct": -1.32,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,639.49",
-        "change_pct": 3.55,
+        "display": "1,596.13",
+        "change_pct": 0.17,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "EBITDA",
-    "definition": "Earnings Before Interest, Taxes, Depreciation, and Amortization—a measure of a company's overall financial performance.",
+    "term": "Liquidity",
+    "definition": "The ease with which an asset, security, or commodity can be converted into ready cash without affecting its market price.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
@@ -136,130 +136,130 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "2456a2c65773",
-          "title": "China accused of crackdown on unofficial Christian groups in 2026",
-          "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+          "id": "f98e7f950aef",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-31T23:49:15+00:00",
+          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "8020f86b46e2",
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Guardian staff",
-          "published": "2026-12-31T14:18:30+00:00",
-          "summary": "Guardian review of data from church and rights groups reveals raids and arrests across nine provinces China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained.",
+          "author": "Reuters",
+          "published": "2026-12-31T23:20:27+00:00",
+          "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "9355f5b98a1c",
-          "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-          "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-          "source": "Al Jazeera",
+          "id": "54417d56552d",
+          "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+          "source": "NPR News",
           "section": "national-international",
-          "author": "",
-          "published": "2026-12-31T13:55:28+00:00",
-          "summary": "Revelations include that Epstein exploited sex offender registry loopholes.",
+          "author": "Ava Berger",
+          "published": "2026-12-31T23:16:36+00:00",
+          "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 9
+          "words": 30
         },
         {
-          "id": "0fe143c7181e",
-          "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-          "source": "Al Jazeera",
+          "id": "bd5e60df52e3",
+          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "source": "NPR News",
           "section": "national-international",
-          "author": "",
-          "published": "2026-12-31T13:48:53+00:00",
-          "summary": "",
+          "author": "Willa Rubin",
+          "published": "2026-12-31T22:50:49+00:00",
+          "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 0
+          "words": 14
+        },
+        {
+          "id": "b1ff2501edfc",
+          "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-31T22:27:48+00:00",
+          "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "3ccf670547e9",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-31T21:46:27+00:00",
+          "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "09a05b91faa1",
+          "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-31T21:17:56+00:00",
+          "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "5ffea0f2938c",
+          "title": "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
+          "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Sangita Swechcha",
+          "published": "2026-12-31T20:36:11+00:00",
+          "summary": "This interview with Narendra Raj Prasai, a prominent Nepali writer, biographer, literary critic, and cultural organiser, explores why preserving Nepal’s literary heritage and promoting its international recognition are important.",
+          "full_html": "<p><em>‘Our responsibility is to document history.’</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/\">Global Voices</a></p><a href=\"https://globalvoices.org/wp-content/uploads/2026/12/Narendra-Prasai1.webp\"></a><p>Writer Narendra Raj Prasai in Nuwakot, Nepal. Photo courtesy of Dr. Kanchanjunga Prasai. Used with permission.</p>\n<p>Narendra Raj Prasai is a prominent Nepali writer, biographer, literary critic and cultural organiser, born in <a href=\"https://sv.wikipedia.org/wiki/Taplejung_(distrikt)\">Taplejung district</a> in eastern Nepal, in 1955. He has <a href=\"https://www.goodreads.com/author/list/18965473.Narendra_Raj_Prasai\">authored</a> and edited 96 books and published more than 850 articles, often documenting the lives of Nepal’s literary and cultural figures, including <a href=\"https://en.wikipedia.org/wiki/Parijat_(writer)\">Parijat</a>, <a href=\"https://en.wikipedia.org/wiki/Laxmi_Prasad_Devkota\">Laxmi Prasad Devkota</a> and <a href=\"https://en.wikipedia.org/wiki/Satya_Mohan_Joshi\">Satya Mohan Joshi</a>. He is the founder and Member Secretary of Nai Academy, Trimurti Niketan and the Banira Foundation, organisations dedicated to promoting and preserving Nepali literature. As Member Secretary of Nai Academy, he has also helped initiate the Nepal–India University Professors Conference, bringing together academics from both countries to strengthen scholarly collaboration in Nepali language and literature.</p>\n<p>A recipient of numerous literary awards and national honours, Prasai has dedicated decades to preserving Nepal’s literary heritage and promoting its international recognition. Sangita Swechcha from Global Voices interviewed Prasai via email.</p>\n<p><strong>Sangita Swechcha (SS): Your literary career spans several decades, with 96 books and more than 850 articles. What first inspired you to become a writer, and how has your understanding of literature and its role in society evolved over the years? </strong></p>\n<blockquote><p><strong>Narendra Raj Prasai (NRP):</strong> My mother, Bhagiratha Prasai, has been the inspiration behind my writing. Perhaps I became a writer simply by witnessing her tears and laughter!</p></blockquote>\n<p><strong>SS: You have devoted much of your career to documenting the lives of prominent Nepali literary and cultural figures. What motivated you to focus on biographies, and why is preserving these personal histories important for future generations? </strong></p>\n<blockquote><p><strong>NRP:</strong> Nepal’s unifier, <a href=\"https://en.wikipedia.org/wiki/Prithvi_Narayan_Shah\">Prithvi Narayan Shah</a>, once imparted this wisdom: “The elderly pass away, but their words live on.” Indeed, if we do not document the history we have witnessed and experienced during our lifetimes, how will future generations learn from it after we are gone? It was this conviction that inspired me to undertake this work, and I have remained steadfastly devoted to it ever since.</p></blockquote>\n<a href=\"https://globalvoices.org/wp-content/uploads/2026/12/award-handover.webp\"></a><p>Chancellor of Nai Academy Indira Prasai and Secretary General of Nai Academy Narendra Raj Prasai, presenting the Nai Pragya Award to distinguished literary critic Dr. Basudev Tripathi. Photo courtesy of Jivan Ale. Used with permission.</p>\n<p><strong>SS: Through organisations such as Nai Prakashan and Trimurti Niketan, you have worked extensively to promote Nepali literature. What do you consider your most significant contribution to Nepal’s literary landscape? </strong></p>\n<blockquote><p><strong>NRP:</strong> I consider whatever I have done so far, through my own literary creations and my efforts to promote Nepali language and literature internationally, to be my contribution, and I am satisfied with it.</p></blockquote>\n<p><strong>SS: Nepali literature has a rich history, yet its international visibility remains relatively limited. What do you think are the biggest barriers preventing Nepali writers from reaching global audiences? </strong></p>\n<blockquote><p><strong>NRP:</strong> The government needs to take strong initiatives in this regard, but it has not done so. Nai Academy lacks the financial resources required to undertake such a large-scale endeavour, and as a result, we have been unable to move forward with this important work.</p></blockquote>\n<p><strong>SS: Nai Academy has initiated the <a href=\"https://myrepublica.nagariknetwork.com/news/nepal-india-university-professors-conference-begins-in-kathmandu-32-93.html\">Nepal–India University Professors Conference</a> this year, bringing together scholars from both countries to discuss Nepali language and literature. What inspired this initiative, and how do you see such academic collaborations contributing to the development and international recognition of Nepali literature? </strong></p>\n<blockquote><p><strong>NRP:</strong> The Nepal Academy and Tribhuvan University were established some 60 years ago. Yet, even after all these years, these institutions do not appear to have shown an interest in this matter. Perhaps they did not have the courage to undertake such an extensive initiative.</p>\n<p>There was a need for clear documentation on the subject. This conference was <a href=\"https://www.spotlightnepal.com/2026/04/12/nepalindia-professors-conference-launch-a-comprehensive-book/\">organised</a> with the aim of establishing a comprehensive history of the Nepali language. It has helped outline the historical development of the Nepali language and literature. We hope its impact will extend beyond international recognition and make a significant contribution to history itself.</p></blockquote>\n<p><strong>SS: Looking back on your lifelong contribution to Nepali literature, what concerns you most about its future, and what changes would you like to see to ensure its continued growth and recognition? </strong></p>\n<blockquote><p><strong>NRP:</strong> Our responsibility is to document history. If future generations reflect on this history, they will also find ways to address their concerns. Just as we have taken these matters seriously. Let us hope that future generations will do the same and continue this work with equal dedication.</p></blockquote>\n<a href=\"https://globalvoices.org/wp-content/uploads/2026/12/Nai-coins-and-stamp.jpeg\"></a><p>Coins of 100 Nepali rupees each and postage stamps with a face value of 10 Nepali rupees each, featuring Nai Academy’s logo. Image provided by Narendra Raj Prasai. Used with permission.</p>\n<p><strong>SS: What has the Government of Nepal done to support Nai Academy? </strong></p>\n<blockquote><p><strong>NPR:</strong> In 2022, Nepal Rastra Bank issued <a href=\"https://en.ucoin.net/coin/nepal-100-rupees-2022/?tid=166946\">10,000 commemorative coins</a> of 100 Nepali rupees each, featuring Nai Academy’s logo. This was the first time Nepal Rastra Bank had minted coins in honour of a Nepali literary institution, making it a matter of great pride for us. The coins were made from cupronickel, a metal alloy imported from the United Kingdom.</p>\n<p>Additionally, in 2023, the Government of Nepal issued one million postage stamps with a face value of 10 Nepali rupees each, featuring Nai Academy’s logo. We feel greatly encouraged by the recognition and appreciation shown by the Government of Nepal and Nepal Rastra Bank for our collective efforts.</p></blockquote>\n<strong>Written by <a href=\"https://globalvoices.org/author/sangitashrestha/\">Sangita Swechcha</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 896
         },
         {
           "id": "3107503c5639",
           "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
           "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
+          "source": "BBC News – India",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-31T13:29:33+00:00",
+          "published": "2026-12-31T17:53:40+00:00",
           "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 15
-        },
-        {
-          "id": "6bf75247522c",
-          "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-          "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Sarah Basford Canales",
-          "published": "2026-12-31T13:05:51+00:00",
-          "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Get our breaking news email, free app or daily news podcast The Howard government lobbied the UN for Australia to lead…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "fea2c35370b9",
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-31T12:33:17+00:00",
-          "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
-        },
-        {
-          "id": "54ef77b7b814",
-          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Brittney Melton",
-          "published": "2026-12-31T12:23:21+00:00",
-          "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
-        },
-        {
-          "id": "201de138a446",
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-31T11:25:36+00:00",
-          "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "6cbe4322e63f",
-          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "The Associated Press",
-          "published": "2026-12-31T11:13:35+00:00",
-          "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
         },
         {
           "id": "c682670ea87f",
@@ -282,6 +282,34 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "fb015ffa61d5",
+          "title": "The Guardian view on social care: the cruel lottery of growing old | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/the-guardian-view-on-social-care-the-cruel-lottery-of-growing-old",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-31T17:30:02+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "9c23b6b84b17",
+          "title": "Gaza’s children have lost more than any child should – but what can we do? I say we give them an education | Gordon Brown",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/gaza-children-education-britain-sure-start-gordon-brown",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Gordon Brown",
+          "published": "2026-12-31T16:00:01+00:00",
+          "summary": "Britain’s Sure Start model of early-years centres might allow children to recapture their childhoods.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
         {
           "id": "eea69adf5c3b",
           "title": "I’ve fallen for Scandi noir – there’s no guarantee of a happy ending but I’m here for the snow",
@@ -309,20 +337,6 @@
           "license": "",
           "license_url": "",
           "words": 38
-        },
-        {
-          "id": "0a2eb78b0665",
-          "title": "There is no justification for Trump’s attack on Cuba | Kenneth Roth",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/justification-trump-cuba",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Kenneth Roth",
-          "published": "2026-12-31T14:00:53+00:00",
-          "summary": "Trump will now negotiate with the Cuban government under the barrel of a gun, the way he did with Venezuela’s after the seizure of Maduro Donald Trump has now attacked another country – Cuba.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 34
         },
         {
           "id": "e883392e0696",
@@ -365,20 +379,6 @@
           "license": "",
           "license_url": "",
           "words": 24
-        },
-        {
-          "id": "b94c7408ff05",
-          "title": "The Guardian view on Russia: an insecure Putin will rely more on provocation | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-guardian-view-on-russia-an-insecure-putin-will-rely-more-on-provocation",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-29T17:30:03+00:00",
-          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
         }
       ]
     },
@@ -388,46 +388,46 @@
       "kicker": "Technology & Money",
       "articles": [
         {
-          "id": "5056204eea04",
-          "title": "FNN investigation challenges BAM Capital's $60m Carmel Woods sale claim",
-          "url": "https://thefintechtimes.com/wealth-management/fnn-investigation-challenges-bam-capitals-60m-carmel-woods-sale-claim",
+          "id": "19afdb87d793",
+          "title": "One in eight UK adults would let an AI agent invest for them",
+          "url": "https://thefintechtimes.com/ai-ml/one-eight-uk-adults-would-let-ai-agent-invest-them",
           "source": "The Fintech Times",
           "section": "fintech-taxtech",
           "author": "ai_editor",
-          "published": "2026-12-31T14:02:02+00:00",
-          "summary": "FNN investigation challenges BAM Capital's $60m Carmel Woods sale claim ai_editor Thu, 31 Dec 2026 - 05:28",
+          "published": "2026-12-31T23:13:10+00:00",
+          "summary": "One in eight UK adults would let an AI agent invest for them ai_editor Thu, 31 Dec 2026 - 22:15",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "fbdeffde906b",
+          "title": "AI can bring women into finance. Will it give them control?",
+          "url": "https://thefintechtimes.com/ai-ml/ai-can-bring-women-finance-will-it-give-them-control",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-31T23:13:10+00:00",
+          "summary": "AI can bring women into finance. Will it give them control? ai_editor Thu, 31 Dec 2026 - 21:55",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "4e0c22ea5c11",
+          "title": "SBPS and Nomupay link platforms for two-way Japan market access",
+          "url": "https://thefintechtimes.com/payments/sbps-and-nomupay-link-platforms-two-way-japan-market-access",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-31T23:13:10+00:00",
+          "summary": "SBPS and Nomupay link platforms for two-way Japan market access ai_editor Thu, 31 Dec 2026 - 11:28",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 17
-        },
-        {
-          "id": "65826d4306cb",
-          "title": "AINIRO releases LOGOS open-source community currency protocol",
-          "url": "https://thefintechtimes.com/blockchain/ainiro-releases-logos-open-source-community-currency-protocol",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-31T12:32:13+00:00",
-          "summary": "AINIRO releases LOGOS open-source community currency protocol ai_editor Sat, 19 Dec 2026 - 05:24",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "bbf4c9cc0f6c",
-          "title": "How Wasabi Card Is Taking Stablecoin Cards Global",
-          "url": "https://thefintechtimes.com/blockchain/how-wasabi-card-taking-stablecoin-cards-global",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "abeer",
-          "published": "2026-12-31T11:00:17+00:00",
-          "summary": "How Wasabi Card Is Taking Stablecoin Cards Global abeer Tue, 29 Dec 2026 - 15:47",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
         },
         {
           "id": "43f6748a8ecd",
@@ -689,18 +689,88 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "95bb77cf67cd",
-          "title": "AI agents are building business relationships without you",
-          "url": "https://www.fastcompany.com/91663311/ai-agents-are-building-business-relationships-without-you",
+          "id": "dfaf3207b194",
+          "title": "Long-term mortgage rate closes out the year at 7.25%",
+          "url": "https://www.fastcompany.com/91664823/mortgage-freddie-mac-housing",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Gabe Rogol",
-          "published": "2026-12-31T13:00:00+00:00",
-          "summary": "Artificial intelligence is changing the rules for marketers. Traditional search is losing ground and popping a query into Google is no longer the primary way people find information online.",
+          "author": "Associated Press",
+          "published": "2026-12-31T21:21:07+00:00",
+          "summary": "The average long-term U.S. mortgage rate has hit its highest level in six weeks, another setback for home shoppers who’ve grappled with borrowing costs as home loan rates have ticked higher through most of this year.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 29
+          "words": 36
+        },
+        {
+          "id": "d396c4a15ef4",
+          "title": "Trump administration adds 15% tariff on refined copper",
+          "url": "https://www.fastcompany.com/91664819/copper-tariffs-trump",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Associated Press",
+          "published": "2026-12-31T21:14:15+00:00",
+          "summary": "The Trump administration will impose a 15% tariff on refined copper imports starting Friday, the White House said late Wednesday, sending copper prices soaring and potentially boosting costs for U.S. consumers.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "a1e8725328a2",
+          "title": "AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Connie Loizos",
+          "published": "2026-12-31T19:27:58+00:00",
+          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "787488f77b6e",
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "TechCrunch Staff",
+          "published": "2026-12-31T18:30:00+00:00",
+          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "c2b0ad074917",
+          "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Jillian Ambrose Energy correspondent",
+          "published": "2026-12-31T17:05:15+00:00",
+          "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "228565cdf83c",
+          "title": "Why has the US banned Chinese cars?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-31T15:16:36+00:00",
+          "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
         },
         {
           "id": "75c49ff10779",
@@ -729,76 +799,6 @@
           "license": "",
           "license_url": "",
           "words": 22
-        },
-        {
-          "id": "8a55c6ddf1e8",
-          "title": "US housing market is in a slump – and next year might not be much better",
-          "url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Gaya Gupta in New York",
-          "published": "2026-12-31T11:00:48+00:00",
-          "summary": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act? It’s been a rough year for the housing market. Next year isn’t expected to be much better.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
-        },
-        {
-          "id": "3d95e52a88c3",
-          "title": "4 big ways AI changed architecture in 2026",
-          "url": "https://www.fastcompany.com/91655854/4-big-ways-ai-changed-architecture-in-2026",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Nate Berg",
-          "published": "2026-12-31T11:00:00+00:00",
-          "summary": "When Fast Company asked several technology leaders at some of the top architecture firms how AI would change architecture in 2026, their answers ranged from the broadly optimistic to the highly specific.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
-        },
-        {
-          "id": "a4067c87fb63",
-          "title": "Household energy bills forecast to fall in spring - but by just 1%",
-          "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-31T09:21:59+00:00",
-          "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "b5201e0bef00",
-          "title": "The worst hacks, breaches, and cyberattacks of 2026",
-          "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Zack Whittaker",
-          "published": "2026-12-30T17:05:00+00:00",
-          "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
-          "id": "7da3bf2cda7f",
-          "title": "Geothermal promises to start reshaping the grid in 2027",
-          "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Tim De Chant",
-          "published": "2026-12-30T16:45:00+00:00",
-          "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
         }
       ]
     }
@@ -859,6 +859,13 @@
       "license": "",
       "license_url": "",
       "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
     },
     {
       "name": "NPR News",
@@ -961,7 +968,6 @@
   ],
   "errors": [
     "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
-    "Global Voices: HTTPSConnectionPool(host='globalvoices.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='globalvoices.org', port=443) at 0x7ffb85117a10>, 'Connection to globalvoices.org timed out. (connect timeout=20)'))",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
     "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
