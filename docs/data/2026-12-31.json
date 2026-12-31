@@ -5,65 +5,65 @@
     "date": "2026-12-31",
     "date_long": "Thursday, 31 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-31T05:25+05:30",
+    "generated_at": "2026-12-31T20:20+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 46,
-    "reading_minutes": 12,
-    "source_count": 23,
-    "full_text_count": 1,
+    "total_articles": 45,
+    "reading_minutes": 6,
+    "source_count": 22,
+    "full_text_count": 0,
     "per_section": {
       "national-international": 10,
       "editorials-opinion": 7,
       "fintech-taxtech": 6,
-      "tax-policy": 7,
+      "tax-policy": 6,
       "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
       {
+        "term": "people",
+        "count": 6
+      },
+      {
         "term": "product",
         "count": 6
       },
       {
-        "term": "public",
-        "count": 5
-      },
-      {
-        "term": "need",
-        "count": 5
-      },
-      {
-        "term": "cuba",
+        "term": "leaders",
         "count": 4
       },
       {
-        "term": "document contains",
+        "term": "start",
+        "count": 4
+      },
+      {
+        "term": "business",
+        "count": 4
+      },
+      {
+        "term": "data",
         "count": 3
       },
       {
-        "term": "president",
+        "term": "since",
         "count": 3
       },
       {
-        "term": "form",
+        "term": "operations",
         "count": 3
       },
       {
-        "term": "foreign",
-        "count": 3
-      },
-      {
-        "term": "trump",
-        "count": 3
-      },
-      {
-        "term": "social media",
+        "term": "holiday period",
         "count": 2
       },
       {
-        "term": "guardian leader",
+        "term": "guardian view",
+        "count": 2
+      },
+      {
+        "term": "looking ahead",
         "count": 2
       },
       {
@@ -103,15 +103,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,861.00",
-        "change_pct": 3.81,
+        "display": "50,900.00",
+        "change_pct": 4.17,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,591.10",
-        "change_pct": 3.57,
+        "display": "1,639.49",
+        "change_pct": 3.55,
         "source": "CoinGecko"
       }
     ]
@@ -122,9 +122,9 @@
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 30",
-    "definition": "edit · refresh · view Word of the day for December 30 Macca's proper n (Australia, Fiji, New Zealand, slang) The McDonald's chain of fast food restaurants; also, one of these restaurants.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261230000000/en",
+    "word": "Word of the day for December 31",
+    "definition": "edit · refresh · view Word of the day for December 31 last-ditch adj (idiomatic) Done at or to the very end; final. Done in desperation as a last resort, to avoid bad consequences.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261231000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -136,144 +136,144 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "0848bfa2700e",
-          "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-          "source": "Al Jazeera",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-30T23:29:19+00:00",
-          "summary": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "2bc0c5a45cfd",
-          "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-          "source": "NPR News",
-          "section": "national-international",
-          "author": "Ava Berger",
-          "published": "2026-12-30T22:44:09+00:00",
-          "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
-        },
-        {
-          "id": "b619b5f3669d",
-          "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+          "id": "2456a2c65773",
+          "title": "China accused of crackdown on unofficial Christian groups in 2026",
+          "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
           "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Léonie Chao-Fong (now); Maya Yang, Taz Ali and Emily Mackay (earlier)",
-          "published": "2026-12-30T22:27:55+00:00",
-          "summary": "This live blog is now closed.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 6
-        },
-        {
-          "id": "201de138a446",
-          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-30T21:03:27+00:00",
-          "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
-        },
-        {
-          "id": "9c9c35890f2c",
-          "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
-          "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
-          "source": "Global Voices",
-          "section": "national-international",
-          "author": "Fernanda Canofre",
-          "published": "2026-12-30T20:13:00+00:00",
-          "summary": "Organized in a movement since 2018, the inhabitants of a small village in northern Portugal question the move to install a lithium mining project on their land",
-          "full_html": "<p><em>Covas do Barroso’s inhabitants found a way of raising awareness of their cause on social media</em></p><p>Originally published on <a href=\"https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/\">Global Voices</a></p><p>Poster from the campaign against mining in the Covas do Barroso region. Image courtesy of <a href=\"https://www.manifestacaobarroso.org/\">Manifestação Barroso</a>. Fair use.</p>\n<p><em>This post is part of Global Voices’ December 2026 Spotlight series, “<a href=\"https://globalvoices.org/special/digital-communities/\">Digital communities</a>.” In this Spotlight, Global Voices, in partnership with <a href=\"https://rankingdigitalrights.org/\">Ranking Digital Rights</a>, will explore the multiverse of digital communities — starting with our own. You can support this coverage by <a href=\"https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/\">donating here</a>.</em></p>\n<p>The people in <a href=\"https://en.wikipedia.org/wiki/Covas_do_Barroso\">Covas do Barroso</a>, a small community with fewer than 200 inhabitants in northern Portugal, 134 kilometers from Oporto, first learned of a potential lithium mining project in their region from a fellow Portuguese living in England, where the news had already spread. In early 2018, they decided to push back against the project and created the association <a href=\"https://udcb.pt/\">Unidos em Defesa de Covas do Barroso</a>  (United in Defense of Covas do Barroso). Their mission was to preserve the environment and their way of life, which had been passed down through generations.</p>\n<p>Now, with the mining operations set to begin in 2027, their local struggle has received national attention thanks to social media. In December 2026, officials opened a <a href=\"https://participa.pt/pt/consulta/recape-3353-ampliacao-da-mina-do-barroso\">poll for public consultation</a> on expanding the potential mining area. The poll had record-breaking participation, with over <a href=\"https://www.dn.pt/sociedade/consulta-pblica-sobre-explorao-de-ltio-na-mina-do-barroso-fechou-com-recorde-mais-de-21-mil-participaes-e-uma-oposio-ampla#goog_rewarded\">21,400 respondents</a>. The results haven’t been revealed yet. And a <a href=\"https://www.manifestacaobarroso.org/\">national march</a> is already scheduled for February 6, 2027, in Lisbon, called “Barroso goes to the capital” (<em>O Barroso desce à capital</em>).</p>\n<p>“At the moment, we can say this is a fight at a national level, because we have people all over the country being part of it,” Nelson Gomes, the association’s president, told Global Voices over the phone. “And social media is really important because it helps to show people what we do, how our way of living is, why we fight, and we’re now having a great deal of interaction with other people showing solidarity and joining us.”</p>\n<p>Gomes says the organization mainly uses their <a href=\"https://www.instagram.com/udcovasdobarroso/\">Instagram page</a>, which has over 60,000 followers, to share announcements and information about their region, as well as WhatsApp groups to coordinate protest actions with other movements and organizations. In October, when the <a href=\"https://acampadaporto.eu/\">Acampada movement</a>, fighting against rising rents and promoting <a href=\"https://www.noticiasaominuto.com/pais/3087937/acampada-do-porto-conquistou-horizonte-de-esperanca-gigante\">housing rights</a>, occupied downtown Porto, a <a href=\"https://www.instagram.com/p/DfCnAP9MhqG/\">flag honoring Barroso’s cause</a> was also present.</p>\n<p>“It is a cause that touches all of us. Our own housing is also at risk, because we don’t know to what point people will be able to live here,” Gomes told Global Voices. “We all fight for the same thing, for a better life, for a better country, a country with democracy, where people have the right to a home and to give their opinions, being included in the processes.”</p>\n<blockquote>\n <a href=\"https://www.instagram.com/reel/DbyqJGLIA7J/?utm_source=ig_embed&amp;utm_campaign=loading\"> \n\n\n\n\n\n\n\n\n\n\nView this post on Instagram\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n</a>\n</blockquote>\n\n<p>According to the newspaper <a href=\"https://www.dn.pt/sociedade/consulta-pblica-sobre-explorao-de-ltio-na-mina-do-barroso-fechou-com-recorde-mais-de-21-mil-participaes-e-uma-oposio-ampla#goog_rewarded\">Diário de Notícias</a>, Savannah, the company that <a href=\"https://savannahresources.com/pt/projeto/projeto-barroso-lithium-portugal/\">owns the rights to mine lithium in the region</a> said it was “essential to distinguish the objective evaluation of environmental impacts from principle stances about mining” and lamented that organizations were pushing back against the enterprise based on “arguments partially or totally wrong and out of context.”</p>\n<p>On <a href=\"https://savannahresources.com/pt/projeto/projeto-barroso-lithium-portugal/\">the company’s official website</a>, the general project description stresses that it was classified by the European Union (EU) as a “strategic project” due to its potential to supply strategic raw materials to the bloc, “showing clear transborder benefits.” Lithium is an essential component for batteries, and continental Europe currently consumes around a quarter of the global lithium production and is the second-largest market for EVs (electric vehicles), only behind China.</p>\n<p>Earlier in 2026, organizations and community groups <a href=\"https://www.clientearth.org/latest/press-office/eu-commission-sued-by-ngos-and-communities-over-barroso-lithium-mine-decision/\">sued the European Commission in the European Court of Justice</a> because of this classification, claiming it set a “dangerous precedent for environmental protection, public participation and the rule of law in the EU.”</p>\n<h3>Barroso’s history</h3>\n<p>The region of Covas do Barroso is recognized as a <a href=\"https://www.fao.org/giahs/en\">Globally Important Agricultural Heritage Site (GIAHS)</a> by the United Nations — a place “inhabited by communities that maintain an intricate relationship with their territory (…) characterized by remarkable agrobiodiversity, traditional knowledge, invaluable cultures, and landscapes” and sustained by its people.</p>\n<p>Gomes says most people living there now are elderly, accustomed to traditions and ways of life learned from previous generations. They fear this way of living could be threatened for them and for future generations.</p>\n<p>In the <a href=\"https://www.manifestacaobarroso.org/\">call for their march to Lisbon</a>, the movement notes that there are 11 mining concessions in the Barroso region — 3,000 hectares in the concession area, 117 for open-pit mining. The three projects considered “strategic” by the EU could have an estimated daily water consumption of up to 6 million liters. “If they do advance, it is not only the opening of the three mines of huge proportions that is at stake. It will be at stake the transformation of an agricultural and pastoral region into a mining region,” reads their manifesto.</p>\n<p>This isn’t the first time, nor the first generation to see their landscape and way of life at risk. A website created to tell stories about how a community connects with their territory, called <a href=\"https://baldioscovas.org/baldios\">“Baldíos – Covas,”</a> shared several examples of governments that tried to interfere with how people used their land through the centuries.</p>\n<p>During Portugal’s <a href=\"https://en.wikipedia.org/wiki/Estado_Novo_(Portugal)\">New State regime (1933–1974)</a>, for instance, there were <a href=\"https://baldioscovas.org/baldios\">attempts</a> “to increase productivity, privileging a nuclear family and private property, instead of community and the wastelands, while regulating spiritual beliefs and local reproductive knowledge.” This process, however, led to decades of resistance in the Northern and Central regions of Portugal, with a guard placed to monitor activities in Barroso’s territory. When the <a href=\"https://globalvoices.org/2024/05/01/in-portugal-crowds-in-the-streets-celebrate-democracy-at-the-50th-anniversary-of-the-carnation-revolution/\">Carnation Revolution came in 1974</a>, it was followed by a move to return the land to the people, with a <a href=\"https://baldioscovas.org/baldios\">new Constitution stating</a> the so-called wastelands were “community means of production, owned and managed by local communities.”</p>\n<p>In a post on their <a href=\"https://www.instagram.com/p/DhD4woANnhX/\">Instagram page</a>, the local association notes that, while in urban areas the word “baldio” refers to empty, wasted lots, in their region, it refers to an area that belongs to all, managed by the local community and discussed in assemblies of up to 100 people. They note that for their village, “baldio was always important to their sustenance.” In the same post, they shared testimony from a local beekeeper named Libo, who worries about how the mining will affect his bees living in the <em>baldios</em>.</p>\n<h3>What comes next</h3>\n<p>Early on October 9, 2026, around 30 Barroso locals marched through the land and headed to a spot where Savannah’s employees were set to start their prospecting studies, as reported by the <a href=\"https://www.rtp.pt/noticias/economia/opositores-a-mina-repetem-bloqueio-aos-trabalhos-da-savannah-em-boticas_n1774615\">RTP news channel</a>. In May, the Environment Ministry authorized the company to enter community and private lots for geotechnical work, a decision contested by a local council, which delayed the activities for 20 days. RTP also reports that Savannah intends to open the mines in 2027, with first production set for the following year.</p>\n<p>The lithium found in the region is extracted from the rocks. Locals are concerned the extraction processes could irreversibly alter the landscape they know and love. Nelson Gomes wonders what will be left after the project comes to a close.</p>\n<p>“At the end of 15 years, what will happen? The mining goes away, jobs that they create will disappear, and the region will end up worse than it was,” he says.</p>\n<p>Being a preserved region has also helped local rural tourism, with people visiting for hiking and sightseeing. “It’s a region with biodiversity, great landscapes and good rivers; we want to keep preserving that, and we know mining exploration is a high-impact activity, socially and environmentally,” Gomes explains.</p>\n<p>While they wait for the government and EU’s next steps, the Barroso movement, along with two other communities from their region, will continue to fight for their homeland — insisting it is more than a place to be extracted from. In their <a href=\"https://www.manifestacaobarroso.org/\">call for action</a>, they note that their land is alive “with people, with patrimony, with memory and future.”</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/fernanda-canofre/\">Fernanda Canofre</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 1334
-        },
-        {
-          "id": "8e0d62257519",
-          "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-          "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Ruaridh Nicoll in Havana",
-          "published": "2026-12-30T19:58:33+00:00",
-          "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the…",
+          "author": "Guardian staff",
+          "published": "2026-12-31T14:18:30+00:00",
+          "summary": "Guardian review of data from church and rights groups reveals raids and arrests across nine provinces China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "9010dae079dc",
-          "title": "California will ring in the New Year with heavy rain and snow",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-          "source": "NPR News",
+          "id": "9355f5b98a1c",
+          "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+          "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
+          "source": "Al Jazeera",
           "section": "national-international",
-          "author": "Scott Neuman",
-          "published": "2026-12-30T19:57:31+00:00",
-          "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
+          "author": "",
+          "published": "2026-12-31T13:55:28+00:00",
+          "summary": "Revelations include that Epstein exploited sex offender registry loopholes.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 25
+          "words": 9
         },
         {
-          "id": "4ef7716b79f4",
-          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+          "id": "0fe143c7181e",
+          "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-31T13:48:53+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "3107503c5639",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-30T19:17:46+00:00",
-          "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+          "published": "2026-12-31T13:29:33+00:00",
+          "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 18
+          "words": 15
         },
         {
-          "id": "647d8b7b6d2a",
-          "title": "India's biggest corporate feuds that went public in 2026",
-          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+          "id": "6bf75247522c",
+          "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Sarah Basford Canales",
+          "published": "2026-12-31T13:05:51+00:00",
+          "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Get our breaking news email, free app or daily news podcast The Howard government lobbied the UN for Australia to lead…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "fea2c35370b9",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-31T12:33:17+00:00",
+          "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "54ef77b7b814",
+          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "Brittney Melton",
+          "published": "2026-12-31T12:23:21+00:00",
+          "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "201de138a446",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2026-12-31T11:25:36+00:00",
+          "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "6cbe4322e63f",
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2026-12-31T11:13:35+00:00",
+          "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "c682670ea87f",
+          "title": "The 'quiet' Indian films that made a mark in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – India",
           "section": "national-international",
           "author": "",
-          "published": "2026-12-30T01:40:10+00:00",
-          "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+          "published": "2026-12-30T23:17:53+00:00",
+          "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "c72e6f27d754",
-          "title": "One dead and five injured after California Sikh temple shooting",
-          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2026-12-29T14:27:41+00:00",
-          "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
+          "words": 14
         }
       ]
     },
@@ -282,6 +282,48 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "eea69adf5c3b",
+          "title": "I’ve fallen for Scandi noir – there’s no guarantee of a happy ending but I’m here for the snow",
+          "url": "https://www.theguardian.com/commentisfree/2027/jan/01/ive-fallen-for-scandi-noir-theres-no-guarantee-of-a-happy-ending-but-im-here-for-the-snow",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Rebecca Shaw",
+          "published": "2026-12-31T14:00:55+00:00",
+          "summary": "I watch the genre because I like detective shows, yes.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 10
+        },
+        {
+          "id": "eee48bb95c7f",
+          "title": "Follow the money | Betsy Reed",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-money-journalism",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Betsy Reed",
+          "published": "2026-12-31T14:00:53+00:00",
+          "summary": "You can follow the money – to our reporters, editors, audio and video teams and all the brilliant professionals who bring the Guardian to life On the hunt for a good story, journalists always say: follow the money.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "0a2eb78b0665",
+          "title": "There is no justification for Trump’s attack on Cuba | Kenneth Roth",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/justification-trump-cuba",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Kenneth Roth",
+          "published": "2026-12-31T14:00:53+00:00",
+          "summary": "Trump will now negotiate with the Cuban government under the barrel of a gun, the way he did with Venezuela’s after the seizure of Maduro Donald Trump has now attacked another country – Cuba.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
         {
           "id": "e883392e0696",
           "title": "The Guardian view on loneliness: we ignore the need for social connection at our peril | Editorial",
@@ -297,46 +339,32 @@
           "words": 45
         },
         {
-          "id": "495da5c6454a",
-          "title": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable",
-          "source": "The Guardian – Opinion",
+          "id": "20490e05be29",
+          "title": "Lifting weights may offer greater benefits than aerobic exercise for easing depression",
+          "url": "https://theconversation.com/lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easing-depression-297553",
+          "source": "The Conversation",
           "section": "editorials-opinion",
-          "author": "Zoe Williams",
-          "published": "2026-12-30T16:00:25+00:00",
-          "summary": "People’s answers to 14 questions about everything from the NHS to foreign wars were pessimistic – and mostly spot-on.",
+          "author": "Darragh O'Sullivan, Assistant Professor of Exercise Psychology, University of Limerick",
+          "published": "2026-12-30T13:55:27+00:00",
+          "summary": "Strength training could be particularly beneficial for people with depression, and even short sessions with light weights may help.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 19
         },
         {
-          "id": "3f7db6b6a6ed",
-          "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
-          "source": "The Guardian – Opinion",
+          "id": "26c567c4172f",
+          "title": "Across Russia and Ukraine, women are leading efforts to bring captured family members home",
+          "url": "https://theconversation.com/across-russia-and-ukraine-women-are-leading-efforts-to-bring-captured-family-members-home-297111",
+          "source": "The Conversation",
           "section": "editorials-opinion",
-          "author": "Clarke Gayford",
-          "published": "2026-12-30T14:00:25+00:00",
-          "summary": "The cool water triggers something ancient in all of us – and connects us with other creatures great and small Want to know the difference between an early morning ocean dip in Australia versus New Zealand?",
+          "author": "Natasha Danilova, Senior Lecturer in Politics and International Relations, University of Aberdeen",
+          "published": "2026-12-30T13:55:25+00:00",
+          "summary": "Women in military families in Ukraine and Russia have advocated for the rights and welfare of captured soldiers since the start of the war.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "fae0b333aae4",
-          "title": "A year of turmoil has damaged trust, and viewership, at 60 Minutes | Margaret Sullivan",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/60-minutes-viewership-cbs",
-          "source": "The Guardian – Opinion",
-          "section": "editorials-opinion",
-          "author": "Margaret Sullivan",
-          "published": "2026-12-30T14:00:22+00:00",
-          "summary": "For a true recovery to happen with 60 Minutes, and CBS News more broadly, the network brass would need to come to terms with what has happened You would think that anyone who buys a television network would like to see its ratings rise and…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
+          "words": 24
         },
         {
           "id": "b94c7408ff05",
@@ -351,34 +379,6 @@
           "license": "",
           "license_url": "",
           "words": 16
-        },
-        {
-          "id": "70e48da1a5c1",
-          "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
-          "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Alan McPherson, Professor of History, Temple University",
-          "published": "2026-12-28T23:34:29+00:00",
-          "summary": "The animating logic behind Trump’s Cuba policy, as well as other forays into Latin America, appears to be some version of: ‘They will do as we say.’",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
-        },
-        {
-          "id": "628e37b40e60",
-          "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
-          "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
-          "source": "The Conversation",
-          "section": "editorials-opinion",
-          "author": "Jason M. Blazakis, Professor of the Practice and Director of Center on Terrorism, Extremism and Counterterrorism, Middlebury College",
-          "published": "2026-12-28T21:12:17+00:00",
-          "summary": "When its alliance with the Soviet Union brought sophisticated weapons to the island, Cuba – 90 miles off the Florida coast – used to be a military threat to the US. But there’s no evidence it is now.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
         }
       ]
     },
@@ -387,6 +387,62 @@
       "title": "FinTech & Tax Technology",
       "kicker": "Technology & Money",
       "articles": [
+        {
+          "id": "5056204eea04",
+          "title": "FNN investigation challenges BAM Capital's $60m Carmel Woods sale claim",
+          "url": "https://thefintechtimes.com/wealth-management/fnn-investigation-challenges-bam-capitals-60m-carmel-woods-sale-claim",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-31T14:02:02+00:00",
+          "summary": "FNN investigation challenges BAM Capital's $60m Carmel Woods sale claim ai_editor Thu, 31 Dec 2026 - 05:28",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "65826d4306cb",
+          "title": "AINIRO releases LOGOS open-source community currency protocol",
+          "url": "https://thefintechtimes.com/blockchain/ainiro-releases-logos-open-source-community-currency-protocol",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2026-12-31T12:32:13+00:00",
+          "summary": "AINIRO releases LOGOS open-source community currency protocol ai_editor Sat, 19 Dec 2026 - 05:24",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "bbf4c9cc0f6c",
+          "title": "How Wasabi Card Is Taking Stablecoin Cards Global",
+          "url": "https://thefintechtimes.com/blockchain/how-wasabi-card-taking-stablecoin-cards-global",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "abeer",
+          "published": "2026-12-31T11:00:17+00:00",
+          "summary": "How Wasabi Card Is Taking Stablecoin Cards Global abeer Tue, 29 Dec 2026 - 15:47",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "43f6748a8ecd",
+          "title": "UK cyberattacks hit record high in 2026 – FT",
+          "url": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-31T09:00:00+00:00",
+          "summary": "Financial Times research found that there were 241 material cyber incident reports to the FCA in the first 11 months of 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
         {
           "id": "e4d62fd22638",
           "title": "Is Kalshi stacked against the little guy?",
@@ -402,48 +458,6 @@
           "words": 20
         },
         {
-          "id": "6d98d7139e1e",
-          "title": "ONYZE wins MiCA authorisation to supply digital asset infrastructure",
-          "url": "https://thefintechtimes.com/crypto-digital-assets/onyze-wins-mica-authorisation-supply-digital-asset-infrastructure",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-30T14:47:03+00:00",
-          "summary": "ONYZE wins MiCA authorisation to supply digital asset infrastructure ai_editor Thu, 17 Dec 2026 - 05:30",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "cad59cc63cf3",
-          "title": "Churchill Downs sells two regional casinos to Clairvest for $940m",
-          "url": "https://thefintechtimes.com/fintech/churchill-downs-sells-two-regional-casinos-clairvest-940m",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-30T14:02:03+00:00",
-          "summary": "Churchill Downs sells two regional casinos to Clairvest for $940m ai_editor Wed, 30 Dec 2026 - 05:24",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "95baf896bc3e",
-          "title": "M4Markets reports 70.4% revenue rise as trading volume quadruples",
-          "url": "https://thefintechtimes.com/fintech/m4markets-reports-704-revenue-rise-trading-volume-quadruples",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2026-12-30T12:32:02+00:00",
-          "summary": "M4Markets reports 70.4% revenue rise as trading volume quadruples ai_editor Thu, 17 Dec 2026 - 05:30",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
           "id": "982883c6ad94",
           "title": "The biggest fintech trends of 2026",
           "url": "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -456,20 +470,6 @@
           "license": "",
           "license_url": "",
           "words": 39
-        },
-        {
-          "id": "db193ed45107",
-          "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
-          "url": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "section": "fintech-taxtech",
-          "author": "",
-          "published": "2026-12-29T09:00:00+00:00",
-          "summary": "Research from Imperial College London found that a third (34%) of financial services professionals fear their skillsets are falling short amid tech innovations.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
         }
       ]
     },
@@ -478,6 +478,20 @@
       "title": "Tax News & Policy Updates",
       "kicker": "The Tax Desk",
       "articles": [
+        {
+          "id": "78dbf031b773",
+          "title": "Limitation on Deduction for Business Interest Expense",
+          "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26615/limitation-on-deduction-for-business-interest-expense",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-31T05:00:00+00:00",
+          "summary": "This document contains final and temporary regulations regarding the limitation on the deduction for business interest expense.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 17
+        },
         {
           "id": "9402a9958700",
           "title": "Trump Accounts Contribution Pilot Program",
@@ -491,34 +505,6 @@
           "license": "US Government work (public domain)",
           "license_url": "",
           "words": 30
-        },
-        {
-          "id": "6374565bf856",
-          "title": "Form 990 Fiscal Sponsorship Reporting",
-          "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26568/form-990-fiscal-sponsorship-reporting",
-          "source": "Federal Register – IRS",
-          "section": "tax-policy",
-          "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-12-30T05:00:00+00:00",
-          "summary": "This document contains proposed regulations that would revise existing information reporting regulations to require public charities that serve as a fiscal sponsor to one or more charitable projects to report their fiscal sponsorship activities on annual information returns required to be filed with the IRS.",
-          "full_html": null,
-          "license": "US Government work (public domain)",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "5615a71c0df0",
-          "title": "Source of Gross Income From Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation",
-          "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26556/source-of-gross-income-from-sales-of-certain-inventory-property-for-purposes-of-the-foreign-tax",
-          "source": "Federal Register – IRS",
-          "section": "tax-policy",
-          "author": "Treasury Department, Internal Revenue Service",
-          "published": "2026-12-30T05:00:00+00:00",
-          "summary": "This document contains proposed regulations regarding the source of gross income from the sale or exchange of certain inventory property attributable to a foreign office or fixed place of business for purposes of the foreign tax credit limitation.",
-          "full_html": null,
-          "license": "US Government work (public domain)",
-          "license_url": "",
-          "words": 38
         },
         {
           "id": "f4ea96e3097e",
@@ -703,60 +689,88 @@
       "kicker": "Ideas & Idioms",
       "articles": [
         {
-          "id": "45a257c2c95e",
-          "title": "A hacker stole Google’s Gemini 4 AI code on Christmas",
-          "url": "https://www.fastcompany.com/91664648/google-ai-hack-cyber",
+          "id": "95bb77cf67cd",
+          "title": "AI agents are building business relationships without you",
+          "url": "https://www.fastcompany.com/91663311/ai-agents-are-building-business-relationships-without-you",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Associated Press",
-          "published": "2026-12-30T22:29:01+00:00",
-          "summary": "Google said code for its Gemini 4 AI models was stolen in a cyber intrusion by a hacker on Christmas Eve and Christmas Day.",
+          "author": "Gabe Rogol",
+          "published": "2026-12-31T13:00:00+00:00",
+          "summary": "Artificial intelligence is changing the rules for marketers. Traditional search is losing ground and popping a query into Google is no longer the primary way people find information online.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 24
+          "words": 29
         },
         {
-          "id": "bfc8b5eb04b7",
-          "title": "Snap to pay $350 million settlement with 39 states and change Snapchat’s features",
-          "url": "https://www.fastcompany.com/91664644/snapchat-children-safety-addictive-states-settlement",
+          "id": "75c49ff10779",
+          "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+          "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2026-12-31T12:06:55+00:00",
+          "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "5cfc569d352c",
+          "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+          "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Adam Popescu in Patagonia, Chile",
+          "published": "2026-12-31T12:00:50+00:00",
+          "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "8a55c6ddf1e8",
+          "title": "US housing market is in a slump – and next year might not be much better",
+          "url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Gaya Gupta in New York",
+          "published": "2026-12-31T11:00:48+00:00",
+          "summary": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act? It’s been a rough year for the housing market. Next year isn’t expected to be much better.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "3d95e52a88c3",
+          "title": "4 big ways AI changed architecture in 2026",
+          "url": "https://www.fastcompany.com/91655854/4-big-ways-ai-changed-architecture-in-2026",
           "source": "Fast Company",
           "section": "business-trends",
-          "author": "Associated Press",
-          "published": "2026-12-30T22:23:10+00:00",
-          "summary": "Snap has agreed to pay about $350 million to settle claims by dozens of states that it uses addictive features that can harm children, becoming the latest social media company this year to face financial consequences over the safety of young users.",
+          "author": "Nate Berg",
+          "published": "2026-12-31T11:00:00+00:00",
+          "summary": "When Fast Company asked several technology leaders at some of the top architecture firms how AI would change architecture in 2026, their answers ranged from the broadly optimistic to the highly specific.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 42
+          "words": 32
         },
         {
-          "id": "5a7d83ea3b9c",
-          "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-          "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-          "source": "The Guardian – Business",
+          "id": "a4067c87fb63",
+          "title": "Household energy bills forecast to fall in spring - but by just 1%",
+          "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
           "section": "business-trends",
-          "author": "Reuters",
-          "published": "2026-12-30T21:20:02+00:00",
-          "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an…",
+          "author": "",
+          "published": "2026-12-31T09:21:59+00:00",
+          "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "c421cd7b17e4",
-          "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-          "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-          "source": "The Guardian – Business",
-          "section": "business-trends",
-          "author": "Joanna Partridge",
-          "published": "2026-12-30T17:57:32+00:00",
-          "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion house has chosen…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
+          "words": 15
         },
         {
           "id": "b5201e0bef00",
@@ -781,34 +795,6 @@
           "author": "Tim De Chant",
           "published": "2026-12-30T16:45:00+00:00",
           "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "d05e1ab8c165",
-          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-30T16:27:31+00:00",
-          "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "b994a2d4b3c9",
-          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Business",
-          "section": "business-trends",
-          "author": "",
-          "published": "2026-12-30T15:32:19+00:00",
-          "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -873,13 +859,6 @@
       "license": "",
       "license_url": "",
       "full_text": false
-    },
-    {
-      "name": "Global Voices",
-      "site": "https://globalvoices.org",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0/",
-      "full_text": true
     },
     {
       "name": "NPR News",
@@ -982,6 +961,7 @@
   ],
   "errors": [
     "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Global Voices: HTTPSConnectionPool(host='globalvoices.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='globalvoices.org', port=443) at 0x7ffb85117a10>, 'Connection to globalvoices.org timed out. (connect timeout=20)'))",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
     "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
