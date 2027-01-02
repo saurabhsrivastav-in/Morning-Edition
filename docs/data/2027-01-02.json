@@ -1,0 +1,966 @@
+{
+  "edition": {
+    "name": "The Morning Ledger",
+    "tagline": "A quiet read for a busy morning",
+    "date": "2027-01-02",
+    "date_long": "Saturday, 2 January 2027",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2027-01-02T05:29+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 44,
+    "reading_minutes": 11,
+    "source_count": 23,
+    "full_text_count": 1,
+    "per_section": {
+      "national-international": 10,
+      "editorials-opinion": 7,
+      "fintech-taxtech": 6,
+      "tax-policy": 5,
+      "product-analysis": 8,
+      "business-trends": 8
+    },
+    "keywords": [
+      {
+        "term": "world",
+        "count": 6
+      },
+      {
+        "term": "product",
+        "count": 6
+      },
+      {
+        "term": "trump",
+        "count": 5
+      },
+      {
+        "term": "found",
+        "count": 4
+      },
+      {
+        "term": "start",
+        "count": 4
+      },
+      {
+        "term": "strikes",
+        "count": 3
+      },
+      {
+        "term": "iran",
+        "count": 3
+      },
+      {
+        "term": "since",
+        "count": 3
+      },
+      {
+        "term": "indian-administered kashmir",
+        "count": 2
+      },
+      {
+        "term": "guardian view",
+        "count": 2
+      },
+      {
+        "term": "leader column",
+        "count": 2
+      },
+      {
+        "term": "guardian leader",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9447",
+        "change_pct": 0.11,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7870",
+        "change_pct": -0.06,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "93.53",
+        "change_pct": -0.16,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "162.60",
+        "change_pct": 0.04,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "47,386.00",
+        "change_pct": -3.93,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,549.79",
+        "change_pct": -2.98,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Arbitrage",
+    "definition": "The simultaneous purchase and sale of an asset in different markets to profit from a difference in the price.",
+    "source": "The Morning Ledger glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for January 1",
+    "definition": "edit · refresh · view Word of the day for January 1 a good beginning makes a good ending proverb Start off on a good basis to enjoy the benefits at the end.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20270101000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "national-international",
+      "title": "National & International News",
+      "kicker": "The World Today",
+      "articles": [
+        {
+          "id": "064f15eaf4db",
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "NPR Staff",
+          "published": "2027-01-01T23:48:46+00:00",
+          "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "c61786dbb891",
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2027-01-01T23:42:46+00:00",
+          "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "0e73b417719d",
+          "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+          "source": "Al Jazeera",
+          "section": "national-international",
+          "author": "",
+          "published": "2027-01-01T23:14:56+00:00",
+          "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "7722bf157da0",
+          "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+          "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2027-01-01T22:23:24+00:00",
+          "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "b03f61a69359",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2027-01-01T22:20:53+00:00",
+          "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "bd3b61cbfe22",
+          "title": "South African journalist Paula Slier discusses gender-based harassment and online abuse",
+          "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Guest Contributor",
+          "published": "2027-01-01T20:51:15+00:00",
+          "summary": "A 2020 survey by UNESCO and the International Center for Journalists (ICFJ) found that nearly one in five women journalists surveyed said they'd received threats of sexual violence.",
+          "full_html": "<p><em>‘I don&#x27;t want to become a journalist who only engages with those who share my opinions.’</em></p><p>Originally published on <a href=\"https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/\">Global Voices</a></p><p>Paula Slier reporting from the frontline in eastern Ukraine in 2014. This photograph subsequently circulated online with a misleading caption. Photo by Sam Henderson. Used with permission.</p>\n<p><em>This post by Paula Slier is part of Global Voices’ January 2027 Spotlight series, “<a href=\"https://globalvoices.org/special/independent-journalism/\">Independent journalism</a>.” In this Spotlight, Global Voices celebrates the independent journalism that keeps governments and institutions accountable and examines the growing threats it faces. You can support this coverage by donating </em><a href=\"https://globalvoices.org/2026/11/26/support-global-voices-january-spotlight-independent-journalism/\"><em>here</em></a><em>.</em></p>\n<p>I was 18 years old when I plucked up the courage to phone a television producer and ask for a job. Fortunately for me, the woman who answered was Helen Heldenmuth, a South African drama teacher and television producer who would give me my first break in broadcasting — and elocution lessons. My South African vowels, she decided, needed almost as much work as my television skills.</p>\n<p>I’ve always tried to pay forward Helen’s kindness by making time for people who reach out to me. In the days when readers and viewers used to phone the newsroom, I would take their calls. When email came along, I made a point of replying personally, even when someone was critical of my reporting.</p>\n<h3><strong>Technology has made it easier to communicate, but has it made us better listeners?</strong></h3>\n<p>It was only when I started receiving death threats that I began reconsidering this approach. Instinctively, I knew better than to respond, but over the years I’ve become more reluctant to engage with people online, not because I mind being challenged, but because I’m increasingly unsure whether the person contacting me is genuinely interested in hearing what I have to say. And that’s a pity, because some of the most interesting conversations I’ve had have been with readers and viewers who disagree with my reporting. They often draw my attention to something I’ve overlooked or prompt me to look at a story differently.</p>\n<p>Technology has made it easier than ever to communicate with each other, but has it made us any better at listening? We can now express an opinion on an article before we’ve even finished reading it or share a video without knowing the context in which it was filmed. I worry that we’re increasingly mistaking reaction for engagement.</p>\n<p>Those reactions can quickly turn into personal attacks. And while both male and female journalists experience online intimidation, the abuse directed at women often has a sexual or gendered dimension. In a <a href=\"https://www.unesco.org/en/articles/unescos-global-survey-online-violence-against-women-journalists?utm_source=chatgpt.com\">2020 survey by UNESCO and the International Center for Journalists (ICFJ)</a>, nearly one in five women journalists surveyed said they’d received threats of sexual violence.</p>\n<h3>What happens when the fear of abuse begins to influence which stories journalists choose to cover?</h3>\n<p>A <a href=\"https://www.icfj.org/sites/default/files/2024-05/ICFJ_BigData_SouthAfrica_DailyMaverick.pdf?utm_source=chatgpt.com\">2024 ICFJ study</a> found that <a href=\"https://en.wikipedia.org/wiki/Ferial_Haffajee\">Ferial Haffajee</a>, a journalist at the South African news publication Daily Maverick, had begun avoiding certain reporting topics to reduce her exposure to online abuse.</p>\n<p>And the problem appears to be getting worse. A <a href=\"https://www.unesco.org/en/articles/new-global-report-reveals-growing-impact-online-violence-women-journalists?utm_source=chatgpt.com\">2026 report</a> for UN Women, produced in partnership with UNESCO and ICFJ, found that 45 percent of women journalists and media workers surveyed said they’d censored themselves on social media because of online violence, compared with 30 percent in the 2020 survey. More than one in five reported self-censorship at work.</p>\n<p>In my more than 35 years as a journalist, there have been occasions when I’ve thought twice about explaining a particular point of view because I’ve anticipated the backlash. In covering the war in Ukraine, for example, I’ve sometimes hesitated to explain the Russian perspective to audiences sympathetic to Ukraine.</p>\n<p>I remember my four-year-old niece phoning me while I was reporting in Moscow. When I told her where I was, she asked, “What are you doing in that naughty country?” I was struck by how someone so young had already formed an impression of an entire country. Surely part of our job as journalists is to help people understand why others think the way they do, irrespective of whether we agree with them. Explaining a position is not the same as endorsing it. </p>\n<p>I’ve learned how easily that distinction can be lost. In 2014, while embedded with pro-Russian fighters in eastern Ukraine, I was photographed covering my ears and grimacing as Grad rockets were fired. The image subsequently circulated online with a rather different interpretation of my facial expression: the caption claimed I was laughing while Ukrainian soldiers were being killed. I received threats of rape and murder, and even my family in South Africa became a target.</p>\n<p>War correspondent Paula Slier during a reporting assignment in Ukraine. Photo by Sam Henderson. Used with permission.</p>\n<h3>The stories we might never hear about</h3>\n<p>When an article is censored or removed, there’s often some record of it, but how does the public know about a story that was never pursued in the first place?</p>\n<p>It’s not just the stories journalists might shy away from that concern me. It’s also the stories we might never hear about if we become less accessible to the public. Some of my best stories have come about because someone felt comfortable enough to contact me. Following the crash of a Flydubai passenger plane in 2016, a former pilot with the airline approached me with allegations about crew fatigue. He supported his claims with documents, and once we’d broadcast <a href=\"https://blogs.timesofisrael.com/the-flydubai-story-i-havent-forgotten/?utm_source=chatgpt.com\">our investigation</a>, other pilots contacted me with accounts of their own experiences. The airline maintained that its rosters complied with authorized flying-duty regulations.</p>\n<h3>How do we protect journalists without making them less accessible to the public?</h3>\n<p>I think there are some lessons we can draw from war reporting. Before heading into a war zone, my colleagues and I spend considerable time discussing what could go wrong. We assess potential threats, establish communication procedures and agree on what to do in an emergency. The idea, after all, is to come back with a story.</p>\n<p>We don’t wait until someone gets injured to have these conversations. Why should online safety be any different? I would encourage newsrooms to agree in advance on who will monitor the online response, how threats will be assessed, and what action will be taken if the reporter or her family is targeted.</p>\n<p>The Committee to Protect Journalists (CPJ) already provides <a href=\"https://cpj.org/2022/07/editors-checklist-protecting-staff-and-freelancers-against-online-abuse/?utm_source=chatgpt.com\">guidelines for editors</a> on preparing staff and freelancers for online abuse. I’d like to see online safety become as much a part of editorial discussions as a story’s angle or deadline. The aim should be to help journalists pursue important stories, not to give editors another reason to abandon them.</p>\n<p>Publications should also make their policies on online harassment clear to readers. I’m certainly not suggesting that journalists should be spared criticism. We get things wrong, sometimes spectacularly, and people have every right to tell us so, but I should be able to have an uncomfortable conversation with someone about my reporting without having to worry about the safety of my family.</p>\n<p>South Africa’s <a href=\"https://justice.gov.za/legislation/constitution/chp02.html?utm_source=chatgpt.com\">Constitution</a> protects not only freedom of the press but also the freedom to receive or impart information or ideas. As journalists, we’re often vocal about our right to report. We should be just as vocal about the public’s right to be informed.</p>\n<p>Which brings me back to Helen. She died in 2019, and I sometimes wonder what would have happened had she been too busy, too wary or simply too tired of dealing with strangers to take that phone call from an 18-year-old.</p>\n<p>More than three decades later, I still believe in making time for people, particularly those who disagree with me. I don’t want to become a journalist who only engages with those who share my opinions.</p>\n<p>We may never know how many stories have gone untold because of online intimidation. How many of them might have begun with a simple conversation?</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/guest-contributor/\">Guest Contributor</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1309
+        },
+        {
+          "id": "e044c17659b4",
+          "title": "Kashmir avalanches kill at least 72 people",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2027-01-01T18:29:39+00:00",
+          "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "7fd5a8f3e528",
+          "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+          "source": "NPR News",
+          "section": "national-international",
+          "author": "The Associated Press",
+          "published": "2027-01-01T17:24:12+00:00",
+          "summary": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "04cdca0372d5",
+          "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+          "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Rachel Savage",
+          "published": "2027-01-01T15:49:49+00:00",
+          "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "373e716566ca",
+          "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+          "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+          "source": "The Guardian – World",
+          "section": "national-international",
+          "author": "Ben Quinn Political correspondent",
+          "published": "2027-01-01T14:59:01+00:00",
+          "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    },
+    {
+      "id": "editorials-opinion",
+      "title": "Editorials & Opinion",
+      "kicker": "Opinion",
+      "articles": [
+        {
+          "id": "bea80968eec1",
+          "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
+          "url": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2027-01-01T17:30:25+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "571eec72d6d0",
+          "title": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield",
+          "url": "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Steve Bloomfield",
+          "published": "2027-01-01T16:00:23+00:00",
+          "summary": "Midterm voters have constrained Trump at home – so now he looks to shape his legacy through adventurism on the world stage.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "e1fa9caa1569",
+          "title": "Will the new year actually mean a new you? | Jess Harwood",
+          "url": "https://www.theguardian.com/commentisfree/picture/2027/jan/02/will-the-new-year-actually-mean-a-new-you",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Jess Harwood",
+          "published": "2027-01-01T14:00:23+00:00",
+          "summary": "Our digital identities might look different in 2027 See more of Jess Harwood’s cartoons here Continue reading...",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "b1cd0129259c",
+          "title": "I may not understand ‘mog-offs’ – but don’t teens have a right to be silly in public? | Gaby Hinsliff",
+          "url": "https://www.theguardian.com/commentisfree/2027/jan/01/mog-offs-teenagers-silly-in-public-social-media-real-world",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Gaby Hinsliff",
+          "published": "2027-01-01T13:40:04+00:00",
+          "summary": "Kids prancing and preening outside a small-town branch of Next, in front of a giggling crowd? At least they’ve found something to do in the ‘real world’ It’s the TikTok trend terrorising Britain, coming to you straight from the heart of the toxic manosphere.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "fb015ffa61d5",
+          "title": "The Guardian view on social care: the cruel lottery of growing old | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/the-guardian-view-on-social-care-the-cruel-lottery-of-growing-old",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2026-12-31T17:30:02+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "20490e05be29",
+          "title": "Lifting weights may offer greater benefits than aerobic exercise for easing depression",
+          "url": "https://theconversation.com/lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easing-depression-297553",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Darragh O'Sullivan, Assistant Professor of Exercise Psychology, University of Limerick",
+          "published": "2026-12-30T13:55:27+00:00",
+          "summary": "Strength training could be particularly beneficial for people with depression, and even short sessions with light weights may help.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "26c567c4172f",
+          "title": "Across Russia and Ukraine, women are leading efforts to bring captured family members home",
+          "url": "https://theconversation.com/across-russia-and-ukraine-women-are-leading-efforts-to-bring-captured-family-members-home-297111",
+          "source": "The Conversation",
+          "section": "editorials-opinion",
+          "author": "Natasha Danilova, Senior Lecturer in Politics and International Relations, University of Aberdeen",
+          "published": "2026-12-30T13:55:25+00:00",
+          "summary": "Women in military families in Ukraine and Russia have advocated for the rights and welfare of captured soldiers since the start of the war.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        }
+      ]
+    },
+    {
+      "id": "fintech-taxtech",
+      "title": "FinTech & Tax Technology",
+      "kicker": "Technology & Money",
+      "articles": [
+        {
+          "id": "33892f5ba387",
+          "title": "After a year of announcements, stablecoins face a volume test",
+          "url": "https://thefintechtimes.com/payments/after-year-announcements-stablecoins-face-volume-test",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2027-01-01T16:02:02+00:00",
+          "summary": "After a year of announcements, stablecoins face a volume test ai_editor Wed, 23 Dec 2026 - 17:00",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "4fad13202e0c",
+          "title": "Ecommpay CCO recaps 2026's landmark payments regulation",
+          "url": "https://thefintechtimes.com/payments/ecommpay-cco-recaps-2026s-landmark-payments-regulation",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2027-01-01T14:47:02+00:00",
+          "summary": "Ecommpay CCO recaps 2026's landmark payments regulation ai_editor Tue, 22 Dec 2026 - 05:28",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "d444e76c80d6",
+          "title": "Fasqon secures €1m anchor investment for AI-native neobank launch",
+          "url": "https://thefintechtimes.com/banking/fasqon-secures-eur1m-anchor-investment-ai-native-neobank-launch",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2027-01-01T12:32:02+00:00",
+          "summary": "Fasqon secures €1m anchor investment for AI-native neobank launch ai_editor Tue, 22 Dec 2026 - 05:28",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "43f6748a8ecd",
+          "title": "UK cyberattacks hit record high in 2026 – FT",
+          "url": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "section": "fintech-taxtech",
+          "author": "",
+          "published": "2026-12-31T09:00:00+00:00",
+          "summary": "Financial Times research found that there were 241 material cyber incident reports to the FCA in the first 11 months of 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "e4d62fd22638",
+          "title": "Is Kalshi stacked against the little guy?",
+          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Connie Loizos",
+          "published": "2026-12-30T18:49:46+00:00",
+          "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "ba6355a43ad8",
+          "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+          "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-16T22:40:04+00:00",
+          "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "tax-policy",
+      "title": "Tax News & Policy Updates",
+      "kicker": "The Tax Desk",
+      "articles": [
+        {
+          "id": "78dbf031b773",
+          "title": "Limitation on Deduction for Business Interest Expense",
+          "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26615/limitation-on-deduction-for-business-interest-expense",
+          "source": "Federal Register – IRS",
+          "section": "tax-policy",
+          "author": "Treasury Department, Internal Revenue Service",
+          "published": "2026-12-31T05:00:00+00:00",
+          "summary": "This document contains final and temporary regulations regarding the limitation on the deduction for business interest expense.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "f4ea96e3097e",
+          "title": "2026: From demanding the impossible to reshaping the global tax system",
+          "url": "https://taxjustice.net/2026/12/16/2026-from-demanding-the-impossible-to-reshaping-the-global-tax-system/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Bemnet Agata",
+          "published": "2026-12-16T07:00:00+00:00",
+          "summary": "As 2026 draws to a close, the struggle over who gets to write the rules of the global economy, who contributes to public revenues and who benefits from them has rarely been more consequential.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "3a4e41fdc698",
+          "title": "Rudolf Elmer: the Rebirth of Swiss Banking Secrecy",
+          "url": "https://taxjustice.net/2026/12/14/rudolf-elmer-the-rebirth-of-swiss-banking-secrecy/",
+          "source": "Tax Justice Network",
+          "section": "tax-policy",
+          "author": "Naomi Fowler",
+          "published": "2026-12-14T18:49:33+00:00",
+          "summary": "We’ve written previously about whistleblower Rudolph Elmer and his offshore experiences. In Switzerland, as in various secrecy jurisdictions, breaking bank secrecy is deemed a criminal offence, incurring penalties that include imprisonment and fines.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "31ead265c947",
+          "title": "Illustrating the Fiscal Costs of Waiting to Address the Debt",
+          "url": "https://taxfoundation.org/blog/delaying-deficit-reduction-national-debt/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "William McBride",
+          "published": null,
+          "summary": "Rising US federal debt and the projected insolvency of the major trust funds for Social Security and Medicare in 2032 make large tax increases more likely in the coming years if not in 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "6affb231ea46",
+          "title": "Effective Tax Rates Have Moved Closer to Statutory Rates",
+          "url": "https://taxfoundation.org/blog/global-effective-tax-rates-statutory/",
+          "source": "Tax Foundation",
+          "section": "tax-policy",
+          "author": "Daniel Bunn",
+          "published": null,
+          "summary": "Backward-looking effective tax rates, as measured in country-by-country data, have increased in recent years, and the gap between statutory rates and effective rates narrowed by 2.8 percentage points between 2018 and 2023.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        }
+      ]
+    },
+    {
+      "id": "product-analysis",
+      "title": "Product Management & Business Analysis",
+      "kicker": "The Craft",
+      "articles": [
+        {
+          "id": "65db0159a29e",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/year-of-the-product-model/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-12-26T18:48:05+00:00",
+          "summary": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "4d0704235b36",
+          "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+          "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-16T14:05:00+00:00",
+          "summary": "Reading an article is the easy part. The hard part is figuring out what it means for your team, your product and your week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "2f866395d9ad",
+          "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+          "url": "https://www.producttalk.org/where-discovery-starts/",
+          "source": "Product Talk",
+          "section": "product-analysis",
+          "author": "Teresa Torres",
+          "published": "2026-12-16T14:00:00+00:00",
+          "summary": "When it comes to the discovery habits, something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "a1cc06fede89",
+          "title": "Is Scrum Still Relevant for Product Managers?",
+          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-12-14T08:55:52+00:00",
+          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "21f59dea13c6",
+          "title": "AI and the Future of the Product Role",
+          "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+          "source": "Silicon Valley Product Group",
+          "section": "product-analysis",
+          "author": "Marty Cagan",
+          "published": "2026-11-06T01:02:22+00:00",
+          "summary": "NOTE: This is a narrative form of a keynote for the 2026 Product Leader Summit. Overview Most people in the industry realize that the job definition and responsibilities of the people in the product role can vary widely across companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "business-trends",
+      "title": "Emerging Business Trends & New Vocabulary",
+      "kicker": "Ideas & Idioms",
+      "articles": [
+        {
+          "id": "91321435727a",
+          "title": "Five ways climate tech will grow in 2027",
+          "url": "https://www.fastcompany.com/91661934/five-ways-climate-tech-will-change-in-2027",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Adele Peters",
+          "published": "2027-01-01T23:00:00+00:00",
+          "summary": "After two years of political headwinds and a wave of clean energy project cancellations, climate tech lost some of the buzz that surrounded it just a few years ago.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "141e9de57286",
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Aisha Malik",
+          "published": "2027-01-01T18:00:00+00:00",
+          "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "5090f6b18d17",
+          "title": "SPACs are back, and robot makers are lining up to use them",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Kirsten Korosec",
+          "published": "2027-01-01T17:00:00+00:00",
+          "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "2b6cb97cba42",
+          "title": "What’s open and closed on New Year’s Day 2027? Fast food, groceries, CVS, Walmart, Costco, and more",
+          "url": "https://www.fastcompany.com/91663686/whats-open-and-closed-on-new-years-day-2027-fast-food-groceries-walmart-costco-and-more",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Shannon Cudd",
+          "published": "2027-01-01T11:26:00+00:00",
+          "summary": "The beauty of New Year’s Day is that the world pauses for a moment to dwell in possibility. There are fresh opportunities just around the corner for wonderful things to happen.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "ade397af5f39",
+          "title": "Energy bills rise for millions as price cap jumps by 26%",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2027-01-01T10:43:50+00:00",
+          "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "f98e7f950aef",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Business",
+          "section": "business-trends",
+          "author": "",
+          "published": "2027-01-01T04:10:27+00:00",
+          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "8020f86b46e2",
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Reuters",
+          "published": "2026-12-31T23:20:27+00:00",
+          "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada, but…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "c2b0ad074917",
+          "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+          "source": "The Guardian – Business",
+          "section": "business-trends",
+          "author": "Jillian Ambrose Energy correspondent",
+          "published": "2026-12-31T17:05:15+00:00",
+          "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – Business",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – India",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BBC News – World",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fast Company",
+      "site": "https://www.fastcompany.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Federal Register – IRS",
+      "site": "https://www.federalregister.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Finextra",
+      "site": "https://www.finextra.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Global Voices",
+      "site": "https://globalvoices.org",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "full_text": true
+    },
+    {
+      "name": "NPR News",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Product Talk",
+      "site": "https://www.producttalk.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Silicon Valley Product Group",
+      "site": "https://www.svpg.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Foundation",
+      "site": "https://taxfoundation.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Tax Justice Network",
+      "site": "https://taxjustice.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TechCrunch – Fintech",
+      "site": "https://techcrunch.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Fintech Times",
+      "site": "https://thefintechtimes.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Business",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Editorials",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Opinion",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – World",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    }
+  ],
+  "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
+    "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
+    "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
+    "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "Mind the Product: feed contained no entries",
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}

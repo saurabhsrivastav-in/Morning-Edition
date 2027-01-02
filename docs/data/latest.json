@@ -2,23 +2,23 @@
   "edition": {
     "name": "The Morning Ledger",
     "tagline": "A quiet read for a busy morning",
-    "date": "2027-01-01",
-    "date_long": "Friday, 1 January 2027",
+    "date": "2027-01-02",
+    "date_long": "Saturday, 2 January 2027",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2027-01-01T20:47+05:30",
+    "generated_at": "2027-01-02T05:29+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 43,
-    "reading_minutes": 16,
-    "source_count": 24,
+    "total_articles": 44,
+    "reading_minutes": 11,
+    "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "national-international": 10,
-      "editorials-opinion": 8,
-      "fintech-taxtech": 5,
-      "tax-policy": 8,
-      "product-analysis": 4,
+      "editorials-opinion": 7,
+      "fintech-taxtech": 6,
+      "tax-policy": 5,
+      "product-analysis": 8,
       "business-trends": 8
     },
     "keywords": [
@@ -27,39 +27,35 @@
         "count": 6
       },
       {
-        "term": "people",
+        "term": "product",
+        "count": 6
+      },
+      {
+        "term": "trump",
         "count": 5
+      },
+      {
+        "term": "found",
+        "count": 4
       },
       {
         "term": "start",
         "count": 4
       },
       {
-        "term": "product",
-        "count": 4
-      },
-      {
-        "term": "donald trump",
+        "term": "strikes",
         "count": 3
       },
       {
-        "term": "fresh",
+        "term": "iran",
         "count": 3
       },
       {
-        "term": "north",
+        "term": "since",
         "count": 3
       },
       {
-        "term": "public",
-        "count": 3
-      },
-      {
-        "term": "president",
-        "count": 3
-      },
-      {
-        "term": "kashmir avalanche",
+        "term": "indian-administered kashmir",
         "count": 2
       },
       {
@@ -67,7 +63,11 @@
         "count": 2
       },
       {
-        "term": "looking ahead",
+        "term": "leader column",
+        "count": 2
+      },
+      {
+        "term": "guardian leader",
         "count": 2
       }
     ],
@@ -103,22 +103,22 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,018.00",
-        "change_pct": -2.96,
+        "display": "47,386.00",
+        "change_pct": -3.93,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,613.35",
-        "change_pct": -0.98,
+        "display": "1,549.79",
+        "change_pct": -2.98,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Liquidity",
-    "definition": "The ease with which an asset, security, or commodity can be converted into ready cash without affecting its market price.",
+    "term": "Arbitrage",
+    "definition": "The simultaneous purchase and sale of an asset in different markets to profit from a difference in the price.",
     "source": "The Morning Ledger glossary"
   },
   "dictionary_word": {
@@ -136,97 +136,97 @@
       "kicker": "The World Today",
       "articles": [
         {
-          "id": "36748b06189f",
-          "title": "Fresh snowfall to affect Kashmir, as coldwave tightens grip over north India",
-          "url": "https://indianexpress.com/article/india/amid-gurez-avalance-rescue-imd-issues-orange-alert-for-7-jk-districts-warns-of-fresh-snowfall-via-back-to-back-western-disturbances-11029879/",
-          "source": "The Indian Express – India",
-          "section": "national-international",
-          "author": "",
-          "published": "2027-01-01T15:00:49+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "a0071b49a6ec",
-          "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
-          "source": "Al Jazeera",
-          "section": "national-international",
-          "author": "",
-          "published": "2027-01-01T14:57:25+00:00",
-          "summary": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 13
-        },
-        {
-          "id": "acdf8c2b71eb",
-          "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+          "id": "064f15eaf4db",
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
           "source": "NPR News",
           "section": "national-international",
-          "author": "Anastasia Tsioulcas",
-          "published": "2027-01-01T14:44:40+00:00",
-          "summary": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.",
+          "author": "NPR Staff",
+          "published": "2027-01-01T23:48:46+00:00",
+          "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 28
+          "words": 21
         },
         {
-          "id": "5f56ac593b44",
-          "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
-          "source": "The Guardian – World",
-          "section": "national-international",
-          "author": "Rory Carroll",
-          "published": "2027-01-01T13:24:26+00:00",
-          "summary": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island Raúl Castro has expressed confidence that Cubans can “overcome all obstacles” in his first public statement since the US military strikes on Havana.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
-          "id": "02eb53c2e05f",
-          "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "id": "c61786dbb891",
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – World",
           "section": "national-international",
           "author": "",
-          "published": "2027-01-01T13:10:09+00:00",
-          "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+          "published": "2027-01-01T23:42:46+00:00",
+          "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 17
         },
         {
-          "id": "4ad020d510fc",
-          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-          "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-          "source": "NPR News",
+          "id": "0e73b417719d",
+          "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+          "source": "Al Jazeera",
           "section": "national-international",
-          "author": "Brittney Melton",
-          "published": "2027-01-01T12:23:19+00:00",
-          "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+          "author": "",
+          "published": "2027-01-01T23:14:56+00:00",
+          "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 32
+          "words": 17
+        },
+        {
+          "id": "7722bf157da0",
+          "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+          "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – India",
+          "section": "national-international",
+          "author": "",
+          "published": "2027-01-01T22:23:24+00:00",
+          "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "b03f61a69359",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "section": "national-international",
+          "author": "",
+          "published": "2027-01-01T22:20:53+00:00",
+          "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "bd3b61cbfe22",
+          "title": "South African journalist Paula Slier discusses gender-based harassment and online abuse",
+          "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/",
+          "source": "Global Voices",
+          "section": "national-international",
+          "author": "Guest Contributor",
+          "published": "2027-01-01T20:51:15+00:00",
+          "summary": "A 2020 survey by UNESCO and the International Center for Journalists (ICFJ) found that nearly one in five women journalists surveyed said they'd received threats of sexual violence.",
+          "full_html": "<p><em>‘I don&#x27;t want to become a journalist who only engages with those who share my opinions.’</em></p><p>Originally published on <a href=\"https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/\">Global Voices</a></p><p>Paula Slier reporting from the frontline in eastern Ukraine in 2014. This photograph subsequently circulated online with a misleading caption. Photo by Sam Henderson. Used with permission.</p>\n<p><em>This post by Paula Slier is part of Global Voices’ January 2027 Spotlight series, “<a href=\"https://globalvoices.org/special/independent-journalism/\">Independent journalism</a>.” In this Spotlight, Global Voices celebrates the independent journalism that keeps governments and institutions accountable and examines the growing threats it faces. You can support this coverage by donating </em><a href=\"https://globalvoices.org/2026/11/26/support-global-voices-january-spotlight-independent-journalism/\"><em>here</em></a><em>.</em></p>\n<p>I was 18 years old when I plucked up the courage to phone a television producer and ask for a job. Fortunately for me, the woman who answered was Helen Heldenmuth, a South African drama teacher and television producer who would give me my first break in broadcasting — and elocution lessons. My South African vowels, she decided, needed almost as much work as my television skills.</p>\n<p>I’ve always tried to pay forward Helen’s kindness by making time for people who reach out to me. In the days when readers and viewers used to phone the newsroom, I would take their calls. When email came along, I made a point of replying personally, even when someone was critical of my reporting.</p>\n<h3><strong>Technology has made it easier to communicate, but has it made us better listeners?</strong></h3>\n<p>It was only when I started receiving death threats that I began reconsidering this approach. Instinctively, I knew better than to respond, but over the years I’ve become more reluctant to engage with people online, not because I mind being challenged, but because I’m increasingly unsure whether the person contacting me is genuinely interested in hearing what I have to say. And that’s a pity, because some of the most interesting conversations I’ve had have been with readers and viewers who disagree with my reporting. They often draw my attention to something I’ve overlooked or prompt me to look at a story differently.</p>\n<p>Technology has made it easier than ever to communicate with each other, but has it made us any better at listening? We can now express an opinion on an article before we’ve even finished reading it or share a video without knowing the context in which it was filmed. I worry that we’re increasingly mistaking reaction for engagement.</p>\n<p>Those reactions can quickly turn into personal attacks. And while both male and female journalists experience online intimidation, the abuse directed at women often has a sexual or gendered dimension. In a <a href=\"https://www.unesco.org/en/articles/unescos-global-survey-online-violence-against-women-journalists?utm_source=chatgpt.com\">2020 survey by UNESCO and the International Center for Journalists (ICFJ)</a>, nearly one in five women journalists surveyed said they’d received threats of sexual violence.</p>\n<h3>What happens when the fear of abuse begins to influence which stories journalists choose to cover?</h3>\n<p>A <a href=\"https://www.icfj.org/sites/default/files/2024-05/ICFJ_BigData_SouthAfrica_DailyMaverick.pdf?utm_source=chatgpt.com\">2024 ICFJ study</a> found that <a href=\"https://en.wikipedia.org/wiki/Ferial_Haffajee\">Ferial Haffajee</a>, a journalist at the South African news publication Daily Maverick, had begun avoiding certain reporting topics to reduce her exposure to online abuse.</p>\n<p>And the problem appears to be getting worse. A <a href=\"https://www.unesco.org/en/articles/new-global-report-reveals-growing-impact-online-violence-women-journalists?utm_source=chatgpt.com\">2026 report</a> for UN Women, produced in partnership with UNESCO and ICFJ, found that 45 percent of women journalists and media workers surveyed said they’d censored themselves on social media because of online violence, compared with 30 percent in the 2020 survey. More than one in five reported self-censorship at work.</p>\n<p>In my more than 35 years as a journalist, there have been occasions when I’ve thought twice about explaining a particular point of view because I’ve anticipated the backlash. In covering the war in Ukraine, for example, I’ve sometimes hesitated to explain the Russian perspective to audiences sympathetic to Ukraine.</p>\n<p>I remember my four-year-old niece phoning me while I was reporting in Moscow. When I told her where I was, she asked, “What are you doing in that naughty country?” I was struck by how someone so young had already formed an impression of an entire country. Surely part of our job as journalists is to help people understand why others think the way they do, irrespective of whether we agree with them. Explaining a position is not the same as endorsing it. </p>\n<p>I’ve learned how easily that distinction can be lost. In 2014, while embedded with pro-Russian fighters in eastern Ukraine, I was photographed covering my ears and grimacing as Grad rockets were fired. The image subsequently circulated online with a rather different interpretation of my facial expression: the caption claimed I was laughing while Ukrainian soldiers were being killed. I received threats of rape and murder, and even my family in South Africa became a target.</p>\n<p>War correspondent Paula Slier during a reporting assignment in Ukraine. Photo by Sam Henderson. Used with permission.</p>\n<h3>The stories we might never hear about</h3>\n<p>When an article is censored or removed, there’s often some record of it, but how does the public know about a story that was never pursued in the first place?</p>\n<p>It’s not just the stories journalists might shy away from that concern me. It’s also the stories we might never hear about if we become less accessible to the public. Some of my best stories have come about because someone felt comfortable enough to contact me. Following the crash of a Flydubai passenger plane in 2016, a former pilot with the airline approached me with allegations about crew fatigue. He supported his claims with documents, and once we’d broadcast <a href=\"https://blogs.timesofisrael.com/the-flydubai-story-i-havent-forgotten/?utm_source=chatgpt.com\">our investigation</a>, other pilots contacted me with accounts of their own experiences. The airline maintained that its rosters complied with authorized flying-duty regulations.</p>\n<h3>How do we protect journalists without making them less accessible to the public?</h3>\n<p>I think there are some lessons we can draw from war reporting. Before heading into a war zone, my colleagues and I spend considerable time discussing what could go wrong. We assess potential threats, establish communication procedures and agree on what to do in an emergency. The idea, after all, is to come back with a story.</p>\n<p>We don’t wait until someone gets injured to have these conversations. Why should online safety be any different? I would encourage newsrooms to agree in advance on who will monitor the online response, how threats will be assessed, and what action will be taken if the reporter or her family is targeted.</p>\n<p>The Committee to Protect Journalists (CPJ) already provides <a href=\"https://cpj.org/2022/07/editors-checklist-protecting-staff-and-freelancers-against-online-abuse/?utm_source=chatgpt.com\">guidelines for editors</a> on preparing staff and freelancers for online abuse. I’d like to see online safety become as much a part of editorial discussions as a story’s angle or deadline. The aim should be to help journalists pursue important stories, not to give editors another reason to abandon them.</p>\n<p>Publications should also make their policies on online harassment clear to readers. I’m certainly not suggesting that journalists should be spared criticism. We get things wrong, sometimes spectacularly, and people have every right to tell us so, but I should be able to have an uncomfortable conversation with someone about my reporting without having to worry about the safety of my family.</p>\n<p>South Africa’s <a href=\"https://justice.gov.za/legislation/constitution/chp02.html?utm_source=chatgpt.com\">Constitution</a> protects not only freedom of the press but also the freedom to receive or impart information or ideas. As journalists, we’re often vocal about our right to report. We should be just as vocal about the public’s right to be informed.</p>\n<p>Which brings me back to Helen. She died in 2019, and I sometimes wonder what would have happened had she been too busy, too wary or simply too tired of dealing with strangers to take that phone call from an 18-year-old.</p>\n<p>More than three decades later, I still believe in making time for people, particularly those who disagree with me. I don’t want to become a journalist who only engages with those who share my opinions.</p>\n<p>We may never know how many stories have gone untold because of online intimidation. How many of them might have begun with a simple conversation?</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/guest-contributor/\">Guest Contributor</a></strong>",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "words": 1309
         },
         {
           "id": "e044c17659b4",
-          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+          "title": "Kashmir avalanches kill at least 72 people",
           "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – India",
           "section": "national-international",
           "author": "",
-          "published": "2027-01-01T11:53:42+00:00",
+          "published": "2027-01-01T18:29:39+00:00",
           "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
           "full_html": null,
           "license": "",
@@ -234,18 +234,18 @@
           "words": 19
         },
         {
-          "id": "d76612bd304d",
-          "title": "In pictures: World rings in new year with spectacular celebrations",
-          "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
+          "id": "7fd5a8f3e528",
+          "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+          "source": "NPR News",
           "section": "national-international",
-          "author": "",
-          "published": "2027-01-01T11:47:07+00:00",
-          "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+          "author": "The Associated Press",
+          "published": "2027-01-01T17:24:12+00:00",
+          "summary": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 19
+          "words": 29
         },
         {
           "id": "04cdca0372d5",
@@ -254,7 +254,7 @@
           "source": "The Guardian – World",
           "section": "national-international",
           "author": "Rachel Savage",
-          "published": "2027-01-01T10:45:20+00:00",
+          "published": "2027-01-01T15:49:49+00:00",
           "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to…",
           "full_html": null,
           "license": "",
@@ -262,18 +262,18 @@
           "words": 45
         },
         {
-          "id": "f1ea7780d299",
-          "title": "Women in North Macedonia demand justice as femicides expose institutional failures",
-          "url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures/",
-          "source": "Global Voices",
+          "id": "373e716566ca",
+          "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+          "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+          "source": "The Guardian – World",
           "section": "national-international",
-          "author": "Kristina Hadzi-Vasileva",
-          "published": "2027-01-01T08:04:41+00:00",
-          "summary": "After seven femicides in 2026, a protest movement in North Macedonia demands justice, accountability and stronger protections against gender-based violence. But as demonstrations grow, controversial amendments proposed by ruling-party lawmakers have derailed legislative reforms.",
-          "full_html": "<p><em>A wave of femicides has sparked protests, while legal protections become a battleground over gender rights</em></p><p>Originally published on <a href=\"https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures/\">Global Voices</a></p><a href=\"https://globalvoices.org/wp-content/uploads/2026/12/20261108_122509-scaled.jpg\"></a><p>“We will not disappear” banner in front of the Parliament in Skopje at the November 8, 2026 protest against gender-based violence. Photo by Global Voices. <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p>“We will not disappear! We will not disappear! We will not disappear!”</p>\n<p>This is the chant resonating from the streets in Skopje, North Macedonia, on November 25, 2026, as <a href=\"https://meta.mk/protesten-marsh-protiv-nasilstvoto-vrz-zhenite-pred-mvr-napraven-grob-za-59-zhrtvi-na-femicid/\">hundreds protested against gender-based violence and lack of justice for victims</a>. The protest was organized by the informal women’s solidarity network Nitu edna povekje (Not One More) and joined by many activists, survivors, and angry citizens. </p>\n<p>Demonstrators were outraged because in the first 11 months of 2026,<a href=\"https://www.slobodenpecat.mk/en/zabrana-za-priblizhuvanje-na-hartija-femicid-vo-realnosta-shto-otkriva-pravniot-proces-pred-ubistvoto-na-biljana-vo-bogdanci/\"> seven femicides occurred within the country</a> of 1.8 million people, an increase compared to six femicides the previous year. The public was not just angry that seven women were killed — it was the brutality of the murders. In one case, a 17-year-old girl was burned, with the perpetrator committing suicide afterward, and in another, a young mother, Ivana, <a href=\"https://meta.mk/en/in-this-society-women-are-left-on-their-own-to-prove-themselves-to-protect-themselves-and-to-seek-help-in-vain/\">jumped from a balcony</a> together with her 6-year-old daughter, Katja, to escape violence <a href=\"https://meta.mk/stojanche-jovanovski-e-osuden-na-12-godini-zatvor-za-nasilstvoto-i-smrtta-na-ivana-i-katja/\">from her partner</a>. </p>\n<p>Two additional cases of brutal gender-based violence further stirred public rage<b>. </b></p>\n<a href=\"https://globalvoices.org/wp-content/uploads/2026/12/20261108_123731-scaled.jpg\"></a><p>“We will not disappear” banner in front of the Ministry of Justice in Skopje at the November 8, 2026, protest against gender-based violence. Photo by Global Voices. <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p>On November 10, 2026, a <a href=\"https://meta.mk/kje-odgovara-bitolchanecot-koj-ja-tepal-i-maltretiral-svojata-21-godishna-partnerka/\">21-year-old woman from Bitola was assaulted by her partner</a> at his home. He strangled her, covered her mouth and nose, and repeatedly punched and slapped her. In her statement, she reported that she had been subjected to continuous physical and psychological abuse and death threats for approximately a year and a half. The perpetrator was brought to the police station but then <a href=\"https://sdk.mk/index.php/dopisna-mrezha/od-zatvorski-pushten-vo-kuken-pritvor-bitolchanetsot-koja-pretepa-devojka-si-i-izbega-preku-prozorets-od-politsiskata-stanitsa/\">escaped through an open window</a>. After five days, he turned himself in and was detained. Yet, once the trial began, the court allowed him to be <a href=\"https://kanal5.com.mk/obvinitelstvoto-bara-vrakjanje-vo-zatvor-na-nasilnikot-od-bitola-majkata-na-zhrtvata-stravuva-za-zhivotot-na-kjerkata/a775713\">transferred to house arrest</a>.  </p>\n<p>Five days later, on November 15, 2026, a young woman from Ohrid was brutally beaten unconscious and thrown out of a vehicle onto the street by her partner. <a href=\"https://meta.mk/en/north-macedonia-women%e2%80%99s-rights-groups-call-for-pre-trial-detention-of-suspect-in-ohrid-domestic-violence-case/\">The case provoked strong public reactions</a> and protests because of the court’s initial decision to allow the suspect to remain at liberty pending trial. As a result, the first-ever peaceful protest took place in Ohrid. Authorities overturned the decision under intense public pressure, and the perpetrator was detained. However, on December 22, the <a href=\"https://sdk.mk/index.php/dopisna-mrezha/kristijan-koraboski-pushten-vo-kuken-pritvor-sudeneto-odlozheno-oti-odbranata-dostavi-dve-novi-veshtachena/\">Court granted him house arrest,</a> which his family celebrated by posting <a href=\"https://www.facebook.com/photo.php?fbid=10246029305806632&amp;set=a.10206993089605624&amp;type=3&amp;mibextid=wwXIfr&amp;rdid=2ejRjc2Lm32CucGd&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1ANDUPzT9B%2F%3Fmibextid%3DwwXIfr#\">photos of a house party</a>, as <a href=\"https://racin.mk/makedonija/foto-advokatot-na-koraboski-slaveshe-so-nie-sme-shampioni-po-osloboduvaneto-od-pritvor/\">his lawyer posted the song “We Are the Champions”</a> by Queen.</p>\n<p><a href=\"https://sdk.mk/index.php/dopisna-mrezha/svedotsite-na-obvinetiot-koraboski-zboruvaa-za-negovite-povredi-zakanite-i-doaganeto-na-pretepanata-sara-gorgieska-vo-nivniot-dom-veshtakot-reche-deka-imala-akutna-reaktsija-na-ekstremen-stres/\">The trials for both cases are ongoing</a>.</p>\n<p>Each incident is being prosecuted as a bodily injury offense rather than attempted murder, <a href=\"https://meta.mk/en/north-macedonia-women%e2%80%99s-rights-groups-call-for-pre-trial-detention-of-suspect-in-ohrid-domestic-violence-case/\">raising concern among women&#x27;s rights groups</a>. In the first case, the offense has been classified as bodily injury in the context of domestic violence, which carries a more severe statutory penalty of six months to three years’ imprisonment, compared with ordinary bodily injury, for which a fine may be imposed.</p>\n<p>Both November cases have been further marred by a series of troubling developments that raise concerns about institutional integrity, secondary victimization, and potential judicial interference. These include alleged pressure on the victims’ families to withdraw their complaints, counter-complaints filed by the alleged perpetrators against the victims, and the police summoning the mother of one of the victims for an “informative interview” after she spoke publicly at a protest. Particularly concerning are <a href=\"https://frontline.mk/2026/11/16/sara-e-vo-bolnica-osomnicheniot-na-sloboda-instituciite-mora-da-odgovorat-na-serioznite-obvinuva-a/\">allegations that the family of one of the accused</a>, reportedly with close ties to the ruling political party and members occupying senior institutional positions, sought to influence medical professionals to alter the victim’s medical records to downplay the severity of her injuries.</p>\n<h3>Six demands and political backlash</h3>\n<p>Protestors offered the government<a href=\"https://meta.mk/en/not-one-more-gives-institutions-in-north-macedonia-until-december-10-to-act-on-six-demands-to-prevent-violence-and-femicide/\"> six demands to strengthen protections for women and hold perpetrators accountable</a>, with a deadline of December 10. The requests included: </p>\n<ul>\n<li>Urgent adoption of legislative amendments to strengthen protection against violence, particularly amendments to the Law on the Prevention of and Protection from Violence against Women and Domestic Violence, which have been sitting in parliament since August. </li>\n<li>Effective coordination between the police, social protection services, the judiciary, and all other institutions responsible for prevention and protection.</li>\n<li>An allocation of 200 million Macedonian denars (roughly USD 3,473,800) in the 2027 State Budget for the protection and support of victims of violence.</li>\n<li>More transparency in parliamentary oversight hearings on gender-based violence.</li>\n<li>The withdrawal of all regressive amendments to the laws on primary and secondary education (which mainly focused on taking out the terms gender and gender identity), textbooks, and all other relevant educational tools and programs</li>\n<li>And the immediate establishment of individual and institutional accountability for all unresolved cases of femicide.</li>\n</ul>\n<p>As the deadline grew closer, it became clear that parliament had no intention of acting on the requests. As the December 10 protest played out, three female <a href=\"https://meta.mk/en/sdsm-withdraws-proposed-law-on-protection-from-violence-against-women-after-vmro-dpmne-files-amendments-that-would-allow-violence-to-be-justified-by-tradition-and-religion/\">ruling party MPs submitted 11 new amendments to the Law on the Prevention of and Protection from Violence against Women and Domestic Violence</a> and scheduled a parliamentary hearing session for the following day.</p>\n<a href=\"https://globalvoices.org/wp-content/uploads/2026/12/20261108_131501-scaled.jpg\"></a><p>Protest against gender-based violence in front of the Ministry of Education and Science in Skopje, November 8, 2026. Photo by Global Voices. <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p>The next day, <a href=\"https://trn.mk/zakon-protiv-nasilstvo-bez-rodovo-nasilstvo-i-so-alibi-za-roditelski-stavovi/\">online media outlet TRN.mk revealed</a> that in the weeks preceding the parliamentary discussion of the long-awaited legislative reforms, the anti-gender association Roditelski Front (Parents’ Front), which is<a href=\"https://prizma.mk/strumitsa-kako-resursen-tsentar-za-antirodovite-dvizhena/\"> closely connected to the Macedonian Orthodox Church</a>, intensified its lobbying efforts, releasing open letters to senior political representatives and demanding revisions to the proposed legislation. On December 10, several of the organization’s demands were incorporated into 11 amendments submitted by MPs from the ruling VMRO-DPMNE. The proposals sought to remove references to gender-based violence; introduce undefined ideological eligibility criteria for professionals working with victims; and exempt certain expressions of parental religious, moral, and traditional beliefs from the definition of violence.</p>\n<p>The controversy ultimately led to a heated parliamentary public hearing and ended with the opposition withdrawing the legislative proposal. As a result, legislation intended to strengthen the protection of victims became another battleground in the country’s anti-gender campaign, leaving urgently needed reforms unadopted.</p>\n<p>These developments mark a deeply troubling shift, as victims of violence have effectively become casualties of the anti-gender movement’s ideological agenda. At a time when women are demanding greater safety, accountability and effective institutional protection, anti-gender actors are seeking to eradicate the concept of gender from the legislative framework. Yet it is precisely the gender-based approach that enables institutions to recognize violence against women for what it is: a manifestation of unequal power relations, systemic discrimination, and deeply entrenched social inequalities, rather than a series of isolated incidents. Additionally, there is strong potential for abusive conduct under the guise of morality, parental discipline, religion, and tradition to be legitimized.  </p>\n<p>Another opposition party member of parliament, Monika Zajkova from the Liberal Democratic Party (LDP), also, for the third time, <a href=\"https://portalb.mk/kuvendi-nuk-e-miratoi-per-here-te-trete-propozimin-e-monika-zajkoves-per-byzylyke-elektronike-per-dhunuesit/\">submitted a separate bill</a> proposing the introduction of electronic monitoring bracelets for people suspected of violence who are subject to restraining orders. The devices would allow police to monitor their movements and detect possible violations of orders prohibiting them from approaching victims. <a href=\"https://www.slobodenpecat.mk/en/elektronskite-alki-za-nasilnicite-tretpat-ne-pominaa-vo-sobranieto/\">The bill was not passed</a>.</p>\n<p>The proposed amendments to North Macedonia’s Law on the Prevention of and Protection from Violence against Women and Domestic Violence deepened public divisions, with governing and opposition parties repeatedly trading accusations in public. </p>\n<p>The dispute also reached the European Parliament, where Swedish MEP Abir Al-Sahlani<a href=\"https://www.europarl.europa.eu/plenary/en/vod.html?mode=unit&amp;playerEndTime=20261214-17%3A30%3A57&amp;playerStartTime=20261214-17%3A29%3A40&amp;vodLanguage=EN#\"> called</a> for an urgent response to the 11 amendments during a December 14 <a href=\"https://www.europarl.europa.eu/plenary/en/vod.html?mode=unit&amp;playerEndTime=20261214-17%3A30%3A57&amp;playerStartTime=20261214-17%3A29%3A40&amp;vodLanguage=EN#\">plenary session</a>. She <a href=\"https://www.koha.mk/en/al-sahlani-kerkon-reagim-nga-brukseli-dhe-ppe-ja-per-amendamentet-e-vmro-dpmne-se-ne-ligjin-per-dhunen-ne-familje/\">argued </a>that the proposals would undermine women’s rights and shield perpetrators of violence, and stressed that North Macedonia, as an EU candidate country, must ensure effective protection for women. She urged the President of the European Parliament to contact the Speaker of North Macedonia’s Parliament and called on the European People’s Party (EPP) to investigate the actions of VMRO-DPMNE, an associate member of the EPP. </p>\n<p>On December 19, a government spokesperson, who is also leading the ruling party’s women’s caucus, <a href=\"https://360stepeni.mk/vmro-dpmne-ke-go-vrati-vo-sobraniska-protsedura-zakonot-za-zashtita-od-semejno-nasilstvo-koj-beshe-prethodno-podnesen-veli-miteva/\">announced </a>that VMRO-DPMNE would initiate a new parliamentary procedure for legislation on domestic violence. She also disputed the opposition’s reasons for withdrawing its earlier proposal.</p>\n<p>On December 20, the Not One More initiative held its second <a href=\"https://meta.mk/gragjanskata-inicijativa-nitu-edna-povekje-organizira-vtor-zhenski-plenum-utre-vo-parkot-vera-jocikj/\">women&#x27;s plenum</a> in Skopje. Activists continued criticizing the amendments,<a href=\"https://telma.com.mk/%D0%B2%D0%B5%D1%81%D1%82%D0%B8/makedonija/nitu-edna-poveke-predupreduva-amandmanite-mozhat-da-ja-oslabat-zashtitata-na-zhenite/\"> expressing concern</a> that renewed proceedings could reintroduce the disputed provisions.</p>\n<h3><b>A rising trend of violence</b></h3>\n<p>Amid such turmoil in the country, the violence continues, with cases being reported daily. According to the <a href=\"https://www.sobranie.mk/preview?id=96f787a6-39d2-4e3e-9d5f-140b884e4c5a&amp;url=https://sp.sobranie.mk/sites/2023/materials/639318565567555230/Documents/639319894582891777.pdf&amp;method=GetDocumentContent\">official information submitted by the Ministry of Interior (MoI) to Parliament</a>, gender-based and domestic violence in the Republic of North Macedonia has recorded an alarming increase, both in the number and seriousness of reported cases.</p>\n<a href=\"https://globalvoices.org/wp-content/uploads/2026/12/20261125_184906-scaled.jpg\"></a><p>Protesters set up a mock gravestone reading “2017-2026 Here lie the bodies of 59 women victims of the institutions…” in front of the Ministry of Interior (MOI) in Skopje on November 25, 2026. Photo by Global Voices. <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p>Data from the MoI indicate that <a href=\"https://meta.mk/en/in-this-society-women-are-left-on-their-own-to-prove-themselves-to-protect-themselves-and-to-seek-help-in-vain/\">4,745 reports of domestic violence by women</a> (criminal offenses, misdemeanors and complaints combined) have been filed, with approximately 967 criminal complaints filed in the first ten months of 2025.</p>\n<p>Between January and October 2026, the <a href=\"https://metla.mk/en/news/domestic-violence-48-hours-law/\">MoI registered 1,897 incidents</a> related to domestic violence (an increase of over 70 percent compared with the previous year). A total of 1,450 criminal complaints were filed for 1,489 criminal offenses, and detention was ordered for 163 perpetrators. According to the MoI’s nine-month figures, over 80 percent of victims of criminal offenses are women, and over 92 percent of reported perpetrators are men.</p>\n<p>The Ministry of Social Policy, Demography and Youth, according to its published report for January–September 2025, obtained through the Centers for Social Work, recorded 1,290 newly reported victims of domestic violence in total, 672 perpetrators in total and 817 proposed temporary protection measures submitted by Centers for Social Work to the courts as well as 642 temporary protection measures imposed by the courts. There is no publicly available data for 2026 yet.</p>\n<a href=\"https://globalvoices.org/wp-content/uploads/2026/12/20261108_123407-scaled.jpg\"></a><p>November 8, 2026 protest against gender-based violence. Photo by Global Voices. <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p>According to joint data with the judicial authorities for the first ten months of 2026, a 270 percent increase in detention orders was recorded: <a href=\"https://360stepeni.mk/za-70-otsto-zgolemen-brojot-na-prijaveni-sluchai-na-semejno-nasilstvo-pokazhuva-analiza-na-mvr/\">163 detention orders were issued</a> for persons suspected of domestic violence,<a href=\"https://www.slobodenpecat.mk/policaec-usno-kje-mozhe-da-otstrani-nasilnik-od-doma-duri-i-ako-toj-e-gazda-na-imotot-najavi-toshkovski/\"> compared with 44 in 2025</a>. In addition, courts imposed 167 urgent and precautionary measures (removal of the perpetrator from the home and restraining orders).</p>\n<p>The Centers for Social Work, which are at the bedrock of victims’ protection (together with the police), also fall short in providing support for women victims. They face an acute shortage of professional staff (psychologists, social workers, and lawyers) and insufficient premises. <a href=\"https://dzr.mk/en/250821-insufficient-effectiveness-protection-system-women-victims-violence\">Existing shelters cover only 37 percent of actual needs</a>. In several cases, CSWs failed to develop individual safety plans for victims or monitor compliance with temporary protection measures. </p>\n<p>Despite the increased reporting of violence, a large number of women still feel reluctant to report the attacks and deal with the process. State Audit Office and the Ombudsman confirm that the protection mechanism suffers from chronic systemic shortcomings. There is still a lack of professional risk assessment upon initial contact with the victim. The women are met with distrust, and the police officers often treat reports as “disrupted family relationships” or complaints and advise the women to go home and calm down. They are especially reluctant to remove the perpetrator from the home despite the fact that the 2023 amendments to the Criminal Code (CC) allow this possibility. </p>\n<p>The Centers for Social Work, also one of the key links in the chain of victims’ protection and support, often let women down as they treat coercive control and repeated threats as private family disputes, underestimate the risk of escalating violence, and fail to help women access timely protection and specialist support.</p>\n<a href=\"https://globalvoices.org/wp-content/uploads/2026/12/20261125_175905-scaled.jpg\"></a><p>“We won&#x27;t give up. Not one more!” banner at November 25, 2026 protest against gender-based violence. Photo by Global Voices. <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p><a href=\"https://rm.coe.int/baseline-evaluation-report-on-north-macedonia/1680ac76ab\">A GREVIO report</a> on North Macedonia from 2023 <a href=\"https://www.coe.int/en/web/istanbul-convention/-/grevio-publishes-its-baseline-evaluation-report-on-north-macedonia\">notes </a>that the authorities need to focus their efforts on promoting change in the social and cultural patterns of citizens, including eradicating harmful traditional beliefs that contribute to women being perceived as inferior to men and therefore being subjected to violence. It also shows that such traditional views prevail among those who are supposed to protect survivors, leading to insufficient institutional responses to women’s reports of violence.</p>\n<p>Proceedings before prosecutors’ offices and courts are slow, with one to three years often passing between the report and the final judgment. During this period, <a href=\"https://esem.org.mk/sobirane-na-podatotsi-za-pristap-do-pravda/?lang=en\">victims are exposed to a high risk of revictimization</a>, and some perpetrators repeat the offense or escape law enforcement authorities. Moreover, courts still do not maintain unified electronic records of judgments concerning femicide and domestic violence.</p>\n<p><a href=\"https://www.slobodenpecat.mk/en/37-zatvorski-nasproti-79-uslovni-kazni-za-semejno-nasilstvo-vo-sudnica-stignuvaat-posledicite-od-propustite-na-drugite-institucii/\">Sentencing in domestic violence cases is often lenient</a>. Courts often impose minimum or suspended sentences for serious bodily injury, while an estimated 70–80 percent of bodily injury cases in the context of domestic violence reportedly result in suspended sentences or fines. Threats to safety and breaches of restraining orders likewise tend to draw suspended sentences, judicial warnings, or token fines.</p>\n<p>“How many women need to die so you start caring?” November 25, 2026, protest against gender-based violence in Skopje. Photo by Global Voices. <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p>Adding to the controversy, on December 10, International Human Rights Day, the Ministry of Interior, in cooperation with the International Police Association, launched a song and music video entitled “Crveno” (Red), performed by Lina Pejovska, as part of a campaign to raise awareness of domestic and gender-based violence. What was intended as a prevention initiative instead provoked widespread public outrage, particularly among the families of victims. The video contained scenes that the family of Ivana and her daughter Katja recognized as an apparent reconstruction of their tragedy (in this case with a happy ending), prompting them to <a href=\"https://meta.mk/en/the-family-of-ivana-and-katja-demands-the-withdrawal-of-the-ministry-of-interiors-video-and-a-public-apology/\">publicly condemn the use of their suffering and demand the video’s immediate withdrawal</a>. On December 12, the Ministry <a href=\"https://360stepeni.mk/po-reaktsiite-vo-javnosta-mvr-go-povlekuva-spotot-za-pesnata-tsrveno/\">removed the video from its official channels</a>, distancing itself from its content by stating that the artists had been granted full creative freedom. </p>\n<p>The controversy represents yet another disturbing example of the lack of a gender-sensitive, victim-centered and trauma-informed institutional approach to addressing violence against women.</p>\n<p>Taken together, these developments raise fundamental questions about institutions’ ability and willingness to ensure impartial proceedings, protect victims and their families from intimidation and retaliation, and uphold the principle that no individual is above the law, regardless of political connections or institutional influence.</p>\n<strong>Written by <a href=\"https://globalvoices.org/author/kristinahv/\">Kristina Hadzi-Vasileva</a></strong>",
-          "license": "CC BY 3.0",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "words": 2437
+          "author": "Ben Quinn Political correspondent",
+          "published": "2027-01-01T14:59:01+00:00",
+          "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         }
       ]
     },
@@ -282,6 +282,34 @@
       "title": "Editorials & Opinion",
       "kicker": "Opinion",
       "articles": [
+        {
+          "id": "bea80968eec1",
+          "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
+          "url": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
+          "source": "The Guardian – Editorials",
+          "section": "editorials-opinion",
+          "author": "Editorial",
+          "published": "2027-01-01T17:30:25+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "571eec72d6d0",
+          "title": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield",
+          "url": "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage",
+          "source": "The Guardian – Opinion",
+          "section": "editorials-opinion",
+          "author": "Steve Bloomfield",
+          "published": "2027-01-01T16:00:23+00:00",
+          "summary": "Midterm voters have constrained Trump at home – so now he looks to shape his legacy through adventurism on the world stage.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
         {
           "id": "e1fa9caa1569",
           "title": "Will the new year actually mean a new you? | Jess Harwood",
@@ -295,20 +323,6 @@
           "license": "",
           "license_url": "",
           "words": 17
-        },
-        {
-          "id": "fc94f3237bbf",
-          "title": "Ram Madhav: In 2027, the AI singularity is upon us",
-          "url": "https://indianexpress.com/article/opinion/columns/ram-madhav-in-2027-the-ai-singularity-is-upon-us-11029781/",
-          "source": "The Indian Express – Opinion",
-          "section": "editorials-opinion",
-          "author": "Ram Madhav",
-          "published": "2027-01-01T14:00:03+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "b1cd0129259c",
@@ -325,20 +339,6 @@
           "words": 44
         },
         {
-          "id": "b7d882a31e8b",
-          "title": "Amitabh Mattoo on Gurez avalanche: Buried in the snow, a village India could not hear",
-          "url": "https://indianexpress.com/article/opinion/columns/gurez-avalanche-buried-snow-a-village-india-could-not-hear-11029628/",
-          "source": "The Indian Express – Opinion",
-          "section": "editorials-opinion",
-          "author": "Amitabh Mattoo",
-          "published": "2027-01-01T11:56:06+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
           "id": "fb015ffa61d5",
           "title": "The Guardian view on social care: the cruel lottery of growing old | Editorial",
           "url": "https://www.theguardian.com/commentisfree/2026/dec/31/the-guardian-view-on-social-care-the-cruel-lottery-of-growing-old",
@@ -351,20 +351,6 @@
           "license": "",
           "license_url": "",
           "words": 16
-        },
-        {
-          "id": "e883392e0696",
-          "title": "The Guardian view on loneliness: we ignore the need for social connection at our peril | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril",
-          "source": "The Guardian – Editorials",
-          "section": "editorials-opinion",
-          "author": "Editorial",
-          "published": "2026-12-30T17:30:26+00:00",
-          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at growing concerns about young people who lack friends When Zadie Smith published Swing Time a decade ago, it confirmed friendship’s place in the literary zeitgeist.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         },
         {
           "id": "20490e05be29",
@@ -402,6 +388,20 @@
       "kicker": "Technology & Money",
       "articles": [
         {
+          "id": "33892f5ba387",
+          "title": "After a year of announcements, stablecoins face a volume test",
+          "url": "https://thefintechtimes.com/payments/after-year-announcements-stablecoins-face-volume-test",
+          "source": "The Fintech Times",
+          "section": "fintech-taxtech",
+          "author": "ai_editor",
+          "published": "2027-01-01T16:02:02+00:00",
+          "summary": "After a year of announcements, stablecoins face a volume test ai_editor Wed, 23 Dec 2026 - 17:00",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
           "id": "4fad13202e0c",
           "title": "Ecommpay CCO recaps 2026's landmark payments regulation",
           "url": "https://thefintechtimes.com/payments/ecommpay-cco-recaps-2026s-landmark-payments-regulation",
@@ -430,20 +430,6 @@
           "words": 16
         },
         {
-          "id": "8fdd2371f7cf",
-          "title": "iGaming payment leaders more sceptical of Pay by Bank than peers",
-          "url": "https://thefintechtimes.com/open-finance/igaming-payment-leaders-more-sceptical-pay-bank-peers",
-          "source": "The Fintech Times",
-          "section": "fintech-taxtech",
-          "author": "ai_editor",
-          "published": "2027-01-01T10:17:02+00:00",
-          "summary": "iGaming payment leaders more sceptical of Pay by Bank than peers ai_editor Sat, 19 Dec 2026 - 05:24",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
           "id": "43f6748a8ecd",
           "title": "UK cyberattacks hit record high in 2026 – FT",
           "url": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -470,6 +456,20 @@
           "license": "",
           "license_url": "",
           "words": 20
+        },
+        {
+          "id": "ba6355a43ad8",
+          "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+          "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+          "source": "TechCrunch – Fintech",
+          "section": "fintech-taxtech",
+          "author": "Jagmeet Singh",
+          "published": "2026-12-16T22:40:04+00:00",
+          "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
         }
       ]
     },
@@ -478,48 +478,6 @@
       "title": "Tax News & Policy Updates",
       "kicker": "The Tax Desk",
       "articles": [
-        {
-          "id": "cd9d2e33fa29",
-          "title": "Relief for Pharma Company: ITAT Sets Aside Rs 35.25 Lakh Disallowance u/s 14A r.w. Rule 8D [Read Order]",
-          "url": "https://www.taxscan.in/income-tax/relief-for-pharma-company-itat-sets-aside-rs-3525-lakh-disallowance-us-14a-rw-rule-8d-read-order",
-          "source": "Taxscan (India)",
-          "section": "tax-policy",
-          "author": "Aditya Kumar",
-          "published": "2027-01-01T14:27:30+00:00",
-          "summary": "No disallowance under Section 14A read with Rule 8D can be made when no exempt income is earned during the year and the 2022 statutory amendment applies only prospectively.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 29
-        },
-        {
-          "id": "8a0dce442c54",
-          "title": "Foreign Tax Credit: Karnataka HC Quashes Section 143(1) Intimations Over Non-Consideration of Form 67 [Read Order]",
-          "url": "https://www.taxscan.in/income-tax/foreign-tax-credit-karnataka-hc-quashes-section-1431-intimations-over-non-consideration-of-form-67-read-order",
-          "source": "Taxscan (India)",
-          "section": "tax-policy",
-          "author": "Kavi Priya",
-          "published": "2027-01-01T14:27:26+00:00",
-          "summary": "Foreign tax credit claims under Sections 90 and 90A must be duly considered while processing income tax returns where the assessee has furnished Form 67.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
-          "id": "cd76fbf83afa",
-          "title": "GSTAT Rejects Revenue Appeal Below ₹20 Lakh Monetary Limit; Commissioner's Review Order Ignores CBIC Circular [Read Order]",
-          "url": "https://www.taxscan.in/gst/gstat-rejects-revenue-appeal-below-20-lakh-monetary-limit-commissioners-review-order-ignores-cbic-circular-read-order",
-          "source": "Taxscan (India)",
-          "section": "tax-policy",
-          "author": "Gokul G S Nath",
-          "published": "2027-01-01T14:02:07+00:00",
-          "summary": "The Tribunal rejected the Revenue's appeal as non-maintainable because the disputed interest and penalty fell below the ₹20 lakh limit, and the review order ignored the CBIC Circular",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
-        },
         {
           "id": "78dbf031b773",
           "title": "Limitation on Deduction for Business Interest Expense",
@@ -640,6 +598,48 @@
           "words": 41
         },
         {
+          "id": "a1cc06fede89",
+          "title": "Is Scrum Still Relevant for Product Managers?",
+          "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-12-14T08:55:52+00:00",
+          "summary": "Scrum's origins date back to the 1990s, roughly when the original PlayStation was launched and the first Toy Story movie was in cinemas. A lot has obviously changed since then, especially in recent years with AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "2c0c968ff1c7",
+          "title": "Why Product Management is Still Hard",
+          "url": "https://www.romanpichler.com/blog/why-product-management-is-still-hard/",
+          "source": "Roman Pichler",
+          "section": "product-analysis",
+          "author": "Roman Pichler",
+          "published": "2026-11-24T11:53:39+00:00",
+          "summary": "AI has given product managers new capabilities and tools. It can analyse customer sentiment, uncover patterns in support tickets, and turn ideas into working prototypes faster than ever. But practising product management well is still hard.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "b9e63452c6bd",
+          "title": "Analysis Debt: The Cost of a Question Nobody Tracks",
+          "url": "https://batimes.com/articles/analysis-debt-the-cost-of-a-question-nobody-tracks/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Michael Roy",
+          "published": "2026-11-09T14:38:54+00:00",
+          "summary": "Analysis Debt: The Cost of a Question Nobody Tracks By Michael Roy Every delivery organization can tell you how fast work moved last quarter. Far fewer can say how much of that work was checked before it started moving.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
           "id": "21f59dea13c6",
           "title": "AI and the Future of the Product Role",
           "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
@@ -652,6 +652,20 @@
           "license": "",
           "license_url": "",
           "words": 40
+        },
+        {
+          "id": "95ac88e87dd6",
+          "title": "The Irreplaceable BA: How to Stay Essential in an AI-Augmented World",
+          "url": "https://batimes.com/articles/the-irreplaceable-ba-how-to-stay-essential-in-an-ai-augmented-world/",
+          "source": "BA Times",
+          "section": "product-analysis",
+          "author": "Mohanaraman Namasivayam",
+          "published": "2026-07-29T19:43:39+00:00",
+          "summary": "Four frameworks for deciding what AI takes, what you keep, and where to grow Mohanaraman Namasivayam Vice President | Senior Business Analyst, Investment Management Technology | IIBA Member The Inflection Point Is Now The research is blunt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
         }
       ]
     },
@@ -660,6 +674,48 @@
       "title": "Emerging Business Trends & New Vocabulary",
       "kicker": "Ideas & Idioms",
       "articles": [
+        {
+          "id": "91321435727a",
+          "title": "Five ways climate tech will grow in 2027",
+          "url": "https://www.fastcompany.com/91661934/five-ways-climate-tech-will-change-in-2027",
+          "source": "Fast Company",
+          "section": "business-trends",
+          "author": "Adele Peters",
+          "published": "2027-01-01T23:00:00+00:00",
+          "summary": "After two years of political headwinds and a wave of clean energy project cancellations, climate tech lost some of the buzz that surrounded it just a few years ago.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "141e9de57286",
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Aisha Malik",
+          "published": "2027-01-01T18:00:00+00:00",
+          "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "5090f6b18d17",
+          "title": "SPACs are back, and robot makers are lining up to use them",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+          "source": "TechCrunch",
+          "section": "business-trends",
+          "author": "Kirsten Korosec",
+          "published": "2027-01-01T17:00:00+00:00",
+          "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
         {
           "id": "2b6cb97cba42",
           "title": "What’s open and closed on New Year’s Day 2027? Fast food, groceries, CVS, Walmart, Costco, and more",
@@ -673,20 +729,6 @@
           "license": "",
           "license_url": "",
           "words": 31
-        },
-        {
-          "id": "937fc5776b7a",
-          "title": "7 CEOs to watch in 2027",
-          "url": "https://www.fastcompany.com/91662998/7-ceos-to-watch-in-2027",
-          "source": "Fast Company",
-          "section": "business-trends",
-          "author": "Lindsay Dodgson",
-          "published": "2027-01-01T11:00:00+00:00",
-          "summary": "Being a CEO in 2026 wasn’t for the faint of heart. Executives faced pressure from all sides as AI advanced at record speed, and the year brought its fair share of leadership dramas, including the controversy surrounding Jensen Huang at Nvidia.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 41
         },
         {
           "id": "ade397af5f39",
@@ -717,20 +759,6 @@
           "words": 18
         },
         {
-          "id": "212a22a69440",
-          "title": "The government squeezes in one more startup stake before 2027",
-          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Connie Loizos",
-          "published": "2027-01-01T00:27:13+00:00",
-          "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
-        },
-        {
           "id": "8020f86b46e2",
           "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
           "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
@@ -738,25 +766,11 @@
           "section": "business-trends",
           "author": "Reuters",
           "published": "2026-12-31T23:20:27+00:00",
-          "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war…",
+          "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada, but…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "a1e8725328a2",
-          "title": "AI is coming up with math that even experts find strange",
-          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-          "source": "TechCrunch",
-          "section": "business-trends",
-          "author": "Connie Loizos",
-          "published": "2026-12-31T19:27:58+00:00",
-          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
         },
         {
           "id": "c2b0ad074917",
@@ -779,6 +793,13 @@
     {
       "name": "Al Jazeera",
       "site": "https://www.aljazeera.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "BA Times",
+      "site": "https://www.batimes.com",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -847,6 +868,13 @@
       "full_text": false
     },
     {
+      "name": "Roman Pichler",
+      "site": "https://www.romanpichler.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
       "name": "Silicon Valley Product Group",
       "site": "https://www.svpg.com",
       "license": "",
@@ -863,13 +891,6 @@
     {
       "name": "Tax Justice Network",
       "site": "https://taxjustice.net",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "Taxscan (India)",
-      "site": "https://www.taxscan.in",
       "license": "",
       "license_url": "",
       "full_text": false
@@ -929,30 +950,17 @@
       "license": "",
       "license_url": "",
       "full_text": false
-    },
-    {
-      "name": "The Indian Express – India",
-      "site": "https://indianexpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "The Indian Express – Opinion",
-      "site": "https://indianexpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
     }
   ],
   "errors": [
+    "The Indian Express – India: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
     "Wikinews: 404 Client Error: Not Found for url: https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=atom&categories=Published",
+    "The Indian Express – Opinion: 403 Client Error: Forbidden for url: https://indianexpress.com/section/opinion/feed/",
     "FinTech Futures: 403 Client Error: Forbidden for url: https://www.fintechfutures.com/feed",
+    "Taxscan (India): 403 Client Error: Forbidden for url: https://www.taxscan.in/feed/",
     "PIB – Government of India: 403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "Mind the Product: feed contained no entries",
-    "Roman Pichler: HTTPSConnectionPool(host='www.romanpichler.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.romanpichler.com', port=443) at 0x7feed80db290>, 'Connection to www.romanpichler.com timed out. (connect timeout=20)'))",
-    "BA Times: 415 Client Error: Unsupported Media Type for url: https://www.batimes.com/feed/",
-    "World Economic Forum: 404 Client Error: Not Found for url: https://www.weforum.org/agenda/feed",
-    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7feed8211940>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+    "World Economic Forum: 403 Client Error: Forbidden for url: https://www.weforum.org/agenda/feed",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
